@@ -1,0 +1,21 @@
+# Local / private
+.env
+.env.*
+*.pem
+*.key
+*.token
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+
+# Tooling / local caches
+.cache/
+.chrome-profile/
+.chrome-profile-*/
+*.log

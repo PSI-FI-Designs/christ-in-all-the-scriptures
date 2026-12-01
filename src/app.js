@@ -1,0 +1,479 @@
+(function () {
+  "use strict";
+
+  const MAP = window.MAP;
+  if (!MAP) return;
+
+  const CONF_CLASS = {
+    explicit: "explicit",
+    strong: "strong",
+    suggestive: "suggestive",
+  };
+
+  const state = {
+    query: "",
+    mapSel: "overview",
+    threadSel: "all",
+    confSel: "all",
+    diagMode: "patterns",
+    selectedId: (location.hash || "").replace(/^#/, "") || "word-creation",
+  };
+
+  const $ = (sel, root) => (root || document).querySelector(sel);
+  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+
+  function searchBlob(p) {
+    return [
+      p.title, p.summary, p.otRefs, p.otNote, p.ntRefs, p.ntNote,
+      p.confidenceNote, MAP.confidence[p.confidence].label, p.canon,
+      p.mapLabel, p.notes.join(" "),
+      p.threads.map((id) => threadLabel(id)).join(" "),
+    ].join(" ").toLowerCase();
+  }
+
+  function threadLabel(id) {
+    const t = MAP.threads.find((x) => x.id === id);
+    return t ? t.label : id;
+  }
+
+  function visiblePatterns() {
+    const q = state.query.trim().toLowerCase();
+    return MAP.patterns.filter((p) => {
+      if (state.mapSel !== "overview" && p.era !== state.mapSel) return false;
+      if (state.threadSel !== "all" && p.threads.indexOf(state.threadSel) === -1) return false;
+      if (state.confSel !== "all" && p.confidence !== state.confSel) return false;
+      if (q && searchBlob(p).indexOf(q) === -1) return false;
+      return true;
+    }).slice().sort((a, b) => a.order - b.order);
+  }
+
+  function showOverview() {
+    return (
+      state.mapSel === "overview" &&
+      state.threadSel === "all" &&
+      state.confSel === "all" &&
+      state.query.trim() === ""
+    );
+  }
+
+  function wrapText(text, maxChars) {
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let line = "";
+    for (const w of words) {
+      const next = line ? line + " " + w : w;
+      if (next.length > maxChars && line) {
+        lines.push(line);
+        line = w;
+      } else {
+        line = next;
+      }
+    }
+    if (line) lines.push(line);
+    return lines.slice(0, 3);
+  }
+
+  function roundedRect(x, y, w, h, r) {
+    const rr = Math.min(r, w / 2, h / 2);
+    return `M${x + rr},${y} H${x + w - rr} Q${x + w},${y} ${x + w},${y + rr} V${y + h - rr} Q${x + w},${y + h} ${x + w - rr},${y + h} H${x + rr} Q${x},${y + h} ${x},${y + h - rr} V${y + rr} Q${x},${y} ${x + rr},${y} Z`;
+  }
+
+  function mid(a, b) {
+    return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+  }
+
+  function layoutOverview(width) {
+    const narrow = width < 640;
+    const nodes = MAP.overviewNodes;
+    const pos = {};
+    let vbW, vbH;
+    if (narrow) {
+      vbW = Math.max(320, width);
+      const x = vbW / 2;
+      const top = 36;
+      const gap = 92;
+      nodes.forEach((n, i) => {
+        pos[n.id] = { x: x, y: top + i * gap, w: Math.min(260, vbW - 48), h: 64 };
+      });
+      vbH = top + (nodes.length - 1) * gap + 50;
+    } else {
+      vbW = 900;
+      vbH = 980;
+      const W = {
+        "ov-word": [450, 50],
+        "ov-sabbath": [200, 200],
+        "ov-adam": [700, 200],
+        "ov-gospel": [450, 360],
+        "ov-covering": [160, 540],
+        "ov-eden": [450, 540],
+        "ov-enoch": [740, 540],
+        "ov-noah": [450, 720],
+        "ov-covenant": [450, 850],
+        "ov-abraham": [450, 980],
+      };
+      nodes.forEach((n) => {
+        const [x, y] = W[n.id];
+        pos[n.id] = { x, y, w: 210, h: 64 };
+      });
+      vbH = 1040;
+    }
+    return {
+      kind: "overview",
+      nodes: nodes.map((n) => ({ ...n, ...pos[n.id], conf: null })),
+      edges: MAP.overviewEdges,
+      vbW,
+      vbH,
+    };
+  }
+
+  function layoutPatterns(items, width) {
+    const vbW = Math.max(320, width);
+    const nodeW = Math.min(280, vbW - 48);
+    const gap = 88;
+    const top = 36;
+    const x = vbW / 2;
+    const nodes = items.map((p, i) => ({
+      id: p.id,
+      label: p.mapLabel,
+      detail: p.ntRefs ? p.otShort + " → " + p.ntShort : p.otShort,
+      conf: p.confidence,
+      x,
+      y: top + i * gap,
+      w: nodeW,
+      h: 64,
+    }));
+    const ids = new Set(items.map((p) => p.id));
+    const edges = MAP.storyEdges
+      .filter((e) => ids.has(e.from) && ids.has(e.to))
+      .map((e) => ({ from: e.from, to: e.to, label: e.label, dashed: !!e.dashed }));
+    return {
+      kind: "patterns",
+      nodes,
+      edges,
+      vbW,
+      vbH: top + Math.max(items.length - 1, 0) * gap + 50,
+    };
+  }
+
+  function layoutFulfillment(items, width) {
+    const vbW = Math.max(340, width);
+    const rowH = 86;
+    const top = 28;
+    const otW = Math.min(150, (vbW - 80) / 2);
+    const ntW = otW;
+    const nodes = [];
+    const edges = [];
+    items.forEach((p, i) => {
+      const y = top + i * rowH;
+      const otX = vbW * 0.28;
+      const ntX = vbW * 0.72;
+      nodes.push({
+        id: p.id + "-ot",
+        label: p.otShort,
+        detail: p.mapLabel,
+        conf: p.confidence,
+        x: otX,
+        y,
+        w: otW,
+        h: 58,
+        patternId: p.id,
+      });
+      nodes.push({
+        id: p.id + "-nt",
+        label: p.ntShort,
+        detail: p.ntRefs ? p.ntRefs : p.ntNote,
+        conf: p.confidence,
+        x: ntX,
+        y,
+        w: ntW,
+        h: 58,
+        kind: "terminal",
+        patternId: p.id,
+      });
+      edges.push({
+        from: p.id + "-ot",
+        to: p.id + "-nt",
+        label: p.ntRefs ? MAP.confidence[p.confidence].label : undefined,
+        dashed: p.confidence === "suggestive" || !p.ntRefs,
+      });
+    });
+    return {
+      kind: "fulfillment",
+      nodes,
+      edges,
+      vbW,
+      vbH: top + Math.max(items.length - 1, 0) * rowH + 48,
+    };
+  }
+
+  function edgePath(a, b) {
+    const x1 = a.x;
+    const y1 = a.y + a.h / 2;
+    const x2 = b.x;
+    const y2 = b.y - b.h / 2;
+    const sameCol = Math.abs(a.x - b.x) < 8;
+    if (sameCol && b.y > a.y) {
+      return `M${x1},${a.y + a.h / 2} L${x2},${b.y - b.h / 2}`;
+    }
+    // If roughly same row (fulfillment)
+    if (Math.abs(a.y - b.y) < 8) {
+      return `M${a.x + a.w / 2},${a.y} L${b.x - b.w / 2},${b.y}`;
+    }
+    const dy = Math.max(24, (y2 - y1) / 2);
+    return `M${x1},${y1} C${x1},${y1 + dy} ${x2},${y2 - dy} ${x2},${y2}`;
+  }
+
+  function renderDiagram(layout) {
+    const { nodes, edges, vbW, vbH } = layout;
+    const pos = {};
+    nodes.forEach((n) => { pos[n.id] = n; });
+
+    const edgeEls = edges.map((e) => {
+      const a = pos[e.from];
+      const b = pos[e.to];
+      if (!a || !b) return "";
+      const d = edgePath(a, b);
+      const cls = "edge" + (e.dashed ? " dashed" : "");
+      let label = "";
+      if (e.label) {
+        const mx = (a.x + b.x) / 2;
+        const my = (a.y + b.y) / 2 - 6;
+        label = `<text class="edge-label" text-anchor="middle" x="${mx}" y="${my}">${escapeXml(e.label)}</text>`;
+      }
+      return `<path class="${cls}" d="${d}" />${label}`;
+    }).join("");
+
+    const nodeEls = nodes.map((n) => {
+      const left = n.x - n.w / 2;
+      const top = n.y - n.h / 2;
+      const conf = n.conf || "";
+      const selected = n.id === state.selectedId || n.patternId === state.selectedId;
+      const cls = "node" + (selected ? " is-selected" : "");
+      const lines = wrapText(n.label, n.w > 180 ? 22 : 16);
+      const hasDetail = n.detail && n.detail !== n.label;
+      const startY = hasDetail
+        ? n.y - (lines.length === 1 ? 6 : 10)
+        : n.y + 1;
+      const text = lines.map((ln, i) =>
+        `<text class="label" text-anchor="middle" x="${n.x}" y="${startY + i * 15}">${escapeXml(ln)}</text>`
+      ).join("");
+      const detail = hasDetail
+        ? `<text class="detail" text-anchor="middle" x="${n.x}" y="${startY + lines.length * 15 + 2}">${escapeXml(truncate(n.detail, 32))}</text>`
+        : "";
+      const clickId = n.patternId || (n.id.startsWith("ov-") ? "" : n.id);
+      const tab = clickId ? `tabindex="0" role="button" data-id="${escapeXml(clickId)}"` : `data-id="${escapeXml(n.id)}"`;
+      const dotClass = "node-dot" + (conf ? " " + conf : "");
+      const dot = `<circle class="${dotClass}" cx="${left + 10}" cy="${top + 10}" r="3.2" />`;
+      return `<g class="${cls}" ${tab}>
+        <path class="node-shape" d="${roundedRect(left, top, n.w, n.h, 8)}" />
+        ${dot}${text}${detail}
+      </g>`;
+    }).join("");
+
+    return `<svg viewBox="0 0 ${vbW} ${vbH}" role="img" aria-label="Typology map">
+      <g>${edgeEls}</g>
+      <g>${nodeEls}</g>
+    </svg>`;
+  }
+
+  function escapeXml(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function truncate(s, n) {
+    s = String(s);
+    return s.length > n ? s.slice(0, n - 1) + "…" : s;
+  }
+
+  function applyCatalogFilter(items) {
+    const ids = new Set(items.map((p) => p.id));
+    let shown = 0;
+    $$(".pattern").forEach((el) => {
+      const on = ids.has(el.id);
+      el.hidden = !on;
+      if (on) shown += 1;
+    });
+    $$(".canon-group").forEach((g) => {
+      const any = $$( ".pattern", g).some((p) => !p.hidden);
+      g.hidden = !any;
+    });
+    const count = $("#catalog-count");
+    if (count) {
+      const total = MAP.patterns.length;
+      count.textContent = shown === total
+        ? total + " patterns"
+        : shown + " of " + total + " patterns";
+    }
+    const empty = $("#catalog-empty");
+    if (empty) empty.hidden = shown !== 0;
+  }
+
+  function openPattern(id, scroll) {
+    const p = MAP.patterns.find((x) => x.id === id);
+    if (!p) return;
+    state.selectedId = id;
+    if (location.hash !== "#" + id) {
+      history.replaceState(null, "", "#" + id);
+    }
+    $$(".pattern").forEach((el) => {
+      if (el.id === id) el.open = true;
+      else if (scroll) el.open = false;
+    });
+    if (scroll) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
+    }
+    draw();
+  }
+
+  function reducedMotion() {
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  function mapCaption() {
+    if (showOverview()) {
+      return "Overview of the study so far, grouped so each cluster can later become its own map. Open an era or a thread below to see the patterns themselves.";
+    }
+    if (state.diagMode === "fulfillment") {
+      return "Each line runs from the Old Testament anchor to its New Testament fulfillment or reading. Dashed lines are suggestive, speculative, or not yet joined to a NT citation.";
+    }
+    return "Pattern nodes in canonical order, with lines for clear connections between them. Dashed lines are suggestive. Switch to OT to NT to see fulfillment edges.";
+  }
+
+  function draw() {
+    const items = visiblePatterns();
+    applyCatalogFilter(items);
+    const wrap = $("#diagram");
+    const cap = $("#map-caption");
+    const modeWrap = $("#diag-mode");
+    if (cap) cap.textContent = mapCaption();
+    if (modeWrap) modeWrap.hidden = showOverview();
+
+    if (!wrap) return;
+    const width = Math.max(300, wrap.clientWidth - 8);
+    let layout;
+    if (showOverview()) layout = layoutOverview(width);
+    else if (state.diagMode === "fulfillment") layout = layoutFulfillment(items, width);
+    else layout = layoutPatterns(items, width);
+
+    if (!layout.nodes.length) {
+      wrap.innerHTML = "<p class='empty'>No patterns match these filters.</p>";
+      return;
+    }
+    wrap.innerHTML = renderDiagram(layout);
+    $$(".node[data-id]", wrap).forEach((g) => {
+      const id = g.getAttribute("data-id");
+      if (!MAP.patterns.some((p) => p.id === id)) return;
+      const go = () => openPattern(id, true);
+      g.addEventListener("click", go);
+      g.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          go();
+        }
+      });
+    });
+  }
+
+  function bind() {
+    const q = $("#q");
+    const mapSel = $("#map-sel");
+    const threadSel = $("#thread-sel");
+    const confSel = $("#conf-sel");
+    if (q) q.addEventListener("input", () => { state.query = q.value; draw(); });
+    if (mapSel) mapSel.addEventListener("change", () => { state.mapSel = mapSel.value; draw(); });
+    if (threadSel) threadSel.addEventListener("change", () => { state.threadSel = threadSel.value; draw(); });
+    if (confSel) confSel.addEventListener("change", () => { state.confSel = confSel.value; draw(); });
+
+    $$("#diag-mode button").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.diagMode = b.getAttribute("data-mode");
+        $$("#diag-mode button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        draw();
+      });
+    });
+
+    const reset = $("#reset-view");
+    if (reset) {
+      reset.addEventListener("click", () => {
+        state.query = "";
+        state.mapSel = "overview";
+        state.threadSel = "all";
+        state.confSel = "all";
+        state.diagMode = "patterns";
+        if (q) q.value = "";
+        if (mapSel) mapSel.value = "overview";
+        if (threadSel) threadSel.value = "all";
+        if (confSel) confSel.value = "all";
+        $$("#diag-mode button").forEach((x) =>
+          x.setAttribute("aria-pressed", String(x.getAttribute("data-mode") === "patterns"))
+        );
+        draw();
+      });
+    }
+
+    $$(".thread-row").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.getAttribute("data-thread");
+        state.threadSel = id;
+        if (threadSel) threadSel.value = id;
+        const map = $("#the-map");
+        if (map) map.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
+        draw();
+      });
+    });
+
+    $$(".pattern").forEach((el) => {
+      el.addEventListener("toggle", () => {
+        if (el.open) {
+          state.selectedId = el.id;
+          if (location.hash !== "#" + el.id) history.replaceState(null, "", "#" + el.id);
+          draw();
+        }
+      });
+    });
+
+    window.addEventListener("hashchange", () => {
+      const id = location.hash.replace(/^#/, "");
+      if (id) openPattern(id, true);
+    });
+
+    const back = $("#back-top");
+    if (back) {
+      const onScroll = () => { back.hidden = window.scrollY < 600; };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+      back.addEventListener("click", () => window.scrollTo({ top: 0, behavior: reducedMotion() ? "auto" : "smooth" }));
+    }
+
+    let t;
+    window.addEventListener("resize", () => {
+      clearTimeout(t);
+      t = setTimeout(draw, 120);
+    });
+  }
+
+  function init() {
+    bind();
+    const id = location.hash.replace(/^#/, "");
+    if (id && document.getElementById(id)) {
+      openPattern(id, false);
+      // Open without jumping on first paint; user landed with a hash, so scroll once.
+      requestAnimationFrame(() => openPattern(id, true));
+    } else {
+      const first = document.getElementById(state.selectedId);
+      if (first) first.open = true;
+      draw();
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

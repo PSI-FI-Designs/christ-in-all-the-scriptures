@@ -1,0 +1,1838 @@
+{
+  "title": "Christ in All the Scriptures",
+  "subtitle": "A typology map",
+  "credit": "@InterDweller",
+  "creditUrl": "https://x.com/InterDweller",
+  "quote": {
+    "text": "in all the Scriptures the things concerning himself.",
+    "cite": "Luke 24:27"
+  },
+  "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
+  "asOf": "November 30, 2026",
+  "asOfNote": "As of November 30, 2026, Eastern Time, the map covers Genesis 1–14, including Babel, the call of Abram, and Melchizedek, with the later promises to Abraham and Judah already traced ahead. The study continues with the covenant cutting of Genesis 15.",
+  "coverage": "Genesis 1–14",
+  "sources": [
+    "English Standard Version (ESV)",
+    "Second London Baptist Confession of Faith (1689), 7.3"
+  ],
+  "canonicalUrl": "https://psi-fi-designs.github.io/christ-in-all-the-scriptures/",
+  "threads": [
+    {
+      "id": "word-light",
+      "label": "Word & light / new creation",
+      "traces": "Creation’s Word and light, fulfilled in Christ, and the flood as a new creation."
+    },
+    {
+      "id": "sabbath",
+      "label": "Sabbath rest",
+      "traces": "The seventh-day rest, Noah’s name, and the rest Christ gives."
+    },
+    {
+      "id": "adam",
+      "label": "Adam / Second Adam",
+      "traces": "Adam as type of Christ, the curse He bears, and Noah as a new Adam."
+    },
+    {
+      "id": "bride",
+      "label": "Bride",
+      "traces": "Eve from Adam’s side, and the church as the bride of Christ."
+    },
+    {
+      "id": "seed",
+      "label": "Seed / serpent conflict",
+      "traces": "The protoevangelium, the threatened seed line, Shem, the nations, Abram, Judah, and Satan’s defeat."
+    },
+    {
+      "id": "garments",
+      "label": "Garments / covering",
+      "traces": "Fig leaves against God-made skins, and being clothed with Christ."
+    },
+    {
+      "id": "sacrifice",
+      "label": "Sacrifice / blood",
+      "traces": "Implied substitution, Abel’s blood, the ark’s covering, and a pleasing aroma."
+    },
+    {
+      "id": "eden",
+      "label": "Eden / temple access",
+      "traces": "The tree of life, the cherubim, the veil, and the new and living way."
+    },
+    {
+      "id": "death-undone",
+      "label": "Death undone",
+      "traces": "Enoch taken without seeing death, his prophecy of the Lord’s coming, and a suggestive picture of the saints caught up."
+    },
+    {
+      "id": "flood",
+      "label": "Flood / ark / baptism",
+      "traces": "The ark, baptism, the days of Noah, the one door, the dove, and the ark’s rest."
+    },
+    {
+      "id": "covenant",
+      "label": "Covenant promise",
+      "traces": "The rainbow, the God of Shem, and the promise that in Abram all the families of the earth shall be blessed."
+    },
+    {
+      "id": "priest-king",
+      "label": "Priest-king / Melchizedek",
+      "traces": "Melchizedek, king of righteousness and peace, a priest forever, fulfilled in Christ (Ps 110; Heb 7)."
+    }
+  ],
+  "eras": {
+    "creation-fall": "Creation & Fall (Gen 1–4)",
+    "enoch-flood": "Enoch & the Flood (Gen 5–9)",
+    "babel-abram": "Babel, Abram & Melchizedek (Gen 10–14)",
+    "promised-seed": "Promised seed (Gen 22, 49)"
+  },
+  "confidence": {
+    "explicit": {
+      "label": "Explicit in NT",
+      "short": "Explicit in NT",
+      "meaning": "A New Testament author makes the link."
+    },
+    "strong": {
+      "label": "Strong/Reformed consensus",
+      "short": "Strong Reformed reading",
+      "meaning": "A well-established reading, including where the 1689 Confession speaks, even when the NT does not cite the verse in so many words."
+    },
+    "suggestive": {
+      "label": "Suggestive/speculative",
+      "short": "Suggestive/speculative",
+      "meaning": "A fitting or traditional reading, labeled honestly, including inferences the text does not state and calendar assumptions it does not settle."
+    }
+  },
+  "patterns": [
+    {
+      "id": "word-creation",
+      "title": "Word & creation",
+      "summary": "John opens his Gospel with the first words of Genesis, so we read creation itself as Christ’s work. All things were made through Him.",
+      "otRefs": "Gen 1:1",
+      "otNote": "“In the beginning.”",
+      "ntRefs": "John 1:1–3; Col 1:16; Heb 1:2",
+      "ntNote": "All things were made through Him.",
+      "confidence": "explicit",
+      "confidenceNote": "The New Testament authors make this link.",
+      "threads": [
+        "word-light"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 1",
+      "order": 10,
+      "mapLabel": "Word & creation",
+      "otShort": "Gen 1:1",
+      "ntShort": "Jn 1:1–3",
+      "quotes": [
+        {
+          "text": "In the beginning",
+          "cite": "Genesis 1:1; John 1:1"
+        },
+        {
+          "text": "All things were made through him.",
+          "cite": "John 1:3"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "light-darkness",
+      "title": "Light out of darkness",
+      "summary": "God speaks, and light breaks into darkness. The new creation follows the pattern of the first: the same God shines in our hearts in the face of Jesus Christ.",
+      "otRefs": "Gen 1:3",
+      "otNote": "God said, Let there be light.",
+      "ntRefs": "John 1:4–5; 2 Cor 4:6",
+      "ntNote": "The new creation mirrors the first creation.",
+      "confidence": "explicit",
+      "confidenceNote": "John and Paul make this link.",
+      "threads": [
+        "word-light"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 1",
+      "order": 11,
+      "mapLabel": "Light from darkness",
+      "otShort": "Gen 1:3",
+      "ntShort": "Jn 1:4–5",
+      "quotes": [
+        {
+          "text": "The light shines in the darkness, and the darkness has not overcome it.",
+          "cite": "John 1:5"
+        },
+        {
+          "text": "The God who said “Let light shine out of darkness” has shone in our hearts “in the face of Jesus Christ.”",
+          "cite": "2 Corinthians 4:6"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "sabbath-rest",
+      "title": "Sabbath rest",
+      "summary": "God’s seventh-day rest points to the rest Christ gives, which Hebrews 4 says still remains for the people of God.",
+      "otRefs": "Gen 2:2–3",
+      "otNote": "God rested on the seventh day and made it holy.",
+      "ntRefs": "Heb 4:1–11; Matt 11:28",
+      "ntNote": "A sabbath rest remains for the people of God.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 4 makes this link.",
+      "threads": [
+        "sabbath"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 2",
+      "order": 20,
+      "mapLabel": "Sabbath rest",
+      "otShort": "Gen 2:2–3",
+      "ntShort": "Heb 4:1–11",
+      "quotes": [],
+      "notes": [
+        "Matthew 11:28 is also in view: the rest Christ gives."
+      ]
+    },
+    {
+      "id": "adam-type",
+      "title": "Adam as type of Christ",
+      "summary": "Paul names Adam a type of the One who was to come, and calls Christ the last Adam.",
+      "otRefs": "Genesis 1–3 (Adam)",
+      "otNote": "Adam, the first man.",
+      "ntRefs": "Rom 5:12–21; 1 Cor 15:22, 45–49",
+      "ntNote": "Adam is a type of the one who was to come; Christ is the last Adam.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul states the type in so many words.",
+      "threads": [
+        "adam"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 1–3",
+      "order": 21,
+      "mapLabel": "Adam, the type",
+      "otShort": "Adam",
+      "ntShort": "Rom 5:14",
+      "quotes": [
+        {
+          "text": "Adam “a type of the one who was to come.”",
+          "cite": "Romans 5:14"
+        },
+        {
+          "text": "Christ, “the last Adam.”",
+          "cite": "1 Corinthians 15:45"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "marriage-mystery",
+      "title": "Marriage, a mystery of Christ and the church",
+      "summary": "God puts Adam into a deep sleep and forms the bride from his side. Paul says that marriage is a mystery that refers to Christ and the church.",
+      "otRefs": "Gen 2:21–24",
+      "otNote": "The bride is formed from the side of the sleeping Adam.",
+      "ntRefs": "Eph 5:25–32",
+      "ntNote": "Marriage is a mystery about Christ and the church.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul makes this link.",
+      "threads": [
+        "bride",
+        "adam"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 2",
+      "order": 22,
+      "mapLabel": "Marriage mystery",
+      "otShort": "Gen 2:21–24",
+      "ntShort": "Eph 5:25–32",
+      "quotes": [
+        {
+          "text": "This mystery “refers to Christ and the church.”",
+          "cite": "Ephesians 5:32"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "bride-side",
+      "title": "Bride from the pierced side",
+      "summary": "Augustine and others saw the church born from the pierced side of the sleeping Christ, as Eve was taken from Adam’s side.",
+      "otRefs": "Gen 2:21–24",
+      "otNote": "The bride from the side of the sleeping Adam.",
+      "ntRefs": "John 19:34",
+      "ntNote": "Blood and water from Christ’s pierced side.",
+      "confidence": "suggestive",
+      "confidenceNote": "A patristic reading, for example Augustine. Fitting, but not stated in the text.",
+      "threads": [
+        "bride",
+        "adam"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 2",
+      "order": 23,
+      "mapLabel": "Bride from the side",
+      "otShort": "Gen 2:21–24",
+      "ntShort": "Jn 19:34",
+      "quotes": [],
+      "notes": [
+        "Suggestive; a beautiful patristic reading, not one the text spells out."
+      ]
+    },
+    {
+      "id": "tree-of-life",
+      "title": "Tree of life",
+      "summary": "Access to the tree of life is lost after the fall and restored in the end, in the book of Revelation.",
+      "otRefs": "Gen 2:9; 3:22–24",
+      "otNote": "The tree of life in the garden, then barred after the fall.",
+      "ntRefs": "Rev 2:7; 22:2, 14",
+      "ntNote": "The tree of life is restored.",
+      "confidence": "explicit",
+      "confidenceNote": "Revelation presents this as restoration.",
+      "threads": [
+        "eden"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 2–3",
+      "order": 24,
+      "mapLabel": "Tree of life",
+      "otShort": "Gen 2:9; 3:22–24",
+      "ntShort": "Rev 2:7; 22:2, 14",
+      "quotes": [],
+      "notes": []
+    },
+    {
+      "id": "proto-seed",
+      "title": "Protoevangelium — the singular Seed",
+      "summary": "Before God pronounces the curse on Adam, He announces the gospel to the serpent. The seed is a line of descendants that narrows to one person. Paul makes that same singular-seed argument with Abraham’s promise.",
+      "otRefs": "Gen 3:15",
+      "otNote": "The first gospel: enmity, a seed, a crushed head, a bruised heel.",
+      "ntRefs": "Gal 3:16",
+      "ntNote": "Paul’s singular Seed argument, via the Abrahamic promise.",
+      "confidence": "explicit",
+      "confidenceNote": "Explicit in Galatians 3:16, via the Abrahamic seed.",
+      "threads": [
+        "seed"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 30,
+      "mapLabel": "The singular Seed",
+      "otShort": "Gen 3:15",
+      "ntShort": "Gal 3:16",
+      "quotes": [
+        {
+          "text": "I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel.",
+          "cite": "Genesis 3:15"
+        }
+      ],
+      "notes": [
+        "The Reformed tradition calls this the protoevangelium, the first gospel.",
+        "The 1689 Confession treats it as the first revelation of the covenant of grace (LBCF 7.3)."
+      ]
+    },
+    {
+      "id": "heel-head",
+      "title": "Heel bruised, head crushed",
+      "summary": "A heel wound against a head wound is a costly victory: the serpent strikes, and the Seed crushes. This is the cross.",
+      "otRefs": "Gen 3:15",
+      "otNote": "He shall bruise your head, and you shall bruise his heel.",
+      "ntRefs": "Heb 2:14; 1 John 3:8; Col 2:15",
+      "ntNote": "Through death Christ destroyed the devil.",
+      "confidence": "strong",
+      "confidenceNote": "A strong Reformed reading of the cross in Genesis 3:15. The NT texts name the victory; they do not quote this verse in so many words.",
+      "threads": [
+        "seed"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 31,
+      "mapLabel": "Heel and head",
+      "otShort": "Gen 3:15",
+      "ntShort": "Heb 2:14",
+      "quotes": [
+        {
+          "text": "Christ “through death” destroyed “the one who has the power of death, that is, the devil.”",
+          "cite": "Hebrews 2:14"
+        }
+      ],
+      "notes": [
+        "See also 1 John 3:8 and Colossians 2:15."
+      ]
+    },
+    {
+      "id": "seed-of-woman",
+      "title": "Seed of the woman",
+      "summary": "The phrasing is unusual, since lineage normally runs through the father. Many have seen it fulfilled in “born of woman” and the virgin birth.",
+      "otRefs": "Gen 3:15",
+      "otNote": "The offspring of the woman.",
+      "ntRefs": "Gal 4:4",
+      "ntNote": "Born of woman; often joined to the virgin birth.",
+      "confidence": "suggestive",
+      "confidenceNote": "Fitting, but not stated in the text.",
+      "threads": [
+        "seed"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 32,
+      "mapLabel": "Seed of the woman",
+      "otShort": "Gen 3:15",
+      "ntShort": "Gal 4:4",
+      "quotes": [],
+      "notes": [
+        "A fitting reading, not one the text spells out."
+      ]
+    },
+    {
+      "id": "satan-crushed",
+      "title": "Satan crushed at the end",
+      "summary": "Scripture ends where it began: the God of peace will soon crush Satan under the saints’ feet, and the ancient serpent is finally thrown down.",
+      "otRefs": "Gen 3:15",
+      "otNote": "The head of the serpent will be bruised.",
+      "ntRefs": "Rom 16:20; Rev 12:9; 20:10",
+      "ntNote": "The consummation of the first promise.",
+      "confidence": "explicit",
+      "confidenceNote": "Romans and Revelation make the end explicit.",
+      "threads": [
+        "seed"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 33,
+      "mapLabel": "Satan crushed",
+      "otShort": "Gen 3:15",
+      "ntShort": "Rom 16:20",
+      "quotes": [
+        {
+          "text": "The God of peace “will soon crush Satan under your feet.”",
+          "cite": "Romans 16:20"
+        }
+      ],
+      "notes": [
+        "Revelation 12:9 and 20:10 show the ancient serpent finally thrown down."
+      ]
+    },
+    {
+      "id": "seed-line",
+      "title": "The seed line under threat",
+      "summary": "Genesis traces the seed like a thread under pressure. Cain, of the evil one, kills Abel, and God appoints another offspring, Seth. The line runs through Noah, Shem, Abraham, Isaac, Jacob, and Judah.",
+      "otRefs": "Gen 4:25; also the line through Noah, Shem, Abraham, Isaac, Jacob, and Judah",
+      "otNote": "God appoints Seth as another offspring after Abel is killed.",
+      "ntRefs": "1 John 3:12",
+      "ntNote": "Cain is of the evil one. The later Abraham and Judah links are traced in their own patterns.",
+      "confidence": "strong",
+      "confidenceNote": "Cain’s identification is explicit in 1 John 3:12. The line itself is the narrative thread under the promise.",
+      "threads": [
+        "seed"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 4",
+      "order": 40,
+      "mapLabel": "Seed line threatened",
+      "otShort": "Gen 4:25",
+      "ntShort": "1 Jn 3:12",
+      "quotes": [
+        {
+          "text": "Cain “of the evil one.”",
+          "cite": "1 John 3:12"
+        },
+        {
+          "text": "“Another offspring,” Seth.",
+          "cite": "Genesis 4:25"
+        }
+      ],
+      "notes": [
+        "The line continues through Noah, Shem, Abraham, Isaac, Jacob, and Judah, taken up again in later patterns on this map."
+      ]
+    },
+    {
+      "id": "garments-christ",
+      "title": "Fig leaves and garments of skin",
+      "summary": "Adam and Eve cover themselves with fig leaves they sewed themselves, and then God clothes them with garments of skin. Our own covering fails, and God provides one. The Bible then follows that clothing thread to the end.",
+      "otRefs": "Gen 3:7; 3:21; Isa 61:10; Zech 3:3–5",
+      "otNote": "Man-made covering versus God-made covering; the prophets already speak of being clothed with salvation and clean garments.",
+      "ntRefs": "Gal 3:27; Rom 13:14; Phil 3:9; Rev 3:18; 19:8",
+      "ntNote": "Clothed with Christ and His righteousness; the bride dressed in fine linen.",
+      "confidence": "strong",
+      "confidenceNote": "A strong Reformed reading of the clothing motif, developed across both Testaments.",
+      "threads": [
+        "garments"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 34,
+      "mapLabel": "Garments of skin",
+      "otShort": "Gen 3:7, 21",
+      "ntShort": "Gal 3:27",
+      "quotes": [
+        {
+          "text": "“He has clothed me with the garments of salvation.”",
+          "cite": "Isaiah 61:10"
+        },
+        {
+          "text": "“Put on Christ.”",
+          "cite": "Galatians 3:27; Romans 13:14"
+        }
+      ],
+      "notes": [
+        "See also Zechariah 3:3–5, Philippians 3:9, Revelation 3:18, and Revelation 19:8."
+      ]
+    },
+    {
+      "id": "skins-sacrifice",
+      "title": "Skins and substitution",
+      "summary": "The text does not say an animal died, but skins imply it, which makes this the first hint that a life is given to cover sin.",
+      "otRefs": "Gen 3:21",
+      "otNote": "The LORD God made garments of skin and clothed them.",
+      "ntRefs": "",
+      "ntNote": "No New Testament verse is cited here. The inference points toward substitutionary sacrifice.",
+      "confidence": "strong",
+      "confidenceNote": "A strong inference. The text does not state that an animal died.",
+      "threads": [
+        "garments",
+        "sacrifice"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 35,
+      "mapLabel": "Skins, substitution",
+      "otShort": "Gen 3:21",
+      "ntShort": "Inference",
+      "quotes": [],
+      "notes": [
+        "Strong inference, not a stated fact of the text, and not yet joined to a specific NT citation on this map."
+      ]
+    },
+    {
+      "id": "curse-bearing",
+      "title": "Christ became a curse for us",
+      "summary": "Thorns and sweat mark the curse on the ground. The core point is explicit: Christ became a curse for us.",
+      "otRefs": "Gen 3:17–19",
+      "otNote": "Thorns, sweat, and the cursed ground.",
+      "ntRefs": "Gal 3:13",
+      "ntNote": "Christ became a curse for us.",
+      "confidence": "explicit",
+      "confidenceNote": "Galatians 3:13 is explicit for curse-bearing.",
+      "threads": [
+        "adam"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 36,
+      "mapLabel": "Curse-bearing",
+      "otShort": "Gen 3:17–19",
+      "ntShort": "Gal 3:13",
+      "quotes": [
+        {
+          "text": "He “became a curse for us.”",
+          "cite": "Galatians 3:13"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "thorns-sweat",
+      "title": "Crown of thorns, sweat in a garden",
+      "summary": "Christ wears a crown of thorns and sweats drops like blood in a garden. The imagery is suggestive; the curse-bearing itself is treated in the previous pattern.",
+      "otRefs": "Gen 3:17–19",
+      "otNote": "Thorns and the sweat of the curse.",
+      "ntRefs": "Matt 27:29; Luke 22:44",
+      "ntNote": "A crown of thorns; sweat like drops of blood in a garden.",
+      "confidence": "suggestive",
+      "confidenceNote": "The thorns and sweat imagery is suggestive.",
+      "threads": [
+        "adam"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 37,
+      "mapLabel": "Thorns and sweat",
+      "otShort": "Gen 3:17–19",
+      "ntShort": "Mt 27:29; Lk 22:44",
+      "quotes": [],
+      "notes": [
+        "Suggestive imagery, kept distinct from the explicit curse-bearing in Galatians 3:13."
+      ]
+    },
+    {
+      "id": "cherubim-veil",
+      "title": "Cherubim, the veil, and access",
+      "summary": "Cherubim guard the way back east into Eden. The same cherubim are later woven into the tabernacle veil and stand over the mercy seat. When Jesus dies, that veil tears, opening the new and living way through His flesh.",
+      "otRefs": "Gen 3:24; Exod 25:18–22; 26:31",
+      "otNote": "Cherubim at Eden’s east entrance, over the mercy seat, and in the veil.",
+      "ntRefs": "Matt 27:51; Heb 10:19–20",
+      "ntNote": "The veil is torn at Christ’s death; a new and living way through His flesh.",
+      "confidence": "strong",
+      "confidenceNote": "A strong Reformed reading of Eden, tabernacle, and the torn veil.",
+      "threads": [
+        "eden"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 3",
+      "order": 38,
+      "mapLabel": "Cherubim and veil",
+      "otShort": "Gen 3:24; Exod 26:31",
+      "ntShort": "Mt 27:51; Heb 10:19–20",
+      "quotes": [
+        {
+          "text": "The new and living way “through his flesh.”",
+          "cite": "Hebrews 10:20"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "abel-blood",
+      "title": "Abel’s offering and blood",
+      "summary": "Abel’s offering is accepted by faith, and his blood cries from the ground. Jesus’ blood speaks a better word than the blood of Abel: Abel’s cries for justice, and Christ’s speaks pardon.",
+      "otRefs": "Gen 4:4, 10",
+      "otNote": "Abel’s accepted offering; his blood cries from the ground.",
+      "ntRefs": "Heb 11:4; 12:24; Matt 23:35",
+      "ntNote": "A better word than Abel’s blood; Abel the righteous martyr.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews and Matthew make these links.",
+      "threads": [
+        "sacrifice",
+        "seed"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 4",
+      "order": 41,
+      "mapLabel": "Abel’s blood",
+      "otShort": "Gen 4:4, 10",
+      "ntShort": "Heb 12:24",
+      "quotes": [
+        {
+          "text": "Blood that speaks a better word than the blood of Abel.",
+          "cite": "Hebrews 12:24"
+        }
+      ],
+      "notes": [
+        "Hebrews 11:4: Abel’s offering was accepted by faith. Matthew 23:35: Abel the righteous martyr."
+      ]
+    },
+    {
+      "id": "enoch-taken",
+      "title": "Enoch taken without seeing death",
+      "summary": "In a chapter where every name ends with “and he died,” Enoch walked with God, and he was not, for God took him. Hebrews says he was taken so that he should not see death, because he pleased God by faith. Enoch is a firstfruits sign that death will not have the last word.",
+      "otRefs": "Gen 5:21–24",
+      "otNote": "Enoch walked with God, and he was not, for God took him.",
+      "ntRefs": "Heb 11:5",
+      "ntNote": "Taken so that he should not see death, because he pleased God by faith.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11:5 makes this link.",
+      "threads": [
+        "death-undone",
+        "seed"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 5",
+      "order": 50,
+      "mapLabel": "Enoch taken up",
+      "otShort": "Gen 5:21–24",
+      "ntShort": "Heb 11:5",
+      "quotes": [
+        {
+          "text": "Enoch “walked with God, and he was not, for God took him.”",
+          "cite": "Genesis 5:24"
+        },
+        {
+          "text": "He was taken “so that he should not see death.”",
+          "cite": "Hebrews 11:5"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "enoch-prophecy",
+      "title": "Enoch’s prophecy of the Lord’s coming",
+      "summary": "Jude records Enoch’s prophecy of the Lord’s coming with ten thousands of His holy ones.",
+      "otRefs": "Gen 5:21–24",
+      "otNote": "Enoch, seventh from Adam, who walked with God.",
+      "ntRefs": "Jude 14–15",
+      "ntNote": "The Lord came with ten thousands of His holy ones.",
+      "confidence": "explicit",
+      "confidenceNote": "Jude makes this link.",
+      "threads": [
+        "death-undone"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 5",
+      "order": 51,
+      "mapLabel": "Enoch’s prophecy",
+      "otShort": "Gen 5:21–24",
+      "ntShort": "Jude 14–15",
+      "quotes": [
+        {
+          "text": "“The Lord came with ten thousands of his holy ones.”",
+          "cite": "Jude 14–15"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "enoch-caught-up",
+      "title": "Enoch and the saints caught up",
+      "summary": "Seeing Enoch as a picture of the saints caught up at Christ’s return is a common but suggestive reading.",
+      "otRefs": "Gen 5:21–24",
+      "otNote": "Enoch was taken; he did not see death.",
+      "ntRefs": "1 Thess 4:17",
+      "ntNote": "The saints caught up at Christ’s return.",
+      "confidence": "suggestive",
+      "confidenceNote": "A common reading, labeled suggestive.",
+      "threads": [
+        "death-undone"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 5",
+      "order": 52,
+      "mapLabel": "Saints caught up",
+      "otShort": "Gen 5:24",
+      "ntShort": "1 Thess 4:17",
+      "quotes": [],
+      "notes": [
+        "Common, but suggestive; not a link the NT author draws to Enoch."
+      ]
+    },
+    {
+      "id": "noah-name",
+      "title": "Noah’s name: relief from the curse",
+      "summary": "Lamech names Noah because this one shall bring relief from the ground that the LORD has cursed. Noah gives only a partial, temporary relief. The true rest from the curse comes in Christ.",
+      "otRefs": "Gen 5:29",
+      "otNote": "Named for relief from the cursed ground.",
+      "ntRefs": "Matt 11:28; Rev 22:3",
+      "ntNote": "Rest in Christ; no longer is there anything accursed.",
+      "confidence": "strong",
+      "confidenceNote": "A strong thematic connection. The New Testament does not cite Genesis 5:29.",
+      "threads": [
+        "sabbath",
+        "adam"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 5",
+      "order": 55,
+      "mapLabel": "Noah’s name",
+      "otShort": "Gen 5:29",
+      "ntShort": "Mt 11:28; Rev 22:3",
+      "quotes": [
+        {
+          "text": "“This one shall bring us relief from… the ground that the LORD has cursed.”",
+          "cite": "Genesis 5:29"
+        }
+      ],
+      "notes": [
+        "Strong thematic link, not a New Testament citation of this verse."
+      ]
+    },
+    {
+      "id": "ark-baptism",
+      "title": "The ark and baptism",
+      "summary": "Eight people were brought safely through water, and baptism, which corresponds to this, now saves you through the resurrection of Jesus Christ. One ark, one door: everyone inside was saved, and everyone outside was lost.",
+      "otRefs": "Gen 6–8; 1 Pet 3:20 looks back to the eight who were saved through water",
+      "otNote": "Noah and the eight saved in the ark through water.",
+      "ntRefs": "1 Pet 3:20–21",
+      "ntNote": "Baptism corresponds to this, through the resurrection of Jesus Christ.",
+      "confidence": "explicit",
+      "confidenceNote": "Peter makes this correspondence explicit.",
+      "threads": [
+        "flood"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 6–8",
+      "order": 60,
+      "mapLabel": "Ark and baptism",
+      "otShort": "Gen 6–8",
+      "ntShort": "1 Pet 3:20–21",
+      "quotes": [
+        {
+          "text": "Eight people “were brought safely through water,” and “baptism, which corresponds to this, now saves you… through the resurrection of Jesus Christ.”",
+          "cite": "1 Peter 3:20–21"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "days-of-noah",
+      "title": "The days of Noah",
+      "summary": "Jesus says His coming will be as were the days of Noah.",
+      "otRefs": "Gen 6–8",
+      "otNote": "The days of the flood.",
+      "ntRefs": "Matt 24:37–39",
+      "ntNote": "The coming of the Son of Man will be as were the days of Noah.",
+      "confidence": "explicit",
+      "confidenceNote": "Jesus makes this link.",
+      "threads": [
+        "flood"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 6–8",
+      "order": 61,
+      "mapLabel": "Days of Noah",
+      "otShort": "Gen 6–8",
+      "ntShort": "Mt 24:37–39",
+      "quotes": [
+        {
+          "text": "His coming will be “as were the days of Noah.”",
+          "cite": "Matthew 24:37–39"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "noah-herald",
+      "title": "Noah, herald of righteousness",
+      "summary": "Noah was a herald of righteousness, and by faith he constructed an ark for the saving of his household.",
+      "otRefs": "Gen 6–8",
+      "otNote": "Noah builds the ark and is carried through the flood.",
+      "ntRefs": "2 Pet 2:5; Heb 11:7",
+      "ntNote": "A herald of righteousness; he built the ark by faith.",
+      "confidence": "explicit",
+      "confidenceNote": "Peter and Hebrews make this link.",
+      "threads": [
+        "flood"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 6–8",
+      "order": 62,
+      "mapLabel": "Herald of righteousness",
+      "otShort": "Gen 6–8",
+      "ntShort": "2 Pet 2:5; Heb 11:7",
+      "quotes": [
+        {
+          "text": "Noah was “a herald of righteousness.”",
+          "cite": "2 Peter 2:5"
+        }
+      ],
+      "notes": [
+        "Hebrews 11:7: by faith Noah constructed the ark."
+      ]
+    },
+    {
+      "id": "pitch-atonement",
+      "title": "Pitch and atonement",
+      "summary": "The pitch that covers the ark comes from the same Hebrew root as atonement, kaphar / kopher. The ark is covered, and judgment falls on it, not on those inside.",
+      "otRefs": "Gen 6:14",
+      "otNote": "The ark is covered with pitch.",
+      "ntRefs": "",
+      "ntNote": "A word-level connection to atonement, not a New Testament citation.",
+      "confidence": "suggestive",
+      "confidenceNote": "Suggestive: the same Hebrew root as atonement, not a NT citation.",
+      "threads": [
+        "flood",
+        "sacrifice"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 6–8",
+      "order": 63,
+      "mapLabel": "Pitch and atonement",
+      "otShort": "Gen 6:14",
+      "ntShort": "kaphar / kopher",
+      "quotes": [],
+      "notes": [
+        "Suggestive wordplay on the Hebrew root. Worth knowing, not a link a New Testament author draws."
+      ]
+    },
+    {
+      "id": "one-door",
+      "title": "The one door of the ark",
+      "summary": "The ark has a single door. That echoes Christ’s word, I am the door.",
+      "otRefs": "Gen 6:16",
+      "otNote": "The ark has one door.",
+      "ntRefs": "John 10:9",
+      "ntNote": "I am the door.",
+      "confidence": "suggestive",
+      "confidenceNote": "A suggestive word-level and structural echo.",
+      "threads": [
+        "flood"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 6–8",
+      "order": 64,
+      "mapLabel": "One door",
+      "otShort": "Gen 6:16",
+      "ntShort": "Jn 10:9",
+      "quotes": [
+        {
+          "text": "“I am the door.”",
+          "cite": "John 10:9"
+        }
+      ],
+      "notes": [
+        "Suggestive, not a New Testament citation of the ark’s door."
+      ]
+    },
+    {
+      "id": "flood-new-creation",
+      "title": "The flood as new creation",
+      "summary": "The waters cover the earth as in the beginning. Dry land comes up again, and Noah becomes a new Adam: be fruitful and multiply.",
+      "otRefs": "Gen 1:2; Gen 7–8; 9:1",
+      "otNote": "The waters, the dry land, and a new Adam.",
+      "ntRefs": "",
+      "ntNote": "A strong typological reading of the flood as a new creation. No single NT citation is recorded here for this parallel itself.",
+      "confidence": "strong",
+      "confidenceNote": "A strong typological parallel, including Noah as a new Adam in Genesis 9:1.",
+      "threads": [
+        "word-light",
+        "adam"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 7–9",
+      "order": 70,
+      "mapLabel": "Flood, new creation",
+      "otShort": "Gen 1:2; 7–9",
+      "ntShort": "New Adam",
+      "quotes": [
+        {
+          "text": "“Be fruitful and multiply.”",
+          "cite": "Genesis 9:1"
+        }
+      ],
+      "notes": [
+        "The baptism correspondence in 1 Peter 3:20–21 sits beside this new-creation reading, in its own pattern."
+      ]
+    },
+    {
+      "id": "dove-spirit",
+      "title": "The dove and the Spirit",
+      "summary": "A dove brings back an olive leaf. At Jesus’ baptism the Spirit descends like a dove, right after He comes up out of the water. The link is suggestive, and it fits Peter’s baptism connection well.",
+      "otRefs": "Gen 8:11",
+      "otNote": "The dove returns with an olive leaf.",
+      "ntRefs": "Matt 3:16",
+      "ntNote": "The Spirit descends like a dove at Jesus’ baptism.",
+      "confidence": "suggestive",
+      "confidenceNote": "Suggestive, though it sits well beside the explicit baptism typology.",
+      "threads": [
+        "flood",
+        "word-light"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 8",
+      "order": 72,
+      "mapLabel": "Dove and Spirit",
+      "otShort": "Gen 8:11",
+      "ntShort": "Mt 3:16",
+      "quotes": [
+        {
+          "text": "The Spirit descends “like a dove.”",
+          "cite": "Matthew 3:16"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "noah-aroma",
+      "title": "A pleasing aroma",
+      "summary": "Noah’s offering is a pleasing aroma to the LORD. Paul uses that same sacrificial language of Christ, who gave Himself up as a fragrant offering and sacrifice to God.",
+      "otRefs": "Gen 8:21",
+      "otNote": "The LORD smelled the pleasing aroma.",
+      "ntRefs": "Eph 5:2",
+      "ntNote": "Christ gave Himself up, a fragrant offering and sacrifice to God.",
+      "confidence": "strong",
+      "confidenceNote": "A strong connection through the shared sacrificial language. Paul does not cite this verse.",
+      "threads": [
+        "sacrifice"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 8–9",
+      "order": 80,
+      "mapLabel": "Pleasing aroma",
+      "otShort": "Gen 8:21",
+      "ntShort": "Eph 5:2",
+      "quotes": [
+        {
+          "text": "Christ “gave himself up for us, a fragrant offering and sacrifice to God.”",
+          "cite": "Ephesians 5:2"
+        }
+      ],
+      "notes": [
+        "Genesis 8:21: a “pleasing aroma” to the LORD."
+      ]
+    },
+    {
+      "id": "rainbow-covenant",
+      "title": "The rainbow covenant",
+      "summary": "God hangs His bow in the clouds and promises never to destroy the earth by flood again. A rainbow surrounds the throne in heaven, and Peter says the next judgment is by fire, held back by God’s patience.",
+      "otRefs": "Gen 9:8–17",
+      "otNote": "The covenant sign in the clouds.",
+      "ntRefs": "Rev 4:3; 2 Pet 3:6–9",
+      "ntNote": "A rainbow around the throne; the next judgment by fire, delayed by God’s patience.",
+      "confidence": "strong",
+      "confidenceNote": "A strong reading of the covenant sign and of Peter’s comparison of the flood with the coming judgment.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 8–9",
+      "order": 90,
+      "mapLabel": "Rainbow covenant",
+      "otShort": "Gen 9:8–17",
+      "ntShort": "Rev 4:3; 2 Pet 3:6–9",
+      "quotes": [],
+      "notes": [
+        "Revelation 4:3: a rainbow around the throne. 2 Peter 3:6–9: the next judgment is by fire, held back by God’s patience."
+      ]
+    },
+    {
+      "id": "shem-blessing",
+      "title": "Blessed be the God of Shem",
+      "summary": "The seed line narrows: blessed be the LORD, the God of Shem.",
+      "otRefs": "Gen 9:26",
+      "otNote": "The blessing is tied to the God of Shem.",
+      "ntRefs": "",
+      "ntNote": "The line runs on toward Abraham and Christ. No NT citation is recorded here yet.",
+      "confidence": "strong",
+      "confidenceNote": "A strong reading of the narrowing seed line. No NT citation is recorded on this pattern yet.",
+      "threads": [
+        "seed"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 8–9",
+      "order": 100,
+      "mapLabel": "God of Shem",
+      "otShort": "Gen 9:26",
+      "ntShort": "The line narrows",
+      "quotes": [
+        {
+          "text": "“Blessed be the LORD, the God of Shem.”",
+          "cite": "Genesis 9:26"
+        }
+      ],
+      "notes": [
+        "The Abrahamic and Judah promises, already on this map, continue the same line."
+      ]
+    },
+    {
+      "id": "ark-rest-nisan",
+      "title": "The ark rests on the seventeenth day",
+      "summary": "The ark rests in the seventh month, on the seventeenth day. Some note that after the Exodus the calendar was reset, which would make that Nisan 17, the day of Christ’s resurrection. That depends on calendar assumptions the text does not settle.",
+      "otRefs": "Gen 8:4",
+      "otNote": "The ark rested in the seventh month, on the seventeenth day.",
+      "ntRefs": "",
+      "ntNote": "A calendar inference toward the day of the resurrection, not a New Testament citation.",
+      "confidence": "suggestive",
+      "confidenceNote": "Speculative. It depends on calendar assumptions the text does not settle.",
+      "threads": [
+        "flood"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 8",
+      "order": 71,
+      "mapLabel": "Ark rests, Nisan 17?",
+      "otShort": "Gen 8:4",
+      "ntShort": "Nisan 17?",
+      "quotes": [
+        {
+          "text": "The ark rested “in the seventh month, on the seventeenth day.”",
+          "cite": "Genesis 8:4"
+        }
+      ],
+      "notes": [
+        "Labeled speculative: it depends on reading this date through the later Exodus calendar reset as Nisan 17, the day of Christ’s resurrection."
+      ]
+    },
+    {
+      "id": "table-of-nations",
+      "title": "The Table of Nations and the families of the earth",
+      "summary": "Genesis 10 catalogs the clans and nations that spread abroad after the flood. Those are the families of the earth that God promises to bless in Abram, and the nations from whom the Lamb ransoms a people.",
+      "otRefs": "Gen 10:32; 12:3",
+      "otNote": "From these the nations spread abroad; in Abram all the families of the earth shall be blessed.",
+      "ntRefs": "Gal 3:8; Matt 28:19; Rev 5:9; 7:9; Acts 17:26",
+      "ntNote": "The gospel to the nations; a people ransomed from every tribe and language; God made from one man every nation.",
+      "confidence": "strong",
+      "confidenceNote": "A strong reading of Genesis 10 as the catalog of the families named in the promise. The New Testament does not cite the Table of Nations as a type in so many words.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 10",
+      "order": 110,
+      "mapLabel": "Table of Nations",
+      "otShort": "Gen 10:32; 12:3",
+      "ntShort": "Gal 3:8; Rev 5:9",
+      "quotes": [
+        {
+          "text": "From these “the nations spread abroad on the earth after the flood.”",
+          "cite": "Genesis 10:32"
+        },
+        {
+          "text": "By his blood he ransomed people “from every tribe and language and people and nation.”",
+          "cite": "Revelation 5:9"
+        }
+      ],
+      "notes": [
+        "Acts 17:26 looks back to the one man from whom every nation was made. Matthew 28:19 sends the church to all nations. Galatians 3:8 names the blessing itself."
+      ]
+    },
+    {
+      "id": "shem-abram-line",
+      "title": "The Shem-to-Abram line in Jesus’ genealogy",
+      "summary": "Genesis 11 traces a straight line from Shem to Abram. Luke takes up that same line in the genealogy of Jesus.",
+      "otRefs": "Gen 11:10–26",
+      "otNote": "The recorded line: Shem, Arpachshad, Shelah, Eber, Peleg, Reu, Serug, Nahor, Terah, Abram.",
+      "ntRefs": "Luke 3:34–36",
+      "ntNote": "The genealogy of Jesus runs back through Abraham to Shem.",
+      "confidence": "explicit",
+      "confidenceNote": "Luke includes this line in the genealogy of Jesus.",
+      "threads": [
+        "seed"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 11",
+      "order": 115,
+      "mapLabel": "Shem to Abram",
+      "otShort": "Gen 11:10–26",
+      "ntShort": "Lk 3:34–36",
+      "quotes": [],
+      "notes": [
+        "Luke 3:36 also names Cainan between Arphaxad and Shelah, following the Greek Old Testament. The Masoretic text of Genesis 11:12–13 moves from Arpachshad to Shelah. The typological point stands: Jesus’ genealogy runs through this Shem-to-Abraham line."
+      ]
+    },
+    {
+      "id": "babel-pentecost",
+      "title": "Babel and Pentecost",
+      "summary": "At Babel the LORD confuses one proud language and disperses the nations over the face of the earth. At Pentecost the Spirit gives many tongues so that people from every nation hear the one gospel.",
+      "otRefs": "Gen 11:1–9",
+      "otNote": "One language; a city and a tower; the LORD confuses their language and disperses them.",
+      "ntRefs": "Acts 2:1–11",
+      "ntNote": "Jews from every nation under heaven hear, in their own languages, the mighty works of God.",
+      "confidence": "strong",
+      "confidenceNote": "A classic Reformed reading of Pentecost as the reversal of Babel. Acts 2 does not cite Genesis 11.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 11",
+      "order": 120,
+      "mapLabel": "Babel and Pentecost",
+      "otShort": "Gen 11:1–9",
+      "ntShort": "Acts 2:1–11",
+      "quotes": [
+        {
+          "text": "The LORD “confused the language of all the earth” and “dispersed them over the face of all the earth.”",
+          "cite": "Genesis 11:9"
+        },
+        {
+          "text": "Each one was hearing them speak in his own language “the mighty works of God.”",
+          "cite": "Acts 2:6, 11"
+        }
+      ],
+      "notes": [
+        "Strong typological parallel, not a New Testament citation of Genesis 11."
+      ]
+    },
+    {
+      "id": "babel-name",
+      "title": "A name for ourselves, and the Name God gives",
+      "summary": "The builders of Babel said, let us make a name for ourselves. The LORD answers that pride by making Abram’s name great, and the New Testament names the Name above every name: Jesus.",
+      "otRefs": "Gen 11:4; 12:2",
+      "otNote": "“Let us make a name for ourselves.” “I will … make your name great.”",
+      "ntRefs": "Phil 2:9–11",
+      "ntNote": "God has bestowed on Christ the name that is above every name, and every tongue will confess that Jesus Christ is Lord.",
+      "confidence": "strong",
+      "confidenceNote": "The contrast between Genesis 11:4 and 12:2 is in the narrative itself. Philippians 2 is a strong thematic fulfillment, not a citation of Babel.",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 11",
+      "order": 125,
+      "mapLabel": "The great Name",
+      "otShort": "Gen 11:4; 12:2",
+      "ntShort": "Phil 2:9–11",
+      "quotes": [
+        {
+          "text": "“Let us make a name for ourselves.”",
+          "cite": "Genesis 11:4"
+        },
+        {
+          "text": "“I will bless you and make your name great.”",
+          "cite": "Genesis 12:2"
+        },
+        {
+          "text": "God “bestowed on him the name that is above every name.”",
+          "cite": "Philippians 2:9"
+        }
+      ],
+      "notes": [
+        "“Every tongue” confessing that Name (Phil 2:11) sits well beside the many tongues of Pentecost."
+      ]
+    },
+    {
+      "id": "abram-gospel",
+      "title": "The gospel preached beforehand to Abraham",
+      "summary": "The LORD calls Abram to go to a land He will show him, and promises that in him all the families of the earth shall be blessed. Paul says the Scripture, foreseeing that God would justify the Gentiles by faith, preached the gospel beforehand to Abraham in those very words.",
+      "otRefs": "Gen 12:1–3",
+      "otNote": "Go to the land I will show you; in you all the families of the earth shall be blessed.",
+      "ntRefs": "Gal 3:8",
+      "ntNote": "The gospel was preached beforehand to Abraham: “In you shall all the nations be blessed.”",
+      "confidence": "explicit",
+      "confidenceNote": "Paul makes this link explicit, and quotes the promise.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 12",
+      "order": 130,
+      "mapLabel": "Gospel to Abraham",
+      "otShort": "Gen 12:1–3",
+      "ntShort": "Gal 3:8",
+      "quotes": [
+        {
+          "text": "“In you all the families of the earth shall be blessed.”",
+          "cite": "Genesis 12:3"
+        },
+        {
+          "text": "The Scripture “preached the gospel beforehand to Abraham, saying, ‘In you shall all the nations be blessed.’”",
+          "cite": "Galatians 3:8"
+        }
+      ],
+      "notes": [
+        "The 1689 Confession treats the covenant of grace as further revealed in the promise to Abraham (LBCF 7.3).",
+        "The later “offspring” form of the same promise is already on this map at Genesis 22:18."
+      ]
+    },
+    {
+      "id": "abram-faith-city",
+      "title": "By faith Abraham looked for a city God builds",
+      "summary": "Abram went out, as the LORD had told him, not knowing where he was going. Hebrews says he was looking forward to the city that has foundations, whose designer and builder is God. That city stands against the city Babel tried to build for itself.",
+      "otRefs": "Gen 12:1, 4; 11:4",
+      "otNote": "Abram went, as the LORD had told him. Babel said, let us build ourselves a city.",
+      "ntRefs": "Heb 11:8–10, 16",
+      "ntNote": "By faith Abraham obeyed; he desired a better country, a heavenly one; God has prepared for them a city.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11 makes the call and the pilgrim hope explicit. The contrast with Babel’s city is a strong reading of the narrative, not a New Testament citation of Genesis 11.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 12",
+      "order": 140,
+      "mapLabel": "The city God builds",
+      "otShort": "Gen 12:1, 4",
+      "ntShort": "Heb 11:8–10, 16",
+      "quotes": [
+        {
+          "text": "“By faith Abraham obeyed when he was called to go out… And he went out, not knowing where he was going.”",
+          "cite": "Hebrews 11:8"
+        },
+        {
+          "text": "He was looking forward to “the city that has foundations, whose designer and builder is God.”",
+          "cite": "Hebrews 11:10"
+        }
+      ],
+      "notes": [
+        "The Babel contrast is strong and narrative, not an explicit New Testament citation."
+      ]
+    },
+    {
+      "id": "land-better-country",
+      "title": "The land promise and a better country",
+      "summary": "The LORD appeared to Abram and promised the land to his offspring, and after Lot separated from him He told Abram to look north, south, east, and west: all the land that you see I will give to you. Hebrews says the patriarchs lived in that land as in a foreign land, desiring a better country, a heavenly one. Paul says the promise was that Abraham would be heir of the world.",
+      "otRefs": "Gen 12:7; 13:14–17",
+      "otNote": "To your offspring I will give this land; all the land that you see I will give to you and to your offspring forever.",
+      "ntRefs": "Heb 11:9–16; Rom 4:13",
+      "ntNote": "A better country, a heavenly one; the promise that he would be heir of the world.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11 and Romans 4 make these links explicit.",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 12–13",
+      "order": 150,
+      "mapLabel": "Land and better country",
+      "otShort": "Gen 12:7; 13:14–17",
+      "ntShort": "Heb 11:9–16; Rom 4:13",
+      "quotes": [
+        {
+          "text": "“To your offspring I will give this land.”",
+          "cite": "Genesis 12:7"
+        },
+        {
+          "text": "They desire “a better country, that is, a heavenly one.”",
+          "cite": "Hebrews 11:16"
+        },
+        {
+          "text": "The promise to Abraham and his offspring “that he would be heir of the world.”",
+          "cite": "Romans 4:13"
+        }
+      ],
+      "notes": [
+        "Genesis 13:16 also promises offspring as the dust of the earth. The later star and sand wording, and its New Testament citations, belong to Genesis 15 and 22."
+      ]
+    },
+    {
+      "id": "melchizedek-priest",
+      "title": "Melchizedek, priest-king, a type of Christ",
+      "summary": "After Abram’s victory, Melchizedek king of Salem, priest of God Most High, blesses him. Psalm 110 swears a forever priesthood after Melchizedek’s order. Hebrews reads that meeting as a type of Christ, our priest-king.",
+      "otRefs": "Gen 14:18–20; Ps 110:4",
+      "otNote": "Melchizedek, king of Salem and priest of God Most High, blesses Abram. The LORD swears, “You are a priest forever after the order of Melchizedek.”",
+      "ntRefs": "Heb 5:6, 10; 6:20; 7:1–28",
+      "ntNote": "Christ is a high priest forever after the order of Melchizedek.",
+      "confidence": "explicit",
+      "confidenceNote": "Psalm 110 and Hebrews make this type explicit.",
+      "threads": [
+        "priest-king"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 14",
+      "order": 160,
+      "mapLabel": "Melchizedek, priest-king",
+      "otShort": "Gen 14:18–20; Ps 110:4",
+      "ntShort": "Heb 7:1–28",
+      "quotes": [
+        {
+          "text": "“Melchizedek king of Salem brought out bread and wine. (He was priest of God Most High.)”",
+          "cite": "Genesis 14:18"
+        },
+        {
+          "text": "“The LORD has sworn and will not change his mind, ‘You are a priest forever after the order of Melchizedek.’”",
+          "cite": "Psalm 110:4"
+        }
+      ],
+      "notes": [
+        "The 1689 Confession confesses Christ as prophet, priest, and king (LBCF 8). Melchizedek is the great Old Testament type of that priest-king union."
+      ]
+    },
+    {
+      "id": "king-righteousness-peace",
+      "title": "King of righteousness and king of peace",
+      "summary": "Hebrews translates the name Melchizedek as king of righteousness, and Salem as king of peace. Christ himself became to us righteousness, and he himself is our peace.",
+      "otRefs": "Gen 14:18",
+      "otNote": "Melchizedek, king of Salem.",
+      "ntRefs": "Heb 7:2; 1 Cor 1:30; Eph 2:14",
+      "ntNote": "King of righteousness and king of peace; Christ our righteousness and our peace.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 7:2 makes the name and title explicit. Paul names Christ our righteousness and our peace.",
+      "threads": [
+        "priest-king"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 14",
+      "order": 165,
+      "mapLabel": "Righteousness and peace",
+      "otShort": "Gen 14:18",
+      "ntShort": "Heb 7:2",
+      "quotes": [
+        {
+          "text": "He is first, “by translation of his name, king of righteousness, and then he is also king of Salem, that is, king of peace.”",
+          "cite": "Hebrews 7:2"
+        }
+      ],
+      "notes": [
+        "See also 1 Corinthians 1:30 and Ephesians 2:14."
+      ]
+    },
+    {
+      "id": "greater-than-levi",
+      "title": "Greater than Abraham and Levi",
+      "summary": "Abram gave Melchizedek a tenth of everything, and Melchizedek blessed Abram, the one who had the promises. Hebrews argues that the inferior is blessed by the superior, and that Levi, still in Abraham’s loins, paid tithes through him. Christ’s priesthood is therefore greater than the Levitical priesthood.",
+      "otRefs": "Gen 14:19–20",
+      "otNote": "Melchizedek blessed Abram, and Abram gave him a tenth of everything.",
+      "ntRefs": "Heb 7:4–10",
+      "ntNote": "The inferior is blessed by the superior; Levi paid tithes through Abraham.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 7 makes this argument explicit.",
+      "threads": [
+        "priest-king"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 14",
+      "order": 170,
+      "mapLabel": "Greater than Levi",
+      "otShort": "Gen 14:19–20",
+      "ntShort": "Heb 7:4–10",
+      "quotes": [
+        {
+          "text": "“It is beyond dispute that the inferior is blessed by the superior.”",
+          "cite": "Hebrews 7:7"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "priest-forever",
+      "title": "A priest forever, able to save to the uttermost",
+      "summary": "Genesis gives Melchizedek no father, mother, or genealogy. Hebrews reads that silence as a resemblance to the Son of God, who holds his priesthood permanently because he continues forever, and is therefore able to save to the uttermost those who draw near to God through him.",
+      "otRefs": "Gen 14:18–20; Ps 110:4",
+      "otNote": "No genealogy is given; the oath is of a priest forever.",
+      "ntRefs": "Heb 7:3, 15–17, 23–25",
+      "ntNote": "Resembling the Son of God, he continues a priest forever; Christ always lives to make intercession.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 7 makes this reading explicit, joining Genesis 14 to Psalm 110:4.",
+      "threads": [
+        "priest-king"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 14",
+      "order": 175,
+      "mapLabel": "A priest forever",
+      "otShort": "Gen 14; Ps 110:4",
+      "ntShort": "Heb 7:3, 23–25",
+      "quotes": [
+        {
+          "text": "“Without father or mother or genealogy, having neither beginning of days nor end of life, but resembling the Son of God he continues a priest forever.”",
+          "cite": "Hebrews 7:3"
+        },
+        {
+          "text": "“He is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.”",
+          "cite": "Hebrews 7:25"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "bread-and-wine",
+      "title": "Bread and wine",
+      "summary": "Melchizedek brought out bread and wine when he met Abram. Many have seen a foreshadowing of the Lord’s Supper. Hebrews never mentions the bread and wine, so the link is labeled honestly as suggestive.",
+      "otRefs": "Gen 14:18",
+      "otNote": "Melchizedek brought out bread and wine.",
+      "ntRefs": "Matt 26:26–28",
+      "ntNote": "Jesus took bread and the cup and gave them as his body and his blood of the covenant. Hebrews does not draw this link.",
+      "confidence": "suggestive",
+      "confidenceNote": "A historic Christian reading, including in some Reformed writers, but not one the New Testament draws. Hebrews is silent on the bread and wine.",
+      "threads": [
+        "priest-king",
+        "sacrifice"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 14",
+      "order": 180,
+      "mapLabel": "Bread and wine",
+      "otShort": "Gen 14:18",
+      "ntShort": "Mt 26:26–28",
+      "quotes": [
+        {
+          "text": "Melchizedek “brought out bread and wine.”",
+          "cite": "Genesis 14:18"
+        }
+      ],
+      "notes": [
+        "Suggestive, not a New Testament citation of Melchizedek’s bread and wine."
+      ]
+    },
+    {
+      "id": "salem-zion",
+      "title": "Salem and Zion",
+      "summary": "Melchizedek is king of Salem. The Psalms identify Salem with Zion, and Hebrews says believers have come to Mount Zion and to the city of the living God, the heavenly Jerusalem, where our priest-king is.",
+      "otRefs": "Gen 14:18; Ps 76:2",
+      "otNote": "King of Salem; “His abode has been established in Salem, his dwelling place in Zion.”",
+      "ntRefs": "Heb 12:22; 7:2",
+      "ntNote": "You have come to Mount Zion and to the heavenly Jerusalem; king of Salem, that is, king of peace.",
+      "confidence": "strong",
+      "confidenceNote": "Psalm 76:2 identifies Salem with Zion. Hebrews 12:22 names the heavenly Zion, but does not cite Genesis 14 for that identification.",
+      "threads": [
+        "priest-king",
+        "covenant"
+      ],
+      "era": "babel-abram",
+      "canon": "Genesis 14",
+      "order": 185,
+      "mapLabel": "Salem and Zion",
+      "otShort": "Gen 14:18; Ps 76:2",
+      "ntShort": "Heb 12:22",
+      "quotes": [
+        {
+          "text": "“His abode has been established in Salem, his dwelling place in Zion.”",
+          "cite": "Psalm 76:2"
+        },
+        {
+          "text": "“You have come to Mount Zion and to the city of the living God, the heavenly Jerusalem.”",
+          "cite": "Hebrews 12:22"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "abrahamic-seed",
+      "title": "Abraham’s offspring",
+      "summary": "In Abraham’s offspring all the nations of the earth shall be blessed. Paul reads that promise as the gospel announced in advance, and as the singular Seed, who is Christ.",
+      "otRefs": "Gen 22:18",
+      "otNote": "In your offspring all the nations shall be blessed.",
+      "ntRefs": "Gal 3:8, 16",
+      "ntNote": "The gospel preached beforehand to Abraham; the Seed who is Christ.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul makes both links explicit.",
+      "threads": [
+        "seed"
+      ],
+      "era": "promised-seed",
+      "canon": "Genesis 22",
+      "order": 200,
+      "mapLabel": "Abraham’s offspring",
+      "otShort": "Gen 22:18",
+      "ntShort": "Gal 3:8, 16",
+      "quotes": [
+        {
+          "text": "“In your offspring shall all the nations of the earth be blessed.”",
+          "cite": "Genesis 22:18"
+        }
+      ],
+      "notes": [
+        "The “in you” form of the promise appears first at Genesis 12:3 (see the call of Abram). This pattern keeps the later “offspring” form in Genesis 22:18, which Paul reads as the singular Seed."
+      ]
+    },
+    {
+      "id": "judah-scepter",
+      "title": "Judah’s scepter",
+      "summary": "The scepter belongs to Judah until tribute comes to him. Revelation names the victorious Lamb the Lion of the tribe of Judah.",
+      "otRefs": "Gen 49:10",
+      "otNote": "The scepter shall not depart from Judah.",
+      "ntRefs": "Rev 5:5",
+      "ntNote": "The Lion of the tribe of Judah.",
+      "confidence": "strong",
+      "confidenceNote": "Revelation 5:5 names the Lion of the tribe of Judah. The scepter promise of Genesis 49:10 is a strong link to that royal line.",
+      "threads": [
+        "seed"
+      ],
+      "era": "promised-seed",
+      "canon": "Genesis 49",
+      "order": 210,
+      "mapLabel": "Judah’s scepter",
+      "otShort": "Gen 49:10",
+      "ntShort": "Rev 5:5",
+      "quotes": [
+        {
+          "text": "The scepter belongs to Judah “until tribute comes to him.”",
+          "cite": "Genesis 49:10"
+        }
+      ],
+      "notes": [
+        "Traced ahead of the later Genesis studies still to come."
+      ]
+    }
+  ],
+  "storyEdges": [
+    {
+      "from": "word-creation",
+      "to": "light-darkness"
+    },
+    {
+      "from": "adam-type",
+      "to": "marriage-mystery"
+    },
+    {
+      "from": "marriage-mystery",
+      "to": "bride-side",
+      "dashed": true
+    },
+    {
+      "from": "adam-type",
+      "to": "curse-bearing"
+    },
+    {
+      "from": "curse-bearing",
+      "to": "thorns-sweat",
+      "dashed": true
+    },
+    {
+      "from": "proto-seed",
+      "to": "heel-head"
+    },
+    {
+      "from": "proto-seed",
+      "to": "seed-of-woman",
+      "dashed": true
+    },
+    {
+      "from": "proto-seed",
+      "to": "satan-crushed"
+    },
+    {
+      "from": "proto-seed",
+      "to": "seed-line"
+    },
+    {
+      "from": "seed-line",
+      "to": "abel-blood"
+    },
+    {
+      "from": "garments-christ",
+      "to": "skins-sacrifice"
+    },
+    {
+      "from": "tree-of-life",
+      "to": "cherubim-veil"
+    },
+    {
+      "from": "enoch-taken",
+      "to": "enoch-prophecy"
+    },
+    {
+      "from": "enoch-taken",
+      "to": "enoch-caught-up",
+      "dashed": true
+    },
+    {
+      "from": "ark-baptism",
+      "to": "days-of-noah"
+    },
+    {
+      "from": "ark-baptism",
+      "to": "noah-herald"
+    },
+    {
+      "from": "ark-baptism",
+      "to": "pitch-atonement",
+      "dashed": true
+    },
+    {
+      "from": "ark-baptism",
+      "to": "one-door",
+      "dashed": true
+    },
+    {
+      "from": "flood-new-creation",
+      "to": "dove-spirit",
+      "dashed": true
+    },
+    {
+      "from": "ark-baptism",
+      "to": "dove-spirit",
+      "dashed": true
+    },
+    {
+      "from": "flood-new-creation",
+      "to": "noah-aroma"
+    },
+    {
+      "from": "noah-aroma",
+      "to": "rainbow-covenant"
+    },
+    {
+      "from": "rainbow-covenant",
+      "to": "shem-blessing"
+    },
+    {
+      "from": "ark-baptism",
+      "to": "ark-rest-nisan",
+      "dashed": true
+    },
+    {
+      "from": "seed-line",
+      "to": "shem-blessing"
+    },
+    {
+      "from": "shem-blessing",
+      "to": "abrahamic-seed"
+    },
+    {
+      "from": "abrahamic-seed",
+      "to": "judah-scepter"
+    },
+    {
+      "from": "proto-seed",
+      "to": "abrahamic-seed"
+    },
+    {
+      "from": "sabbath-rest",
+      "to": "noah-name"
+    },
+    {
+      "from": "shem-blessing",
+      "to": "table-of-nations"
+    },
+    {
+      "from": "shem-blessing",
+      "to": "shem-abram-line"
+    },
+    {
+      "from": "table-of-nations",
+      "to": "babel-pentecost"
+    },
+    {
+      "from": "babel-pentecost",
+      "to": "babel-name"
+    },
+    {
+      "from": "table-of-nations",
+      "to": "abram-gospel"
+    },
+    {
+      "from": "babel-name",
+      "to": "abram-gospel"
+    },
+    {
+      "from": "shem-abram-line",
+      "to": "abram-gospel"
+    },
+    {
+      "from": "abram-gospel",
+      "to": "abram-faith-city"
+    },
+    {
+      "from": "babel-name",
+      "to": "abram-faith-city",
+      "label": "two cities"
+    },
+    {
+      "from": "abram-faith-city",
+      "to": "land-better-country"
+    },
+    {
+      "from": "abram-gospel",
+      "to": "melchizedek-priest"
+    },
+    {
+      "from": "melchizedek-priest",
+      "to": "king-righteousness-peace"
+    },
+    {
+      "from": "melchizedek-priest",
+      "to": "greater-than-levi"
+    },
+    {
+      "from": "melchizedek-priest",
+      "to": "priest-forever"
+    },
+    {
+      "from": "melchizedek-priest",
+      "to": "bread-and-wine",
+      "dashed": true
+    },
+    {
+      "from": "melchizedek-priest",
+      "to": "salem-zion"
+    },
+    {
+      "from": "shem-abram-line",
+      "to": "abrahamic-seed"
+    },
+    {
+      "from": "abram-gospel",
+      "to": "abrahamic-seed"
+    }
+  ],
+  "overviewNodes": [
+    {
+      "id": "ov-word",
+      "label": "Word, light, new creation",
+      "detail": "Gen 1; flood as new creation"
+    },
+    {
+      "id": "ov-sabbath",
+      "label": "Sabbath rest",
+      "detail": "Gen 2:2–3; Noah’s name"
+    },
+    {
+      "id": "ov-adam",
+      "label": "Adam and the bride",
+      "detail": "The last Adam; the mystery of the church"
+    },
+    {
+      "id": "ov-gospel",
+      "label": "The first gospel",
+      "detail": "Gen 3:15 and the threatened seed"
+    },
+    {
+      "id": "ov-covering",
+      "label": "Covering, curse, sacrifice",
+      "detail": "Garments, thorns, Abel, aroma"
+    },
+    {
+      "id": "ov-eden",
+      "label": "Eden and the veil",
+      "detail": "Tree of life; cherubim; access"
+    },
+    {
+      "id": "ov-enoch",
+      "label": "Enoch taken up",
+      "detail": "Gen 5; death will not have the last word"
+    },
+    {
+      "id": "ov-noah",
+      "label": "Noah, ark, and baptism",
+      "detail": "Gen 6–8; 1 Pet 3:20–21"
+    },
+    {
+      "id": "ov-covenant",
+      "label": "Rainbow and Shem",
+      "detail": "The bow; the God of Shem"
+    },
+    {
+      "id": "ov-nations",
+      "label": "Nations and Babel",
+      "detail": "Gen 10–11; Pentecost; the great Name"
+    },
+    {
+      "id": "ov-call",
+      "label": "The call of Abram",
+      "detail": "Gen 12; Gal 3:8; Heb 11"
+    },
+    {
+      "id": "ov-melchizedek",
+      "label": "Melchizedek, priest-king",
+      "detail": "Gen 14; Ps 110; Heb 7"
+    },
+    {
+      "id": "ov-abraham",
+      "label": "Abraham and Judah",
+      "detail": "Gen 22:18; 49:10 — already traced ahead"
+    }
+  ],
+  "overviewEdges": [
+    {
+      "from": "ov-word",
+      "to": "ov-sabbath"
+    },
+    {
+      "from": "ov-word",
+      "to": "ov-adam"
+    },
+    {
+      "from": "ov-adam",
+      "to": "ov-gospel"
+    },
+    {
+      "from": "ov-gospel",
+      "to": "ov-covering"
+    },
+    {
+      "from": "ov-gospel",
+      "to": "ov-eden"
+    },
+    {
+      "from": "ov-gospel",
+      "to": "ov-enoch"
+    },
+    {
+      "from": "ov-enoch",
+      "to": "ov-noah"
+    },
+    {
+      "from": "ov-noah",
+      "to": "ov-covenant"
+    },
+    {
+      "from": "ov-sabbath",
+      "to": "ov-noah",
+      "label": "rest"
+    },
+    {
+      "from": "ov-word",
+      "to": "ov-noah",
+      "label": "new creation"
+    },
+    {
+      "from": "ov-covenant",
+      "to": "ov-nations"
+    },
+    {
+      "from": "ov-nations",
+      "to": "ov-call"
+    },
+    {
+      "from": "ov-call",
+      "to": "ov-melchizedek"
+    },
+    {
+      "from": "ov-melchizedek",
+      "to": "ov-abraham"
+    },
+    {
+      "from": "ov-gospel",
+      "to": "ov-call",
+      "label": "seed line"
+    }
+  ],
+  "patternCount": 48
+}
