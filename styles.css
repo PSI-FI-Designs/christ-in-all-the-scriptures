@@ -595,3 +595,143 @@ section > h2, .section-h {
   font-size: 1.15rem;
 }
 .about-quote p { margin: 0; color: inherit; }
+
+/* Book ring */
+.ring-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 0 0 0.35rem;
+}
+.ring-controls .btn { min-width: 2.75rem; min-height: 2.75rem; padding: 0; font-size: 1.25rem; line-height: 1; }
+.ring-controls select {
+  flex: 0 1 15rem;
+  min-height: 2.75rem;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: var(--cream);
+  background: var(--bg-elev);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  padding: 0 0.6rem;
+}
+.ring-meta { text-align: center; color: var(--muted); font-size: 0.98rem; margin: 0 0 0.6rem; }
+.ring-wrap {
+  background: radial-gradient(ellipse at 50% 40%, #151b27 0%, var(--bg) 72%);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.4rem 0;
+  outline: none;
+  touch-action: manipulation;
+}
+.ring-wrap:focus-visible { box-shadow: 0 0 0 2px var(--gold); }
+.ring-wrap svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.ring-wrap .guide { fill: none; stroke: var(--line); stroke-width: 1; stroke-dasharray: 2 5; }
+.ring-wrap .slice {
+  fill: rgba(212, 181, 122, 0.07);
+  stroke: rgba(196, 164, 104, 0.3);
+  stroke-width: 1;
+}
+.ring-wrap .slice.nt { fill: rgba(143, 160, 181, 0.1); }
+.ring-wrap .slice-g { cursor: pointer; }
+.ring-wrap .slice-g:hover .slice { stroke: var(--gold); fill: rgba(212, 181, 122, 0.2); }
+.ring-wrap .slice-g:hover .slice.nt { fill: rgba(143, 160, 181, 0.3); }
+.ring-wrap .slice.hot { fill: rgba(212, 181, 122, 0.24); stroke: rgba(212, 181, 122, 0.7); }
+.ring-wrap .slice.nt.hot { fill: rgba(143, 160, 181, 0.34); stroke: rgba(170, 186, 206, 0.8); }
+.ring-wrap .slice.sel { fill: rgba(212, 181, 122, 0.2); stroke: var(--gold); stroke-width: 1.4; }
+.ring-wrap .slice-label {
+  fill: var(--muted);
+  font-family: var(--font-body);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+.ring-wrap .slice-label.hot { fill: var(--cream); font-weight: 600; }
+.ring-wrap .tick { stroke: var(--gold); stroke-width: 1; stroke-opacity: 0.85; pointer-events: none; }
+.ring-wrap .tick-num { fill: var(--cream-soft); font-family: var(--font-body); font-variant-numeric: tabular-nums; pointer-events: none; }
+.ring-wrap .sel-name {
+  fill: var(--gold);
+  font-family: var(--font-display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+.ring-wrap .ln { cursor: pointer; }
+.ring-wrap .ln-hit { fill: none; stroke: transparent; stroke-width: 14; }
+.ring-wrap .ln-vis { fill: none; stroke-width: 1.7; stroke-linecap: round; opacity: 0.78; transition: opacity 0.15s, stroke-width 0.15s; }
+.ring-wrap .ln.explicit .ln-vis { stroke: var(--explicit); }
+.ring-wrap .ln.strong .ln-vis { stroke: var(--strong); }
+.ring-wrap .ln.suggestive .ln-vis { stroke: var(--suggestive); stroke-dasharray: 5 4; }
+.ring-wrap .ln .dot { transition: opacity 0.15s; opacity: 0.95; }
+.ring-wrap .ln.explicit .dot, .ring-wrap .ln.explicit .band { fill: var(--explicit); }
+.ring-wrap .ln.strong .dot, .ring-wrap .ln.strong .band { fill: var(--strong); }
+.ring-wrap .ln.suggestive .dot, .ring-wrap .ln.suggestive .band { fill: var(--suggestive); }
+.ring-wrap .ln .band { opacity: 0.85; pointer-events: none; }
+.ring-wrap.has-active .ln:not(.on) .ln-vis { opacity: 0.1; }
+.ring-wrap.has-active .ln:not(.on) .dot, .ring-wrap.has-active .ln:not(.on) .band { opacity: 0.12; }
+.ring-wrap.has-active .ln.on .ln-vis { opacity: 1; stroke-width: 2.8; }
+
+.ring-detail { min-height: 7.5rem; margin: 0.75rem 0 0; }
+.ring-hint, .ring-empty { color: var(--muted); font-size: 1rem; margin: 0.4rem 0; text-align: center; }
+.ring-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--gold-line);
+  border-radius: 8px;
+  padding: 0.7rem 0.9rem;
+}
+.ring-card-h { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.7rem; margin-bottom: 0.2rem; }
+.ring-card-h strong { font-size: 1.1rem; color: var(--cream); }
+.ring-card .refs { margin: 0 0 0.35rem; color: var(--gold); font-size: 0.98rem; }
+.ring-card p { margin: 0 0 0.45rem; color: var(--cream-soft); }
+.ring-more { font-size: 0.95rem; }
+.ring-items { list-style: none; margin: 0.4rem 0 0; padding: 0; display: grid; gap: 0.1rem 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.ring-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas: "sw t" ". r";
+  gap: 0 0.55rem;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: inherit;
+  font: inherit;
+  padding: 0.5rem 0.3rem;
+  cursor: pointer;
+  min-height: 2.75rem;
+}
+.ring-item:hover, .ring-item.on { background: var(--bg-elev); }
+.ring-item .sw { grid-area: sw; width: 0.6rem; height: 0.6rem; border-radius: 50%; align-self: center; background: var(--gold); }
+.ring-item .sw.explicit { background: var(--explicit); }
+.ring-item .sw.strong { background: var(--strong); }
+.ring-item .sw.suggestive { background: var(--suggestive); }
+.ring-item .t { grid-area: t; color: var(--cream); font-weight: 600; }
+.ring-item .r { grid-area: r; color: var(--muted); font-size: 0.92rem; }
+.ring-legend i.line { width: 1.2rem; height: 0; border-radius: 0; border-top: 2px solid; background: none; vertical-align: middle; }
+.ring-legend i.l-ex { border-color: var(--explicit); }
+.ring-legend i.l-st { border-color: var(--strong); }
+.ring-legend i.l-su { border-color: var(--suggestive); border-top-style: dashed; }
+@media (max-width: 520px) {
+  .ring-controls { gap: 0.4rem; }
+  .ring-controls select { flex-basis: 11rem; font-size: 0.85rem; }
+  .ring-items { grid-template-columns: 1fr; }
+}
+
+.ring-all { margin-top: 0.6rem; }
+.ring-all > summary {
+  cursor: pointer;
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.7rem 0.2rem;
+  min-height: 2.75rem;
+}
+
+.ring-wrap.compact .slice-label { fill: var(--cream-soft); }
+.ring-wrap.compact .slice-label.hot { fill: var(--cream); }

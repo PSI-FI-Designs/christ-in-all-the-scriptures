@@ -1,0 +1,327 @@
+/* Book ring: all 66 books on one wheel. The selected book sits in the bottom
+   third with a tick per chapter; the other 65 share the top two thirds as plain
+   labeled slices. Curved lines join the selected book to the places in other
+   books where the map connects it to Christ, in both directions.
+   Data: window.MAP.radial (derived at build time from the map's own references). */
+(function () {
+  "use strict";
+  const MAP = window.MAP;
+  const RING = MAP && MAP.radial;
+  const host = document.getElementById("ring");
+  if (!RING || !host) return;
+
+  const BOOKS = RING.books;
+  const N = BOOKS.length; // 66
+  const PATTERNS = {};
+  MAP.patterns.forEach((p) => { PATTERNS[p.id] = p; });
+  const CONF = MAP.confidence;
+
+  // Layout, in degrees clockwise from 12 o'clock.
+  const SEL_START = 120, SEL_SPAN = 120;          // bottom third
+  const REST_START = 240, REST_SPAN = 240;         // top two thirds, 65 books
+  const REST_EACH = REST_SPAN / (N - 1);
+  const LANDMARKS = new Set([0, 18, 22, 39, 42, 44, 65]); // Gen, Psa, Isa, Mat, Joh, Rom, Rev
+
+  const els = {
+    prev: document.getElementById("ring-prev"),
+    next: document.getElementById("ring-next"),
+    sel: document.getElementById("ring-sel"),
+    meta: document.getElementById("ring-meta"),
+    detail: document.getElementById("ring-detail"),
+    list: document.getElementById("ring-list"),
+  };
+
+  const state = { sel: 0, pin: null, hover: null };
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+  const rad = (deg) => (deg * Math.PI) / 180;
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+  function bookFromParam(v) {
+    if (!v) return null;
+    const q = v.toLowerCase().replace(/\s+/g, "");
+    const i = BOOKS.findIndex((b) => b.abbr.toLowerCase() === q || b.name.toLowerCase().replace(/\s+/g, "") === q);
+    return i < 0 ? null : i;
+  }
+
+  // Lines touching the selected book, oriented so `self` is on the selected book.
+  function linesFor(bi) {
+    const out = [];
+    RING.edges.forEach((e, k) => {
+      if (e.a.b === bi) out.push({ k, p: e.p, c: e.c, self: e.a, other: e.z });
+      else if (e.z.b === bi) out.push({ k, p: e.p, c: e.c, self: e.z, other: e.a });
+    });
+    return out;
+  }
+
+  function mid(r) { return (r.f + r.t) / 2; }
+
+  function render() {
+    const bi = state.sel;
+    const book = BOOKS[bi];
+    const lines = linesFor(bi);
+    const W = host.clientWidth || 320;
+    const size = Math.min(W - 8, 760);
+    const compact = size < 560;
+    host.classList.toggle("compact", compact);
+    const pad = compact ? 24 : 34;
+    const cx = size / 2, cy = size / 2;
+    const rOut = size / 2 - pad;
+    const band = clamp(size * 0.05, 17, 32);
+    const rIn = rOut - band;
+    const rEnd = rIn - 3;
+
+    const pt = (deg, r) => [cx + r * Math.sin(rad(deg)), cy - r * Math.cos(rad(deg))];
+    const f = (n) => n.toFixed(2);
+    const arcPath = (a0, a1, r0, r1) => {
+      const [x0, y0] = pt(a0, r1), [x1, y1] = pt(a1, r1), [x2, y2] = pt(a1, r0), [x3, y3] = pt(a0, r0);
+      const large = a1 - a0 > 180 ? 1 : 0;
+      return `M${f(x0)},${f(y0)}A${r1},${r1} 0 ${large} 1 ${f(x1)},${f(y1)}L${f(x2)},${f(y2)}A${r0},${r0} 0 ${large} 0 ${f(x3)},${f(y3)}Z`;
+    };
+
+    // Where each other book sits (top two thirds), in canonical order after the selected book.
+    const slot = {};
+    for (let k = 0; k < N - 1; k++) slot[(bi + 1 + k) % N] = REST_START + k * REST_EACH;
+
+    const connected = new Set(lines.map((l) => l.other.b));
+    const parts = [];
+
+    // Other 65 slices: plain, labeled, no ticks.
+    const gap = 0.35;
+    const sliceW = rad(REST_EACH) * (rOut + 8);
+    const labelSize = clamp(sliceW * 0.8, 8, 12.5);
+    for (let k = 0; k < N - 1; k++) {
+      const b = (bi + 1 + k) % N;
+      const a0 = slot[b];
+      const hot = connected.has(b);
+      const cls = "slice " + (BOOKS[b].t === "NT" ? "nt" : "ot") + (hot ? " hot" : "");
+      parts.push(
+        `<g class="slice-g" data-b="${b}" role="button" tabindex="-1" aria-label="${esc(BOOKS[b].name)}">` +
+        `<path class="${cls}" d="${arcPath(a0 + gap / 2, a0 + REST_EACH - gap / 2, rIn, rOut)}"><title>${esc(BOOKS[b].name)}</title></path>`
+      );
+      const showLabel = !compact || hot || LANDMARKS.has(b);
+      if (showLabel) {
+        const am = a0 + REST_EACH / 2;
+        const left = am > 180 && am < 360;
+        const [lx, ly] = pt(am, rOut + 5);
+        const rot = left ? am + 90 : am - 90;
+        parts.push(
+          `<text class="slice-label${hot ? " hot" : ""}" font-size="${f(labelSize)}" ` +
+          `transform="translate(${f(lx)},${f(ly)}) rotate(${f(rot)})" text-anchor="${left ? "end" : "start"}" dominant-baseline="central">${esc(BOOKS[b].abbr)}</text>`
+        );
+      }
+      parts.push("</g>");
+    }
+
+    // Selected book: bottom third, a tick for every chapter.
+    parts.push(`<path class="slice sel" d="${arcPath(SEL_START + gap / 2, SEL_START + SEL_SPAN - gap / 2, rIn, rOut)}"><title>${esc(book.name)}</title></path>`);
+    const n = book.ch;
+    const chAngle = (c) => SEL_START + ((c - 0.5) / n) * SEL_SPAN;
+    const rMid = rIn + band * 0.7;
+    const arcPer = rad(SEL_SPAN) * rMid / n;
+    const minGap = compact ? 15 : 19;
+    let step = 1;
+    [1, 2, 5, 10, 20, 25, 50].some((s) => { step = s; return s * arcPer >= minGap; });
+    const tickLen = band * 0.38;
+    const numSize = compact ? 8.5 : 10.5;
+    for (let c = 1; c <= n; c++) {
+      const a = chAngle(c);
+      const [x0, y0] = pt(a, rIn), [x1, y1] = pt(a, rIn + tickLen);
+      parts.push(`<line class="tick" x1="${f(x0)}" y1="${f(y0)}" x2="${f(x1)}" y2="${f(y1)}"/>`);
+      if (c % step === 0 || (c === 1 && step >= 5)) {
+        const [tx, ty] = pt(a, rMid);
+        parts.push(`<text class="tick-num" x="${f(tx)}" y="${f(ty)}" font-size="${numSize}" text-anchor="middle" dominant-baseline="central">${c}</text>`);
+      }
+    }
+    // Book name along the selected band's outer edge.
+    const [nx, ny] = pt(180, rOut + (compact ? 14 : 18));
+    parts.push(`<text class="sel-name" x="${f(nx)}" y="${f(ny)}" text-anchor="middle" dominant-baseline="central" font-size="${compact ? 12 : 14}">${esc(book.name)}</text>`);
+
+    // Lines (suggestive first so explicit ends up on top).
+    const order = { suggestive: 0, strong: 1, explicit: 2 };
+    const sorted = lines.slice().sort((x, y) => order[x.c] - order[y.c]);
+    const lineSvg = [];
+    sorted.forEach((l) => {
+      const aSelf = chAngle(mid(l.self));
+      const oSlot = slot[l.other.b];
+      const oN = BOOKS[l.other.b].ch;
+      const inset = 0.4;
+      const oAngle = oSlot + inset + ((mid(l.other) - 0.5) / oN) * (REST_EACH - 2 * inset);
+      const P1 = pt(aSelf, rEnd), P2 = pt(oAngle, rEnd);
+      let d = Math.abs(aSelf - oAngle) % 360;
+      if (d > 180) d = 360 - d;
+      const k = 0.85 - 0.68 * (d / 180);
+      const c1 = [cx + (P1[0] - cx) * k, cy + (P1[1] - cy) * k];
+      const c2 = [cx + (P2[0] - cx) * k, cy + (P2[1] - cy) * k];
+      const path = `M${f(P1[0])},${f(P1[1])}C${f(c1[0])},${f(c1[1])} ${f(c2[0])},${f(c2[1])} ${f(P2[0])},${f(P2[1])}`;
+      // Short bands for chapter ranges (Gen 6-8): along the inner rim at each end.
+      let bands = "";
+      [[l.self, true], [l.other, false]].forEach(([r, isSelf]) => {
+        if (r.t > r.f) {
+          let a0, a1;
+          if (isSelf) { a0 = chAngle(r.f) - SEL_SPAN / n / 2; a1 = chAngle(r.t) + SEL_SPAN / n / 2; }
+          else {
+            const base = oSlot + inset, w = REST_EACH - 2 * inset;
+            a0 = base + ((r.f - 1) / oN) * w; a1 = base + (r.t / oN) * w;
+          }
+          bands += `<path class="band" d="${arcPath(a0, a1, rEnd - 1, rEnd + 1.6)}"/>`;
+        }
+      });
+      lineSvg.push(
+        `<g class="ln ${l.c}" data-p="${esc(l.p)}">` +
+        `<path class="ln-hit" d="${path}"/><path class="ln-vis" d="${path}"/>` +
+        bands +
+        `<circle class="dot" cx="${f(P1[0])}" cy="${f(P1[1])}" r="2.3"/><circle class="dot" cx="${f(P2[0])}" cy="${f(P2[1])}" r="2.3"/></g>`
+      );
+    });
+
+    const summary = `${book.name}: ${n} chapters, ${lines.length} connection line${lines.length === 1 ? "" : "s"}`;
+    host.innerHTML =
+      `<svg viewBox="0 0 ${f(size)} ${f(size)}" width="${f(size)}" height="${f(size)}" role="img" aria-label="${esc(summary)}">` +
+      `<circle class="guide" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn - 1)}"/>` +
+      `<g class="lines">${lineSvg.join("")}</g>` +
+      parts.join("") +
+      `</svg>`;
+    // Lines were added before slices for z-order of text; move them above slices.
+    const svg = host.firstChild;
+    const linesG = svg.querySelector(".lines");
+    svg.appendChild(linesG);
+
+    host.dataset.empty = lines.length ? "0" : "1";
+    renderMeta(book, lines);
+    renderList(lines);
+    applyActive();
+  }
+
+  function patternIds(lines) {
+    const seen = [], set = new Set();
+    lines.forEach((l) => { if (!set.has(l.p)) { set.add(l.p); seen.push(l); } });
+    return seen;
+  }
+
+  function renderMeta(book, lines) {
+    const pats = patternIds(lines).length;
+    if (els.meta) {
+      els.meta.textContent = lines.length
+        ? `${book.ch} chapter${book.ch === 1 ? "" : "s"} · ${pats} connection${pats === 1 ? "" : "s"} traced`
+        : `${book.ch} chapter${book.ch === 1 ? "" : "s"} · no connections traced here yet`;
+    }
+    if (els.sel) els.sel.value = String(state.sel);
+  }
+
+  function renderList(lines) {
+    if (!els.list) return;
+    const seen = patternIds(lines).sort((a, b) => mid(a.self) - mid(b.self) || PATTERNS[a.p].order - PATTERNS[b.p].order);
+    if (!seen.length) {
+      els.list.innerHTML = `<p class="ring-empty">Nothing is traced for ${esc(BOOKS[state.sel].name)} yet. Lines appear here as the study reaches it and connections are added to the map.</p>`;
+      return;
+    }
+    const open = els.list.querySelector("details") && els.list.querySelector("details").open;
+    els.list.innerHTML = `<details class="ring-all"${open ? " open" : ""}><summary>All ${seen.length} connection${seen.length === 1 ? "" : "s"} in ${esc(BOOKS[state.sel].name)}</summary>` +
+      '<ul class="ring-items">' + seen.map((l) => {
+      const p = PATTERNS[l.p];
+      const ref = p.ntShort ? `${p.otShort} → ${p.ntShort}` : p.otShort;
+      return `<li><button type="button" class="ring-item" data-p="${esc(p.id)}"><i class="sw ${p.confidence}"></i>` +
+        `<span class="t">${esc(p.title)}</span><span class="r">${esc(ref)}</span></button></li>`;
+    }).join("") + "</ul></details>";
+  }
+
+  function renderDetail() {
+    if (!els.detail) return;
+    const id = state.hover || state.pin;
+    if (!id) {
+      const empty = host.dataset.empty === "1";
+      els.detail.innerHTML = `<p class="ring-hint">${empty
+        ? "Use the arrows to visit other books."
+        : "Hover a line, or tap one, to see what it connects."}</p>`;
+      return;
+    }
+    const p = PATTERNS[id];
+    if (!p) return;
+    const nt = p.ntRefs || "No New Testament citation recorded yet.";
+    els.detail.innerHTML =
+      `<div class="ring-card"><div class="ring-card-h"><strong>${esc(p.title)}</strong>` +
+      `<span class="badge badge-${esc(p.confidence)}">${esc(CONF[p.confidence].label)}</span></div>` +
+      `<p class="refs">${esc(p.otRefs)} <span aria-hidden="true">→</span> ${esc(nt)}</p>` +
+      `<p>${esc(p.summary)}</p>` +
+      `<a class="ring-more" href="#${esc(p.id)}">Read it in the catalog</a></div>`;
+  }
+
+  function applyActive() {
+    const id = state.hover || state.pin;
+    host.classList.toggle("has-active", !!id);
+    host.querySelectorAll(".ln").forEach((g) => g.classList.toggle("on", !!id && g.dataset.p === id));
+    if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => b.classList.toggle("on", !!id && b.dataset.p === id));
+    renderDetail();
+  }
+
+  function select(i, keepPin) {
+    state.sel = ((i % N) + N) % N;
+    if (!keepPin) { state.pin = null; state.hover = null; }
+    render();
+    try {
+      const u = new URL(location.href);
+      u.searchParams.set("ring", BOOKS[state.sel].abbr);
+      history.replaceState(null, "", u);
+    } catch (e) { /* non-critical */ }
+  }
+
+  function bind() {
+    if (els.sel) {
+      els.sel.addEventListener("change", () => select(parseInt(els.sel.value, 10)));
+    }
+    if (els.prev) els.prev.addEventListener("click", () => select(state.sel - 1));
+    if (els.next) els.next.addEventListener("click", () => select(state.sel + 1));
+    host.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") { e.preventDefault(); select(state.sel - 1); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); select(state.sel + 1); }
+      else if (e.key === "Escape") { state.pin = null; state.hover = null; applyActive(); }
+    });
+    host.addEventListener("pointerover", (e) => {
+      if (e.pointerType === "touch") return;
+      const g = e.target.closest && e.target.closest(".ln");
+      const id = g ? g.dataset.p : null;
+      if (id !== state.hover) { state.hover = id; applyActive(); }
+    });
+    host.addEventListener("pointerleave", () => { if (state.hover) { state.hover = null; applyActive(); } });
+    host.addEventListener("click", (e) => {
+      const g = e.target.closest && e.target.closest(".ln");
+      if (g) { state.pin = state.pin === g.dataset.p ? null : g.dataset.p; applyActive(); return; }
+      const s = e.target.closest && e.target.closest(".slice-g");
+      if (s) { select(parseInt(s.dataset.b, 10)); return; }
+      if (state.pin) { state.pin = null; applyActive(); }
+    });
+    if (els.list) {
+      els.list.addEventListener("click", (e) => {
+        const b = e.target.closest && e.target.closest(".ring-item");
+        if (!b) return;
+        state.pin = state.pin === b.dataset.p ? null : b.dataset.p;
+        applyActive();
+      });
+      els.list.addEventListener("pointerover", (e) => {
+        if (e.pointerType === "touch") return;
+        const b = e.target.closest && e.target.closest(".ring-item");
+        const id = b ? b.dataset.p : null;
+        if (id !== state.hover) { state.hover = id; applyActive(); }
+      });
+      els.list.addEventListener("pointerleave", () => { if (state.hover) { state.hover = null; applyActive(); } });
+    }
+    let t, lastW = host.clientWidth;
+    window.addEventListener("resize", () => {
+      clearTimeout(t);
+      t = setTimeout(() => { if (host.clientWidth !== lastW) { lastW = host.clientWidth; render(); } }, 120);
+    });
+  }
+
+  function init() {
+    const fromUrl = bookFromParam(new URLSearchParams(location.search).get("ring"));
+    if (fromUrl !== null) state.sel = fromUrl;
+    bind();
+    render();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();

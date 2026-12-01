@@ -97,25 +97,49 @@
       });
       vbH = top + (nodes.length - 1) * gap + 50;
     } else {
+      // Preferred spots for the current overview; unknown ids fall through
+      // to a 3-column grid below, so later days cannot crash this layout.
       vbW = 900;
-      vbH = 980;
       const W = {
         "ov-word": [450, 50],
         "ov-sabbath": [200, 200],
         "ov-adam": [700, 200],
-        "ov-gospel": [450, 360],
-        "ov-covering": [160, 540],
-        "ov-eden": [450, 540],
-        "ov-enoch": [740, 540],
-        "ov-noah": [450, 720],
-        "ov-covenant": [450, 850],
-        "ov-abraham": [450, 980],
+        "ov-gospel": [450, 350],
+        "ov-covering": [160, 520],
+        "ov-eden": [450, 520],
+        "ov-enoch": [740, 520],
+        "ov-noah": [450, 690],
+        "ov-covenant": [450, 830],
+        "ov-nations": [450, 970],
+        "ov-call": [450, 1110],
+        "ov-melchizedek": [450, 1250],
+        "ov-abraham": [450, 1390],
       };
+      const nw = 210, nh = 64;
+      let maxY = 0;
       nodes.forEach((n) => {
-        const [x, y] = W[n.id];
-        pos[n.id] = { x, y, w: 210, h: 64 };
+        if (W[n.id]) {
+          const [x, y] = W[n.id];
+          pos[n.id] = { x, y, w: nw, h: nh };
+          if (y > maxY) maxY = y;
+        }
       });
-      vbH = 1040;
+      const extra = nodes.filter((n) => !pos[n.id]);
+      const cols = [200, 450, 700];
+      const rowH = 140;
+      extra.forEach((n, i) => {
+        const y = maxY + rowH + Math.floor(i / 3) * rowH;
+        pos[n.id] = { x: cols[i % 3], y, w: nw, h: nh };
+        if (y > maxY) maxY = y;
+      });
+      if (!maxY) {
+        nodes.forEach((n, i) => {
+          const y = 50 + Math.floor(i / 3) * rowH;
+          pos[n.id] = { x: cols[i % 3], y, w: nw, h: nh };
+          if (y > maxY) maxY = y;
+        });
+      }
+      vbH = maxY + 80;
     }
     return {
       kind: "overview",

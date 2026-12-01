@@ -29,6 +29,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from radial import BOOKS as RING_BOOKS, build_radial
 from fontTools.subset import Options, Subsetter
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
@@ -272,7 +273,13 @@ def render_html(data: dict, about: dict) -> str:
     canon_link = f'<link rel="canonical" href="{esc(canonical)}/">' if canonical else ""
     og_url = f'<meta property="og:url" content="{esc(canonical)}/">' if canonical else ""
 
-    map_json = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    radial, ring_warnings = build_radial(data)
+    for w in ring_warnings:
+        print(f"  ring: {w}")
+    ring_opts = "\n".join(
+        f'          <option value="{i}">{esc(b[0])}</option>' for i, b in enumerate(RING_BOOKS)
+    )
+    map_json = json.dumps({**data, "radial": radial}, ensure_ascii=False, separators=(",", ":"))
 
     hero_svg = """
       <svg viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true">
@@ -329,6 +336,7 @@ def render_html(data: dict, about: dict) -> str:
         <a href="#how-to-read">How to read</a>
         <a href="#theme-threads">Threads</a>
         <a href="#the-map">Map</a>
+        <a href="#book-ring">Book ring</a>
         <a href="#catalog">Catalog</a>
       </nav>
     </div>
@@ -418,6 +426,27 @@ def render_html(data: dict, about: dict) -> str:
       </p>
     </section>
 
+    <section class="wrap" id="book-ring" aria-labelledby="ring-h">
+      <h2 class="section-h" id="ring-h">Book ring</h2>
+      <p class="section-cap">Every book of the Bible on one wheel. The selected book sits at the bottom with a tick for each chapter. Curved lines run to the places in other books where this map connects it to Christ, in both directions. Use the arrows or the menu to move through the books from Genesis to Revelation. On a larger screen you can also click a book on the wheel.</p>
+      <div class="ring-controls">
+        <button type="button" class="btn" id="ring-prev" aria-label="Previous book">←</button>
+        <select id="ring-sel" aria-label="Choose a book">
+{ring_opts}
+        </select>
+        <button type="button" class="btn" id="ring-next" aria-label="Next book">→</button>
+      </div>
+      <p class="ring-meta" id="ring-meta" aria-live="polite"></p>
+      <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="Book ring. Left and right arrow keys change the book."></div>
+      <p class="legend ring-legend">
+        <span><i class="line l-ex"></i>Explicit in NT</span>
+        <span><i class="line l-st"></i>Strong/Reformed consensus</span>
+        <span><i class="line l-su"></i>Suggestive/speculative</span>
+      </p>
+      <div class="ring-detail" id="ring-detail" aria-live="polite"></div>
+      <div id="ring-list"></div>
+    </section>
+
     <section class="wrap" id="catalog" aria-labelledby="catalog-h">
       <h2 class="section-h" id="catalog-h">Pattern catalog</h2>
       <p class="section-cap">Open a pattern to read its references and notes. The list follows canonical order and respects the filters above.</p>
@@ -438,6 +467,7 @@ def render_html(data: dict, about: dict) -> str:
   <button type="button" class="back-top" id="back-top" hidden>Back to top</button>
   <script>window.MAP = {map_json};</script>
   <script src="app.js" defer></script>
+  <script src="radial.js" defer></script>
 </body>
 </html>
 """
@@ -791,6 +821,7 @@ def serve_root() -> tuple[threading.Thread, int, http.server.HTTPServer]:
 def copy_static() -> None:
     shutil.copy2(SRC / "styles.css", ROOT / "styles.css")
     shutil.copy2(SRC / "app.js", ROOT / "app.js")
+    shutil.copy2(SRC / "radial.js", ROOT / "radial.js")
 
 
 def build(skip_preview: bool = False) -> None:

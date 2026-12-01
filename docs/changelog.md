@@ -2,6 +2,7 @@
 
 A short public record of the map and this repository. Study findings themselves are on the live map.
 
+- **2026-12-01** — Added the Book ring, a new interactive view of the same typology data: all 66 books on one wheel, with chapter ticks for the selected book and curved lines (colored by confidence) to the books they connect with. Desktop overview diagram fixed so it lays out every cluster, including the later Genesis 10–14 points, and will keep working as more are added.
 - **2026-12-01** — Added this `docs/` folder (how the map is built, confidence labels, and this changelog). These files are documentation on GitHub; they are not part of the interactive Pages site.
 - **2026-12-01** — About coverage sentence updated to Genesis 1–14 as the map grew through Day 2 of the study. The live map has 48 patterns, including Melchizedek as priest-king (Genesis 14; Hebrews 7).
 - **2026-12-01** — Public site launched at [psi-fi-designs.github.io/christ-in-all-the-scriptures](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/), covering the first days of the study (Genesis 1–14).
