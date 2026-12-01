@@ -4,7 +4,7 @@ A living typography map tracing how the whole Bible points to Jesus Christ, from
 
 **Live site:** https://psi-fi-designs.github.io/christ-in-all-the-scriptures/
 
-Daily study by [@InterDweller](https://x.com/InterDweller). This repository is only the public, read-only map.
+Daily study by [@InterDweller](https://x.com/InterDweller). This repository is only the public, read-only map. Repo documentation (how the map is built, confidence labels, changelog) is in [`docs/`](docs/README.md). It is not part of the interactive Pages site.
 
 ## Rebuild and deploy
 
