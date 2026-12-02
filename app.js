@@ -3,6 +3,9 @@
 
   const MAP = window.MAP;
   if (!MAP) return;
+  // UI strings for this page's language (set at build time from i18n/*.json).
+  const UI = MAP.ui || {};
+  const fmt = (s, v) => String(s).replace(/\{(\w+)\}/g, (_, k) => (v && v[k] != null ? v[k] : "{" + k + "}"));
 
   const CONF_CLASS = {
     explicit: "explicit",
@@ -289,12 +292,13 @@
       const dotClass = "node-dot" + (conf ? " " + conf : "");
       const dot = `<circle class="${dotClass}" cx="${left + 10}" cy="${top + 10}" r="3.2" />`;
       return `<g class="${cls}" ${tab}>
+        <title>${escapeXml(hasDetail ? n.label + " — " + n.detail : n.label)}</title>
         <path class="node-shape" d="${roundedRect(left, top, n.w, n.h, 8)}" />
         ${dot}${text}${detail}
       </g>`;
     }).join("");
 
-    return `<svg viewBox="0 0 ${vbW} ${vbH}" role="img" aria-label="Typology map">
+    return `<svg viewBox="0 0 ${vbW} ${vbH}" role="img" aria-label="${escapeXml(UI.map_aria || "Typology map")}">
       <g>${edgeEls}</g>
       <g>${nodeEls}</g>
     </svg>`;
@@ -329,8 +333,8 @@
     if (count) {
       const total = MAP.patterns.length;
       count.textContent = shown === total
-        ? total + " patterns"
-        : shown + " of " + total + " patterns";
+        ? fmt(total === 1 ? UI.count_one : UI.count_other, { n: total })
+        : fmt(UI.count_some, { shown: shown, total: total });
     }
     const empty = $("#catalog-empty");
     if (empty) empty.hidden = shown !== 0;
@@ -360,12 +364,12 @@
 
   function mapCaption() {
     if (showOverview()) {
-      return "Overview of the study so far, grouped so each cluster can later become its own map. Open an era or a thread below to see the patterns themselves.";
+      return UI.cap_overview;
     }
     if (state.diagMode === "fulfillment") {
-      return "Each line runs from the Old Testament anchor to its New Testament fulfillment or reading. Dashed lines are suggestive, speculative, or not yet joined to a NT citation.";
+      return UI.cap_fulfillment;
     }
-    return "Pattern nodes in canonical order, with lines for clear connections between them. Dashed lines are suggestive. Switch to OT to NT to see fulfillment edges.";
+    return UI.cap_patterns;
   }
 
   function draw() {

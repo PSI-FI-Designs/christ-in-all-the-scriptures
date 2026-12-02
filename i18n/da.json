@@ -1,0 +1,1299 @@
+{
+ "lang": "da",
+ "ui": {
+  "html": {
+   "lang_label": "Sprog",
+   "nav_about": "Om",
+   "nav_how": "Sådan læser du",
+   "nav_threads": "Tråde",
+   "nav_map": "Kort",
+   "nav_ring": "Bogring",
+   "nav_catalog": "Katalog",
+   "nav_aria": "Afsnit",
+   "eyebrow": "Et levende typologikort",
+   "hero_line1": "Kristus i alle",
+   "hero_line2": "Skrifterne",
+   "credit_line": "Et studium af",
+   "how_h": "Sådan læser du dette kort",
+   "how_cap": "Hvert mønster har én af tre sikkerhedsmærkater. Bibelcitaterne er fra Bibelen 1871/1907. Intet placeres her uden en kilde, som allerede er gennemgået i studiet.",
+   "living_map": "Et levende kort",
+   "threads_h": "Tematråde",
+   "threads_cap": "Åbn en tråd for kun at se den række af forbindelser på kortet. En overfyldt tråd kan senere blive til sit eget kort.",
+   "map_h": "Kortet",
+   "map_caption_initial": "Overblik over studiet indtil nu.",
+   "search": "Søg",
+   "search_ph": "Mønster, henvisning eller ord",
+   "map_label": "Kort",
+   "overview": "Overblik",
+   "thread_label": "Tematråd",
+   "all_threads": "Alle tråde",
+   "conf_label": "Sikkerhed",
+   "all_labels": "Alle mærkater",
+   "reset": "Nulstil visning",
+   "pattern_map": "Mønsterkort",
+   "ot_to_nt": "GT til NT",
+   "ring_h": "Bogring",
+   "ring_cap": "Alle Bibelens bøger på ét hjul. Den valgte bog sidder nederst med et mærke for hvert kapitel. Buede linjer løber til de steder i andre bøger, hvor dette kort forbinder den med Kristus, i begge retninger. Brug pilene eller menuen til at gå gennem bøgerne fra 1 Mosebog til Johannes’ Åbenbaring. På en større skærm kan du også klikke på en bog på hjulet.",
+   "ring_prev": "Forrige bog",
+   "ring_next": "Næste bog",
+   "ring_choose": "Vælg en bog",
+   "ring_group": "Bogring. Venstre- og højrepil skifter bog.",
+   "catalog_h": "Mønsterkatalog",
+   "catalog_cap": "Åbn et mønster for at læse dets henvisninger og noter. Listen følger den kanoniske rækkefølge og respekterer filtrene ovenfor.",
+   "p_confidence": "Sikkerhed",
+   "p_why": "Hvorfor denne mærkat",
+   "p_ot": "Det Gamle Testamente",
+   "p_ot_note": "GT-note",
+   "p_nt": "Det Nye Testamente",
+   "p_nt_note": "NT-note",
+   "p_threads": "Tematråde",
+   "p_canon": "Kanonisk placering",
+   "p_era": "Tidskort",
+   "p_no_nt": "Endnu ingen NT-henvisning registreret på dette mønster.",
+   "footer_daily": "Daglige opslag og opdateringer findes på X hos",
+   "footer_sources": "Kilder:",
+   "footer_quotes": "Bibelcitaterne er fra Bibelen 1871/1907 (Det Gamle Testamente 1871, Det Nye Testamente 1907).",
+   "footer_public": "En offentlig skrivebeskyttet kopi af et levende typologisk studium. Prøv alt med Ordet (Apostlenes Gerninger 17:11).",
+   "back_top": "Til toppen",
+   "og_eyebrow": "ET LEVENDE TYPOLOGIKORT",
+   "og_count": "{n} mønstre"
+  },
+  "js": {
+   "map_aria": "Typologikort",
+   "cap_overview": "Overblik over studiet indtil nu, grupperet så hver klynge senere kan blive til sit eget kort. Åbn en tidsperiode eller en tråd nedenfor for at se selve mønstrene.",
+   "cap_fulfillment": "Hver linje løber fra forankringen i Det Gamle Testamente til dens opfyldelse eller læsning i Det Nye Testamente. Stiplede linjer er antydede, spekulative eller endnu ikke knyttet til en NT-henvisning.",
+   "cap_patterns": "Mønsterknuder i kanonisk rækkefølge, med linjer for klare forbindelser mellem dem. Stiplede linjer er antydede. Skift til GT til NT for at se opfyldelsesforbindelserne.",
+   "count_one": "{n} mønster",
+   "count_other": "{n} mønstre",
+   "count_some": "{shown} af {total} mønstre",
+   "no_match": "Ingen mønstre passer til disse filtre.",
+   "chapters_one": "{n} kapitel",
+   "chapters_other": "{n} kapitler",
+   "traced_one": "{n} forbindelse fulgt",
+   "traced_other": "{n} forbindelser fulgt",
+   "no_conn": "endnu ingen forbindelser fulgt her",
+   "ring_empty": "Der er endnu intet fulgt for {book}. Linjer vises her, efterhånden som studiet når frem, og forbindelser føjes til kortet.",
+   "all_one": "Se forbindelsen i {book}",
+   "all_other": "Se alle {n} forbindelser i {book}",
+   "hint_empty": "Brug pilene til at besøge andre bøger.",
+   "hint": "Hold musen over en linje, eller tryk på en, for at se, hvad den forbinder.",
+   "no_nt_ring": "Endnu ingen henvisning i Det Nye Testamente registreret.",
+   "read_catalog": "Læs det i kataloget",
+   "sum_one": "{book}: {chapters}, {n} forbindelseslinje",
+   "sum_other": "{book}: {chapters}, {n} forbindelseslinjer"
+  }
+ },
+ "map": {
+  "title": "Kristus i alle Skrifterne",
+  "subtitle": "Et typologikort",
+  "summary": "Et levende kort over forbilleder, motiver og forudskygninger af Kristus, fra Første Mosebog og fremad, med forankringer i Det Gamle Testamente, opfyldelser i Det Nye Testamente og en ærlig sikkerhedsmærkning på hver forbindelse. Et reformert baptistisk studium efter bekendelsen af 1689, opdateret undervejs.",
+  "asOfNote": "Pr. 30. november 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–14, herunder Babel, Abrams kaldelse og Melkisedek, med de senere løfter til Abraham og Juda allerede fulgt forud. Studiet fortsætter med pagtsindgåelsen i 1 Mosebog 15.",
+  "quote": {
+   "text": "i alle Skrifterne det, som handlede om ham."
+  },
+  "sources": [
+   "Bibelen: Det Gamle Testamente 1871, Det Nye Testamente 1907 (danske bibelcitater)",
+   "Den anden baptistiske London-bekendelse (1689), 7.3",
+   "English Standard Version (ESV), i den engelske udgave"
+  ]
+ },
+ "confidence": {
+  "explicit": {
+   "label": "Udtrykkeligt i NT",
+   "short": "Udtrykkeligt i NT",
+   "meaning": "En forfatter i Det Nye Testamente drager selv forbindelsen."
+  },
+  "strong": {
+   "label": "Stærk / reformert konsensus",
+   "short": "Stærk reformert læsning",
+   "meaning": "En vel etableret læsning, også hvor bekendelsen af 1689 taler, selv når NT ikke citerer verset med ord."
+  },
+  "suggestive": {
+   "label": "Antydet / spekulativt",
+   "short": "Antydet / spekulativt",
+   "meaning": "En passende eller traditionel læsning, ærligt mærket, herunder slutninger, teksten ikke angiver, og kalenderantagelser, den ikke afgør."
+  }
+ },
+ "eras": {
+  "creation-fall": "Skabelse og fald (1 Mos 1–4)",
+  "enoch-flood": "Enok og syndfloden (1 Mos 5–9)",
+  "babel-abram": "Babel, Abram og Melkisedek (1 Mos 10–14)",
+  "promised-seed": "Det lovede afkom (1 Mos 22, 49)"
+ },
+ "threads": {
+  "word-light": {
+   "label": "Ord og lys / ny skabelse",
+   "traces": "Skabelsens Ord og lys, opfyldt i Kristus, og syndfloden som ny skabelse."
+  },
+  "sabbath": {
+   "label": "Sabbatshvile",
+   "traces": "Hvilen på den syvende dag, Noas navn og den hvile, Kristus giver."
+  },
+  "adam": {
+   "label": "Adam / Den sidste Adam",
+   "traces": "Adam som forbillede på Kristus, den forbandelse, han bærer, og Noa som en ny Adam."
+  },
+  "bride": {
+   "label": "Brud",
+   "traces": "Eva af Adams side og menigheden som Kristi brud."
+  },
+  "seed": {
+   "label": "Afkom / konflikten med slangen",
+   "traces": "Protoevangeliet, den truede afkomslinje, Sem, folkene, Abram, Juda og Satans nederlag."
+  },
+  "garments": {
+   "label": "Klæder / dækning",
+   "traces": "Figenblade over for Gud-gjorte skind og det at være iklædt Kristus."
+  },
+  "sacrifice": {
+   "label": "Offer / blod",
+   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning og en behagelig duft."
+  },
+  "eden": {
+   "label": "Eden / adgang til templet",
+   "traces": "Livets træ, keruberne, forhænget og den nye og levende vej."
+  },
+  "death-undone": {
+   "label": "Døden omstødt",
+   "traces": "Enok taget bort uden at se døden, hans profeti om Herrens komme og et antydet billede af de hellige, der rykkes op."
+  },
+  "flood": {
+   "label": "Syndflod / ark / dåb",
+   "traces": "Arken, dåben, Noas dage, den ene dør, duen og arkens hvile."
+  },
+  "covenant": {
+   "label": "Pagtsløfte",
+   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram skal alle jordens slægter velsignes."
+  },
+  "priest-king": {
+   "label": "Præst-konge / Melkisedek",
+   "traces": "Melkisedek, retfærdigheds og freds konge, præst for evigt, opfyldt i Kristus (Sl 110; Hebr 7)."
+  }
+ },
+ "overviewNodes": {
+  "ov-word": {
+   "label": "Ord, lys, ny skabelse",
+   "detail": "1 Mos 1; syndfloden som ny skabelse"
+  },
+  "ov-sabbath": {
+   "label": "Sabbatshvile",
+   "detail": "1 Mos 2:2–3; Noas navn"
+  },
+  "ov-adam": {
+   "label": "Adam og bruden",
+   "detail": "Den sidste Adam; menighedens hemmelighed"
+  },
+  "ov-gospel": {
+   "label": "Det første evangelium",
+   "detail": "1 Mos 3:15 og det truede afkom"
+  },
+  "ov-covering": {
+   "label": "Dækning, forbandelse, offer",
+   "detail": "Klæder, torne, Abel, duft"
+  },
+  "ov-eden": {
+   "label": "Eden og forhænget",
+   "detail": "Livets træ; keruber; adgang"
+  },
+  "ov-enoch": {
+   "label": "Enok taget op",
+   "detail": "1 Mos 5; døden får ikke det sidste ord"
+  },
+  "ov-noah": {
+   "label": "Noa, arken og dåben",
+   "detail": "1 Mos 6–8; 1 Pet 3:20–21"
+  },
+  "ov-covenant": {
+   "label": "Regnbuen og Sem",
+   "detail": "Buen; Sems Gud"
+  },
+  "ov-nations": {
+   "label": "Folkene og Babel",
+   "detail": "1 Mos 10–11; pinsen; det store Navn"
+  },
+  "ov-call": {
+   "label": "Abrams kaldelse",
+   "detail": "1 Mos 12; Gal 3:8; Hebr 11"
+  },
+  "ov-melchizedek": {
+   "label": "Melkisedek, præst-konge",
+   "detail": "1 Mos 14; Sl 110; Hebr 7"
+  },
+  "ov-abraham": {
+   "label": "Abraham og Juda",
+   "detail": "1 Mos 22:18; 49:10 — allerede fulgt forud"
+  }
+ },
+ "edgeLabels": {
+  "two cities": "to byer",
+  "rest": "hvile",
+  "new creation": "ny skabelse",
+  "seed line": "afkomslinje"
+ },
+ "words": {
+  "Adam": "Adam",
+  "New Adam": "Ny Adam",
+  "Inference": "Slutning",
+  "The line narrows": "Linjen indsnævres",
+  "Nisan 17?": "17. nisan?",
+  "kaphar / kopher": "kaphar / kopher"
+ },
+ "phrases": {
+  "(Adam)": "(Adam)"
+ },
+ "months": [
+  "januar",
+  "februar",
+  "marts",
+  "april",
+  "maj",
+  "juni",
+  "juli",
+  "august",
+  "september",
+  "oktober",
+  "november",
+  "december"
+ ],
+ "books": [
+  {
+   "name": "1 Mosebog",
+   "ref": "1 Mos",
+   "abbr": "1Mo"
+  },
+  {
+   "name": "2 Mosebog",
+   "ref": "2 Mos",
+   "abbr": "2Mo"
+  },
+  {
+   "name": "3 Mosebog",
+   "ref": "3 Mos",
+   "abbr": "3Mo"
+  },
+  {
+   "name": "4 Mosebog",
+   "ref": "4 Mos",
+   "abbr": "4Mo"
+  },
+  {
+   "name": "5 Mosebog",
+   "ref": "5 Mos",
+   "abbr": "5Mo"
+  },
+  {
+   "name": "Josvabogen",
+   "ref": "Jos",
+   "abbr": "Jos"
+  },
+  {
+   "name": "Dommerbogen",
+   "ref": "Dom",
+   "abbr": "Dom"
+  },
+  {
+   "name": "Ruts Bog",
+   "ref": "Rut",
+   "abbr": "Rut"
+  },
+  {
+   "name": "1 Samuelsbog",
+   "ref": "1 Sam",
+   "abbr": "1Sa"
+  },
+  {
+   "name": "2 Samuelsbog",
+   "ref": "2 Sam",
+   "abbr": "2Sa"
+  },
+  {
+   "name": "1 Kongebog",
+   "ref": "1 Kong",
+   "abbr": "1Kg"
+  },
+  {
+   "name": "2 Kongebog",
+   "ref": "2 Kong",
+   "abbr": "2Kg"
+  },
+  {
+   "name": "1 Krønikebog",
+   "ref": "1 Krøn",
+   "abbr": "1Kr"
+  },
+  {
+   "name": "2 Krønikebog",
+   "ref": "2 Krøn",
+   "abbr": "2Kr"
+  },
+  {
+   "name": "Ezras Bog",
+   "ref": "Ezr",
+   "abbr": "Ezr"
+  },
+  {
+   "name": "Nehemias’ Bog",
+   "ref": "Neh",
+   "abbr": "Neh"
+  },
+  {
+   "name": "Esters Bog",
+   "ref": "Est",
+   "abbr": "Est"
+  },
+  {
+   "name": "Jobs Bog",
+   "ref": "Job",
+   "abbr": "Job"
+  },
+  {
+   "name": "Salmerne",
+   "ref": "Sl",
+   "abbr": "Sl",
+   "cite": "Salme"
+  },
+  {
+   "name": "Ordsprogene",
+   "ref": "Ordsp",
+   "abbr": "Ord"
+  },
+  {
+   "name": "Prædikeren",
+   "ref": "Præd",
+   "abbr": "Præ"
+  },
+  {
+   "name": "Højsangen",
+   "ref": "Højs",
+   "abbr": "Høj"
+  },
+  {
+   "name": "Esajas’ Bog",
+   "ref": "Es",
+   "abbr": "Es"
+  },
+  {
+   "name": "Jeremias’ Bog",
+   "ref": "Jer",
+   "abbr": "Jer"
+  },
+  {
+   "name": "Klagesangene",
+   "ref": "Klages",
+   "abbr": "Kla"
+  },
+  {
+   "name": "Ezekiels Bog",
+   "ref": "Ez",
+   "abbr": "Ezk"
+  },
+  {
+   "name": "Daniels Bog",
+   "ref": "Dan",
+   "abbr": "Dan"
+  },
+  {
+   "name": "Hoseas’ Bog",
+   "ref": "Hos",
+   "abbr": "Hos"
+  },
+  {
+   "name": "Joels Bog",
+   "ref": "Joel",
+   "abbr": "Joe"
+  },
+  {
+   "name": "Amos’ Bog",
+   "ref": "Am",
+   "abbr": "Amo"
+  },
+  {
+   "name": "Obadias’ Bog",
+   "ref": "Obad",
+   "abbr": "Oba"
+  },
+  {
+   "name": "Jonas’ Bog",
+   "ref": "Jon",
+   "abbr": "Jon"
+  },
+  {
+   "name": "Mikas Bog",
+   "ref": "Mik",
+   "abbr": "Mik"
+  },
+  {
+   "name": "Nahums Bog",
+   "ref": "Nah",
+   "abbr": "Nah"
+  },
+  {
+   "name": "Habakkuks Bog",
+   "ref": "Hab",
+   "abbr": "Hab"
+  },
+  {
+   "name": "Sefanias’ Bog",
+   "ref": "Sef",
+   "abbr": "Sef"
+  },
+  {
+   "name": "Haggajs Bog",
+   "ref": "Hag",
+   "abbr": "Hag"
+  },
+  {
+   "name": "Zakarias’ Bog",
+   "ref": "Zak",
+   "abbr": "Zak"
+  },
+  {
+   "name": "Malakias’ Bog",
+   "ref": "Mal",
+   "abbr": "Mal"
+  },
+  {
+   "name": "Matthæusevangeliet",
+   "ref": "Matt",
+   "abbr": "Mat"
+  },
+  {
+   "name": "Markusevangeliet",
+   "ref": "Mark",
+   "abbr": "Mrk"
+  },
+  {
+   "name": "Lukasevangeliet",
+   "ref": "Luk",
+   "abbr": "Luk"
+  },
+  {
+   "name": "Johannesevangeliet",
+   "ref": "Joh",
+   "abbr": "Joh"
+  },
+  {
+   "name": "Apostlenes Gerninger",
+   "ref": "ApG",
+   "abbr": "ApG"
+  },
+  {
+   "name": "Romerbrevet",
+   "ref": "Rom",
+   "abbr": "Rom"
+  },
+  {
+   "name": "1 Korinterbrev",
+   "ref": "1 Kor",
+   "abbr": "1Ko"
+  },
+  {
+   "name": "2 Korinterbrev",
+   "ref": "2 Kor",
+   "abbr": "2Ko"
+  },
+  {
+   "name": "Galaterbrevet",
+   "ref": "Gal",
+   "abbr": "Gal"
+  },
+  {
+   "name": "Efeserbrevet",
+   "ref": "Ef",
+   "abbr": "Efe"
+  },
+  {
+   "name": "Filipperbrevet",
+   "ref": "Fil",
+   "abbr": "Fil"
+  },
+  {
+   "name": "Kolossenserbrevet",
+   "ref": "Kol",
+   "abbr": "Kol"
+  },
+  {
+   "name": "1 Thessalonikerbrev",
+   "ref": "1 Thess",
+   "abbr": "1Th"
+  },
+  {
+   "name": "2 Thessalonikerbrev",
+   "ref": "2 Thess",
+   "abbr": "2Th"
+  },
+  {
+   "name": "1 Timotheusbrev",
+   "ref": "1 Tim",
+   "abbr": "1Ti"
+  },
+  {
+   "name": "2 Timotheusbrev",
+   "ref": "2 Tim",
+   "abbr": "2Ti"
+  },
+  {
+   "name": "Titusbrevet",
+   "ref": "Tit",
+   "abbr": "Tit"
+  },
+  {
+   "name": "Filemonbrevet",
+   "ref": "Filem",
+   "abbr": "Flm"
+  },
+  {
+   "name": "Hebræerbrevet",
+   "ref": "Hebr",
+   "abbr": "Heb"
+  },
+  {
+   "name": "Jakobsbrevet",
+   "ref": "Jak",
+   "abbr": "Jak"
+  },
+  {
+   "name": "1 Petersbrev",
+   "ref": "1 Pet",
+   "abbr": "1Pe"
+  },
+  {
+   "name": "2 Petersbrev",
+   "ref": "2 Pet",
+   "abbr": "2Pe"
+  },
+  {
+   "name": "1 Johannesbrev",
+   "ref": "1 Joh",
+   "abbr": "1Jo"
+  },
+  {
+   "name": "2 Johannesbrev",
+   "ref": "2 Joh",
+   "abbr": "2Jo"
+  },
+  {
+   "name": "3 Johannesbrev",
+   "ref": "3 Joh",
+   "abbr": "3Jo"
+  },
+  {
+   "name": "Judasbrevet",
+   "ref": "Jud",
+   "abbr": "Jud"
+  },
+  {
+   "name": "Johannes’ Åbenbaring",
+   "ref": "Åb",
+   "abbr": "Åb"
+  }
+ ],
+ "patterns": {
+  "word-creation": {
+   "title": "Ordet og skabelsen",
+   "mapLabel": "Ordet og skabelsen",
+   "summary": "Johannes åbner sit evangelium med de første ord i Første Mosebog, så vi læser selve skabelsen som Kristi værk. Alle ting er blevet til ved ham.",
+   "otNote": "»I Begyndelsen«.",
+   "ntNote": "Alle ting er blevet til ved ham.",
+   "confidenceNote": "Det Nye Testamentes forfattere selv drager denne forbindelse.",
+   "notes": [],
+   "quotes": [
+    "I Begyndelsen",
+    "Alle Ting ere blevne til ved det"
+   ]
+  },
+  "light-darkness": {
+   "title": "Lys ud af mørket",
+   "mapLabel": "Lys fra mørket",
+   "summary": "Gud taler, og lyset bryder ind i mørket. Den nye skabelse følger den førstes mønster: den samme Gud skinner i vore hjerter i Jesu Kristi ansigt.",
+   "otNote": "Gud sagde: Der blive Lys.",
+   "ntNote": "Den nye skabelse genspejler den første skabelse.",
+   "confidenceNote": "Johannes og Paulus drager denne forbindelse.",
+   "notes": [],
+   "quotes": [
+    "Og Lyset skinner i Mørket, og Mørket begreb det ikke.",
+    "Gud, som sagde: „Af Mørke skal Lys skinne frem,‟ han har ladet det skinne i vore Hjerter … paa Kristi Aasyn"
+   ]
+  },
+  "sabbath-rest": {
+   "title": "Sabbatshvilen",
+   "mapLabel": "Sabbatshvilen",
+   "summary": "Guds hvile på den syvende dag peger frem mod den hvile, Kristus giver, og som ifølge Hebræerbrevet 4 stadig er i vente for Guds folk.",
+   "otNote": "Gud hvilede på den syvende dag og helligede den.",
+   "ntNote": "Der er endnu en sabbatshvile tilbage for Guds folk.",
+   "confidenceNote": "Hebræerbrevet 4 drager denne forbindelse.",
+   "notes": [
+    "Matthæusevangeliet 11:28 er også i spil: den hvile, Kristus giver."
+   ],
+   "quotes": []
+  },
+  "adam-type": {
+   "title": "Adam som forbillede på Kristus",
+   "mapLabel": "Adam, forbilledet",
+   "summary": "Paulus kalder Adam et forbillede på ham, som skulle komme, og kalder Kristus den sidste Adam.",
+   "otNote": "Adam, det første menneske.",
+   "ntNote": "Adam er et forbillede på ham, som skulle komme; Kristus er den sidste Adam.",
+   "confidenceNote": "Paulus udtaler selv forbilledet med rene ord.",
+   "notes": [],
+   "quotes": [
+    "Adam, »et Forbillede paa den, der skulde komme«.",
+    "Kristus, »den sidste Adam«."
+   ]
+  },
+  "marriage-mystery": {
+   "title": "Ægteskabet, en hemmelighed om Kristus og menigheden",
+   "mapLabel": "Ægteskabets hemmelighed",
+   "summary": "Gud lader Adam falde i en dyb søvn og former bruden af hans side. Paulus siger, at ægteskabet er en hemmelighed, der sigter til Kristus og menigheden.",
+   "otNote": "Bruden formes af den sovende Adams side.",
+   "ntNote": "Ægteskabet er en hemmelighed om Kristus og menigheden.",
+   "confidenceNote": "Paulus drager denne forbindelse.",
+   "notes": [],
+   "quotes": [
+    "Denne Hemmelighed er stor — jeg sigter nemlig til Kristus og til Menigheden."
+   ]
+  },
+  "bride-side": {
+   "title": "Bruden fra den gennemborede side",
+   "mapLabel": "Bruden fra siden",
+   "summary": "Augustin og andre så menigheden født af den sovende Kristi gennemborede side, ligesom Eva blev taget af Adams side.",
+   "otNote": "Bruden fra den sovende Adams side.",
+   "ntNote": "Blod og vand fra Kristi gennemborede side.",
+   "confidenceNote": "En kirkefaderlig læsning, for eksempel hos Augustin. Smuk, men ikke udtrykt i teksten.",
+   "notes": [
+    "Antydet; en smuk kirkefaderlig læsning, som teksten ikke selv udtaler."
+   ],
+   "quotes": []
+  },
+  "tree-of-life": {
+   "title": "Livets træ",
+   "mapLabel": "Livets træ",
+   "summary": "Adgangen til livets træ går tabt efter faldet og genoprettes til sidst i Johannes’ Åbenbaring.",
+   "otNote": "Livets træ i haven, derefter spærret efter faldet.",
+   "ntNote": "Livets træ bliver genoprettet.",
+   "confidenceNote": "Johannes’ Åbenbaring fremstiller det som genoprettelse.",
+   "notes": [],
+   "quotes": []
+  },
+  "proto-seed": {
+   "title": "Protoevangeliet: det ene Afkom",
+   "mapLabel": "Det ene Afkom",
+   "summary": "Før Gud udtaler forbandelsen over Adam, forkynder han evangeliet for slangen. Afkommet er en slægtslinje, der indsnævres til én person. Paulus fører det samme argument om det ene afkom frem med løftet til Abraham.",
+   "otNote": "Det første evangelium: fjendskab, et afkom, et knust hoved, en såret hæl.",
+   "ntNote": "Paulus’ argument om det ene Afkom, via løftet til Abraham.",
+   "confidenceNote": "Udtrykkeligt i Galaterbrevet 3:16, via Abrahams afkom.",
+   "notes": [
+    "Den reformerte tradition kalder det protoevangeliet, det første evangelium.",
+    "Bekendelsen fra 1689 behandler det som den første åbenbaring af nådepagten (LBCF 7.3)."
+   ],
+   "quotes": [
+    "Og jeg vil sætte Fjendskab imellem dig og imellem Kvinden og imellem din Sæd og imellem hendes Sæd; den skal sønderknuse dit Hoved, men du skal sønderknuse hans Hæl."
+   ]
+  },
+  "heel-head": {
+   "title": "Hæl såret, hoved knust",
+   "mapLabel": "Hæl og hoved",
+   "summary": "Et sår i hælen over for et sår i hovedet er en dyrekøbt sejr: slangen stikker, og Afkommet knuser. Dette er korset.",
+   "otNote": "Den skal knuse dit hoved, og du skal såre dens hæl.",
+   "ntNote": "Gennem døden tilintetgjorde Kristus djævelen.",
+   "confidenceNote": "En stærk reformert læsning af korset i 1 Mosebog 3:15. NT-teksterne nævner sejren, men citerer ikke netop dette vers med ord.",
+   "notes": [
+    "Se også 1 Johannesbrev 3:8 og Kolossenserbrevet 2:15."
+   ],
+   "quotes": [
+    "Kristus gjorde »ved Døden … den magtesløs, som har Dødens Vælde, det er Djævelen«."
+   ]
+  },
+  "seed-of-woman": {
+   "title": "Kvindens afkom",
+   "mapLabel": "Kvindens afkom",
+   "summary": "Formuleringen er usædvanlig, da slægtskab normalt går gennem faderen. Mange har set den opfyldt i »født af en kvinde« og i jomfrufødslen.",
+   "otNote": "Kvindens afkom.",
+   "ntNote": "Født af en kvinde; ofte knyttet til jomfrufødslen.",
+   "confidenceNote": "Smuk, men ikke udtrykt i teksten.",
+   "notes": [
+    "En smuk læsning, som teksten ikke selv udtaler."
+   ],
+   "quotes": []
+  },
+  "satan-crushed": {
+   "title": "Satan knust til sidst",
+   "mapLabel": "Satan knust",
+   "summary": "Skriften ender, hvor den begyndte: Fredens Gud skal snart knuse Satan under de helliges fødder, og den gamle slange bliver endelig kastet ned.",
+   "otNote": "Slangens hoved skal knuses.",
+   "ntNote": "Den første forjættelses fuldbyrdelse.",
+   "confidenceNote": "Romerbrevet og Johannes’ Åbenbaring gør afslutningen udtrykkelig.",
+   "notes": [
+    "Johannes’ Åbenbaring 12:9 og 20:10 viser den gamle slange endelig kastet ned."
+   ],
+   "quotes": [
+    "Fredens Gud »skal hastelig knuse Satan under eders Fødder«."
+   ]
+  },
+  "seed-line": {
+   "title": "Afkomslinjen under trussel",
+   "mapLabel": "Afkomslinjen truet",
+   "otRefs": "1 Mos 4:25; også slægtslinjen gennem Noa, Sem, Abraham, Isak, Jakob og Juda",
+   "summary": "Første Mosebog følger afkommet som en tråd under pres. Kain, som var af den onde, dræber Abel, og Gud beskikker et andet afkom, Set. Linjen løber gennem Noa, Sem, Abraham, Isak, Jakob og Juda.",
+   "otNote": "Gud beskikker Set som et andet afkom, efter at Abel er dræbt.",
+   "ntNote": "Kain var af den onde. De senere forbindelser til Abraham og Juda er fulgt i deres egne mønstre.",
+   "confidenceNote": "Kains identifikation er udtrykkelig i 1 Johannesbrev 3:12. Selve linjen er den fortællende tråd under løftet.",
+   "notes": [
+    "Linjen fortsætter gennem Noa, Sem, Abraham, Isak, Jakob og Juda og tages op igen i senere mønstre på dette kort."
+   ],
+   "quotes": [
+    "Kain, »der var af den onde«.",
+    "»en anden Sæd«, Seth."
+   ]
+  },
+  "garments-christ": {
+   "title": "Figenblade og skindklæder",
+   "mapLabel": "Skindklæder",
+   "summary": "Adam og Eva dækker sig med figenblade, som de selv har syet sammen, og så klæder Gud dem i skindklæder. Vores egen dækning svigter, og Gud sørger for en. Bibelen følger derefter denne klædetråd helt til enden.",
+   "otNote": "Menneskeskabt dækning over for Gud-skabt dækning; profeterne taler allerede om at være klædt i frelse og rene klæder.",
+   "ntNote": "Iklædt Kristus og hans retfærdighed; bruden klædt i fint linned.",
+   "confidenceNote": "En stærk reformert læsning af klædemotivet, udfoldet i begge testamenter.",
+   "notes": [
+    "Se også Zakarias 3:3–5, Filipperbrevet 3:9, Johannes’ Åbenbaring 3:18 og 19:8."
+   ],
+   "quotes": [
+    "»Han iførte mig Frelsens Klædebon.«",
+    "»Ifører eder den Herre Jesus Kristus.«"
+   ]
+  },
+  "skins-sacrifice": {
+   "title": "Skind og stedfortrædelse",
+   "mapLabel": "Skind, stedfortrædelse",
+   "summary": "Teksten siger ikke, at et dyr døde, men skindene antyder det, hvilket gør dette til det første fingerpeg om, at et liv gives for at dække synd.",
+   "otNote": "Herren Gud gjorde skindklæder og klædte dem.",
+   "ntNote": "Intet vers i Det Nye Testamente er anført her. Slutningen peger mod et stedfortrædende offer.",
+   "confidenceNote": "En stærk slutning. Teksten siger ikke, at et dyr døde.",
+   "notes": [
+    "Stærk slutning, ikke en kendsgerning, som teksten angiver, og endnu ikke knyttet til en bestemt NT-henvisning på dette kort."
+   ],
+   "quotes": []
+  },
+  "curse-bearing": {
+   "title": "Kristus blev en forbandelse for os",
+   "mapLabel": "Forbandelsen båret",
+   "summary": "Torne og sved kendetegner forbandelsen over jorden. Hovedpointen er udtrykkelig: Kristus blev en forbandelse for os.",
+   "otNote": "Torne, sved og den forbandede jord.",
+   "ntNote": "Kristus blev en forbandelse for os.",
+   "confidenceNote": "Galaterbrevet 3:13 er udtrykkeligt om at bære forbandelsen.",
+   "notes": [],
+   "quotes": [
+    "Han blev »en Forbandelse for os«."
+   ]
+  },
+  "thorns-sweat": {
+   "title": "Tornekrone, sved i en have",
+   "mapLabel": "Torne og sved",
+   "summary": "Kristus bærer en tornekrone og sveder dråber som blod i en have. Billedet er antydet; selve forbandelsesbæringen behandles i det forrige mønster.",
+   "otNote": "Torne og forbandelsens sved.",
+   "ntNote": "En tornekrone; sved som bloddråber i en have.",
+   "confidenceNote": "Billedet af torne og sved er antydet.",
+   "notes": [
+    "Antydet billedsprog, holdt adskilt fra den udtrykkelige forbandelsesbæring i Galaterbrevet 3:13."
+   ],
+   "quotes": []
+  },
+  "cherubim-veil": {
+   "title": "Keruberne, forhænget og adgangen",
+   "mapLabel": "Keruber og forhæng",
+   "summary": "Keruber vogter vejen tilbage mod øst ind i Eden. De samme keruber væves senere ind i tabernaklets forhæng og står over nådestolen. Da Jesus dør, flænges forhænget og åbner den nye og levende vej gennem hans kød.",
+   "otNote": "Keruber ved Edens østlige indgang, over nådestolen og i forhænget.",
+   "ntNote": "Forhænget flænges ved Kristi død; en ny og levende vej gennem hans kød.",
+   "confidenceNote": "En stærk reformert læsning af Eden, tabernaklet og det sønderrevne forhæng.",
+   "notes": [],
+   "quotes": [
+    "»Som han indviede os som en ny og levende Vej igennem Forhænget, det er hans Kød.«"
+   ]
+  },
+  "abel-blood": {
+   "title": "Abels offer og blod",
+   "mapLabel": "Abels blod",
+   "summary": "Abels offer bliver modtaget i tro, og hans blod råber fra jorden. Jesu blod taler bedre end Abels blod: Abels råber på retfærdighed, og Kristi taler benådning.",
+   "otNote": "Abels antagne offer; hans blod råber fra jorden.",
+   "ntNote": "Et bedre ord end Abels blod; Abel, den retfærdige martyr.",
+   "confidenceNote": "Hebræerbrevet og Matthæusevangeliet drager disse forbindelser.",
+   "notes": [
+    "Hebræerbrevet 11:4: Abels offer blev modtaget i tro. Matthæusevangeliet 23:35: Abel, den retfærdige martyr."
+   ],
+   "quotes": [
+    "Bestænkelsens Blod, »som taler bedre end Abel«."
+   ]
+  },
+  "enoch-taken": {
+   "title": "Enok taget bort uden at se døden",
+   "mapLabel": "Enok taget op",
+   "summary": "I et kapitel, hvor hvert navn ender med »og han døde«, vandrede Enok med Gud, og han var ikke mere, for Gud tog ham. Hebræerbrevet siger, at han blev taget bort, for at han ikke skulle se døden, fordi han behagede Gud ved tro. Enok er et førstegrødetegn på, at døden ikke får det sidste ord.",
+   "otNote": "Enok vandrede med Gud, og han var ikke mere, for Gud tog ham.",
+   "ntNote": "Taget bort, for at han ikke skulle se døden, fordi han behagede Gud ved tro.",
+   "confidenceNote": "Hebræerbrevet 11:5 drager denne forbindelse.",
+   "notes": [],
+   "quotes": [
+    "Og Enok vandrede med Gud, og han var ikke mere; thi Gud tog ham.",
+    "Han blev »borttagen, for at han ikke skulde se Døden«."
+   ]
+  },
+  "enoch-prophecy": {
+   "title": "Enoks profeti om Herrens komme",
+   "mapLabel": "Enoks profeti",
+   "summary": "Judasbrevet optegner Enoks profeti om Herrens komme med titusinder af hans hellige.",
+   "otNote": "Enok, den syvende fra Adam, som vandrede med Gud.",
+   "ntNote": "Herren kom med titusinder af sine hellige.",
+   "confidenceNote": "Judasbrevet drager denne forbindelse.",
+   "notes": [],
+   "quotes": [
+    "»Se, Herren kom med sine hellige Titusinder.«"
+   ]
+  },
+  "enoch-caught-up": {
+   "title": "Enok og de bortrykkede hellige",
+   "mapLabel": "Hellige bortrykket",
+   "summary": "At se Enok som et billede på de hellige, der rykkes op ved Kristi genkomst, er en udbredt, men antydet læsning.",
+   "otNote": "Enok blev taget bort; han så ikke døden.",
+   "ntNote": "De hellige rykkes op ved Kristi genkomst.",
+   "confidenceNote": "En udbredt læsning, kaldt antydet.",
+   "notes": [
+    "Udbredt, men antydet; ikke en forbindelse, NT-forfatteren drager til Enok."
+   ],
+   "quotes": []
+  },
+  "noah-name": {
+   "title": "Noas navn: lindring fra forbandelsen",
+   "mapLabel": "Noas navn",
+   "summary": "Lamek giver Noa hans navn, fordi han skal bringe lindring fra den jord, som Herren har forbandet. Noa giver kun en delvis, midlertidig lindring. Den sande hvile fra forbandelsen kommer i Kristus.",
+   "otNote": "Opkaldt efter lindring fra den forbandede jord.",
+   "ntNote": "Hvile i Kristus; intet er længere forbandet.",
+   "confidenceNote": "En stærk tematisk forbindelse. Det Nye Testamente citerer ikke 1 Mosebog 5:29.",
+   "notes": [
+    "Stærk tematisk forbindelse, ikke en NT-henvisning til dette vers."
+   ],
+   "quotes": [
+    "Denne skal trøste os i vor Kummer og vore Hænders Arbejde paa Jorden, hvilken Herren har forbandet."
+   ]
+  },
+  "ark-baptism": {
+   "title": "Arken og dåben",
+   "mapLabel": "Arken og dåben",
+   "otRefs": "1 Mos 6–8; 1 Pet 3:20 ser tilbage på de otte, som blev frelst gennem vand",
+   "summary": "Otte mennesker blev bragt i sikkerhed gennem vand, og dåben, som svarer hertil, frelser nu jer ved Jesu Kristi opstandelse. Én ark, én dør: alle indenfor blev frelst, og alle udenfor gik tabt.",
+   "otNote": "Noa og de otte, der blev frelst i arken gennem vand.",
+   "ntNote": "Dåben svarer hertil, ved Jesu Kristi opstandelse.",
+   "confidenceNote": "Peter drager selv denne parallel udtrykkeligt.",
+   "notes": [],
+   "quotes": [
+    "Otte Sjæle »bleve frelste igennem Vand«, og »hvilket nu ogsaa frelser eder i sit Modbillede som Daab … ved Jesu Kristi Opstandelse«."
+   ]
+  },
+  "days-of-noah": {
+   "title": "Noas dage",
+   "mapLabel": "Noas dage",
+   "summary": "Jesus siger, at hans komme skal være som i Noas dage.",
+   "otNote": "Syndflodens dage.",
+   "ntNote": "Menneskesønnens komme skal være som i Noas dage.",
+   "confidenceNote": "Jesus drager selv denne forbindelse.",
+   "notes": [],
+   "quotes": [
+    "Og ligesom Noas Dage vare, saaledes skal Menneskesønnens Tilkommelse være."
+   ]
+  },
+  "noah-herald": {
+   "title": "Noa, retfærdighedens prædiker",
+   "mapLabel": "Retfærdighedens prædiker",
+   "summary": "Noa var retfærdighedens prædiker, og ved tro byggede han en ark til at redde sit hus.",
+   "otNote": "Noa bygger arken og bæres gennem syndfloden.",
+   "ntNote": "Retfærdighedens prædiker; han byggede arken ved tro.",
+   "confidenceNote": "Peter og Hebræerbrevet drager denne forbindelse.",
+   "notes": [
+    "Hebræerbrevet 11:7: ved tro byggede Noa arken."
+   ],
+   "quotes": [
+    "Noa, »Retfærdighedens Prædiker«."
+   ]
+  },
+  "pitch-atonement": {
+   "title": "Tjære og forsoning",
+   "mapLabel": "Tjære og forsoning",
+   "summary": "Tjæren, der dækker arken, kommer af samme hebraiske rod som forsoning, kaphar / kopher. Arken er dækket, og dommen rammer den, ikke dem indeni.",
+   "otNote": "Arken er dækket med tjære.",
+   "ntNote": "En forbindelse på ordniveau til forsoning, ikke en henvisning i Det Nye Testamente.",
+   "confidenceNote": "Antydet: samme hebraiske rod som forsoning, ikke en NT-henvisning.",
+   "notes": [
+    "Antydet ordspil på den hebraiske rod. Værd at kende, men ikke en forbindelse, en forfatter i Det Nye Testamente drager."
+   ],
+   "quotes": []
+  },
+  "one-door": {
+   "title": "Arkens ene dør",
+   "mapLabel": "Én dør",
+   "summary": "Arken har kun én dør. Det giver genlyd af Kristi ord: Jeg er døren.",
+   "otNote": "Arken har én dør.",
+   "ntNote": "Jeg er døren.",
+   "confidenceNote": "Et antydet ekko på ord- og opbygningsniveau.",
+   "notes": [
+    "Antydet, ikke en henvisning i Det Nye Testamente til arkens dør."
+   ],
+   "quotes": [
+    "»Jeg er Døren«."
+   ]
+  },
+  "flood-new-creation": {
+   "title": "Syndfloden som ny skabelse",
+   "mapLabel": "Syndflod, ny skabelse",
+   "summary": "Vandene dækker jorden som i begyndelsen. Det tørre land kommer op igen, og Noa bliver en ny Adam: vær frugtbare og bliv mange.",
+   "otNote": "Vandene, det tørre land og en ny Adam.",
+   "ntNote": "En stærk typologisk læsning af syndfloden som en ny skabelse. Ingen enkelt NT-henvisning er anført her for selve denne parallel.",
+   "confidenceNote": "En stærk typologisk parallel, herunder Noa som en ny Adam i 1 Mosebog 9:1.",
+   "notes": [
+    "Dåbsparallellen i 1 Petersbrev 3:20–21 står ved siden af denne læsning om ny skabelse, i sit eget mønster."
+   ],
+   "quotes": [
+    "»Vorder frugtbare og mangfoldige, og opfylder Jorden!«"
+   ]
+  },
+  "dove-spirit": {
+   "title": "Duen og Ånden",
+   "mapLabel": "Duen og Ånden",
+   "summary": "En due bringer et olivenblad tilbage. Ved Jesu dåb daler Ånden ned som en due, lige efter at han er steget op af vandet. Forbindelsen er antydet og passer godt med Peters dåbsforbindelse.",
+   "otNote": "Duen vender tilbage med et olivenblad.",
+   "ntNote": "Ånden daler ned som en due ved Jesu dåb.",
+   "confidenceNote": "Antydet, men den passer godt ved siden af den udtrykkelige dåbstypologi.",
+   "notes": [],
+   "quotes": [
+    "Ånden daler ned »som en Due«."
+   ]
+  },
+  "noah-aroma": {
+   "title": "En behagelig duft",
+   "mapLabel": "Behagelig duft",
+   "summary": "Noas offer er en behagelig duft for Herren. Paulus bruger det samme offersprog om Kristus, som gav sig selv hen som en vellugtende gave og et offer til Gud.",
+   "otNote": "Herren duftede den behagelige duft.",
+   "ntNote": "Kristus gav sig selv hen, en vellugtende gave og et offer til Gud.",
+   "confidenceNote": "En stærk forbindelse gennem det fælles offersprog. Paulus citerer ikke dette vers.",
+   "notes": [
+    "1 Mosebog 8:21: en behagelig duft for Herren."
+   ],
+   "quotes": [
+    "Kristus »gav sig selv hen for os som en Gave og et Slagtoffer, Gud til en velbehagelig Lugt«."
+   ]
+  },
+  "rainbow-covenant": {
+   "title": "Regnbuepagten",
+   "mapLabel": "Regnbuepagten",
+   "summary": "Gud hænger sin bue i skyerne og lover aldrig mere at ødelægge jorden med syndflod. En regnbue omgiver tronen i himlen, og Peter siger, at den næste dom sker med ild, holdt tilbage af Guds langmodighed.",
+   "otNote": "Pagtstegnet i skyerne.",
+   "ntNote": "En regnbue rundt om tronen; den næste dom med ild, udsat af Guds langmodighed.",
+   "confidenceNote": "En stærk læsning af pagtstegnet og af Peters sammenligning af syndfloden med den kommende dom.",
+   "notes": [
+    "Johannes’ Åbenbaring 4:3: en regnbue rundt om tronen. 2 Petersbrev 3:6–9: den næste dom sker med ild, holdt tilbage af Guds langmodighed."
+   ],
+   "quotes": []
+  },
+  "shem-blessing": {
+   "title": "Lovet være Sems Gud",
+   "mapLabel": "Sems Gud",
+   "summary": "Afkomslinjen indsnævres: lovet være Herren, Sems Gud.",
+   "otNote": "Velsignelsen er knyttet til Sems Gud.",
+   "ntNote": "Linjen løber videre mod Abraham og Kristus. Ingen NT-henvisning er anført her endnu.",
+   "confidenceNote": "En stærk læsning af den indsnævrede afkomslinje. Ingen NT-henvisning er endnu anført i dette mønster.",
+   "notes": [
+    "Løfterne til Abraham og Juda, som allerede er på dette kort, fortsætter den samme linje."
+   ],
+   "quotes": [
+    "»Lovet være Herren, Sems Gud.«"
+   ]
+  },
+  "ark-rest-nisan": {
+   "title": "Arken hviler på den syttende dag",
+   "mapLabel": "Arken hviler, 17. nisan?",
+   "summary": "Arken hviler i den syvende måned, på den syttende dag. Nogle bemærker, at kalenderen blev nulstillet efter udvandringen, hvilket ville gøre det til 17. nisan, dagen for Kristi opstandelse. Det afhænger af kalenderantagelser, som teksten ikke afgør.",
+   "otNote": "Arken hvilede i den syvende måned, på den syttende dag.",
+   "ntNote": "En kalenderslutning mod opstandelsesdagen, ikke en henvisning i Det Nye Testamente.",
+   "confidenceNote": "Spekulativt. Det afhænger af kalenderantagelser, som teksten ikke afgør.",
+   "notes": [
+    "Kaldt spekulativt: det afhænger af at læse denne dato gennem kalendernulstillingen efter udvandringen som 17. nisan, dagen for Kristi opstandelse."
+   ],
+   "quotes": [
+    "Arken hvilede »i den syvende Maaned, paa den syttende Dag i Maaneden«."
+   ]
+  },
+  "table-of-nations": {
+   "title": "Folkeslagenes tavle og jordens slægter",
+   "mapLabel": "Folkeslagenes tavle",
+   "summary": "1 Mosebog 10 opregner de slægter og folk, der spredte sig efter syndfloden. Det er de slægter på jorden, som Gud lover at velsigne i Abram, og de folk, som Lammet køber et folk af.",
+   "otNote": "Af disse spredte folkene sig; i Abram skal alle jordens slægter velsignes.",
+   "ntNote": "Evangeliet til folkene; et folk købt fra alle stammer og tungemål; Gud skabte alle folk af ét menneske.",
+   "confidenceNote": "En stærk læsning af 1 Mosebog 10 som fortegnelsen over de slægter, løftet nævner. Det Nye Testamente anfører ikke Folkeslagenes tavle som forbillede med rene ord.",
+   "notes": [
+    "Apostlenes Gerninger 17:26 ser tilbage på det ene menneske, som alle folk blev gjort af. Matthæusevangeliet 28:19 sender menigheden til alle folk. Galaterbrevet 3:8 nævner selve velsignelsen."
+   ],
+   "quotes": [
+    "Af dem »have Folkene adskilt sig paa Jorden efter Floden«.",
+    "Med sit blod købte han til Gud Mennesker »af alle Stammer og Tungemaal og Folk og Folkeslag«."
+   ]
+  },
+  "shem-abram-line": {
+   "title": "Linjen fra Sem til Abram i Jesu slægtsregister",
+   "mapLabel": "Fra Sem til Abram",
+   "summary": "1 Mosebog 11 følger en lige linje fra Sem til Abram. Lukas tager den samme linje op i Jesu slægtsregister.",
+   "otNote": "Den optegnede linje: Sem, Arpaksad, Sela, Eber, Peleg, Reu, Serug, Nakor, Tara, Abram.",
+   "ntNote": "Jesu slægtsregister løber tilbage gennem Abraham til Sem.",
+   "confidenceNote": "Lukas medtager denne linje i Jesu slægtsregister.",
+   "notes": [
+    "Lukasevangeliet 3:36 nævner også Kenan mellem Arpaksad og Sela, efter det græske Gamle Testamente. Den masoretiske tekst i 1 Mosebog 11:12–13 går fra Arpaksad til Sela. Den typologiske pointe står fast: Jesu slægtsregister løber gennem denne linje fra Sem til Abraham."
+   ],
+   "quotes": []
+  },
+  "babel-pentecost": {
+   "title": "Babel og pinsen",
+   "mapLabel": "Babel og pinsen",
+   "summary": "I Babel forvirrer Herren ét stolt sprog og spreder folkene over hele jordens kreds. Til pinse giver Ånden mange tunger, så mennesker fra alle folk hører det ene evangelium.",
+   "otNote": "Ét sprog; en by og et tårn; Herren forvirrer deres sprog og spreder dem.",
+   "ntNote": "Jøder fra alle folk under himlen hører på deres eget sprog Guds store gerninger.",
+   "confidenceNote": "En klassisk reformert læsning af pinsen som omvendelsen af Babel. Apostlenes Gerninger 2 citerer ikke 1 Mosebog 11.",
+   "notes": [
+    "Stærk typologisk parallel, ikke en NT-henvisning til 1 Mosebog 11."
+   ],
+   "quotes": [
+    "Herren »blandede der al Jordens Tungemaal, og Herren adspredte dem derfra over al Jordens Kreds«.",
+    "Hver enkelt hørte dem tale »paa hans eget Maal«, og »vi høre dem tale om Guds store Gerninger i vore Tungemaal«."
+   ]
+  },
+  "babel-name": {
+   "title": "Et navn til os selv, og det Navn, Gud giver",
+   "mapLabel": "Det store Navn",
+   "summary": "Babels bygmestre sagde: lad os gøre os et navn. Herren svarer på den stolthed ved at gøre Abrams navn stort, og Det Nye Testamente nævner det Navn, der er over alle navne: Jesus.",
+   "otNote": "»Lader os gøre os et Navn.« »Jeg vil … gøre dit Navn stort.«",
+   "ntNote": "Gud har skænket Kristus det navn, som er over alle navne, og hver tunge skal bekende, at Jesus Kristus er Herre.",
+   "confidenceNote": "Modsætningen mellem 1 Mosebog 11:4 og 12:2 ligger i selve fortællingen. Filipperbrevet 2 er en stærk tematisk opfyldelse, ikke en henvisning til Babel.",
+   "notes": [
+    "»Hver tunge«, der bekender dette Navn (Filipperbrevet 2:11), passer godt ved siden af pinsens mange tungemål."
+   ],
+   "quotes": [
+    "»Lader os gøre os et Navn.«",
+    "»Og jeg vil … velsigne dig og gøre dit Navn stort.«",
+    "Gud har »skænket ham det Navn, som er over alle Navne«."
+   ]
+  },
+  "abram-gospel": {
+   "title": "Evangeliet forkyndt på forhånd for Abraham",
+   "mapLabel": "Evangeliet til Abraham",
+   "summary": "Herren kalder Abram til at drage til et land, han vil vise ham, og lover, at i ham skal alle jordens slægter velsignes. Paulus siger, at Skriften, som forudså, at Gud retfærdiggør hedningerne af tro, forkyndte evangeliet på forhånd for Abraham med netop de ord.",
+   "otNote": "Drag til det land, jeg vil vise dig; i dig skal alle jordens slægter velsignes.",
+   "ntNote": "Evangeliet blev forkyndt på forhånd for Abraham: »I dig skulle alle Folkeslagene velsignes«.",
+   "confidenceNote": "Paulus drager udtrykkeligt denne forbindelse og citerer løftet.",
+   "notes": [
+    "Bekendelsen fra 1689 behandler nådepagten som yderligere åbenbaret i løftet til Abraham (LBCF 7.3).",
+    "Den senere »afkoms«-form af det samme løfte er allerede på dette kort ved 1 Mosebog 22:18."
+   ],
+   "quotes": [
+    "»Og i dig skulle alle Slægter paa Jorden velsignes.«",
+    "Skriften »forkyndte den forud Abraham det Evangelium: „I dig skulle alle Folkeslagene velsignes‟«."
+   ]
+  },
+  "abram-faith-city": {
+   "title": "Ved tro så Abraham hen til en by, Gud bygger",
+   "mapLabel": "Byen, Gud bygger",
+   "summary": "Abram drog ud, som Herren havde sagt ham, uden at vide, hvor han kom hen. Hebræerbrevet siger, at han forventede den stad, som har fast grundvold, hvis bygmester og grundlægger er Gud. Den stad står i modsætning til den by, Babel forsøgte at bygge for sig selv.",
+   "otNote": "Abram drog af sted, som Herren havde sagt ham. Babel sagde: lader os bygge os en stad.",
+   "ntNote": "Ved tro adlød Abraham; han higede efter et bedre land, et himmelsk; Gud har beredt dem en stad.",
+   "confidenceNote": "Hebræerbrevet 11 gør kaldelsen og pilgrimshåbet udtrykkeligt. Modsætningen til Babels by er en stærk læsning af fortællingen, ikke en NT-henvisning til 1 Mosebog 11.",
+   "notes": [
+    "Babel-modsætningen er stærk og fortællende, ikke en udtrykkelig NT-henvisning."
+   ],
+   "quotes": [
+    "»Ved Tro adlød Abraham, da han blev kaldet, saa han gik ud til et Sted, som han skulde tage til Arv; og han gik ud, skønt han ikke vidste, hvor han kom hen.«",
+    "Han forventede »den Stad, som har fast Grundvold, hvis Bygmester og Grundlægger er Gud«."
+   ]
+  },
+  "land-better-country": {
+   "title": "Landløftet og et bedre land",
+   "mapLabel": "Landet og et bedre land",
+   "summary": "Herren åbenbarede sig for Abram og lovede landet til hans afkom, og efter at Lot var skilt fra ham, sagde han til Abram, at han skulle se mod nord, syd, øst og vest: hele det land, du ser, vil jeg give dig. Hebræerbrevet siger, at patriarkerne boede i det land som i et fremmed land og higede efter et bedre land, et himmelsk. Paulus siger, at løftet var, at Abraham skulle være arving til verden.",
+   "otNote": "Dit afkom vil jeg give dette land; hele det land, du ser, vil jeg give dig og dit afkom for evigt.",
+   "ntNote": "Et bedre land, et himmelsk; løftet om, at han skulle være arving til verden.",
+   "confidenceNote": "Hebræerbrevet 11 og Romerbrevet 4 gør disse forbindelser udtrykkelige.",
+   "notes": [
+    "1 Mosebog 13:16 lover også et afkom som jordens støv. Den senere formulering med stjerner og sand og dens NT-henvisninger hører til 1 Mosebog 15 og 22."
+   ],
+   "quotes": [
+    "»Dit Afkom vil jeg give dette Land.«",
+    "De higer efter »et bedre, det er et himmelsk«.",
+    "Forjættelsen til Abraham eller hans Sæd, »at han skulde være Arving til Verden«."
+   ]
+  },
+  "melchizedek-priest": {
+   "title": "Melkisedek, præst-konge, et forbillede på Kristus",
+   "mapLabel": "Melkisedek, præst-konge",
+   "summary": "Efter Abrams sejr velsigner Melkisedek, konge af Salem og præst for Gud den Højeste, ham. Salme 110 sværger et evigt præstedømme efter Melkisedeks vis. Hebræerbrevet læser dette møde som et forbillede på Kristus, vor præst-konge.",
+   "otNote": "Melkisedek, konge af Salem og præst for Gud den Højeste, velsigner Abram. Herren sværger: »Du er Præst evindelig efter Melkisedeks Vis.«",
+   "ntNote": "Kristus er ypperstepræst for evigt efter Melkisedeks vis.",
+   "confidenceNote": "Salme 110 og Hebræerbrevet gør dette forbillede udtrykkeligt.",
+   "notes": [
+    "Bekendelsen fra 1689 bekender Kristus som profet, præst og konge (LBCF 8). Melkisedek er det store gammeltestamentlige forbillede på denne forening af præst og konge."
+   ],
+   "quotes": [
+    "»Og Melkisedek, Kongen af Salem, bragte Brød og Vin, og han var den højeste Guds Præst.«",
+    "»Herren svor, og det skal ikke angre ham: „Du er Præst evindelig efter Melkisedeks Vis.‟«"
+   ]
+  },
+  "king-righteousness-peace": {
+   "title": "Retfærdigheds konge og freds konge",
+   "mapLabel": "Retfærdighed og fred",
+   "summary": "Hebræerbrevet oversætter navnet Melkisedek som retfærdigheds konge og Salem som freds konge. Kristus selv blev for os retfærdighed, og han selv er vor fred.",
+   "otNote": "Melkisedek, konge af Salem.",
+   "ntNote": "Retfærdigheds konge og freds konge; Kristus vor retfærdighed og vor fred.",
+   "confidenceNote": "Hebræerbrevet 7:2 gør navnet og titlen udtrykkelige. Paulus nævner Kristus som vor retfærdighed og vor fred.",
+   "notes": [
+    "Se også 1 Korinterbrev 1:30 og Efeserbrevet 2:14."
+   ],
+   "quotes": [
+    "Han er, »naar hans Navn udlægges, først Retfærdigheds Konge, dernæst ogsaa Salems Konge, det er: Freds Konge«."
+   ]
+  },
+  "greater-than-levi": {
+   "title": "Større end Abraham og Levi",
+   "mapLabel": "Større end Levi",
+   "summary": "Abram gav Melkisedek tiende af alt, og Melkisedek velsignede Abram, ham der havde løfterne. Hebræerbrevet argumenterer for, at den ringere velsignes af den ypperligere, og at Levi, som endnu var i Abrahams lænd, betalte tiende gennem ham. Kristi præstedømme er derfor større end det levitiske præstedømme.",
+   "otNote": "Melkisedek velsignede Abram, og Abram gav ham tiende af alt.",
+   "ntNote": "Den ringere velsignes af den ypperligere; Levi betalte tiende gennem Abraham.",
+   "confidenceNote": "Hebræerbrevet 7 gør dette argument udtrykkeligt.",
+   "notes": [],
+   "quotes": [
+    "»Men uden al Modsigelse er det den ringere, som velsignes af den ypperligere.«"
+   ]
+  },
+  "priest-forever": {
+   "title": "Præst for evigt, i stand til at frelse fuldkomment",
+   "mapLabel": "Præst for evigt",
+   "summary": "Første Mosebog giver ikke Melkisedek far, mor eller slægtsregister. Hebræerbrevet læser denne tavshed som en lighed med Guds Søn, som har sit præstedømme uforanderligt, fordi han bliver evindelig, og derfor fuldkomment kan frelse dem, der kommer til Gud ved ham.",
+   "otNote": "Intet slægtsregister er givet; eden gælder en præst for evigt.",
+   "ntNote": "Lig Guds Søn bliver han præst for bestandig; Kristus lever altid til at gå i forbøn.",
+   "confidenceNote": "Hebræerbrevet 7 gør denne læsning udtrykkelig og forbinder 1 Mosebog 14 med Salme 110:4.",
+   "notes": [],
+   "quotes": [
+    "»Uden Fader, uden Moder, uden Slægtregister, uden Dages Begyndelse og uden Livs Ende, men gjort lig med Guds Søn, han forbliver Præst for bestandig.«",
+    "»Hvorfor han ogsaa kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gaa i Forbøn for dem.«"
+   ]
+  },
+  "bread-and-wine": {
+   "title": "Brød og vin",
+   "mapLabel": "Brød og vin",
+   "summary": "Melkisedek bragte brød og vin, da han mødte Abram. Mange har set en forudskygning af nadveren. Hebræerbrevet nævner aldrig brødet og vinen, så forbindelsen er ærligt mærket antydet.",
+   "otNote": "Melkisedek bragte brød og vin.",
+   "ntNote": "Jesus tog brødet og bægeret og gav dem som sit legeme og sit pagtens blod. Hebræerbrevet drager ikke denne forbindelse.",
+   "confidenceNote": "En historisk kristen læsning, også hos nogle reformerte forfattere, men ikke en, Det Nye Testamente drager. Hebræerbrevet tier om brødet og vinen.",
+   "notes": [
+    "Antydet, ikke en NT-henvisning til Melkisedeks brød og vin."
+   ],
+   "quotes": [
+    "Melkisedek »bragte Brød og Vin«."
+   ]
+  },
+  "salem-zion": {
+   "title": "Salem og Zion",
+   "mapLabel": "Salem og Zion",
+   "otRefs": "1 Mos 14:18; Sl 76:3",
+   "summary": "Melkisedek er konge af Salem. Salmerne sidestiller Salem med Zion, og Hebræerbrevet siger, at de troende er kommet til Zions bjerg og til den levende Guds stad, det himmelske Jerusalem, hvor vor præst-konge er.",
+   "otNote": "Konge af Salem; »hans Paulun var i Salem, og hans Bolig i Zion«.",
+   "ntNote": "I er komne til Zions bjerg og til det himmelske Jerusalem; konge af Salem, det er: freds konge.",
+   "confidenceNote": "Salme 76:3 sidestiller Salem med Zion. Hebræerbrevet 12:22 nævner det himmelske Zion, men citerer ikke 1 Mosebog 14 for den sidestilling.",
+   "notes": [
+    "Salme 76:2 i de engelske bibler er vers 3 i den danske bibel."
+   ],
+   "quotes": [
+    {
+     "text": "»Og hans Paulun var i Salem, og hans Bolig i Zion.«",
+     "cite": "Salme 76:3"
+    },
+    "»Men I ere komne til Zions Bjerg og til den levende Guds Stad, til det himmelske Jerusalem.«"
+   ],
+   "otShort": "1 Mos 14:18; Sl 76:3"
+  },
+  "abrahamic-seed": {
+   "title": "Abrahams afkom",
+   "mapLabel": "Abrahams afkom",
+   "summary": "I Abrahams afkom skal alle jordens folk velsignes. Paulus læser dette løfte som evangeliet forkyndt på forhånd og som det ene Afkom, som er Kristus.",
+   "otNote": "I dit afkom skal alle folk velsignes.",
+   "ntNote": "Evangeliet forkyndt på forhånd for Abraham; Afkommet, som er Kristus.",
+   "confidenceNote": "Paulus gør begge forbindelser udtrykkelige.",
+   "notes": [
+    "»I dig«-formen af løftet optræder første gang i 1 Mosebog 12:3 (se Abrams kaldelse). Dette mønster beholder den senere »afkoms«-form i 1 Mosebog 22:18, som Paulus læser som det ene Afkom."
+   ],
+   "quotes": [
+    "»Og udi din Sæd skulle alle Folk paa Jorden velsignes, fordi du lød min Røst.«"
+   ]
+  },
+  "judah-scepter": {
+   "title": "Judas kongespir",
+   "mapLabel": "Judas kongespir",
+   "summary": "Kongespiret tilhører Juda, indtil Silo kommer eller, ifølge andre oversættelser, indtil tribut kommer til ham. Johannes’ Åbenbaring kalder det sejrende Lam løven af Judas stamme.",
+   "otNote": "Spiret skal ikke vige fra Juda.",
+   "ntNote": "Løven af Judas stamme.",
+   "confidenceNote": "Johannes’ Åbenbaring 5:5 nævner løven af Judas stamme. Spirløftet i 1 Mosebog 49:10 er en stærk forbindelse til den kongelige linje.",
+   "notes": [
+    "Fulgt forud for de senere studier i Første Mosebog, som endnu mangler."
+   ],
+   "quotes": [
+    "»Der skal ikke vige Kongespir fra Juda og ikke Herskerstav fra hans Fødder, førend Silo skal komme, og Folkene skulle hænge ved ham.«"
+   ]
+  }
+ },
+ "_src": {
+  "about": "4d5b8a038e",
+  "asOfNote": "754e95b5ff",
+  "summary": "1842baf56d",
+  "structure": "31ab49a3c4",
+  "patterns": {
+   "word-creation": "dc818d8d62",
+   "light-darkness": "cf14f093aa",
+   "sabbath-rest": "0ad572e3d4",
+   "adam-type": "5ca4eb313f",
+   "marriage-mystery": "a76a7c8b84",
+   "bride-side": "5848265d85",
+   "tree-of-life": "9802f83534",
+   "proto-seed": "2b372defc9",
+   "heel-head": "21c14799cc",
+   "seed-of-woman": "48d8e9f071",
+   "satan-crushed": "39c36cf143",
+   "seed-line": "7f5e09081c",
+   "garments-christ": "50fea649a2",
+   "skins-sacrifice": "2854a516f1",
+   "curse-bearing": "0655cdcf1a",
+   "thorns-sweat": "7aa84428d1",
+   "cherubim-veil": "b14c095362",
+   "abel-blood": "e632201695",
+   "enoch-taken": "9c66d916a2",
+   "enoch-prophecy": "c5629c2f5f",
+   "enoch-caught-up": "a1785a5af9",
+   "noah-name": "f727a1413f",
+   "ark-baptism": "37196374fa",
+   "days-of-noah": "afb42bc1a5",
+   "noah-herald": "4db9147c71",
+   "pitch-atonement": "767d741187",
+   "one-door": "e98364c1f6",
+   "flood-new-creation": "1aff46c715",
+   "dove-spirit": "183a4b968c",
+   "noah-aroma": "53ced1318a",
+   "rainbow-covenant": "99e5d1dec4",
+   "shem-blessing": "80333c939a",
+   "ark-rest-nisan": "f861e18490",
+   "table-of-nations": "28062146ac",
+   "shem-abram-line": "b9caae7e20",
+   "babel-pentecost": "6eff348538",
+   "babel-name": "dbaffdbf2a",
+   "abram-gospel": "36a0f538df",
+   "abram-faith-city": "feba63ce68",
+   "land-better-country": "9081526753",
+   "melchizedek-priest": "9bc9e9f61e",
+   "king-righteousness-peace": "5baa8946f0",
+   "greater-than-levi": "f72d078775",
+   "priest-forever": "106241fe56",
+   "bread-and-wine": "8749c22dec",
+   "salem-zion": "41569c1a4f",
+   "abrahamic-seed": "1fc9e305ae",
+   "judah-scepter": "49e8e94d1f"
+  }
+ }
+}

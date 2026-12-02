@@ -30,6 +30,7 @@ import urllib.request
 from pathlib import Path
 
 from radial import BOOKS as RING_BOOKS, build_radial
+import i18n
 from fontTools.subset import Options, Subsetter
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
@@ -56,11 +57,14 @@ def load_map() -> dict:
     return json.loads(DATA_PATH.read_text(encoding="utf-8"))
 
 
-def load_about() -> dict:
-    """Parse about.md, keeping paragraph wording exactly as approved."""
+def load_about(lang: str = "en") -> dict:
+    """Parse about.md (or its translation), keeping paragraph wording exactly as approved."""
     if not ABOUT_PATH.exists():
         raise SystemExit(f"Missing approved About text: {ABOUT_PATH}")
-    raw = ABOUT_PATH.read_text(encoding="utf-8")
+    raw = i18n.load_about_raw(lang)
+    if raw is None:
+        print(f"  [{lang}] no translated About; using English")
+        raw = ABOUT_PATH.read_text(encoding="utf-8")
     text = raw.strip("\n")
     blocks = text.split("\n\n")
     if not blocks:
@@ -82,20 +86,17 @@ def load_about() -> dict:
     }
 
 
-def collect_charset(data: dict, about: dict) -> str:
+def collect_charset(blobs: list[str]) -> str:
+    """Characters needed by every language (the subset fonts are shared)."""
     chars = set(
         "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
-        " .,;:!?“”‘’'\"-–—…()[]/&@#*†·•→←+©®°"
+        " .,;:!?“”‘’'\"-–—…()[]/&@#*†·•→←+©®°«»„"
+        "ÁÉÍÓÚÜÑáéíóúüñ¿¡ÆØÅæøå"
         "\n"
     )
-    blob = json.dumps(data, ensure_ascii=False) + about["raw"]
-    blob += (
-        "How to read this map Theme threads The map Pattern catalog About "
-        "Search Reset view Pattern map OT to NT All threads All labels "
-        "Overview Back to top Daily posts Explicit Strong Suggestive "
-        "A living typology map"
-    )
-    chars.update(blob)
+    for b in blobs:
+        chars.update(b)
+    chars.discard("\u201f")  # ‟ is normalised to “ at build time
     return "".join(sorted(chars))
 
 
@@ -146,7 +147,7 @@ def render_about_html(about: dict) -> str:
     parts = [f'      <h2 id="about-heading">{esc(about["title"])}</h2>', '      <div class="about-body">']
     for para in about["paragraphs"]:
         text = linkify_credit(esc(para))
-        if para.startswith('"') or para.startswith("“"):
+        if para[:1] in ('"', "“", "«", "»", "„"):
             parts.append(f'        <blockquote class="about-quote"><p>{text}</p></blockquote>')
         else:
             parts.append(f"        <p>{text}</p>")
@@ -158,7 +159,23 @@ def badge(conf: str, label: str) -> str:
     return f'<span class="badge badge-{esc(conf)}">{esc(label)}</span>'
 
 
-def render_html(data: dict, about: dict) -> str:
+LANG_BOOT = """<script>(function(){var cur="%(cur)s",base="%(base)s",ok={en:1,es:1,da:1};
+var q=location.search,m=/[?&]lang=([a-z]{2})(?=&|$)/.exec(q),want=null;
+function strip(s){return s.replace(/([?&])lang=[^&]*&?/,"$1").replace(/[?&]$/,"");}
+try{if(m&&ok[m[1]]){want=m[1];localStorage.setItem("lang",want);}else if(cur==="en"){want=localStorage.getItem("lang");}}catch(e){if(m&&ok[m[1]])want=m[1];}
+if(want&&ok[want]&&want!==cur){location.replace(base+(want==="en"?"":want+"/")+strip(q)+location.hash);return;}
+if(m){try{history.replaceState(null,"",location.pathname+strip(q)+location.hash);}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".lang a");if(!a)return;e.preventDefault();
+if(a.getAttribute("aria-current"))return;try{localStorage.setItem("lang",a.getAttribute("data-lang"));}catch(_){}
+location.href=a.getAttribute("href")+strip(location.search)+location.hash;});})();</script>"""
+
+
+def render_html(data: dict, about: dict, ctx: dict) -> str:
+    code = ctx["code"]
+    meta = i18n.LANG_META[code]
+    pfx = "" if code == "en" else "../"
+    ui = ctx["ui"]["html"]
+    u = {k: esc(v) for k, v in ui.items()}
     conf = data["confidence"]
     eras = data["eras"]
     threads = data["threads"]
@@ -216,7 +233,7 @@ def render_html(data: dict, about: dict) -> str:
         notes = ""
         if p["notes"]:
             notes = f'            <p class="notes">{esc(" ".join(p["notes"]))}</p>'
-        nt_refs = p["ntRefs"] or "No NT citation recorded yet on this pattern."
+        nt_refs = p["ntRefs"] or ui["p_no_nt"]
         thread_names = "; ".join(
             next((t["label"] for t in threads if t["id"] == tid), tid) for tid in p["threads"]
         )
@@ -230,23 +247,23 @@ def render_html(data: dict, about: dict) -> str:
             <div class="pattern-body">
               <p class="summary">{esc(p["summary"])}</p>
               <div class="props">
-                <div class="prop-label">Confidence</div>
+                <div class="prop-label">{u["p_confidence"]}</div>
                 <div class="prop-val">{badge(p["confidence"], label)}</div>
-                <div class="prop-label">Why this label</div>
+                <div class="prop-label">{u["p_why"]}</div>
                 <div class="prop-val">{esc(p["confidenceNote"])}</div>
-                <div class="prop-label">Old Testament</div>
+                <div class="prop-label">{u["p_ot"]}</div>
                 <div class="prop-val">{esc(p["otRefs"])}</div>
-                <div class="prop-label">OT note</div>
+                <div class="prop-label">{u["p_ot_note"]}</div>
                 <div class="prop-val">{esc(p["otNote"])}</div>
-                <div class="prop-label">New Testament</div>
+                <div class="prop-label">{u["p_nt"]}</div>
                 <div class="prop-val">{esc(nt_refs)}</div>
-                <div class="prop-label">NT note</div>
+                <div class="prop-label">{u["p_nt_note"]}</div>
                 <div class="prop-val">{esc(p["ntNote"])}</div>
-                <div class="prop-label">Theme threads</div>
+                <div class="prop-label">{u["p_threads"]}</div>
                 <div class="prop-val">{esc(thread_names)}</div>
-                <div class="prop-label">Canonical place</div>
+                <div class="prop-label">{u["p_canon"]}</div>
                 <div class="prop-val">{esc(p["canon"])}</div>
-                <div class="prop-label">Era map</div>
+                <div class="prop-label">{u["p_era"]}</div>
                 <div class="prop-val">{esc(eras[p["era"]])}</div>
               </div>
 {os.linesep.join(quotes)}
@@ -269,17 +286,38 @@ def render_html(data: dict, about: dict) -> str:
     title = data["title"]
     desc = about["first_sentence"]
     canonical = (data.get("canonicalUrl") or "").rstrip("/")
-    og_image = f"{canonical}/og.png" if canonical else "og.png"
-    canon_link = f'<link rel="canonical" href="{esc(canonical)}/">' if canonical else ""
-    og_url = f'<meta property="og:url" content="{esc(canonical)}/">' if canonical else ""
+    og_name = "og.png" if code == "en" else f"og-{code}.png"
+    og_image = f"{canonical}/{og_name}" if canonical else f"{pfx}{og_name}"
+    page_url = f"{canonical}/{meta['path']}"
+    canon_link = f'<link rel="canonical" href="{esc(page_url)}">' if canonical else ""
+    og_url = f'<meta property="og:url" content="{esc(page_url)}">' if canonical else ""
+    alternates = ""
+    if canonical:
+        alternates = "\n  ".join(
+            f'<link rel="alternate" hreflang="{i18n.LANG_META[c]["html"]}" href="{esc(canonical)}/{i18n.LANG_META[c]["path"]}">'
+            for c in i18n.LANGS
+        ) + f'\n  <link rel="alternate" hreflang="x-default" href="{esc(canonical)}/">'
+    og_locale = f'<meta property="og:locale" content="{meta["locale"]}">'
+    boot = LANG_BOOT % {"cur": code, "base": pfx}
 
-    radial, ring_warnings = build_radial(data)
-    for w in ring_warnings:
-        print(f"  ring: {w}")
-    ring_opts = "\n".join(
-        f'          <option value="{i}">{esc(b[0])}</option>' for i, b in enumerate(RING_BOOKS)
+    def lang_href(c: str) -> str:
+        if c == code:
+            return "./"
+        target = i18n.LANG_META[c]["path"]
+        return (pfx + target) if pfx else (target or "./")
+    lang_links = "\n".join(
+        f'        <a href="{lang_href(c)}" lang="{i18n.LANG_META[c]["html"]}" hreflang="{i18n.LANG_META[c]["html"]}" '
+        f'data-lang="{c}"{" aria-current=\"true\"" if c == code else ""}>{esc(i18n.LANG_META[c]["name"])}</a>'
+        for c in i18n.LANGS
     )
-    map_json = json.dumps({**data, "radial": radial}, ensure_ascii=False, separators=(",", ":"))
+    radial = ctx["radial"]
+    ring_opts = "\n".join(
+        f'          <option value="{i}">{esc(b["name"])}</option>' for i, b in enumerate(radial["books"])
+    )
+    map_json = json.dumps(
+        {**data, "radial": radial, "ui": ctx["ui"]["js"], "lang": code},
+        ensure_ascii=False, separators=(",", ":"),
+    ).replace("</", "<\\/")
 
     hero_svg = """
       <svg viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true">
@@ -300,15 +338,18 @@ def render_html(data: dict, about: dict) -> str:
     sources = " · ".join(data["sources"])
 
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="{meta["html"]}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {boot}
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}">
   <meta name="theme-color" content="#0b0f16">
   <meta name="author" content="@InterDweller">
   {canon_link}
+  {alternates}
+  {og_locale}
   <meta property="og:type" content="website">
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(desc)}">
@@ -321,24 +362,27 @@ def render_html(data: dict, about: dict) -> str:
   <meta name="twitter:title" content="{esc(title)}">
   <meta name="twitter:description" content="{esc(desc)}">
   <meta name="twitter:image" content="{esc(og_image)}">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="{pfx}favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{pfx}styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="inner">
       <a class="brand" href="#top">
-        <strong>Christ in All the Scriptures</strong>
-        <span>A typology map</span>
+        <strong>{esc(data["title"])}</strong>
+        <span>{esc(data["subtitle"])}</span>
       </a>
-      <nav class="nav" aria-label="Sections">
-        <a href="#about">About</a>
-        <a href="#how-to-read">How to read</a>
-        <a href="#theme-threads">Threads</a>
-        <a href="#the-map">Map</a>
-        <a href="#book-ring">Book ring</a>
-        <a href="#catalog">Catalog</a>
+      <nav class="nav" aria-label="{u["nav_aria"]}">
+        <a href="#about">{u["nav_about"]}</a>
+        <a href="#how-to-read">{u["nav_how"]}</a>
+        <a href="#theme-threads">{u["nav_threads"]}</a>
+        <a href="#the-map">{u["nav_map"]}</a>
+        <a href="#book-ring">{u["nav_ring"]}</a>
+        <a href="#catalog">{u["nav_catalog"]}</a>
       </nav>
+      <div class="lang" role="group" aria-label="{u["lang_label"]}">
+{lang_links}
+      </div>
     </div>
   </header>
 
@@ -347,13 +391,13 @@ def render_html(data: dict, about: dict) -> str:
       <div class="hero-frame">{hero_svg}
       </div>
       <div class="hero-inner wrap">
-        <p class="eyebrow">A living typology map</p>
-        <h1 id="hero-title">Christ in All<br>the Scriptures</h1>
+        <p class="eyebrow">{u["eyebrow"]}</p>
+        <h1 id="hero-title">{u["hero_line1"]}<br>{u["hero_line2"]}</h1>
         <blockquote>
           “{esc(quote["text"])}”
           <cite>{esc(quote["cite"])}</cite>
         </blockquote>
-        <p class="credit-line">A study by <a href="https://x.com/InterDweller">@InterDweller</a></p>
+        <p class="credit-line">{u["credit_line"]} <a href="https://x.com/InterDweller">@InterDweller</a></p>
       </div>
     </section>
 
@@ -362,112 +406,112 @@ def render_html(data: dict, about: dict) -> str:
     </section>
 
     <section class="wrap" id="how-to-read" aria-labelledby="how-to-read-h">
-      <h2 class="section-h" id="how-to-read-h">How to read this map</h2>
-      <p class="section-cap">Every pattern carries one of three confidence labels. References are ESV. Nothing is placed here without a source already covered in the study.</p>
+      <h2 class="section-h" id="how-to-read-h">{u["how_h"]}</h2>
+      <p class="section-cap">{u["how_cap"]}</p>
       <div class="conf-grid">
 {os.linesep.join(conf_cards)}
       </div>
       <aside class="callout">
-        <strong>A living map</strong>
+        <strong>{u["living_map"]}</strong>
         <p>{esc(data["asOfNote"])}</p>
       </aside>
     </section>
 
     <section class="wrap" id="theme-threads" aria-labelledby="threads-h">
-      <h2 class="section-h" id="threads-h">Theme threads</h2>
-      <p class="section-cap">Open a thread to see only that line of connections on the map. A crowded thread can later become its own map.</p>
+      <h2 class="section-h" id="threads-h">{u["threads_h"]}</h2>
+      <p class="section-cap">{u["threads_cap"]}</p>
       <div class="thread-list">
 {os.linesep.join(thread_rows)}
       </div>
     </section>
 
     <section class="wrap" id="the-map" aria-labelledby="map-h">
-      <h2 class="section-h" id="map-h">The map</h2>
-      <p class="map-caption" id="map-caption">Overview of the study so far.</p>
+      <h2 class="section-h" id="map-h">{u["map_h"]}</h2>
+      <p class="map-caption" id="map-caption">{u["map_caption_initial"]}</p>
       <div class="filters">
         <div class="field grow">
-          <label for="q">Search</label>
-          <input id="q" type="search" placeholder="Pattern, reference, or word" autocomplete="off">
+          <label for="q">{u["search"]}</label>
+          <input id="q" type="search" placeholder="{u["search_ph"]}" autocomplete="off">
         </div>
         <div class="field">
-          <label for="map-sel">Map</label>
+          <label for="map-sel">{u["map_label"]}</label>
           <select id="map-sel">
-              <option value="overview">Overview</option>
+              <option value="overview">{u["overview"]}</option>
 {era_opts}
           </select>
         </div>
         <div class="field">
-          <label for="thread-sel">Theme thread</label>
+          <label for="thread-sel">{u["thread_label"]}</label>
           <select id="thread-sel">
-              <option value="all">All threads</option>
+              <option value="all">{u["all_threads"]}</option>
 {thread_opts}
           </select>
         </div>
         <div class="field">
-          <label for="conf-sel">Confidence</label>
+          <label for="conf-sel">{u["conf_label"]}</label>
           <select id="conf-sel">
-              <option value="all">All labels</option>
-              <option value="explicit">Explicit in NT ({counts["explicit"]})</option>
-              <option value="strong">Strong/Reformed consensus ({counts["strong"]})</option>
-              <option value="suggestive">Suggestive/speculative ({counts["suggestive"]})</option>
+              <option value="all">{u["all_labels"]}</option>
+              <option value="explicit">{esc(conf["explicit"]["label"])} ({counts["explicit"]})</option>
+              <option value="strong">{esc(conf["strong"]["label"])} ({counts["strong"]})</option>
+              <option value="suggestive">{esc(conf["suggestive"]["label"])} ({counts["suggestive"]})</option>
           </select>
         </div>
-        <button type="button" class="btn" id="reset-view">Reset view</button>
+        <button type="button" class="btn" id="reset-view">{u["reset"]}</button>
       </div>
       <div class="seg" id="diag-mode" hidden>
-        <button type="button" data-mode="patterns" aria-pressed="true">Pattern map</button>
-        <button type="button" data-mode="fulfillment" aria-pressed="false">OT to NT</button>
+        <button type="button" data-mode="patterns" aria-pressed="true">{u["pattern_map"]}</button>
+        <button type="button" data-mode="fulfillment" aria-pressed="false">{u["ot_to_nt"]}</button>
       </div>
       <div class="diagram-wrap" id="diagram"></div>
       <p class="legend">
-        <span><i class="l-ex"></i>Explicit in NT</span>
-        <span><i class="l-st"></i>Strong/Reformed consensus</span>
-        <span><i class="l-su"></i>Suggestive/speculative</span>
+        <span><i class="l-ex"></i>{esc(conf["explicit"]["label"])}</span>
+        <span><i class="l-st"></i>{esc(conf["strong"]["label"])}</span>
+        <span><i class="l-su"></i>{esc(conf["suggestive"]["label"])}</span>
       </p>
     </section>
 
     <section class="wrap" id="book-ring" aria-labelledby="ring-h">
-      <h2 class="section-h" id="ring-h">Book ring</h2>
-      <p class="section-cap">Every book of the Bible on one wheel. The selected book sits at the bottom with a tick for each chapter. Curved lines run to the places in other books where this map connects it to Christ, in both directions. Use the arrows or the menu to move through the books from Genesis to Revelation. On a larger screen you can also click a book on the wheel.</p>
+      <h2 class="section-h" id="ring-h">{u["ring_h"]}</h2>
+      <p class="section-cap">{u["ring_cap"]}</p>
       <div class="ring-controls">
-        <button type="button" class="btn" id="ring-prev" aria-label="Previous book">←</button>
-        <select id="ring-sel" aria-label="Choose a book">
+        <button type="button" class="btn" id="ring-prev" aria-label="{u["ring_prev"]}">←</button>
+        <select id="ring-sel" aria-label="{u["ring_choose"]}">
 {ring_opts}
         </select>
-        <button type="button" class="btn" id="ring-next" aria-label="Next book">→</button>
+        <button type="button" class="btn" id="ring-next" aria-label="{u["ring_next"]}">→</button>
       </div>
       <p class="ring-meta" id="ring-meta" aria-live="polite"></p>
-      <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="Book ring. Left and right arrow keys change the book."></div>
+      <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
       <p class="legend ring-legend">
-        <span><i class="line l-ex"></i>Explicit in NT</span>
-        <span><i class="line l-st"></i>Strong/Reformed consensus</span>
-        <span><i class="line l-su"></i>Suggestive/speculative</span>
+        <span><i class="line l-ex"></i>{esc(conf["explicit"]["label"])}</span>
+        <span><i class="line l-st"></i>{esc(conf["strong"]["label"])}</span>
+        <span><i class="line l-su"></i>{esc(conf["suggestive"]["label"])}</span>
       </p>
       <div class="ring-detail" id="ring-detail" aria-live="polite"></div>
       <div id="ring-list"></div>
     </section>
 
     <section class="wrap" id="catalog" aria-labelledby="catalog-h">
-      <h2 class="section-h" id="catalog-h">Pattern catalog</h2>
-      <p class="section-cap">Open a pattern to read its references and notes. The list follows canonical order and respects the filters above.</p>
-      <p class="count-line" id="catalog-count">{len(patterns)} patterns</p>
-      <p class="empty" id="catalog-empty" hidden>No patterns match these filters.</p>
+      <h2 class="section-h" id="catalog-h">{u["catalog_h"]}</h2>
+      <p class="section-cap">{u["catalog_cap"]}</p>
+      <p class="count-line" id="catalog-count">{esc(ctx["ui"]["js"]["count_other"].replace("{n}", str(len(patterns))))}</p>
+      <p class="empty" id="catalog-empty" hidden>{esc(ctx["ui"]["js"]["no_match"])}</p>
 {os.linesep.join(catalog)}
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap-narrow">
-      <p>Daily posts and updates are on X at <a href="https://x.com/InterDweller">@InterDweller</a>.</p>
-      <p>Sources: {esc(sources)}. Scripture quotations are from the ESV.</p>
-      <p>A public, read-only copy of a living typological study. Check everything against the Word (Acts 17:11).</p>
+      <p>{u["footer_daily"]} <a href="https://x.com/InterDweller">@InterDweller</a>.</p>
+      <p>{u["footer_sources"]} {esc(sources)}. {u["footer_quotes"]}</p>
+      <p>{u["footer_public"]}</p>
     </div>
   </footer>
 
-  <button type="button" class="back-top" id="back-top" hidden>Back to top</button>
+  <button type="button" class="back-top" id="back-top" hidden>{u["back_top"]}</button>
   <script>window.MAP = {map_json};</script>
-  <script src="app.js" defer></script>
-  <script src="radial.js" defer></script>
+  <script src="{pfx}app.js" defer></script>
+  <script src="{pfx}radial.js" defer></script>
 </body>
 </html>
 """
@@ -513,7 +557,7 @@ def wrap_text(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont
     return lines
 
 
-def make_og(about: dict, data: dict) -> None:
+def make_og(about: dict, data: dict, ui: dict, out_name: str = "og.png") -> None:
     W, H = 1200, 675
     img = Image.new("RGB", (W, H), (11, 15, 22))
     px = img.load()
@@ -545,9 +589,9 @@ def make_og(about: dict, data: dict) -> None:
     small = pil_font(FONT_CINZEL, 18, 600)
     credit_f = pil_font(FONT_EBG, 26, 500)
 
-    draw.text((W / 2, 95), "A LIVING TYPOLOGY MAP", font=small, fill=GOLD, anchor="ms")
+    draw.text((W / 2, 95), ui["og_eyebrow"], font=small, fill=GOLD, anchor="ms")
 
-    title_lines = ["Christ in All", "the Scriptures"]
+    title_lines = [ui["hero_line1"], ui["hero_line2"]]
     y = 175
     for i, ln in enumerate(title_lines):
         draw.text((W / 2, y), ln, font=display, fill=CREAM, anchor="ms")
@@ -563,10 +607,10 @@ def make_og(about: dict, data: dict) -> None:
         draw.text((W / 2, y), ln, font=italic, fill=CREAM_SOFT, anchor="ms")
         y += 36
 
-    coverage = f"{data.get('coverage', 'Genesis 1–9')}  ·  {data.get('patternCount', 35)} patterns  ·  @InterDweller"
+    coverage = f"{data.get('coverage', 'Genesis 1–9')}  ·  {ui['og_count'].format(n=data.get('patternCount', 35))}  ·  @InterDweller"
     draw.text((W / 2, 580), coverage, font=credit_f, fill=GOLD, anchor="ms")
 
-    out = ROOT / "og.png"
+    out = ROOT / out_name
     img.save(out, "PNG", optimize=True)
     print(f"  wrote {out} ({out.stat().st_size} bytes)")
 
@@ -827,22 +871,53 @@ def copy_static() -> None:
 def build(skip_preview: bool = False) -> None:
     print("Loading sources…")
     data = load_map()
-    about = load_about()
+    about = load_about("en")
     print(f"  {len(data['patterns'])} patterns, about title: {about['title']!r}")
     print(f"  meta description: {about['first_sentence']}")
 
+    # English ring payload is derived from the references (language-neutral).
+    radial_en, ring_warnings = build_radial(data)
+    for w in ring_warnings:
+        print(f"  ring: {w}")
+
+    print("Localizing (en, es, da)…")
+    i18n_warnings: list[str] = []
+    pages = {}
+    blobs = []
+    for code in i18n.LANGS:
+        loc, ui, books, _tr = i18n.localize(data, code, i18n_warnings)
+        pg_about = about if code == "en" else load_about(code)
+        radial = radial_en if code == "en" else i18n.apply_ring(radial_en, books)
+        if code == "en":
+            radial = i18n.apply_ring(radial_en, [{"name": b[0], "abbr": b[1]} for b in RING_BOOKS])
+        pages[code] = {"data": loc, "ui": ui, "about": pg_about, "radial": radial}
+        blobs.append(json.dumps(loc, ensure_ascii=False) + pg_about["raw"] + json.dumps(ui, ensure_ascii=False)
+                     + json.dumps(radial["books"], ensure_ascii=False))
+    for w in i18n_warnings:
+        print(f"  i18n: {w}")
+    if i18n_warnings:
+        print(f"  i18n: {len(i18n_warnings)} issue(s): English text is shown where a translation is missing."
+              " Run `python3 i18n.py --check` for the list.")
+
     print("Building fonts…")
-    build_fonts(collect_charset(data, about))
+    build_fonts(collect_charset(blobs))
 
     print("Writing site…")
     copy_static()
     write_favicon()
-    html_out = ROOT / "index.html"
-    html_out.write_text(render_html(data, about), encoding="utf-8")
-    print(f"  wrote {html_out} ({html_out.stat().st_size} bytes)")
+    for code in i18n.LANGS:
+        pg = pages[code]
+        ctx = {"code": code, "ui": pg["ui"], "radial": pg["radial"]}
+        out_dir = ROOT / i18n.LANG_META[code]["path"]
+        out_dir.mkdir(parents=True, exist_ok=True)
+        html_out = out_dir / "index.html"
+        html_out.write_text(render_html(pg["data"], pg["about"], ctx), encoding="utf-8")
+        print(f"  wrote {html_out} ({html_out.stat().st_size} bytes)")
 
-    print("Rendering og.png…")
-    make_og(about, data)
+    print("Rendering og images…")
+    for code in i18n.LANGS:
+        pg = pages[code]
+        make_og(pg["about"], pg["data"], pg["ui"]["html"], "og.png" if code == "en" else f"og-{code}.png")
 
     if skip_preview:
         print("Skipping preview.png")
@@ -859,7 +934,13 @@ def build(skip_preview: bool = False) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Rebuild the public typology map site. Does not deploy.")
     parser.add_argument("--skip-preview", action="store_true", help="Do not capture preview.png")
+    parser.add_argument("--check-i18n", action="store_true", help="Only report missing/stale ES/DA translations")
+    parser.add_argument("--strict-i18n", action="store_true", help="Fail the build if any translation is missing or stale")
     args = parser.parse_args()
+    if args.check_i18n:
+        raise SystemExit(i18n.check(strict=args.strict_i18n))
+    if args.strict_i18n and i18n.check(strict=True):
+        raise SystemExit("Translations are missing or stale (see above).")
     build(skip_preview=args.skip_preview)
 
 

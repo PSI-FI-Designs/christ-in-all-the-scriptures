@@ -15,6 +15,9 @@
   const PATTERNS = {};
   MAP.patterns.forEach((p) => { PATTERNS[p.id] = p; });
   const CONF = MAP.confidence;
+  const UI = MAP.ui || {};
+  const fmt = (s, v) => String(s).replace(/\{(\w+)\}/g, (_, k) => (v && v[k] != null ? v[k] : "{" + k + "}"));
+  const plural = (n, one, other) => fmt(n === 1 ? one : other, { n: n });
 
   // Layout, in degrees clockwise from 12 o'clock.
   const SEL_START = 120, SEL_SPAN = 120;          // bottom third
@@ -42,7 +45,8 @@
   function bookFromParam(v) {
     if (!v) return null;
     const q = v.toLowerCase().replace(/\s+/g, "");
-    const i = BOOKS.findIndex((b) => b.abbr.toLowerCase() === q || b.name.toLowerCase().replace(/\s+/g, "") === q);
+    const i = BOOKS.findIndex((b) =>
+      (b.key || b.abbr).toLowerCase() === q || b.abbr.toLowerCase() === q || b.name.toLowerCase().replace(/\s+/g, "") === q);
     return i < 0 ? null : i;
   }
 
@@ -177,7 +181,7 @@
       );
     });
 
-    const summary = `${book.name}: ${n} chapters, ${lines.length} connection line${lines.length === 1 ? "" : "s"}`;
+    const summary = fmt(plural(lines.length, UI.sum_one, UI.sum_other), { book: book.name, chapters: plural(n, UI.chapters_one, UI.chapters_other) });
     host.innerHTML =
       `<svg viewBox="0 0 ${f(size)} ${f(size)}" width="${f(size)}" height="${f(size)}" role="img" aria-label="${esc(summary)}">` +
       `<circle class="guide" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn - 1)}"/>` +
@@ -204,9 +208,10 @@
   function renderMeta(book, lines) {
     const pats = patternIds(lines).length;
     if (els.meta) {
+      const chapters = plural(book.ch, UI.chapters_one, UI.chapters_other);
       els.meta.textContent = lines.length
-        ? `${book.ch} chapter${book.ch === 1 ? "" : "s"} · ${pats} connection${pats === 1 ? "" : "s"} traced`
-        : `${book.ch} chapter${book.ch === 1 ? "" : "s"} · no connections traced here yet`;
+        ? `${chapters} · ${plural(pats, UI.traced_one, UI.traced_other)}`
+        : `${chapters} · ${UI.no_conn}`;
     }
     if (els.sel) els.sel.value = String(state.sel);
   }
@@ -215,11 +220,11 @@
     if (!els.list) return;
     const seen = patternIds(lines).sort((a, b) => mid(a.self) - mid(b.self) || PATTERNS[a.p].order - PATTERNS[b.p].order);
     if (!seen.length) {
-      els.list.innerHTML = `<p class="ring-empty">Nothing is traced for ${esc(BOOKS[state.sel].name)} yet. Lines appear here as the study reaches it and connections are added to the map.</p>`;
+      els.list.innerHTML = `<p class="ring-empty">${esc(fmt(UI.ring_empty, { book: BOOKS[state.sel].name }))}</p>`;
       return;
     }
     const open = els.list.querySelector("details") && els.list.querySelector("details").open;
-    els.list.innerHTML = `<details class="ring-all"${open ? " open" : ""}><summary>All ${seen.length} connection${seen.length === 1 ? "" : "s"} in ${esc(BOOKS[state.sel].name)}</summary>` +
+    els.list.innerHTML = `<details class="ring-all"${open ? " open" : ""}><summary>${esc(fmt(plural(seen.length, UI.all_one, UI.all_other), { book: BOOKS[state.sel].name }))}</summary>` +
       '<ul class="ring-items">' + seen.map((l) => {
       const p = PATTERNS[l.p];
       const ref = p.ntShort ? `${p.otShort} → ${p.ntShort}` : p.otShort;
@@ -234,19 +239,19 @@
     if (!id) {
       const empty = host.dataset.empty === "1";
       els.detail.innerHTML = `<p class="ring-hint">${empty
-        ? "Use the arrows to visit other books."
-        : "Hover a line, or tap one, to see what it connects."}</p>`;
+        ? esc(UI.hint_empty)
+        : esc(UI.hint)}</p>`;
       return;
     }
     const p = PATTERNS[id];
     if (!p) return;
-    const nt = p.ntRefs || "No New Testament citation recorded yet.";
+    const nt = p.ntRefs || UI.no_nt_ring;
     els.detail.innerHTML =
       `<div class="ring-card"><div class="ring-card-h"><strong>${esc(p.title)}</strong>` +
       `<span class="badge badge-${esc(p.confidence)}">${esc(CONF[p.confidence].label)}</span></div>` +
       `<p class="refs">${esc(p.otRefs)} <span aria-hidden="true">→</span> ${esc(nt)}</p>` +
       `<p>${esc(p.summary)}</p>` +
-      `<a class="ring-more" href="#${esc(p.id)}">Read it in the catalog</a></div>`;
+      `<a class="ring-more" href="#${esc(p.id)}">${esc(UI.read_catalog)}</a></div>`;
   }
 
   function applyActive() {
@@ -263,7 +268,7 @@
     render();
     try {
       const u = new URL(location.href);
-      u.searchParams.set("ring", BOOKS[state.sel].abbr);
+      u.searchParams.set("ring", BOOKS[state.sel].key || BOOKS[state.sel].abbr);
       history.replaceState(null, "", u);
     } catch (e) { /* non-critical */ }
   }

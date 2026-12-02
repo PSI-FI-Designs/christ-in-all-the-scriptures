@@ -1,0 +1,1292 @@
+{
+ "lang": "es",
+ "ui": {
+  "html": {
+   "lang_label": "Idioma",
+   "nav_about": "Acerca de",
+   "nav_how": "Cómo leerlo",
+   "nav_threads": "Hilos",
+   "nav_map": "Mapa",
+   "nav_ring": "Anillo de libros",
+   "nav_catalog": "Catálogo",
+   "nav_aria": "Secciones",
+   "eyebrow": "Un mapa tipológico vivo",
+   "hero_line1": "Cristo en todas",
+   "hero_line2": "las Escrituras",
+   "credit_line": "Un estudio de",
+   "how_h": "Cómo leer este mapa",
+   "how_cap": "Cada patrón lleva una de tres etiquetas de confianza. Las citas bíblicas son de la Reina-Valera 1909. No se coloca aquí nada sin una fuente ya tratada en el estudio.",
+   "living_map": "Un mapa vivo",
+   "threads_h": "Hilos temáticos",
+   "threads_cap": "Abre un hilo para ver en el mapa solo esa línea de conexiones. Un hilo muy cargado podría convertirse después en su propio mapa.",
+   "map_h": "El mapa",
+   "map_caption_initial": "Panorama del estudio hasta ahora.",
+   "search": "Buscar",
+   "search_ph": "Patrón, referencia o palabra",
+   "map_label": "Mapa",
+   "overview": "Panorama",
+   "thread_label": "Hilo temático",
+   "all_threads": "Todos los hilos",
+   "conf_label": "Confianza",
+   "all_labels": "Todas las etiquetas",
+   "reset": "Restablecer vista",
+   "pattern_map": "Mapa de patrones",
+   "ot_to_nt": "AT a NT",
+   "ring_h": "Anillo de libros",
+   "ring_cap": "Todos los libros de la Biblia en una sola rueda. El libro seleccionado queda abajo con una marca por cada capítulo. Líneas curvas llegan a los lugares de otros libros donde este mapa lo conecta con Cristo, en ambas direcciones. Usa las flechas o el menú para recorrer los libros de Génesis a Apocalipsis. En una pantalla más grande también puedes hacer clic en un libro de la rueda.",
+   "ring_prev": "Libro anterior",
+   "ring_next": "Libro siguiente",
+   "ring_choose": "Elegir un libro",
+   "ring_group": "Anillo de libros. Las flechas izquierda y derecha cambian el libro.",
+   "catalog_h": "Catálogo de patrones",
+   "catalog_cap": "Abre un patrón para leer sus referencias y notas. La lista sigue el orden canónico y respeta los filtros de arriba.",
+   "p_confidence": "Confianza",
+   "p_why": "Por qué esta etiqueta",
+   "p_ot": "Antiguo Testamento",
+   "p_ot_note": "Nota del AT",
+   "p_nt": "Nuevo Testamento",
+   "p_nt_note": "Nota del NT",
+   "p_threads": "Hilos temáticos",
+   "p_canon": "Lugar canónico",
+   "p_era": "Mapa de época",
+   "p_no_nt": "Aún no se ha registrado ninguna cita del NT en este patrón.",
+   "footer_daily": "Las publicaciones diarias y las novedades están en X, en",
+   "footer_sources": "Fuentes:",
+   "footer_quotes": "Las citas bíblicas son de la Reina-Valera 1909.",
+   "footer_public": "Una copia pública, de solo lectura, de un estudio tipológico vivo. Compruébalo todo con la Palabra (Hechos 17:11).",
+   "back_top": "Volver arriba",
+   "og_eyebrow": "UN MAPA TIPOLÓGICO VIVO",
+   "og_count": "{n} patrones"
+  },
+  "js": {
+   "map_aria": "Mapa tipológico",
+   "cap_overview": "Panorama del estudio hasta ahora, agrupado para que cada grupo pueda convertirse después en su propio mapa. Abre una época o un hilo más abajo para ver los patrones mismos.",
+   "cap_fulfillment": "Cada línea va del ancla del Antiguo Testamento a su cumplimiento o lectura en el Nuevo Testamento. Las líneas discontinuas son sugerentes, especulativas o aún no unidas a una cita del NT.",
+   "cap_patterns": "Nodos de patrones en orden canónico, con líneas para las conexiones claras entre ellos. Las líneas discontinuas son sugerentes. Cambia a AT a NT para ver las conexiones de cumplimiento.",
+   "count_one": "{n} patrón",
+   "count_other": "{n} patrones",
+   "count_some": "{shown} de {total} patrones",
+   "no_match": "Ningún patrón coincide con estos filtros.",
+   "chapters_one": "{n} capítulo",
+   "chapters_other": "{n} capítulos",
+   "traced_one": "{n} conexión trazada",
+   "traced_other": "{n} conexiones trazadas",
+   "no_conn": "aún no hay conexiones trazadas aquí",
+   "ring_empty": "Aún no hay nada trazado para {book}. Las líneas aparecerán aquí a medida que el estudio llegue a él y se añadan conexiones al mapa.",
+   "all_one": "Ver la conexión en {book}",
+   "all_other": "Ver las {n} conexiones en {book}",
+   "hint_empty": "Usa las flechas para visitar otros libros.",
+   "hint": "Pasa el cursor sobre una línea, o toca una, para ver qué conecta.",
+   "no_nt_ring": "Aún no se ha registrado ninguna cita del Nuevo Testamento.",
+   "read_catalog": "Léelo en el catálogo",
+   "sum_one": "{book}: {chapters}, {n} línea de conexión",
+   "sum_other": "{book}: {chapters}, {n} líneas de conexión"
+  }
+ },
+ "map": {
+  "title": "Cristo en todas las Escrituras",
+  "subtitle": "Un mapa tipológico",
+  "summary": "Un mapa vivo de tipos, motivos y prefiguraciones de Cristo, desde el Génesis en adelante, con anclas en el Antiguo Testamento, cumplimientos en el Nuevo Testamento y una etiqueta honesta de confianza en cada vínculo. Un estudio bautista reformado de 1689, actualizado a medida que avanzamos.",
+  "asOfNote": "Al 30 de noviembre de 2026, hora del Este, el mapa abarca Génesis 1–14, incluidos Babel, el llamamiento de Abram y Melquisedec, con las promesas posteriores a Abraham y a Judá ya trazadas de antemano. El estudio continúa con el pacto cortado de Génesis 15.",
+  "quote": {
+   "text": "en todas las Escrituras lo que de él decían."
+  },
+  "sources": [
+   "Reina-Valera 1909 (citas bíblicas en español)",
+   "Segunda Confesión Bautista de Londres de la Fe (1689), 7.3",
+   "English Standard Version (ESV), en la edición en inglés"
+  ]
+ },
+ "confidence": {
+  "explicit": {
+   "label": "Explícito en el NT",
+   "short": "Explícito en el NT",
+   "meaning": "Un autor del Nuevo Testamento establece el vínculo."
+  },
+  "strong": {
+   "label": "Sólido / consenso reformado",
+   "short": "Lectura reformada sólida",
+   "meaning": "Una lectura bien establecida, incluso donde habla la Confesión de 1689, aunque el NT no cite el versículo con todas sus letras."
+  },
+  "suggestive": {
+   "label": "Sugerente / especulativo",
+   "short": "Sugerente / especulativo",
+   "meaning": "Una lectura armoniosa o tradicional, etiquetada con honestidad, que incluye inferencias que el texto no afirma y supuestos de calendario que no resuelve."
+  }
+ },
+ "eras": {
+  "creation-fall": "Creación y caída (Gén 1–4)",
+  "enoch-flood": "Enoc y el diluvio (Gén 5–9)",
+  "babel-abram": "Babel, Abram y Melquisedec (Gén 10–14)",
+  "promised-seed": "La simiente prometida (Gén 22, 49)"
+ },
+ "threads": {
+  "word-light": {
+   "label": "Verbo y luz / nueva creación",
+   "traces": "El Verbo y la luz de la creación, cumplidos en Cristo, y el diluvio como nueva creación."
+  },
+  "sabbath": {
+   "label": "Reposo del sábado",
+   "traces": "El reposo del séptimo día, el nombre de Noé y el reposo que da Cristo."
+  },
+  "adam": {
+   "label": "Adán / El postrer Adán",
+   "traces": "Adán como tipo de Cristo, la maldición que Él lleva y Noé como nuevo Adán."
+  },
+  "bride": {
+   "label": "Esposa",
+   "traces": "Eva del costado de Adán, y la iglesia como esposa de Cristo."
+  },
+  "seed": {
+   "label": "Simiente / conflicto con la serpiente",
+   "traces": "El protoevangelio, la línea amenazada de la simiente, Sem, las naciones, Abram, Judá y la derrota de Satanás."
+  },
+  "garments": {
+   "label": "Vestiduras / cobertura",
+   "traces": "Hojas de higuera frente a pieles hechas por Dios, y ser revestidos de Cristo."
+  },
+  "sacrifice": {
+   "label": "Sacrificio / sangre",
+   "traces": "Sustitución implícita, la sangre de Abel, la cobertura del arca y un aroma agradable."
+  },
+  "eden": {
+   "label": "Edén / acceso al templo",
+   "traces": "El árbol de la vida, los querubines, el velo y el camino nuevo y vivo."
+  },
+  "death-undone": {
+   "label": "La muerte deshecha",
+   "traces": "Enoc llevado sin ver la muerte, su profecía de la venida del Señor y una imagen sugerente de los santos arrebatados."
+  },
+  "flood": {
+   "label": "Diluvio / arca / bautismo",
+   "traces": "El arca, el bautismo, los días de Noé, la única puerta, la paloma y el reposo del arca."
+  },
+  "covenant": {
+   "label": "Promesa del pacto",
+   "traces": "El arco iris, el Dios de Sem y la promesa de que en Abram serán benditas todas las familias de la tierra."
+  },
+  "priest-king": {
+   "label": "Rey-sacerdote / Melquisedec",
+   "traces": "Melquisedec, rey de justicia y de paz, sacerdote para siempre, cumplido en Cristo (Sal 110; Heb 7)."
+  }
+ },
+ "overviewNodes": {
+  "ov-word": {
+   "label": "Verbo, luz, nueva creación",
+   "detail": "Gén 1; el diluvio como nueva creación"
+  },
+  "ov-sabbath": {
+   "label": "Reposo del sábado",
+   "detail": "Gén 2:2–3; el nombre de Noé"
+  },
+  "ov-adam": {
+   "label": "Adán y la esposa",
+   "detail": "El postrer Adán; el misterio de la iglesia"
+  },
+  "ov-gospel": {
+   "label": "El primer evangelio",
+   "detail": "Gén 3:15 y la simiente amenazada"
+  },
+  "ov-covering": {
+   "label": "Cobertura, maldición, sacrificio",
+   "detail": "Vestiduras, espinos, Abel, aroma"
+  },
+  "ov-eden": {
+   "label": "El Edén y el velo",
+   "detail": "Árbol de la vida; querubines; acceso"
+  },
+  "ov-enoch": {
+   "label": "Enoc llevado",
+   "detail": "Gén 5; la muerte no tendrá la última palabra"
+  },
+  "ov-noah": {
+   "label": "Noé, el arca y el bautismo",
+   "detail": "Gén 6–8; 1 Ped 3:20–21"
+  },
+  "ov-covenant": {
+   "label": "El arco iris y Sem",
+   "detail": "El arco; el Dios de Sem"
+  },
+  "ov-nations": {
+   "label": "Las naciones y Babel",
+   "detail": "Gén 10–11; Pentecostés; el gran Nombre"
+  },
+  "ov-call": {
+   "label": "El llamamiento de Abram",
+   "detail": "Gén 12; Gál 3:8; Heb 11"
+  },
+  "ov-melchizedek": {
+   "label": "Melquisedec, rey-sacerdote",
+   "detail": "Gén 14; Sal 110; Heb 7"
+  },
+  "ov-abraham": {
+   "label": "Abraham y Judá",
+   "detail": "Gén 22:18; 49:10 — ya trazado de antemano"
+  }
+ },
+ "edgeLabels": {
+  "two cities": "dos ciudades",
+  "rest": "reposo",
+  "new creation": "nueva creación",
+  "seed line": "línea de la simiente"
+ },
+ "words": {
+  "Adam": "Adán",
+  "New Adam": "Nuevo Adán",
+  "Inference": "Inferencia",
+  "The line narrows": "La línea se estrecha",
+  "Nisan 17?": "¿17 de Nisán?",
+  "kaphar / kopher": "kaphar / kopher"
+ },
+ "phrases": {
+  "(Adam)": "(Adán)"
+ },
+ "months": [
+  "enero",
+  "febrero",
+  "marzo",
+  "abril",
+  "mayo",
+  "junio",
+  "julio",
+  "agosto",
+  "septiembre",
+  "octubre",
+  "noviembre",
+  "diciembre"
+ ],
+ "books": [
+  {
+   "name": "Génesis",
+   "ref": "Gén",
+   "abbr": "Gén"
+  },
+  {
+   "name": "Éxodo",
+   "ref": "Éx",
+   "abbr": "Éxo"
+  },
+  {
+   "name": "Levítico",
+   "ref": "Lev",
+   "abbr": "Lev"
+  },
+  {
+   "name": "Números",
+   "ref": "Núm",
+   "abbr": "Núm"
+  },
+  {
+   "name": "Deuteronomio",
+   "ref": "Dt",
+   "abbr": "Deu"
+  },
+  {
+   "name": "Josué",
+   "ref": "Jos",
+   "abbr": "Jos"
+  },
+  {
+   "name": "Jueces",
+   "ref": "Jue",
+   "abbr": "Jue"
+  },
+  {
+   "name": "Rut",
+   "ref": "Rt",
+   "abbr": "Rut"
+  },
+  {
+   "name": "1 Samuel",
+   "ref": "1 Sam",
+   "abbr": "1Sa"
+  },
+  {
+   "name": "2 Samuel",
+   "ref": "2 Sam",
+   "abbr": "2Sa"
+  },
+  {
+   "name": "1 Reyes",
+   "ref": "1 Re",
+   "abbr": "1Re"
+  },
+  {
+   "name": "2 Reyes",
+   "ref": "2 Re",
+   "abbr": "2Re"
+  },
+  {
+   "name": "1 Crónicas",
+   "ref": "1 Cr",
+   "abbr": "1Cr"
+  },
+  {
+   "name": "2 Crónicas",
+   "ref": "2 Cr",
+   "abbr": "2Cr"
+  },
+  {
+   "name": "Esdras",
+   "ref": "Esd",
+   "abbr": "Esd"
+  },
+  {
+   "name": "Nehemías",
+   "ref": "Neh",
+   "abbr": "Neh"
+  },
+  {
+   "name": "Ester",
+   "ref": "Est",
+   "abbr": "Est"
+  },
+  {
+   "name": "Job",
+   "ref": "Job",
+   "abbr": "Job"
+  },
+  {
+   "name": "Salmos",
+   "ref": "Sal",
+   "abbr": "Sal",
+   "cite": "Salmo"
+  },
+  {
+   "name": "Proverbios",
+   "ref": "Prov",
+   "abbr": "Pro"
+  },
+  {
+   "name": "Eclesiastés",
+   "ref": "Ec",
+   "abbr": "Ecl"
+  },
+  {
+   "name": "Cantares",
+   "ref": "Cnt",
+   "abbr": "Can"
+  },
+  {
+   "name": "Isaías",
+   "ref": "Is",
+   "abbr": "Isa"
+  },
+  {
+   "name": "Jeremías",
+   "ref": "Jer",
+   "abbr": "Jer"
+  },
+  {
+   "name": "Lamentaciones",
+   "ref": "Lam",
+   "abbr": "Lam"
+  },
+  {
+   "name": "Ezequiel",
+   "ref": "Ez",
+   "abbr": "Eze"
+  },
+  {
+   "name": "Daniel",
+   "ref": "Dn",
+   "abbr": "Dan"
+  },
+  {
+   "name": "Oseas",
+   "ref": "Os",
+   "abbr": "Ose"
+  },
+  {
+   "name": "Joel",
+   "ref": "Jl",
+   "abbr": "Joe"
+  },
+  {
+   "name": "Amós",
+   "ref": "Am",
+   "abbr": "Amó"
+  },
+  {
+   "name": "Abdías",
+   "ref": "Abd",
+   "abbr": "Abd"
+  },
+  {
+   "name": "Jonás",
+   "ref": "Jon",
+   "abbr": "Jon"
+  },
+  {
+   "name": "Miqueas",
+   "ref": "Miq",
+   "abbr": "Miq"
+  },
+  {
+   "name": "Nahúm",
+   "ref": "Nah",
+   "abbr": "Nah"
+  },
+  {
+   "name": "Habacuc",
+   "ref": "Hab",
+   "abbr": "Hab"
+  },
+  {
+   "name": "Sofonías",
+   "ref": "Sof",
+   "abbr": "Sof"
+  },
+  {
+   "name": "Hageo",
+   "ref": "Hag",
+   "abbr": "Hag"
+  },
+  {
+   "name": "Zacarías",
+   "ref": "Zac",
+   "abbr": "Zac"
+  },
+  {
+   "name": "Malaquías",
+   "ref": "Mal",
+   "abbr": "Mal"
+  },
+  {
+   "name": "Mateo",
+   "ref": "Mt",
+   "abbr": "Mat"
+  },
+  {
+   "name": "Marcos",
+   "ref": "Mr",
+   "abbr": "Mar"
+  },
+  {
+   "name": "Lucas",
+   "ref": "Lc",
+   "abbr": "Luc"
+  },
+  {
+   "name": "Juan",
+   "ref": "Jn",
+   "abbr": "Jua"
+  },
+  {
+   "name": "Hechos",
+   "ref": "Hch",
+   "abbr": "Hch"
+  },
+  {
+   "name": "Romanos",
+   "ref": "Ro",
+   "abbr": "Rom"
+  },
+  {
+   "name": "1 Corintios",
+   "ref": "1 Co",
+   "abbr": "1Co"
+  },
+  {
+   "name": "2 Corintios",
+   "ref": "2 Co",
+   "abbr": "2Co"
+  },
+  {
+   "name": "Gálatas",
+   "ref": "Gál",
+   "abbr": "Gál"
+  },
+  {
+   "name": "Efesios",
+   "ref": "Ef",
+   "abbr": "Efe"
+  },
+  {
+   "name": "Filipenses",
+   "ref": "Fil",
+   "abbr": "Fil"
+  },
+  {
+   "name": "Colosenses",
+   "ref": "Col",
+   "abbr": "Col"
+  },
+  {
+   "name": "1 Tesalonicenses",
+   "ref": "1 Ts",
+   "abbr": "1Ts"
+  },
+  {
+   "name": "2 Tesalonicenses",
+   "ref": "2 Ts",
+   "abbr": "2Ts"
+  },
+  {
+   "name": "1 Timoteo",
+   "ref": "1 Ti",
+   "abbr": "1Ti"
+  },
+  {
+   "name": "2 Timoteo",
+   "ref": "2 Ti",
+   "abbr": "2Ti"
+  },
+  {
+   "name": "Tito",
+   "ref": "Tit",
+   "abbr": "Tit"
+  },
+  {
+   "name": "Filemón",
+   "ref": "Flm",
+   "abbr": "Flm"
+  },
+  {
+   "name": "Hebreos",
+   "ref": "Heb",
+   "abbr": "Heb"
+  },
+  {
+   "name": "Santiago",
+   "ref": "Stg",
+   "abbr": "Stg"
+  },
+  {
+   "name": "1 Pedro",
+   "ref": "1 Ped",
+   "abbr": "1Pe"
+  },
+  {
+   "name": "2 Pedro",
+   "ref": "2 Ped",
+   "abbr": "2Pe"
+  },
+  {
+   "name": "1 Juan",
+   "ref": "1 Jn",
+   "abbr": "1Jn"
+  },
+  {
+   "name": "2 Juan",
+   "ref": "2 Jn",
+   "abbr": "2Jn"
+  },
+  {
+   "name": "3 Juan",
+   "ref": "3 Jn",
+   "abbr": "3Jn"
+  },
+  {
+   "name": "Judas",
+   "ref": "Jud",
+   "abbr": "Jud"
+  },
+  {
+   "name": "Apocalipsis",
+   "ref": "Ap",
+   "abbr": "Apo"
+  }
+ ],
+ "patterns": {
+  "word-creation": {
+   "title": "El Verbo y la creación",
+   "mapLabel": "Verbo y creación",
+   "summary": "Juan abre su Evangelio con las primeras palabras del Génesis, así que leemos la creación misma como obra de Cristo. Todas las cosas fueron hechas por medio de Él.",
+   "otNote": "«En el principio».",
+   "ntNote": "Todas las cosas fueron hechas por medio de Él.",
+   "confidenceNote": "Los autores del Nuevo Testamento establecen esta conexión.",
+   "notes": [],
+   "quotes": [
+    "En el principio",
+    "Todas las cosas por él fueron hechas."
+   ]
+  },
+  "light-darkness": {
+   "title": "La luz que sale de las tinieblas",
+   "mapLabel": "Luz de las tinieblas",
+   "summary": "Dios habla y la luz irrumpe en las tinieblas. La nueva creación sigue el patrón de la primera: el mismo Dios resplandece en nuestros corazones en la faz de Jesucristo.",
+   "otNote": "Dijo Dios: Sea la luz.",
+   "ntNote": "La nueva creación refleja la primera creación.",
+   "confidenceNote": "Juan y Pablo establecen esta conexión.",
+   "notes": [],
+   "quotes": [
+    "Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron.",
+    "Dios, que mandó que de las tinieblas resplandeciese la luz, es el que resplandeció en nuestros corazones … en la faz de Jesucristo."
+   ]
+  },
+  "sabbath-rest": {
+   "title": "El reposo del sábado",
+   "mapLabel": "Reposo del sábado",
+   "summary": "El reposo de Dios en el séptimo día apunta al reposo que da Cristo, el cual, según Hebreos 4, aún queda para el pueblo de Dios.",
+   "otNote": "Dios reposó el séptimo día y lo santificó.",
+   "ntNote": "Queda un reposo sabático para el pueblo de Dios.",
+   "confidenceNote": "Hebreos 4 establece esta conexión.",
+   "notes": [
+    "También está a la vista Mateo 11:28: el reposo que da Cristo."
+   ],
+   "quotes": []
+  },
+  "adam-type": {
+   "title": "Adán, tipo de Cristo",
+   "mapLabel": "Adán, el tipo",
+   "summary": "Pablo llama a Adán figura del que había de venir, y llama a Cristo el postrer Adán.",
+   "otNote": "Adán, el primer hombre.",
+   "ntNote": "Adán es figura del que había de venir; Cristo es el postrer Adán.",
+   "confidenceNote": "Pablo declara el tipo con todas sus letras.",
+   "notes": [],
+   "quotes": [
+    "Adán, «figura del que había de venir».",
+    "Cristo, “el postrer Adam”."
+   ]
+  },
+  "marriage-mystery": {
+   "title": "El matrimonio, un misterio de Cristo y la iglesia",
+   "mapLabel": "El misterio del matrimonio",
+   "summary": "Dios hace caer a Adán en un sueño profundo y forma a la esposa de su costado. Pablo dice que el matrimonio es un misterio que se refiere a Cristo y a la iglesia.",
+   "otNote": "La esposa es formada del costado de Adán dormido.",
+   "ntNote": "El matrimonio es un misterio acerca de Cristo y la iglesia.",
+   "confidenceNote": "Pablo establece esta conexión.",
+   "notes": [],
+   "quotes": [
+    "Este misterio grande es: mas yo digo esto con respecto á Cristo y á la iglesia."
+   ]
+  },
+  "bride-side": {
+   "title": "La esposa del costado traspasado",
+   "mapLabel": "La esposa del costado",
+   "summary": "Agustín y otros vieron a la iglesia nacer del costado traspasado de Cristo dormido, como Eva fue tomada del costado de Adán.",
+   "otNote": "La esposa del costado de Adán dormido.",
+   "ntNote": "Sangre y agua del costado traspasado de Cristo.",
+   "confidenceNote": "Una lectura patrística, por ejemplo la de Agustín. Armoniosa, pero el texto no la afirma.",
+   "notes": [
+    "Sugerente; una hermosa lectura patrística, que el texto no expresa."
+   ],
+   "quotes": []
+  },
+  "tree-of-life": {
+   "title": "El árbol de la vida",
+   "mapLabel": "Árbol de la vida",
+   "summary": "El acceso al árbol de la vida se pierde después de la caída y se restaura al final, en el libro de Apocalipsis.",
+   "otNote": "El árbol de la vida en el huerto, vedado después de la caída.",
+   "ntNote": "El árbol de la vida es restaurado.",
+   "confidenceNote": "Apocalipsis lo presenta como restauración.",
+   "notes": [],
+   "quotes": []
+  },
+  "proto-seed": {
+   "title": "Protoevangelio: la Simiente singular",
+   "mapLabel": "La Simiente singular",
+   "summary": "Antes de pronunciar la maldición sobre Adán, Dios anuncia el evangelio a la serpiente. La simiente es una línea de descendientes que se estrecha hasta una sola persona. Pablo hace ese mismo argumento de la simiente singular con la promesa a Abraham.",
+   "otNote": "El primer evangelio: enemistad, una simiente, una cabeza aplastada, un calcañar herido.",
+   "ntNote": "El argumento de Pablo sobre la Simiente singular, por medio de la promesa a Abraham.",
+   "confidenceNote": "Explícito en Gálatas 3:16, por medio de la simiente de Abraham.",
+   "notes": [
+    "La tradición reformada lo llama el protoevangelio, el primer evangelio.",
+    "La Confesión de 1689 lo trata como la primera revelación del pacto de gracia (LBCF 7.3)."
+   ],
+   "quotes": [
+    "Y enemistad pondré entre ti y la mujer, y entre tu simiente y la simiente suya; ésta te herirá en la cabeza, y tú le herirás en el calcañar."
+   ]
+  },
+  "heel-head": {
+   "title": "Calcañar herido, cabeza aplastada",
+   "mapLabel": "Calcañar y cabeza",
+   "summary": "Una herida en el calcañar frente a una herida en la cabeza es una victoria costosa: la serpiente hiere y la Simiente aplasta. Esto es la cruz.",
+   "otNote": "Ésta te herirá en la cabeza, y tú le herirás en el calcañar.",
+   "ntNote": "Por medio de la muerte, Cristo destruyó al diablo.",
+   "confidenceNote": "Una lectura reformada sólida de la cruz en Génesis 3:15. Los textos del NT nombran la victoria, pero no citan este versículo con todas sus letras.",
+   "notes": [
+    "Véanse también 1 Juan 3:8 y Colosenses 2:15."
+   ],
+   "quotes": [
+    "Cristo destruyó “por la muerte … al que tenía el imperio de la muerte, es á saber, al diablo”."
+   ]
+  },
+  "seed-of-woman": {
+   "title": "La simiente de la mujer",
+   "mapLabel": "Simiente de la mujer",
+   "summary": "La formulación es inusual, pues el linaje normalmente corre por el padre. Muchos la han visto cumplida en «nacido de mujer» y en el nacimiento virginal.",
+   "otNote": "La descendencia de la mujer.",
+   "ntNote": "Nacido de mujer; a menudo unido al nacimiento virginal.",
+   "confidenceNote": "Armoniosa, pero el texto no la afirma.",
+   "notes": [
+    "Una lectura armoniosa, que el texto no expresa."
+   ],
+   "quotes": []
+  },
+  "satan-crushed": {
+   "title": "Satanás aplastado al final",
+   "mapLabel": "Satanás aplastado",
+   "summary": "La Escritura termina donde comenzó: el Dios de paz aplastará pronto a Satanás bajo los pies de los santos, y la serpiente antigua es arrojada por fin.",
+   "otNote": "La cabeza de la serpiente será herida.",
+   "ntNote": "La consumación de la primera promesa.",
+   "confidenceNote": "Romanos y Apocalipsis hacen explícito el final.",
+   "notes": [
+    "Apocalipsis 12:9 y 20:10 muestran a la serpiente antigua arrojada por fin."
+   ],
+   "quotes": [
+    "El Dios de paz “quebrantará presto á Satanás debajo de vuestros pies”."
+   ]
+  },
+  "seed-line": {
+   "title": "La línea de la simiente bajo amenaza",
+   "mapLabel": "Línea de la simiente amenazada",
+   "otRefs": "Gén 4:25; también la línea por Noé, Sem, Abraham, Isaac, Jacob y Judá",
+   "summary": "El Génesis sigue la simiente como un hilo sometido a presión. Caín, que era del maligno, mata a Abel, y Dios designa otra descendencia, Set. La línea pasa por Noé, Sem, Abraham, Isaac, Jacob y Judá.",
+   "otNote": "Dios designa a Set como otra descendencia después de que Abel es muerto.",
+   "ntNote": "Caín era del maligno. Los vínculos posteriores con Abraham y Judá se trazan en sus propios patrones.",
+   "confidenceNote": "La identificación de Caín es explícita en 1 Juan 3:12. La línea misma es el hilo narrativo bajo la promesa.",
+   "notes": [
+    "La línea continúa por Noé, Sem, Abraham, Isaac, Jacob y Judá, y se retoma en patrones posteriores de este mapa."
+   ],
+   "quotes": [
+    "Caín, “que era del maligno”.",
+    "“otra simiente”, Seth."
+   ]
+  },
+  "garments-christ": {
+   "title": "Hojas de higuera y vestiduras de piel",
+   "mapLabel": "Vestiduras de piel",
+   "summary": "Adán y Eva se cubren con hojas de higuera que ellos mismos cosieron, y luego Dios los viste con túnicas de piel. Nuestra propia cobertura falla, y Dios provee una. La Biblia sigue después ese hilo del vestido hasta el final.",
+   "otNote": "Cobertura hecha por el hombre frente a cobertura hecha por Dios; los profetas ya hablan de ser vestidos de salvación y de vestiduras limpias.",
+   "ntNote": "Revestidos de Cristo y de su justicia; la esposa vestida de lino fino.",
+   "confidenceNote": "Una lectura reformada sólida del motivo del vestido, desarrollado en ambos Testamentos.",
+   "notes": [
+    "Véanse también Zacarías 3:3–5, Filipenses 3:9, Apocalipsis 3:18 y Apocalipsis 19:8."
+   ],
+   "quotes": [
+    "“Me vistió de vestidos de salud”.",
+    "“Vestíos del Señor Jesucristo”."
+   ]
+  },
+  "skins-sacrifice": {
+   "title": "Pieles y sustitución",
+   "mapLabel": "Pieles, sustitución",
+   "summary": "El texto no dice que muriera un animal, pero las pieles lo implican, lo que hace de esto la primera señal de que se da una vida para cubrir el pecado.",
+   "otNote": "Jehová Dios hizo túnicas de pieles y los vistió.",
+   "ntNote": "Aquí no se cita ningún versículo del Nuevo Testamento. La inferencia apunta hacia el sacrificio sustitutivo.",
+   "confidenceNote": "Una inferencia sólida. El texto no afirma que muriera un animal.",
+   "notes": [
+    "Inferencia sólida, no un hecho declarado por el texto, y todavía no unida a una cita específica del NT en este mapa."
+   ],
+   "quotes": []
+  },
+  "curse-bearing": {
+   "title": "Cristo se hizo maldición por nosotros",
+   "mapLabel": "Llevar la maldición",
+   "summary": "Los espinos y el sudor marcan la maldición sobre la tierra. El punto central es explícito: Cristo se hizo maldición por nosotros.",
+   "otNote": "Espinos, sudor y la tierra maldita.",
+   "ntNote": "Cristo se hizo maldición por nosotros.",
+   "confidenceNote": "Gálatas 3:13 es explícito acerca de llevar la maldición.",
+   "notes": [],
+   "quotes": [
+    "Fue “hecho por nosotros maldición”."
+   ]
+  },
+  "thorns-sweat": {
+   "title": "Corona de espinas, sudor en un huerto",
+   "mapLabel": "Espinos y sudor",
+   "summary": "Cristo lleva una corona de espinas y suda gotas como de sangre en un huerto. La imagen es sugerente; el hecho de llevar la maldición se trata en el patrón anterior.",
+   "otNote": "Los espinos y el sudor de la maldición.",
+   "ntNote": "Una corona de espinas; sudor como gotas de sangre en un huerto.",
+   "confidenceNote": "La imagen de los espinos y el sudor es sugerente.",
+   "notes": [
+    "Imagen sugerente, distinta del llevar la maldición explícito en Gálatas 3:13."
+   ],
+   "quotes": []
+  },
+  "cherubim-veil": {
+   "title": "Los querubines, el velo y el acceso",
+   "mapLabel": "Querubines y velo",
+   "summary": "Los querubines guardan el camino de vuelta, al oriente del Edén. Los mismos querubines se tejen después en el velo del tabernáculo y están sobre el propiciatorio. Cuando Jesús muere, ese velo se rasga y abre el camino nuevo y vivo por medio de su carne.",
+   "otNote": "Querubines a la entrada oriental del Edén, sobre el propiciatorio y en el velo.",
+   "ntNote": "El velo se rasga con la muerte de Cristo; un camino nuevo y vivo por medio de su carne.",
+   "confidenceNote": "Una lectura reformada sólida del Edén, el tabernáculo y el velo rasgado.",
+   "notes": [],
+   "quotes": [
+    "Por el camino que él nos consagró nuevo y vivo, por el velo, esto es, por su carne."
+   ]
+  },
+  "abel-blood": {
+   "title": "La ofrenda y la sangre de Abel",
+   "mapLabel": "La sangre de Abel",
+   "summary": "La ofrenda de Abel es aceptada por la fe, y su sangre clama desde la tierra. La sangre de Jesús habla mejor que la de Abel: la de Abel clama por justicia, y la de Cristo habla perdón.",
+   "otNote": "La ofrenda aceptada de Abel; su sangre clama desde la tierra.",
+   "ntNote": "Una palabra mejor que la sangre de Abel; Abel, el mártir justo.",
+   "confidenceNote": "Hebreos y Mateo establecen estas conexiones.",
+   "notes": [
+    "Hebreos 11:4: la ofrenda de Abel fue aceptada por la fe. Mateo 23:35: Abel, el mártir justo."
+   ],
+   "quotes": [
+    "La sangre del esparcimiento que habla mejor que la de Abel."
+   ]
+  },
+  "enoch-taken": {
+   "title": "Enoc llevado sin ver la muerte",
+   "mapLabel": "Enoc llevado",
+   "summary": "En un capítulo donde cada nombre termina con «y murió», Enoc caminó con Dios, y desapareció, porque le llevó Dios. Hebreos dice que fue traspuesto para no ver muerte, porque agradó a Dios por la fe. Enoc es una señal de primicias de que la muerte no tendrá la última palabra.",
+   "otNote": "Enoc caminó con Dios, y desapareció, porque le llevó Dios.",
+   "ntNote": "Traspuesto para no ver muerte, porque agradó a Dios por la fe.",
+   "confidenceNote": "Hebreos 11:5 establece esta conexión.",
+   "notes": [],
+   "quotes": [
+    "Caminó, pues, Henoch con Dios, y desapareció, porque le llevó Dios.",
+    "“Fué traspuesto para no ver muerte”."
+   ]
+  },
+  "enoch-prophecy": {
+   "title": "La profecía de Enoc sobre la venida del Señor",
+   "mapLabel": "Profecía de Enoc",
+   "summary": "Judas registra la profecía de Enoc sobre la venida del Señor con sus santos millares.",
+   "otNote": "Enoc, séptimo desde Adán, que caminó con Dios.",
+   "ntNote": "El Señor vino con sus santos millares.",
+   "confidenceNote": "Judas establece esta conexión.",
+   "notes": [],
+   "quotes": [
+    "He aquí, el Señor es venido con sus santos millares."
+   ]
+  },
+  "enoch-caught-up": {
+   "title": "Enoc y los santos arrebatados",
+   "mapLabel": "Santos arrebatados",
+   "summary": "Ver a Enoc como una imagen de los santos arrebatados en el regreso de Cristo es una lectura común, pero sugerente.",
+   "otNote": "Enoc fue llevado; no vio muerte.",
+   "ntNote": "Los santos arrebatados en el regreso de Cristo.",
+   "confidenceNote": "Una lectura común, calificada de sugerente.",
+   "notes": [
+    "Común, pero sugerente; no es un vínculo que el autor del NT trace con Enoc."
+   ],
+   "quotes": []
+  },
+  "noah-name": {
+   "title": "El nombre de Noé: alivio de la maldición",
+   "mapLabel": "El nombre de Noé",
+   "summary": "Lamec llama Noé a su hijo porque este nos aliviará de la tierra que Jehová maldijo. Noé da solo un alivio parcial y temporal. El verdadero reposo de la maldición viene en Cristo.",
+   "otNote": "Llamado así por el alivio de la tierra maldita.",
+   "ntNote": "Reposo en Cristo; ya no habrá nada maldito.",
+   "confidenceNote": "Una conexión temática sólida. El Nuevo Testamento no cita Génesis 5:29.",
+   "notes": [
+    "Vínculo temático sólido, no una cita neotestamentaria de este versículo."
+   ],
+   "quotes": [
+    "Este nos aliviará de nuestras obras, y del trabajo de nuestras manos, á causa de la tierra que Jehová maldijo."
+   ]
+  },
+  "ark-baptism": {
+   "title": "El arca y el bautismo",
+   "mapLabel": "Arca y bautismo",
+   "otRefs": "Gén 6–8; 1 Ped 3:20 mira atrás a los ocho que se salvaron por agua",
+   "summary": "Ocho personas fueron llevadas a salvo a través del agua, y el bautismo, que corresponde a esto, ahora os salva por la resurrección de Jesucristo. Una sola arca, una sola puerta: todos los de adentro se salvaron, y todos los de afuera se perdieron.",
+   "otNote": "Noé y los ocho salvados en el arca por medio del agua.",
+   "ntNote": "El bautismo corresponde a esto, por la resurrección de Jesucristo.",
+   "confidenceNote": "Pedro establece esta correspondencia de manera explícita.",
+   "notes": [],
+   "quotes": [
+    "Ocho personas “fueron salvas por agua”, y “el bautismo que ahora corresponde nos salva … por la resurrección de Jesucristo”."
+   ]
+  },
+  "days-of-noah": {
+   "title": "Los días de Noé",
+   "mapLabel": "Días de Noé",
+   "summary": "Jesús dice que su venida será como los días de Noé.",
+   "otNote": "Los días del diluvio.",
+   "ntNote": "La venida del Hijo del hombre será como los días de Noé.",
+   "confidenceNote": "Jesús establece esta conexión.",
+   "notes": [],
+   "quotes": [
+    "Mas como los días de Noé, así será la venida del Hijo del hombre."
+   ]
+  },
+  "noah-herald": {
+   "title": "Noé, pregonero de justicia",
+   "mapLabel": "Pregonero de justicia",
+   "summary": "Noé fue pregonero de justicia, y por la fe construyó un arca para salvar a su casa.",
+   "otNote": "Noé construye el arca y es llevado a través del diluvio.",
+   "ntNote": "Pregonero de justicia; construyó el arca por la fe.",
+   "confidenceNote": "Pedro y Hebreos establecen esta conexión.",
+   "notes": [
+    "Hebreos 11:7: por la fe Noé construyó el arca."
+   ],
+   "quotes": [
+    "Noé, “pregonero de justicia”."
+   ]
+  },
+  "pitch-atonement": {
+   "title": "La brea y la expiación",
+   "mapLabel": "Brea y expiación",
+   "summary": "La brea que cubre el arca viene de la misma raíz hebrea que expiación, kaphar / kopher. El arca es cubierta, y el juicio cae sobre ella, no sobre los que están dentro.",
+   "otNote": "El arca es cubierta con brea.",
+   "ntNote": "Una conexión a nivel de palabra con la expiación, no una cita del Nuevo Testamento.",
+   "confidenceNote": "Sugerente: la misma raíz hebrea que expiación, no una cita del NT.",
+   "notes": [
+    "Juego de palabras sugerente sobre la raíz hebrea. Vale la pena conocerlo, pero no es un vínculo que trace un autor del Nuevo Testamento."
+   ],
+   "quotes": []
+  },
+  "one-door": {
+   "title": "La única puerta del arca",
+   "mapLabel": "Una puerta",
+   "summary": "El arca tiene una sola puerta. Eso hace eco de la palabra de Cristo: Yo soy la puerta.",
+   "otNote": "El arca tiene una puerta.",
+   "ntNote": "Yo soy la puerta.",
+   "confidenceNote": "Un eco sugerente a nivel de palabra y de estructura.",
+   "notes": [
+    "Sugerente, no una cita del Nuevo Testamento sobre la puerta del arca."
+   ],
+   "quotes": [
+    "“Yo soy la puerta”."
+   ]
+  },
+  "flood-new-creation": {
+   "title": "El diluvio como nueva creación",
+   "mapLabel": "Diluvio, nueva creación",
+   "summary": "Las aguas cubren la tierra como al principio. La tierra seca vuelve a aparecer, y Noé se convierte en un nuevo Adán: fructificad y multiplicaos.",
+   "otNote": "Las aguas, la tierra seca y un nuevo Adán.",
+   "ntNote": "Una lectura tipológica sólida del diluvio como nueva creación. Aquí no se registra ninguna cita neotestamentaria única para este paralelo en sí.",
+   "confidenceNote": "Un paralelo tipológico sólido, que incluye a Noé como nuevo Adán en Génesis 9:1.",
+   "notes": [
+    "La correspondencia del bautismo en 1 Pedro 3:20–21 está junto a esta lectura de nueva creación, en su propio patrón."
+   ],
+   "quotes": [
+    "“Fructificad, y multiplicad, y henchid la tierra”."
+   ]
+  },
+  "dove-spirit": {
+   "title": "La paloma y el Espíritu",
+   "mapLabel": "Paloma y Espíritu",
+   "summary": "Una paloma trae una hoja de olivo. En el bautismo de Jesús el Espíritu desciende como paloma, justo después de que Él sube del agua. El vínculo es sugerente, y encaja bien con la conexión del bautismo en Pedro.",
+   "otNote": "La paloma regresa con una hoja de olivo.",
+   "ntNote": "El Espíritu desciende como paloma en el bautismo de Jesús.",
+   "confidenceNote": "Sugerente, aunque encaja bien junto a la tipología explícita del bautismo.",
+   "notes": [],
+   "quotes": [
+    "El Espíritu desciende “como paloma”."
+   ]
+  },
+  "noah-aroma": {
+   "title": "Un aroma agradable",
+   "mapLabel": "Aroma agradable",
+   "summary": "La ofrenda de Noé es un aroma agradable para Jehová. Pablo usa ese mismo lenguaje sacrificial de Cristo, que se entregó a sí mismo como ofrenda y sacrificio a Dios en olor suave.",
+   "otNote": "Jehová olió el aroma agradable.",
+   "ntNote": "Cristo se entregó a sí mismo, ofrenda y sacrificio a Dios en olor suave.",
+   "confidenceNote": "Una conexión sólida por el lenguaje sacrificial compartido. Pablo no cita este versículo.",
+   "notes": [
+    "Génesis 8:21: un aroma agradable para Jehová."
+   ],
+   "quotes": [
+    "Cristo “se entregó á sí mismo por nosotros, ofrenda y sacrificio á Dios en olor suave”."
+   ]
+  },
+  "rainbow-covenant": {
+   "title": "El pacto del arco iris",
+   "mapLabel": "Pacto del arco iris",
+   "summary": "Dios pone su arco en las nubes y promete no volver a destruir la tierra con un diluvio. Un arco iris rodea el trono en el cielo, y Pedro dice que el próximo juicio será por fuego, retenido por la paciencia de Dios.",
+   "otNote": "La señal del pacto en las nubes.",
+   "ntNote": "Un arco iris alrededor del trono; el próximo juicio por fuego, demorado por la paciencia de Dios.",
+   "confidenceNote": "Una lectura sólida de la señal del pacto y de la comparación que hace Pedro entre el diluvio y el juicio venidero.",
+   "notes": [
+    "Apocalipsis 4:3: un arco iris alrededor del trono. 2 Pedro 3:6–9: el próximo juicio es por fuego, retenido por la paciencia de Dios."
+   ],
+   "quotes": []
+  },
+  "shem-blessing": {
+   "title": "Bendito el Dios de Sem",
+   "mapLabel": "El Dios de Sem",
+   "summary": "La línea de la simiente se estrecha: bendito Jehová, el Dios de Sem.",
+   "otNote": "La bendición está ligada al Dios de Sem.",
+   "ntNote": "La línea corre hacia Abraham y Cristo. Aquí todavía no se registra ninguna cita del NT.",
+   "confidenceNote": "Una lectura sólida de la línea de la simiente que se estrecha. En este patrón todavía no se registra ninguna cita del NT.",
+   "notes": [
+    "Las promesas a Abraham y a Judá, ya en este mapa, continúan la misma línea."
+   ],
+   "quotes": [
+    "“Bendito Jehová el Dios de Sem”."
+   ]
+  },
+  "ark-rest-nisan": {
+   "title": "El arca reposa el día diecisiete",
+   "mapLabel": "El arca reposa, ¿17 de Nisán?",
+   "summary": "El arca reposa en el mes séptimo, el día diecisiete. Algunos notan que después del Éxodo el calendario fue reiniciado, lo que lo convertiría en el 17 de Nisán, el día de la resurrección de Cristo. Eso depende de supuestos de calendario que el texto no resuelve.",
+   "otNote": "El arca reposó en el mes séptimo, a los diecisiete días del mes.",
+   "ntNote": "Una inferencia de calendario hacia el día de la resurrección, no una cita del Nuevo Testamento.",
+   "confidenceNote": "Especulativo. Depende de supuestos de calendario que el texto no resuelve.",
+   "notes": [
+    "Calificado de especulativo: depende de leer esta fecha mediante el reinicio del calendario tras el Éxodo como el 17 de Nisán, el día de la resurrección de Cristo."
+   ],
+   "quotes": [
+    "El arca reposó “en el mes séptimo, á diecisiete días del mes”."
+   ]
+  },
+  "table-of-nations": {
+   "title": "La Tabla de las Naciones y las familias de la tierra",
+   "mapLabel": "Tabla de las Naciones",
+   "summary": "Génesis 10 cataloga los clanes y naciones que se esparcieron después del diluvio. Esas son las familias de la tierra que Dios promete bendecir en Abram, y las naciones de las que el Cordero redime a un pueblo.",
+   "otNote": "De estos se esparcieron las naciones; en Abram serán benditas todas las familias de la tierra.",
+   "ntNote": "El evangelio a las naciones; un pueblo redimido de todo linaje y lengua; de un solo hombre Dios hizo todas las naciones.",
+   "confidenceNote": "Una lectura sólida de Génesis 10 como catálogo de las familias nombradas en la promesa. El Nuevo Testamento no cita la Tabla de las Naciones como tipo con todas sus letras.",
+   "notes": [
+    "Hechos 17:26 mira atrás al único hombre del cual fueron hechas todas las naciones. Mateo 28:19 envía a la iglesia a todas las naciones. Gálatas 3:8 nombra la bendición misma."
+   ],
+   "quotes": [
+    "De estos “fueron divididas las gentes en la tierra después del diluvio”.",
+    "Con su sangre redimió para Dios gente “de todo linaje y lengua y pueblo y nación”."
+   ]
+  },
+  "shem-abram-line": {
+   "title": "La línea de Sem a Abram en la genealogía de Jesús",
+   "mapLabel": "De Sem a Abram",
+   "summary": "Génesis 11 traza una línea directa de Sem a Abram. Lucas retoma esa misma línea en la genealogía de Jesús.",
+   "otNote": "La línea registrada: Sem, Arfaxad, Sala, Heber, Peleg, Reu, Serug, Nacor, Taré, Abram.",
+   "ntNote": "La genealogía de Jesús remonta, por Abraham, hasta Sem.",
+   "confidenceNote": "Lucas incluye esta línea en la genealogía de Jesús.",
+   "notes": [
+    "Lucas 3:36 nombra también a Cainán entre Arfaxad y Sala, siguiendo el Antiguo Testamento griego. El texto masorético de Génesis 11:12–13 pasa de Arfaxad a Sala. El punto tipológico se mantiene: la genealogía de Jesús corre por esta línea de Sem a Abraham."
+   ],
+   "quotes": []
+  },
+  "babel-pentecost": {
+   "title": "Babel y Pentecostés",
+   "mapLabel": "Babel y Pentecostés",
+   "summary": "En Babel Jehová confunde un solo lenguaje orgulloso y dispersa a las naciones sobre la faz de la tierra. En Pentecostés el Espíritu da muchas lenguas para que gente de toda nación oiga el único evangelio.",
+   "otNote": "Un solo lenguaje; una ciudad y una torre; Jehová confunde su lenguaje y los dispersa.",
+   "ntNote": "Judíos de toda nación bajo el cielo oyen, en sus propias lenguas, las maravillas de Dios.",
+   "confidenceNote": "Una lectura reformada clásica de Pentecostés como la reversión de Babel. Hechos 2 no cita Génesis 11.",
+   "notes": [
+    "Paralelo tipológico sólido, no una cita neotestamentaria de Génesis 11."
+   ],
+   "quotes": [
+    "Jehová “confundió … el lenguaje de toda la tierra, y desde allí los esparció sobre la faz de toda la tierra”.",
+    "Cada uno les oía “hablar su propia lengua”, y “les oímos hablar en nuestras lenguas las maravillas de Dios”."
+   ]
+  },
+  "babel-name": {
+   "title": "Un nombre para nosotros, y el Nombre que Dios da",
+   "mapLabel": "El gran Nombre",
+   "summary": "Los constructores de Babel dijeron: hagámonos un nombre. Jehová responde a ese orgullo engrandeciendo el nombre de Abram, y el Nuevo Testamento nombra el Nombre que es sobre todo nombre: Jesús.",
+   "otNote": "«Hagámonos un nombre». «Engrandeceré tu nombre».",
+   "ntNote": "Dios ha dado a Cristo el nombre que es sobre todo nombre, y toda lengua confesará que Jesucristo es el Señor.",
+   "confidenceNote": "El contraste entre Génesis 11:4 y 12:2 está en la propia narración. Filipenses 2 es un cumplimiento temático sólido, no una cita de Babel.",
+   "notes": [
+    "«Toda lengua» confesando ese Nombre (Filipenses 2:11) encaja bien junto a las muchas lenguas de Pentecostés."
+   ],
+   "quotes": [
+    "“Hagámonos un nombre”.",
+    "“Bendecirte he, y engrandeceré tu nombre”.",
+    "Dios le dio “un nombre que es sobre todo nombre”."
+   ]
+  },
+  "abram-gospel": {
+   "title": "El evangelio anunciado de antemano a Abraham",
+   "mapLabel": "Evangelio a Abraham",
+   "summary": "Jehová llama a Abram a ir a una tierra que le mostrará, y promete que en él serán benditas todas las familias de la tierra. Pablo dice que la Escritura, viendo de antemano que Dios justificaría a los gentiles por la fe, anunció el evangelio de antemano a Abraham en esas mismas palabras.",
+   "otNote": "Ve a la tierra que te mostraré; en ti serán benditas todas las familias de la tierra.",
+   "ntNote": "El evangelio fue anunciado de antemano a Abraham: «En ti serán benditas todas las naciones».",
+   "confidenceNote": "Pablo establece esta conexión de manera explícita y cita la promesa.",
+   "notes": [
+    "La Confesión de 1689 trata el pacto de gracia como revelado más ampliamente en la promesa a Abraham (LBCF 7.3).",
+    "La forma posterior de la misma promesa, con «simiente», ya está en este mapa en Génesis 22:18."
+   ],
+   "quotes": [
+    "“Serán benditas en ti todas las familias de la tierra”.",
+    "La Escritura “evangelizó antes á Abraham, diciendo: En ti serán benditas todas las naciones”."
+   ]
+  },
+  "abram-faith-city": {
+   "title": "Por la fe Abraham esperaba una ciudad que Dios edifica",
+   "mapLabel": "La ciudad que Dios edifica",
+   "summary": "Abram salió, como Jehová le había dicho, sin saber adónde iba. Hebreos dice que esperaba la ciudad con fundamentos, cuyo arquitecto y constructor es Dios. Esa ciudad se alza frente a la ciudad que Babel intentó edificarse a sí misma.",
+   "otNote": "Abram fue, como Jehová le había dicho. Babel dijo: edifiquémonos una ciudad.",
+   "ntNote": "Por la fe Abraham obedeció; deseaba una patria mejor, la celestial; Dios les ha preparado una ciudad.",
+   "confidenceNote": "Hebreos 11 hace explícitos el llamamiento y la esperanza peregrina. El contraste con la ciudad de Babel es una lectura sólida de la narración, no una cita neotestamentaria de Génesis 11.",
+   "notes": [
+    "El contraste con Babel es sólido y narrativo, no una cita explícita del Nuevo Testamento."
+   ],
+   "quotes": [
+    "“Por la fe Abraham, siendo llamado, obedeció para salir al lugar que había de recibir por heredad; y salió sin saber dónde iba”.",
+    "Esperaba “ciudad con fundamentos, el artífice y hacedor de la cual es Dios”."
+   ]
+  },
+  "land-better-country": {
+   "title": "La promesa de la tierra y una patria mejor",
+   "mapLabel": "Tierra y patria mejor",
+   "summary": "Jehová apareció a Abram y prometió la tierra a su descendencia, y después de que Lot se separó de él dijo a Abram que mirara al norte, al sur, al oriente y al occidente: toda la tierra que ves te daré. Hebreos dice que los patriarcas vivieron en esa tierra como en tierra ajena, deseando una patria mejor, la celestial. Pablo dice que la promesa era que Abraham sería heredero del mundo.",
+   "otNote": "A tu descendencia daré esta tierra; toda la tierra que ves te la daré a ti y a tu descendencia para siempre.",
+   "ntNote": "Una patria mejor, la celestial; la promesa de que sería heredero del mundo.",
+   "confidenceNote": "Hebreos 11 y Romanos 4 hacen explícitos estos vínculos.",
+   "notes": [
+    "Génesis 13:16 promete también una descendencia como el polvo de la tierra. La formulación posterior de las estrellas y la arena, y sus citas neotestamentarias, corresponden a Génesis 15 y 22."
+   ],
+   "quotes": [
+    "“A tu simiente daré esta tierra”.",
+    "Desean “la mejor, es á saber, la celestial”.",
+    "La promesa a Abraham o a su simiente, “que sería heredero del mundo”."
+   ]
+  },
+  "melchizedek-priest": {
+   "title": "Melquisedec, rey-sacerdote, tipo de Cristo",
+   "mapLabel": "Melquisedec, rey-sacerdote",
+   "summary": "Después de la victoria de Abram, Melquisedec, rey de Salem y sacerdote del Dios Altísimo, lo bendice. El Salmo 110 jura un sacerdocio eterno según el orden de Melquisedec. Hebreos lee ese encuentro como un tipo de Cristo, nuestro rey-sacerdote.",
+   "otNote": "Melquisedec, rey de Salem y sacerdote del Dios Altísimo, bendice a Abram. Jehová jura: «Tú eres sacerdote para siempre según el orden de Melquisedec».",
+   "ntNote": "Cristo es sumo sacerdote para siempre según el orden de Melquisedec.",
+   "confidenceNote": "El Salmo 110 y Hebreos hacen explícito este tipo.",
+   "notes": [
+    "La Confesión de 1689 confiesa a Cristo como profeta, sacerdote y rey (LBCF 8). Melquisedec es el gran tipo del Antiguo Testamento de esa unión de rey y sacerdote."
+   ],
+   "quotes": [
+    "“Entonces Melchîsedec, rey de Salem, sacó pan y vino; el cual era sacerdote del Dios alto”.",
+    "“Juró Jehová, y no se arrepentirá: Tú eres sacerdote para siempre según el orden de Melchîsedech”."
+   ]
+  },
+  "king-righteousness-peace": {
+   "title": "Rey de justicia y rey de paz",
+   "mapLabel": "Justicia y paz",
+   "summary": "Hebreos traduce el nombre Melquisedec como rey de justicia, y Salem como rey de paz. Cristo mismo nos fue hecho justicia, y él mismo es nuestra paz.",
+   "otNote": "Melquisedec, rey de Salem.",
+   "ntNote": "Rey de justicia y rey de paz; Cristo nuestra justicia y nuestra paz.",
+   "confidenceNote": "Hebreos 7:2 hace explícitos el nombre y el título. Pablo nombra a Cristo nuestra justicia y nuestra paz.",
+   "notes": [
+    "Véanse también 1 Corintios 1:30 y Efesios 2:14."
+   ],
+   "quotes": [
+    "“Primeramente él se interpreta Rey de justicia; y luego también Rey de Salem, que es, Rey de paz”."
+   ]
+  },
+  "greater-than-levi": {
+   "title": "Mayor que Abraham y Leví",
+   "mapLabel": "Mayor que Leví",
+   "summary": "Abram dio a Melquisedec el diezmo de todo, y Melquisedec bendijo a Abram, el que tenía las promesas. Hebreos argumenta que el menor es bendecido por el mayor, y que Leví, aún en los lomos de Abraham, pagó diezmos por medio de él. El sacerdocio de Cristo es, por tanto, mayor que el sacerdocio levítico.",
+   "otNote": "Melquisedec bendijo a Abram, y Abram le dio el diezmo de todo.",
+   "ntNote": "El menor es bendecido por el mayor; Leví pagó diezmos por medio de Abraham.",
+   "confidenceNote": "Hebreos 7 hace explícito este argumento.",
+   "notes": [],
+   "quotes": [
+    "“Y sin contradicción alguna, lo que es menos es bendecido de lo que es más”."
+   ]
+  },
+  "priest-forever": {
+   "title": "Sacerdote para siempre, que puede salvar eternamente",
+   "mapLabel": "Sacerdote para siempre",
+   "summary": "El Génesis no da a Melquisedec padre, madre ni genealogía. Hebreos lee ese silencio como un parecido con el Hijo de Dios, que posee su sacerdocio de manera permanente porque permanece para siempre, y por eso puede salvar eternamente a los que por medio de él se acercan a Dios.",
+   "otNote": "No se da genealogía; el juramento es de un sacerdote para siempre.",
+   "ntNote": "Semejante al Hijo de Dios, permanece sacerdote para siempre; Cristo vive siempre para interceder.",
+   "confidenceNote": "Hebreos 7 hace explícita esta lectura, uniendo Génesis 14 con el Salmo 110:4.",
+   "notes": [],
+   "quotes": [
+    "“Sin padre, sin madre, sin linaje; que ni tiene principio de días, ni fin de vida, mas hecho semejante al Hijo de Dios, permanece sacerdote para siempre”.",
+    "“Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos”."
+   ]
+  },
+  "bread-and-wine": {
+   "title": "Pan y vino",
+   "mapLabel": "Pan y vino",
+   "summary": "Melquisedec sacó pan y vino cuando se encontró con Abram. Muchos han visto en ello una prefiguración de la Cena del Señor. Hebreos nunca menciona el pan y el vino, así que el vínculo se califica honestamente de sugerente.",
+   "otNote": "Melquisedec sacó pan y vino.",
+   "ntNote": "Jesús tomó el pan y la copa y los dio como su cuerpo y su sangre del pacto. Hebreos no traza este vínculo.",
+   "confidenceNote": "Una lectura cristiana histórica, también entre algunos autores reformados, pero no una que trace el Nuevo Testamento. Hebreos guarda silencio sobre el pan y el vino.",
+   "notes": [
+    "Sugerente, no una cita neotestamentaria del pan y el vino de Melquisedec."
+   ],
+   "quotes": [
+    "Melquisedec “sacó pan y vino”."
+   ]
+  },
+  "salem-zion": {
+   "title": "Salem y Sión",
+   "mapLabel": "Salem y Sión",
+   "summary": "Melquisedec es rey de Salem. Los Salmos identifican a Salem con Sión, y Hebreos dice que los creyentes se han acercado al monte de Sión y a la ciudad del Dios vivo, la Jerusalén celestial, donde está nuestro rey-sacerdote.",
+   "otNote": "Rey de Salem; «en Salem está su tabernáculo, y su habitación en Sión».",
+   "ntNote": "Os habéis acercado al monte de Sión y a la Jerusalén celestial; rey de Salem, que es, rey de paz.",
+   "confidenceNote": "El Salmo 76:2 identifica a Salem con Sión. Hebreos 12:22 nombra la Sión celestial, pero no cita Génesis 14 para esa identificación.",
+   "notes": [],
+   "quotes": [
+    "“Y en Salem está su tabernáculo, y su habitación en Sión”.",
+    "“Mas os habéis llegado al monte de Sión, y á la ciudad del Dios vivo, Jerusalem la celestial”."
+   ]
+  },
+  "abrahamic-seed": {
+   "title": "La simiente de Abraham",
+   "mapLabel": "Simiente de Abraham",
+   "summary": "En la simiente de Abraham serán benditas todas las naciones de la tierra. Pablo lee esa promesa como el evangelio anunciado de antemano, y como la Simiente singular, que es Cristo.",
+   "otNote": "En tu simiente serán benditas todas las naciones.",
+   "ntNote": "El evangelio anunciado de antemano a Abraham; la Simiente que es Cristo.",
+   "confidenceNote": "Pablo hace explícitos ambos vínculos.",
+   "notes": [
+    "La forma «en ti» de la promesa aparece por primera vez en Génesis 12:3 (véase el llamamiento de Abram). Este patrón conserva la forma posterior con «simiente» de Génesis 22:18, que Pablo lee como la Simiente singular."
+   ],
+   "quotes": [
+    "“En tu simiente serán benditas todas las gentes de la tierra, por cuanto obedeciste á mi voz”."
+   ]
+  },
+  "judah-scepter": {
+   "title": "El cetro de Judá",
+   "mapLabel": "Cetro de Judá",
+   "summary": "El cetro pertenece a Judá hasta que venga Shiloh o, según otras versiones, hasta que le llegue el tributo. Apocalipsis llama al Cordero victorioso el León de la tribu de Judá.",
+   "otNote": "No será quitado el cetro de Judá.",
+   "ntNote": "El León de la tribu de Judá.",
+   "confidenceNote": "Apocalipsis 5:5 nombra al León de la tribu de Judá. La promesa del cetro de Génesis 49:10 es un vínculo sólido con esa línea real.",
+   "notes": [
+    "Trazado de antemano a los estudios posteriores del Génesis que aún vendrán."
+   ],
+   "quotes": [
+    "“No será quitado el cetro de Judá, y el legislador de entre sus piés, hasta que venga Shiloh; y á él se congregarán los pueblos”."
+   ]
+  }
+ },
+ "_src": {
+  "about": "4d5b8a038e",
+  "asOfNote": "754e95b5ff",
+  "summary": "1842baf56d",
+  "structure": "31ab49a3c4",
+  "patterns": {
+   "word-creation": "dc818d8d62",
+   "light-darkness": "cf14f093aa",
+   "sabbath-rest": "0ad572e3d4",
+   "adam-type": "5ca4eb313f",
+   "marriage-mystery": "a76a7c8b84",
+   "bride-side": "5848265d85",
+   "tree-of-life": "9802f83534",
+   "proto-seed": "2b372defc9",
+   "heel-head": "21c14799cc",
+   "seed-of-woman": "48d8e9f071",
+   "satan-crushed": "39c36cf143",
+   "seed-line": "7f5e09081c",
+   "garments-christ": "50fea649a2",
+   "skins-sacrifice": "2854a516f1",
+   "curse-bearing": "0655cdcf1a",
+   "thorns-sweat": "7aa84428d1",
+   "cherubim-veil": "b14c095362",
+   "abel-blood": "e632201695",
+   "enoch-taken": "9c66d916a2",
+   "enoch-prophecy": "c5629c2f5f",
+   "enoch-caught-up": "a1785a5af9",
+   "noah-name": "f727a1413f",
+   "ark-baptism": "37196374fa",
+   "days-of-noah": "afb42bc1a5",
+   "noah-herald": "4db9147c71",
+   "pitch-atonement": "767d741187",
+   "one-door": "e98364c1f6",
+   "flood-new-creation": "1aff46c715",
+   "dove-spirit": "183a4b968c",
+   "noah-aroma": "53ced1318a",
+   "rainbow-covenant": "99e5d1dec4",
+   "shem-blessing": "80333c939a",
+   "ark-rest-nisan": "f861e18490",
+   "table-of-nations": "28062146ac",
+   "shem-abram-line": "b9caae7e20",
+   "babel-pentecost": "6eff348538",
+   "babel-name": "dbaffdbf2a",
+   "abram-gospel": "36a0f538df",
+   "abram-faith-city": "feba63ce68",
+   "land-better-country": "9081526753",
+   "melchizedek-priest": "9bc9e9f61e",
+   "king-righteousness-peace": "5baa8946f0",
+   "greater-than-levi": "f72d078775",
+   "priest-forever": "106241fe56",
+   "bread-and-wine": "8749c22dec",
+   "salem-zion": "41569c1a4f",
+   "abrahamic-seed": "1fc9e305ae",
+   "judah-scepter": "49e8e94d1f"
+  }
+ }
+}
