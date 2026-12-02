@@ -87,7 +87,7 @@
   "title": "Kristus i alle Skrifterne",
   "subtitle": "Et typologikort",
   "summary": "Et levende kort over forbilleder, motiver og forudskygninger af Kristus, fra Første Mosebog og fremad, med forankringer i Det Gamle Testamente, opfyldelser i Det Nye Testamente og en ærlig sikkerhedsmærkning på hver forbindelse. Et reformert baptistisk studium efter bekendelsen af 1689, opdateret undervejs.",
-  "asOfNote": "Pr. 30. november 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–14, herunder Babel, Abrams kaldelse og Melkisedek, med de senere løfter til Abraham og Juda allerede fulgt forud. Studiet fortsætter med pagtsindgåelsen i 1 Mosebog 15.",
+  "asOfNote": "Pr. 1. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–17, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Hagar og Sara samt omskærelsen, med de senere løfter til Abraham og Juda allerede fulgt forud. Studiet fortsætter med Herrens besøg hos Abraham i 1 Mosebog 18.",
   "quote": {
    "text": "i alle Skrifterne det, som handlede om ham."
   },
@@ -118,6 +118,7 @@
   "creation-fall": "Skabelse og fald (1 Mos 1–4)",
   "enoch-flood": "Enok og syndfloden (1 Mos 5–9)",
   "babel-abram": "Babel, Abram og Melkisedek (1 Mos 10–14)",
+  "abraham-covenant": "Tro, Hagar og omskærelse (1 Mos 15–17)",
   "promised-seed": "Det lovede afkom (1 Mos 22, 49)"
  },
  "threads": {
@@ -168,6 +169,14 @@
   "priest-king": {
    "label": "Præst-konge / Melkisedek",
    "traces": "Melkisedek, retfærdigheds og freds konge, præst for evigt, opfyldt i Kristus (Sl 110; Hebr 7)."
+  },
+  "justification": {
+   "label": "Retfærdighed ved tro",
+   "traces": "Abram troede på Herren, og det blev regnet ham til retfærdighed; omskærelsen som troens segl; retfærdighed tilregnet alle, der tror på Kristus (Rom 4; Gal 3)."
+  },
+  "christophany": {
+   "label": "Herrens Engel",
+   "traces": "Herrens Engel, som taler som Gud, læst af mange reformerte fortolkere som Sønnen før hans menneskevordelse (Joh 1:18)."
   }
  },
  "overviewNodes": {
@@ -218,6 +227,10 @@
   "ov-melchizedek": {
    "label": "Melkisedek, præst-konge",
    "detail": "1 Mos 14; Sl 110; Hebr 7"
+  },
+  "ov-faith": {
+   "label": "Troen og pagten",
+   "detail": "1 Mos 15–17; Rom 4; Gal 3–4"
   },
   "ov-abraham": {
    "label": "Abraham og Juda",
@@ -1211,6 +1224,203 @@
    ],
    "otShort": "1 Mos 14:18; Sl 76:3"
   },
+  "stars-offspring": {
+   "title": "Tæl stjernerne: så skal dit afkom blive",
+   "mapLabel": "Stjerner og afkom",
+   "summary": "Herren fører den barnløse Abram udenfor og siger, at han skal tælle stjernerne: så skal dit afkom blive. Paulus citerer løftet for at vise Abraham, der håbede mod håb, og siger, at alle, der hører Kristus til, er Abrahams afkom, arvinger ifølge løftet.",
+   "otNote": "Frygt ikke, Abram; din egen søn skal arve dig; tæl stjernerne, så skal dit afkom blive.",
+   "ntNote": "Han troede med håb mod håb; efterkommere som himmelens stjerner; hører I Kristus til, er I Abrahams afkom.",
+   "confidenceNote": "Romerbrevet 4:18 citerer 1 Mosebog 15:5, og Hebræerbrevet 11:12 minder om himmelens stjerner.",
+   "notes": [
+    "Galaterbrevet 3:16 nævner det ene Afkom, som er Kristus; Galaterbrevet 3:29 regner alle, der er i Kristus, til det afkom. De mange kommer gennem den Ene."
+   ],
+   "quotes": [
+    "»Kære, se til Himmelen, og tæl Stjernerne, om du kan tælle dem; og han sagde til ham: Saa skal dit Afkom vorde.«",
+    "»Men naar I høre Kristus til, da ere I jo Abrahams Sæd, Arvinger ifølge Forjættelse.«"
+   ]
+  },
+  "faith-counted": {
+   "title": "Retfærdighed tilregnet ved tro",
+   "mapLabel": "Regnet til retfærdighed",
+   "summary": "Abram troede på Herren, og han regnede ham det til retfærdighed. Paulus gør dette vers til mønsteret for retfærdiggørelse ved tro og siger, at det også blev skrevet for vor skyld: retfærdighed skal tilregnes alle, der tror på ham, som oprejste Jesus, vor Herre, fra de døde.",
+   "otNote": "Han troede på Herren, og han regnede ham det til retfærdighed.",
+   "ntNote": "Abraham troede Gud, og det blev regnet ham til retfærdighed; det skal tilregnes os, som tror.",
+   "confidenceNote": "Romerbrevet 4, Galaterbrevet 3 og Jakobsbrevet 2 citerer alle 1 Mosebog 15:6.",
+   "notes": [
+    "Bekendelsen fra 1689 lærer, at Gud retfærdiggør ved at tilregne Kristi lydighed og fyldestgørelse, som modtages ved tro alene (LBCF 11.1).",
+    "Abram blev regnet retfærdig, før han blev omskåret (1 Mosebog 15 kommer før 1 Mosebog 17). Det er Paulus’ pointe i Romerbrevet 4:9–12."
+   ],
+   "quotes": [
+    "»Og han troede paa Herren, og han regnede ham det til Retfærdighed.«",
+    "»Men ogsaa for vor Skyld, hvem det skal tilregnes, os, som tro paa ham, der oprejste Jesus, vor Herre, fra de døde.«"
+   ]
+  },
+  "covenant-pieces": {
+   "title": "Gud alene går imellem stykkerne",
+   "mapLabel": "Imellem stykkerne",
+   "summary": "Abram deler dyrene midt over, en dyb søvn falder på ham, og en rygende ovn og et ildblus farer hen imellem stykkerne. Herren alene går pagtens vej og binder sig selv til at holde løftet. Hebræerbrevet siger, at Gud, som ingen større havde at sværge ved, svor ved sig selv, så at vi, som har søgt tilflugt, kan have en kraftig opmuntring.",
+   "otNote": "En rygende ovn og et ildblus for hen imellem disse stykker; på den dag gjorde Herren en pagt med Abram.",
+   "ntNote": "Han svor ved sig selv; en pagt, som Gud forud har stadfæstet, og som loven ikke gør ugyldig.",
+   "confidenceNote": "Hebræerbrevet 6 og Galaterbrevet 3 taler om Guds ed og pagtsløfte til Abraham, men citerer ikke ceremonien i 1 Mosebog 15. At læse den ensidige ceremoni som Gud, der tager pagten på sig selv, er en stærk reformert læsning.",
+   "notes": [
+    "Jeremias 34:18–20 viser, hvad det betød at gå imellem delene af en kløvet kalv: den, der bryder pagten, bliver som dyret. Mange reformerte læsere ser her den Gud, som selv ville bære forbandelsen (jf. Gal 3:13). Det sidste skridt er en slutning, som teksten ikke siger.",
+    "Hebræerbrevet 6:13–14 citerer eden i 1 Mosebog 22:16–17, den senere stadfæstelse af det samme løfte."
+   ],
+   "quotes": [
+    "»Se, da var der en rygende Ovn og Ilds Blus, som for hen imellem disse Stykker.«",
+    "»Svor han ved sig selv, fordi han ingen større havde at sværge ved.«"
+   ]
+  },
+  "exodus-foretold": {
+   "title": "Fremmede, plagede og ført ud",
+   "mapLabel": "Udvandringen forudsagt",
+   "summary": "Herren siger til Abram, at hans afkom skal være fremmede og trælle i et land, som ikke er deres, i fire hundrede år, og derefter drage ud med meget gods. Stefanus genfortæller dette ord i Apostlenes Gerninger 7. Lukas kalder den død, Jesus skulle fuldbyrde i Jerusalem, hans udgang, på græsk hans exodus.",
+   "otNote": "Dit afkom skal være fremmede og trælle; jeg vil dømme det folk; de skal drage ud med meget gods.",
+   "ntNote": "Stefanus genfortæller løftet; Moses og Elias taler om den udgang, Jesus skulle fuldbyrde i Jerusalem.",
+   "confidenceNote": "Apostlenes Gerninger 7:6–7 genfortæller udtrykkeligt denne profeti om udvandringen. At læse udvandringen som et mønster for Kristi større befrielse (Lukasevangeliet 9:31) er en stærk læsning, ikke et citat af 1 Mosebog 15.",
+   "notes": [
+    "ESV’s fodnote til Lukasevangeliet 9:31 giver det græske ord: exodus. Selve udvandringen følges, når studiet når til 2 Mosebog."
+   ],
+   "quotes": [
+    "»Og derefter skulle de udgaa med meget Gods.«",
+    "Moses og Elias »talte om hans Udgang, som han skulde fuldbyrde i Jerusalem«."
+   ]
+  },
+  "hagar-sarah": {
+   "title": "Hagar og Sara: to pagter",
+   "mapLabel": "To sønner, to pagter",
+   "summary": "Saraj giver Abram Hagar, og Ismael fødes efter kødet; Gud lover, at Sara selv skal føde pagtens søn. Paulus læser de to kvinder som to pagter: Hagar, trældom fra Sinaj bjerg; Sara, det Jerusalem, som er oventil og er frit. De troende er som Isak forjættelsens børn.",
+   "otNote": "Saraj giver Abram Hagar; Hagar føder Ismael; jeg vil oprette min pagt med Isak.",
+   "ntNote": "Abraham havde to sønner, én med trælkvinden og én med den frie; I er som Isak forjættelsens børn.",
+   "confidenceNote": "Paulus gør denne læsning udtrykkelig i Galaterbrevet 4.",
+   "notes": [
+    "Paulus siger, at dette »har en billedlig Betydning« (Gal 4:24). Galaterbrevet 4:30 citerer 1 Mosebog 21:10, som studiet når til senere."
+   ],
+   "quotes": [
+    "»Men Tjenestekvindens Søn er avlet efter Kødet, den frie Kvindes ved Forjættelsen.«",
+    "»Men vi, Brødre! ere Forjættelsens Børn i Lighed med Isak.«"
+   ]
+  },
+  "angel-of-the-lord": {
+   "title": "Herrens Engel og den Gud, der ser",
+   "mapLabel": "Den Gud, der ser",
+   "summary": "Herrens Engel finder Hagar i ørkenen og taler med Guds egen myndighed: jeg vil gøre dit afkom meget mangfoldigt. Hagar kalder Herren, som talte med hende: Du mit syns Gud. Mange reformerte fortolkere ser i Herrens Engel en åbenbarelse af Sønnen før hans menneskevordelse, ham, som kundgør den usynlige Gud.",
+   "otNote": "Herrens Engel fandt hende; jeg vil gøre dit afkom meget mangfoldigt; Du mit syns Gud.",
+   "ntNote": "Ingen har nogen sinde set Gud; den enbårne Søn, som er i Faderens skød, har kundgjort ham.",
+   "confidenceNote": "En udbredt reformert læsning. Det Nye Testamente identificerer ikke Herrens Engel i 1 Mosebog 16 som Kristus, og nogle fortolkere læser ham som en skabt engel, der taler på Guds vegne.",
+   "notes": [
+    "Englen taler i første person som Gud (1 Mos 16:10), og Hagar kalder den talende Herren (1 Mos 16:13). Mønsteret vender tilbage i senere åbenbarelser af Herrens Engel."
+   ],
+   "quotes": [
+    "»Og hun kaldte Herrens Navn, som talede med hende: „Du mit Syns Gud‟.«",
+    "»Ingen har nogen Sinde set Gud; den enbaarne Søn, som er i Faderens Skød, han har kundgjort ham.«"
+   ]
+  },
+  "named-before-birth": {
+   "title": "Navngivet af Gud før fødslen",
+   "mapLabel": "Navngivet før fødslen",
+   "summary": "Herrens Engel giver Ismael navn, før han er født, og Gud giver Isak navn, før han er undfanget. Mønsteret når sit højdepunkt, da englen siger til Josef, at han skal kalde Marias barn Jesus, for han skal frelse sit folk fra deres synder.",
+   "otNote": "Du skal kalde hans navn Ismael; du skal kalde hans navn Isak.",
+   "ntNote": "Du skal kalde hans navn Jesus, for han skal frelse sit folk fra deres synder.",
+   "confidenceNote": "Et litterært mønster af guddommelige fødselsbebudelser. Det Nye Testamente citerer ikke 1 Mosebog 16 eller 17 her.",
+   "notes": [
+    "Lukasevangeliet 2:21 nævner, at Jesus fik navnet, »som det var kaldt af Engelen, før han blev undfangen i Moders Liv«."
+   ],
+   "quotes": [
+    "»Og du skal kalde hans Navn Ismael, fordi Herren har hørt din Modgang.«",
+    "»Og du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder.«"
+   ]
+  },
+  "father-of-many": {
+   "title": "Abraham, mange folks fader",
+   "mapLabel": "Mange folks fader",
+   "summary": "Gud ændrer Abrams navn til Abraham, for jeg har gjort dig til mange folks fader. Paulus citerer dette vers: Abraham er fader til alle, der deler hans tro, jøder og hedninger, over for den Gud, som levendegør de døde.",
+   "otNote": "Dit navn skal være Abraham; thi jeg har gjort dig til mange folks fader.",
+   "ntNote": "Fader til os alle; de, som er af tro, er Abrahams børn.",
+   "confidenceNote": "Romerbrevet 4:17 citerer 1 Mosebog 17:5.",
+   "notes": [
+    "ESV bemærker, at Abram betyder ophøjet fader, og Abraham betyder en mængdes fader."
+   ],
+   "quotes": [
+    "»Men dit Navn skal være Abraham; thi jeg har gjort dig til mange Folks Fader.«",
+    "Som der er skrevet: »Jeg har sat dig til mange Folkeslags Fader.«"
+   ]
+  },
+  "kings-from-you": {
+   "title": "Konger skal udgå af dig",
+   "mapLabel": "Konger fra Abraham",
+   "summary": "Gud lover Abraham og Sara, at konger skal udgå af dem. Matthæus åbner Det Nye Testamente med Jesu Kristi, Davids søns, Abrahams søns, slægtebog: den lovede konge af Abrahams slægt.",
+   "otNote": "Konger skal udgå af dig; folks konger skal komme af hende.",
+   "ntNote": "Jesus Kristus, Davids søn, Abrahams søn.",
+   "confidenceNote": "Matthæusevangeliet 1:1 knytter Jesus til både Abraham og David. 1 Mosebog 17:6 citeres ikke, men kongeløftet til Abrahams slægt er en stærk forbindelse.",
+   "notes": [
+    "Kongeslægten følges videre ved Judas scepter (1 Mos 49:10), som allerede er på dette kort."
+   ],
+   "quotes": [
+    "»Og Konger skulle udgaa af dig.«",
+    "»Jesu Kristi, Davids Søns, Abrahams Søns, Slægtebog.«"
+   ]
+  },
+  "god-to-offspring": {
+   "title": "At være en Gud for dig og dit afkom",
+   "mapLabel": "Deres Gud for evigt",
+   "summary": "Gud opretter en evig pagt: at være en Gud for Abraham og for hans afkom efter ham. Paulus nævner Afkommet, Kristus, og regner alle, der hører ham til, for Abrahams afkom. Løftet ender, hvor Johannes’ Åbenbaring ender: Gud selv skal være hos dem og være deres Gud.",
+   "otNote": "En evig pagt, til at være en Gud for dig og dit afkom efter dig; jeg vil være deres Gud.",
+   "ntNote": "Afkommet, som er Kristus; Gud selv skal være hos dem og være deres Gud.",
+   "confidenceNote": "Galaterbrevet 3:16 læser løfterne til Abraham og hans afkom som opfyldt i Kristus. Johannes’ Åbenbaring 21:3 genlyder pagtsløftet, men citerer ikke 1 Mosebog 17.",
+   "notes": [
+    "Bekendelsen fra 1689 forstår nådepagten som åbenbaret skridt for skridt indtil dens fulde åbenbarelse i Det Nye Testamente (LBCF 7.3). Reformerte baptister forstår nådepagtens afkom som dem, der hører Kristus til ved tro (Gal 3:29)."
+   ],
+   "quotes": [
+    "»Til at være en Gud for dig og dit Afkom efter dig.«",
+    "»Og Gud selv skal være hos dem og være deres Gud.«"
+   ]
+  },
+  "circumcision-heart": {
+   "title": "Omskærelsen: troens segl, opfyldt i hjertet",
+   "mapLabel": "Hjertets omskærelse",
+   "summary": "Gud giver omskærelsen som pagtens tegn i Abrahams kød. Paulus siger, at Abraham fik den som et segl på den retfærdighed, han allerede havde ved tro, og at den sande omskærelse er hjertets, i Ånden. I Kristus er de troende omskåret med en omskærelse, som ikke er gjort med hænder.",
+   "otNote": "Alt af mandkøn hos eder skal omskæres; det skal være et tegn på pagten imellem mig og eder.",
+   "ntNote": "Et segl på troens retfærdighed; hjertets omskærelse; Kristi omskærelse.",
+   "confidenceNote": "Romerbrevet 4:11 og Kolossenserbrevet 2:11 tolker omskærelsen udtrykkeligt.",
+   "notes": [
+    "Sådan som reformerte baptister (1689) læser det, peger tegnet, der blev givet til Abrahams kødelige afkom, på det nye hjerte, som er lovet i 5 Mosebog 30:6 og givet ved Ånden til alle, der hører Kristus til; dåben er for dem, der bekender troen (LBCF 29.2). Andre reformerte traditioner trækker en anden linje fra omskærelse til dåb."
+   ],
+   "quotes": [
+    "»Og han fik Omskærelsens Tegn som et Segl paa den Troens Retfærdighed, som han havde som uomskaaren.«",
+    "»I hvem I ogsaa ere blevne omskaarne med en Omskærelse, som ikke er gjort med Hænder.«"
+   ]
+  },
+  "eighth-day": {
+   "title": "Den ottende dag",
+   "mapLabel": "Den ottende dag",
+   "summary": "Gud befaler omskærelse på den ottende dag. Jesus selv blev omskåret, da otte dage var fuldkommede, født under loven for at løskøbe dem, som var under loven. Nogle læsere ser også den ottende dag som den første dag i en ny uge, opstandelsens og den nye skabnings dag.",
+   "otNote": "Hvert drengebarn, som er otte dage gammelt, skal omskæres.",
+   "ntNote": "Da otte dage var fuldkommede, så han skulle omskæres, blev hans navn kaldt Jesus.",
+   "confidenceNote": "Lukasevangeliet 2:21 fortæller om Jesu omskærelse på den ottende dag. Forbindelsen mellem den ottende dag og opstandelsen på ugens første dag er en traditionel læsning, som Skriften ikke siger.",
+   "notes": [
+    "Forbindelsen mellem den ottende dag og den nye skabning er en slutning og er mærket som antydet."
+   ],
+   "quotes": [
+    "»Og hvert Drengebarn, som er otte Dage gammelt, skal omskæres af eder.«",
+    "»Og da otte Dage vare fuldkommede, saa han skulde omskæres, da blev hans Navn kaldt Jesus.«"
+   ]
+  },
+  "isaac-promise": {
+   "title": "Forjættelsens barn fra et ufrugtbart moderliv",
+   "mapLabel": "Forjættelsens barn",
+   "summary": "Abraham er nioghalvfems og Sara halvfems, da Gud lover, at Sara skal føde en søn, Isak, og opretter pagten med ham. Abraham ler, men Paulus siger, at han ikke blev svag i troen, da han så på sit eget udlevede legeme og på, at Saras moderliv var udlevet. Den lovede søn, givet ved Guds kraft, peger frem mod den større lovede Søn, undfanget ved den Højestes kraft.",
+   "otNote": "Sara, din hustru, skal føde dig en søn, og du skal kalde hans navn Isak; jeg vil oprette min pagt med ham.",
+   "ntNote": "Saras moderliv var udlevet; Sara fik kraft til at undfange; intet er umuligt for Gud.",
+   "confidenceNote": "Romerbrevet 4 og Hebræerbrevet 11 læser løftet om Isak udtrykkeligt. Skridtet fra Isaks fødsel til Kristi jomfrufødsel er et antydet mønster, ikke et citat i Det Nye Testamente.",
+   "notes": [
+    "Isak betyder han ler (ESV’s fodnote). Selve fødslen kommer i 1 Mosebog 21."
+   ],
+   "quotes": [
+    "»Sandelig, Sara, din Hustru, skal føde dig en Søn, og du skal kalde hans Navn Isak.«",
+    "»Og uden at blive svag i Troen saa han paa sit eget allerede udlevede Legeme (han var nær hundrede Aar) og paa, at Saras Moderliv var udlevet.«"
+   ]
+  },
   "abrahamic-seed": {
    "title": "Abrahams afkom",
    "mapLabel": "Abrahams afkom",
@@ -1241,10 +1451,10 @@
   }
  },
  "_src": {
-  "about": "4d5b8a038e",
-  "asOfNote": "754e95b5ff",
+  "about": "f7ca7fa46c",
+  "asOfNote": "4ecd556218",
   "summary": "1842baf56d",
-  "structure": "31ab49a3c4",
+  "structure": "97a85d9bf0",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -1292,6 +1502,19 @@
    "priest-forever": "106241fe56",
    "bread-and-wine": "8749c22dec",
    "salem-zion": "41569c1a4f",
+   "stars-offspring": "c27d33c6ea",
+   "faith-counted": "395e3961ff",
+   "covenant-pieces": "6b4d39eeb6",
+   "exodus-foretold": "db5b84629b",
+   "hagar-sarah": "b6652d8abb",
+   "angel-of-the-lord": "4e162c03c7",
+   "named-before-birth": "4863f7c2ce",
+   "father-of-many": "9822c9ce39",
+   "kings-from-you": "68f48e5745",
+   "god-to-offspring": "42deaca1ae",
+   "circumcision-heart": "dd1e7a9c9c",
+   "eighth-day": "95c25c9c90",
+   "isaac-promise": "d95e58037c",
    "abrahamic-seed": "1fc9e305ae",
    "judah-scepter": "49e8e94d1f"
   }

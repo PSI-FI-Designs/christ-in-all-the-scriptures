@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "November 30, 2026",
-  "asOfNote": "As of November 30, 2026, Eastern Time, the map covers Genesis 1–14, including Babel, the call of Abram, and Melchizedek, with the later promises to Abraham and Judah already traced ahead. The study continues with the covenant cutting of Genesis 15.",
-  "coverage": "Genesis 1–14",
+  "asOf": "December 1, 2026",
+  "asOfNote": "As of December 1, 2026, Eastern Time, the map covers Genesis 1–17, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, Hagar and Sarah, and circumcision, with the later promises to Abraham and Judah already traced ahead. The study continues with the LORD’s visit to Abraham in Genesis 18.",
+  "coverage": "Genesis 1–17",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -76,12 +76,23 @@
       "id": "priest-king",
       "label": "Priest-king / Melchizedek",
       "traces": "Melchizedek, king of righteousness and peace, a priest forever, fulfilled in Christ (Ps 110; Heb 7)."
+    },
+    {
+      "id": "justification",
+      "label": "Righteousness by faith",
+      "traces": "Abram believed the LORD and it was counted to him as righteousness; circumcision as a seal of faith; righteousness counted to all who believe in Christ (Rom 4; Gal 3)."
+    },
+    {
+      "id": "christophany",
+      "label": "Angel of the LORD",
+      "traces": "The Angel of the LORD who speaks as God, read by many Reformed interpreters as the Son before His incarnation (John 1:18)."
     }
   ],
   "eras": {
     "creation-fall": "Creation & Fall (Gen 1–4)",
     "enoch-flood": "Enoch & the Flood (Gen 5–9)",
     "babel-abram": "Babel, Abram & Melchizedek (Gen 10–14)",
+    "abraham-covenant": "Faith, Hagar & circumcision (Gen 15–17)",
     "promised-seed": "Promised seed (Gen 22, 49)"
   },
   "confidence": {
@@ -1443,6 +1454,446 @@
       "notes": []
     },
     {
+      "id": "stars-offspring",
+      "title": "Count the stars: so shall your offspring be",
+      "summary": "The LORD brings childless Abram outside and tells him to number the stars: so shall your offspring be. Paul quotes the promise to show Abraham hoping against hope, and says that all who belong to Christ are Abraham’s offspring, heirs according to promise.",
+      "otRefs": "Gen 15:1–5",
+      "otNote": "Fear not, Abram; your very own son shall be your heir; number the stars, so shall your offspring be.",
+      "ntRefs": "Rom 4:18; Heb 11:12; Gal 3:29",
+      "ntNote": "In hope he believed against hope; descendants as many as the stars of heaven; if you are Christ’s, you are Abraham’s offspring.",
+      "confidence": "explicit",
+      "confidenceNote": "Romans 4:18 quotes Genesis 15:5, and Hebrews 11:12 recalls the stars of heaven.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "canon": "Genesis 15",
+      "order": 186,
+      "mapLabel": "Stars and offspring",
+      "otShort": "Gen 15:5",
+      "ntShort": "Rom 4:18; Gal 3:29",
+      "quotes": [
+        {
+          "text": "“Look toward heaven, and number the stars, if you are able to number them.” Then he said to him, “So shall your offspring be.”",
+          "cite": "Genesis 15:5"
+        },
+        {
+          "text": "“If you are Christ’s, then you are Abraham’s offspring, heirs according to promise.”",
+          "cite": "Galatians 3:29"
+        }
+      ],
+      "notes": [
+        "Galatians 3:16 names the one Offspring, who is Christ; Galatians 3:29 counts all who are in Christ as that offspring. The many come through the One."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "faith-counted",
+      "title": "Righteousness counted by faith",
+      "summary": "Abram believed the LORD, and He counted it to him as righteousness. Paul makes this verse the pattern of justification by faith, and says it was written for us also: righteousness will be counted to all who believe in Him who raised Jesus our Lord from the dead.",
+      "otRefs": "Gen 15:6",
+      "otNote": "He believed the LORD, and he counted it to him as righteousness.",
+      "ntRefs": "Rom 4:3, 9–12, 22–25; Gal 3:6–9; Jas 2:23",
+      "ntNote": "Abraham believed God, and it was counted to him as righteousness; it will be counted to us who believe.",
+      "confidence": "explicit",
+      "confidenceNote": "Romans 4, Galatians 3, and James 2 all quote Genesis 15:6.",
+      "threads": [
+        "justification",
+        "covenant"
+      ],
+      "canon": "Genesis 15",
+      "order": 187,
+      "mapLabel": "Counted as righteousness",
+      "otShort": "Gen 15:6",
+      "ntShort": "Rom 4:3, 22–25; Gal 3:6",
+      "quotes": [
+        {
+          "text": "“He believed the LORD, and he counted it to him as righteousness.”",
+          "cite": "Genesis 15:6"
+        },
+        {
+          "text": "“It will be counted to us who believe in him who raised from the dead Jesus our Lord.”",
+          "cite": "Romans 4:24"
+        }
+      ],
+      "notes": [
+        "The 1689 Confession teaches that God justifies by imputing the obedience and satisfaction of Christ, received by faith alone (LBCF 11.1).",
+        "Abram was counted righteous before he was circumcised (Genesis 15 comes before Genesis 17). That is Paul’s point in Romans 4:9–12."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "covenant-pieces",
+      "title": "God alone passes between the pieces",
+      "summary": "Abram cuts the animals in half, a deep sleep falls on him, and a smoking fire pot and a flaming torch pass between the pieces. The LORD alone walks the covenant path and binds Himself to keep the promise. Hebrews says that God, having no one greater to swear by, swore by Himself, so that we who have fled for refuge have strong encouragement.",
+      "otRefs": "Gen 15:9–18; Jer 34:18–20",
+      "otNote": "A smoking fire pot and a flaming torch passed between these pieces; on that day the LORD made a covenant with Abram.",
+      "ntRefs": "Heb 6:13–18; Gal 3:15–18",
+      "ntNote": "He swore by himself; a covenant previously ratified by God, which the law does not annul.",
+      "confidence": "strong",
+      "confidenceNote": "Hebrews 6 and Galatians 3 speak of God’s oath and covenant promise to Abraham, but they do not cite the ceremony of Genesis 15. Reading the one-sided ceremony as God taking the covenant on Himself is a strong Reformed reading.",
+      "threads": [
+        "covenant",
+        "sacrifice"
+      ],
+      "canon": "Genesis 15",
+      "order": 188,
+      "mapLabel": "Between the pieces",
+      "otShort": "Gen 15:17–18",
+      "ntShort": "Heb 6:13–18",
+      "quotes": [
+        {
+          "text": "“A smoking fire pot and a flaming torch passed between these pieces.”",
+          "cite": "Genesis 15:17"
+        },
+        {
+          "text": "“Since he had no one greater by whom to swear, he swore by himself.”",
+          "cite": "Hebrews 6:13"
+        }
+      ],
+      "notes": [
+        "Jeremiah 34:18–20 shows what walking between the parts of a cut calf meant: the one who breaks the covenant becomes like the animal. Many Reformed readers see here the God who would bear the curse Himself (compare Gal 3:13). That last step is an inference the text does not state.",
+        "Hebrews 6:13–14 quotes the oath of Genesis 22:16–17, the later confirmation of the same promise."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "exodus-foretold",
+      "title": "Sojourners, afflicted, and brought out",
+      "summary": "The LORD tells Abram that his offspring will be sojourners and servants in a land not theirs for four hundred years, and afterward will come out with great possessions. Stephen retells this word in Acts 7. Luke calls the death Jesus would accomplish at Jerusalem His departure, in Greek His exodus.",
+      "otRefs": "Gen 15:13–14",
+      "otNote": "Your offspring will be sojourners and servants; I will bring judgment on that nation; they shall come out with great possessions.",
+      "ntRefs": "Acts 7:6–7; Luke 9:31",
+      "ntNote": "Stephen recounts the promise; Moses and Elijah speak of the departure Jesus would accomplish at Jerusalem.",
+      "confidence": "strong",
+      "confidenceNote": "Acts 7:6–7 explicitly recounts this prophecy of the exodus. Reading the exodus as a pattern of Christ’s greater deliverance (Luke 9:31) is a strong reading, not a citation of Genesis 15.",
+      "threads": [
+        "covenant"
+      ],
+      "canon": "Genesis 15",
+      "order": 189,
+      "mapLabel": "Exodus foretold",
+      "otShort": "Gen 15:13–14",
+      "ntShort": "Acts 7:6–7; Lk 9:31",
+      "quotes": [
+        {
+          "text": "“Afterward they shall come out with great possessions.”",
+          "cite": "Genesis 15:14"
+        },
+        {
+          "text": "Moses and Elijah “spoke of his departure, which he was about to accomplish at Jerusalem.”",
+          "cite": "Luke 9:31"
+        }
+      ],
+      "notes": [
+        "The ESV footnote to Luke 9:31 gives the Greek word: exodus. The exodus itself will be traced when the study reaches Exodus."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "hagar-sarah",
+      "title": "Hagar and Sarah: two covenants",
+      "summary": "Sarai gives Hagar to Abram, and Ishmael is born according to the flesh; God promises that Sarah herself will bear the son of the covenant. Paul reads the two women as two covenants: Hagar, slavery from Mount Sinai; Sarah, the free Jerusalem above. Believers, like Isaac, are children of promise.",
+      "otRefs": "Gen 16:1–4, 15; 17:15–21",
+      "otNote": "Sarai gives Hagar to Abram; Hagar bears Ishmael; I will establish my covenant with Isaac.",
+      "ntRefs": "Gal 4:21–31",
+      "ntNote": "Abraham had two sons, one by a slave woman and one by a free woman; you, like Isaac, are children of promise.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul makes this reading explicit in Galatians 4.",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "canon": "Genesis 16–17",
+      "order": 190,
+      "mapLabel": "Two sons, two covenants",
+      "otShort": "Gen 16:15; 17:19–21",
+      "ntShort": "Gal 4:22–31",
+      "quotes": [
+        {
+          "text": "“The son of the slave was born according to the flesh, while the son of the free woman was born through promise.”",
+          "cite": "Galatians 4:23"
+        },
+        {
+          "text": "“Now you, brothers, like Isaac, are children of promise.”",
+          "cite": "Galatians 4:28"
+        }
+      ],
+      "notes": [
+        "Paul says this “may be interpreted allegorically” (Gal 4:24). Galatians 4:30 quotes Genesis 21:10, which the study will reach later."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "angel-of-the-lord",
+      "title": "The Angel of the LORD and the God who sees",
+      "summary": "The Angel of the LORD finds Hagar in the wilderness and speaks with God’s own authority: I will surely multiply your offspring. Hagar names the LORD who spoke to her: You are a God of seeing. Many Reformed interpreters see in the Angel of the LORD an appearance of the Son before His incarnation, the One who makes the unseen God known.",
+      "otRefs": "Gen 16:7–13",
+      "otNote": "The angel of the LORD found her; I will surely multiply your offspring; You are a God of seeing.",
+      "ntRefs": "John 1:18",
+      "ntNote": "No one has ever seen God; God the only Son, who is at the Father’s side, has made him known.",
+      "confidence": "strong",
+      "confidenceNote": "A widely held Reformed reading. The New Testament does not identify the Angel of the LORD in Genesis 16 as Christ, and some interpreters read him as a created angel speaking for God.",
+      "threads": [
+        "christophany"
+      ],
+      "canon": "Genesis 16",
+      "order": 191,
+      "mapLabel": "The God who sees",
+      "otShort": "Gen 16:7–13",
+      "ntShort": "Jn 1:18",
+      "quotes": [
+        {
+          "text": "She called the name of the LORD who spoke to her, “You are a God of seeing.”",
+          "cite": "Genesis 16:13"
+        },
+        {
+          "text": "“No one has ever seen God; God the only Son, who is at the Father’s side, he has made him known.”",
+          "cite": "John 1:18"
+        }
+      ],
+      "notes": [
+        "The angel speaks in the first person as God (Gen 16:10), and Hagar names the speaker as the LORD (Gen 16:13). The pattern returns in later appearances of the Angel of the LORD."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "named-before-birth",
+      "title": "Named by God before birth",
+      "summary": "The Angel of the LORD names Ishmael before he is born, and God names Isaac before he is conceived. The pattern reaches its height when the angel tells Joseph to call Mary’s child Jesus, for He will save His people from their sins.",
+      "otRefs": "Gen 16:11; 17:19",
+      "otNote": "You shall call his name Ishmael; you shall call his name Isaac.",
+      "ntRefs": "Matt 1:21; Luke 1:31; 2:21",
+      "ntNote": "You shall call his name Jesus, for he will save his people from their sins.",
+      "confidence": "suggestive",
+      "confidenceNote": "A literary pattern of divine birth announcements. The New Testament does not cite Genesis 16 or 17 here.",
+      "threads": [
+        "seed"
+      ],
+      "canon": "Genesis 16–17",
+      "order": 192,
+      "mapLabel": "Named before birth",
+      "otShort": "Gen 16:11; 17:19",
+      "ntShort": "Matt 1:21",
+      "quotes": [
+        {
+          "text": "“You shall call his name Ishmael, because the LORD has listened to your affliction.”",
+          "cite": "Genesis 16:11"
+        },
+        {
+          "text": "“You shall call his name Jesus, for he will save his people from their sins.”",
+          "cite": "Matthew 1:21"
+        }
+      ],
+      "notes": [
+        "Luke 2:21 notes that Jesus received “the name given by the angel before he was conceived in the womb.”"
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "father-of-many",
+      "title": "Abraham, father of a multitude of nations",
+      "summary": "God changes Abram’s name to Abraham, for I have made you the father of a multitude of nations. Paul quotes this verse: Abraham is the father of all who share his faith, Jew and Gentile, before the God who gives life to the dead.",
+      "otRefs": "Gen 17:4–5",
+      "otNote": "Your name shall be Abraham, for I have made you the father of a multitude of nations.",
+      "ntRefs": "Rom 4:16–17; Gal 3:7",
+      "ntNote": "The father of us all; those of faith are the sons of Abraham.",
+      "confidence": "explicit",
+      "confidenceNote": "Romans 4:17 quotes Genesis 17:5.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "canon": "Genesis 17",
+      "order": 193,
+      "mapLabel": "Father of many nations",
+      "otShort": "Gen 17:5",
+      "ntShort": "Rom 4:16–17",
+      "quotes": [
+        {
+          "text": "“Your name shall be Abraham, for I have made you the father of a multitude of nations.”",
+          "cite": "Genesis 17:5"
+        },
+        {
+          "text": "As it is written, “I have made you the father of many nations.”",
+          "cite": "Romans 4:17"
+        }
+      ],
+      "notes": [
+        "The ESV notes that Abram means exalted father and Abraham means father of a multitude."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "kings-from-you",
+      "title": "Kings shall come from you",
+      "summary": "God promises Abraham and Sarah that kings will come from them. Matthew opens the New Testament with the genealogy of Jesus Christ, the son of David, the son of Abraham: the promised King from Abraham’s line.",
+      "otRefs": "Gen 17:6, 16",
+      "otNote": "Kings shall come from you; kings of peoples shall come from her.",
+      "ntRefs": "Matt 1:1–17",
+      "ntNote": "Jesus Christ, the son of David, the son of Abraham.",
+      "confidence": "strong",
+      "confidenceNote": "Matthew 1:1 ties Jesus to both Abraham and David. Genesis 17:6 is not cited, but the royal promise to Abraham’s line is a strong link.",
+      "threads": [
+        "seed"
+      ],
+      "canon": "Genesis 17",
+      "order": 194,
+      "mapLabel": "Kings from Abraham",
+      "otShort": "Gen 17:6, 16",
+      "ntShort": "Matt 1:1",
+      "quotes": [
+        {
+          "text": "“Kings shall come from you.”",
+          "cite": "Genesis 17:6"
+        },
+        {
+          "text": "“The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.”",
+          "cite": "Matthew 1:1"
+        }
+      ],
+      "notes": [
+        "The royal line is traced further at Judah’s scepter (Gen 49:10), already on this map."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "god-to-offspring",
+      "title": "To be God to you and to your offspring",
+      "summary": "God establishes an everlasting covenant: to be God to Abraham and to his offspring after him. Paul names the Offspring, Christ, and counts all who belong to Him as Abraham’s offspring. The promise ends where Revelation ends: God himself will be with them as their God.",
+      "otRefs": "Gen 17:7–8",
+      "otNote": "An everlasting covenant, to be God to you and to your offspring after you; I will be their God.",
+      "ntRefs": "Gal 3:16, 29; 2 Cor 6:16; Rev 21:3",
+      "ntNote": "The Offspring, who is Christ; God himself will be with them as their God.",
+      "confidence": "strong",
+      "confidenceNote": "Galatians 3:16 reads the promises to Abraham and his offspring as fulfilled in Christ. Revelation 21:3 echoes the covenant promise but does not cite Genesis 17.",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "canon": "Genesis 17",
+      "order": 195,
+      "mapLabel": "Their God forever",
+      "otShort": "Gen 17:7",
+      "ntShort": "Gal 3:16; Rev 21:3",
+      "quotes": [
+        {
+          "text": "“To be God to you and to your offspring after you.”",
+          "cite": "Genesis 17:7"
+        },
+        {
+          "text": "“God himself will be with them as their God.”",
+          "cite": "Revelation 21:3"
+        }
+      ],
+      "notes": [
+        "The 1689 Confession reads the covenant of grace as revealed by farther steps until its full discovery in the New Testament (LBCF 7.3). Reformed Baptists read the offspring of the covenant of grace as those who are Christ’s by faith (Gal 3:29)."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "circumcision-heart",
+      "title": "Circumcision: a seal of faith, fulfilled in the heart",
+      "summary": "God gives circumcision as the sign of the covenant in Abraham’s flesh. Paul says Abraham received it as a seal of the righteousness he already had by faith, and that true circumcision is of the heart, by the Spirit. In Christ believers are circumcised with a circumcision made without hands.",
+      "otRefs": "Gen 17:9–14; Deut 30:6",
+      "otNote": "Every male among you shall be circumcised; it shall be a sign of the covenant between me and you.",
+      "ntRefs": "Rom 4:9–12; 2:28–29; Col 2:11–12; Phil 3:3",
+      "ntNote": "A seal of the righteousness he had by faith; circumcision of the heart; the circumcision of Christ.",
+      "confidence": "explicit",
+      "confidenceNote": "Romans 4:11 and Colossians 2:11 interpret circumcision explicitly.",
+      "threads": [
+        "justification",
+        "covenant"
+      ],
+      "canon": "Genesis 17",
+      "order": 196,
+      "mapLabel": "Circumcision of the heart",
+      "otShort": "Gen 17:10–11",
+      "ntShort": "Rom 4:11; Col 2:11",
+      "quotes": [
+        {
+          "text": "He received the sign of circumcision “as a seal of the righteousness that he had by faith while he was still uncircumcised.”",
+          "cite": "Romans 4:11"
+        },
+        {
+          "text": "“In him also you were circumcised with a circumcision made without hands.”",
+          "cite": "Colossians 2:11"
+        }
+      ],
+      "notes": [
+        "As Reformed Baptists (1689) read it, the sign given to Abraham’s physical offspring points to the new heart promised in Deuteronomy 30:6 and given by the Spirit to all who are Christ’s; baptism is for those who profess faith (LBCF 29.2). Other Reformed traditions draw a different line from circumcision to baptism."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "eighth-day",
+      "title": "The eighth day",
+      "summary": "God commands circumcision on the eighth day. Jesus Himself was circumcised at the end of eight days, born under the law to redeem those under the law. Some readers also see the eighth day as the first day of a new week, the day of resurrection and new creation.",
+      "otRefs": "Gen 17:12",
+      "otNote": "He who is eight days old among you shall be circumcised.",
+      "ntRefs": "Luke 2:21; Gal 4:4–5; Matt 28:1",
+      "ntNote": "At the end of eight days, when he was circumcised, he was called Jesus.",
+      "confidence": "suggestive",
+      "confidenceNote": "Luke 2:21 records Jesus’ circumcision on the eighth day. The link between the eighth day and the resurrection on the first day of the week is a traditional reading, not stated in Scripture.",
+      "threads": [
+        "death-undone",
+        "word-light"
+      ],
+      "canon": "Genesis 17",
+      "order": 197,
+      "mapLabel": "The eighth day",
+      "otShort": "Gen 17:12",
+      "ntShort": "Lk 2:21",
+      "quotes": [
+        {
+          "text": "“He who is eight days old among you shall be circumcised.”",
+          "cite": "Genesis 17:12"
+        },
+        {
+          "text": "“At the end of eight days, when he was circumcised, he was called Jesus.”",
+          "cite": "Luke 2:21"
+        }
+      ],
+      "notes": [
+        "The eighth-day and new-creation link is an inference, labeled suggestive."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
+      "id": "isaac-promise",
+      "title": "The child of promise from a barren womb",
+      "summary": "Abraham is ninety-nine and Sarah ninety when God promises that Sarah will bear a son, Isaac, and establishes the covenant with him. Abraham laughs, yet Paul says he did not weaken in faith when he considered his own body and the barrenness of Sarah’s womb. The promised son given by God’s power anticipates the greater promised Son, conceived by the power of the Most High.",
+      "otRefs": "Gen 17:15–21",
+      "otNote": "Sarah your wife shall bear you a son, and you shall call his name Isaac; I will establish my covenant with him.",
+      "ntRefs": "Rom 4:19–21; Heb 11:11–12; Luke 1:35–37",
+      "ntNote": "He considered the barrenness of Sarah’s womb; Sarah received power to conceive; nothing will be impossible with God.",
+      "confidence": "explicit",
+      "confidenceNote": "Romans 4 and Hebrews 11 read the promise of Isaac explicitly. The step from Isaac’s birth to the virgin birth of Christ is a suggestive pattern, not a New Testament citation.",
+      "threads": [
+        "seed",
+        "justification"
+      ],
+      "canon": "Genesis 17",
+      "order": 198,
+      "mapLabel": "Child of promise",
+      "otShort": "Gen 17:19",
+      "ntShort": "Rom 4:19–21; Heb 11:11",
+      "quotes": [
+        {
+          "text": "“Sarah your wife shall bear you a son, and you shall call his name Isaac.”",
+          "cite": "Genesis 17:19"
+        },
+        {
+          "text": "He did not weaken in faith when he considered “the barrenness of Sarah’s womb.”",
+          "cite": "Romans 4:19"
+        }
+      ],
+      "notes": [
+        "Isaac means he laughs (ESV footnote). The birth itself comes in Genesis 21."
+      ],
+      "era": "abraham-covenant"
+    },
+    {
       "id": "abrahamic-seed",
       "title": "Abraham’s offspring",
       "summary": "In Abraham’s offspring all the nations of the earth shall be blessed. Paul reads that promise as the gospel announced in advance, and as the singular Seed, who is Christ.",
@@ -1700,6 +2151,70 @@
     {
       "from": "abram-gospel",
       "to": "abrahamic-seed"
+    },
+    {
+      "from": "abram-gospel",
+      "to": "stars-offspring"
+    },
+    {
+      "from": "stars-offspring",
+      "to": "faith-counted"
+    },
+    {
+      "from": "faith-counted",
+      "to": "father-of-many"
+    },
+    {
+      "from": "faith-counted",
+      "to": "circumcision-heart"
+    },
+    {
+      "from": "land-better-country",
+      "to": "covenant-pieces"
+    },
+    {
+      "from": "covenant-pieces",
+      "to": "exodus-foretold"
+    },
+    {
+      "from": "hagar-sarah",
+      "to": "isaac-promise"
+    },
+    {
+      "from": "hagar-sarah",
+      "to": "angel-of-the-lord"
+    },
+    {
+      "from": "angel-of-the-lord",
+      "to": "named-before-birth"
+    },
+    {
+      "from": "father-of-many",
+      "to": "kings-from-you"
+    },
+    {
+      "from": "father-of-many",
+      "to": "god-to-offspring"
+    },
+    {
+      "from": "circumcision-heart",
+      "to": "eighth-day"
+    },
+    {
+      "from": "isaac-promise",
+      "to": "named-before-birth"
+    },
+    {
+      "from": "isaac-promise",
+      "to": "abrahamic-seed"
+    },
+    {
+      "from": "kings-from-you",
+      "to": "judah-scepter"
+    },
+    {
+      "from": "stars-offspring",
+      "to": "abrahamic-seed"
     }
   ],
   "overviewNodes": [
@@ -1764,6 +2279,11 @@
       "detail": "Gen 14; Ps 110; Heb 7"
     },
     {
+      "id": "ov-faith",
+      "label": "Faith and the covenant",
+      "detail": "Gen 15–17; Rom 4; Gal 3–4"
+    },
+    {
       "id": "ov-abraham",
       "label": "Abraham and Judah",
       "detail": "Gen 22:18; 49:10 — already traced ahead"
@@ -1825,14 +2345,18 @@
       "to": "ov-melchizedek"
     },
     {
-      "from": "ov-melchizedek",
-      "to": "ov-abraham"
-    },
-    {
       "from": "ov-gospel",
       "to": "ov-call",
       "label": "seed line"
+    },
+    {
+      "from": "ov-melchizedek",
+      "to": "ov-faith"
+    },
+    {
+      "from": "ov-faith",
+      "to": "ov-abraham"
     }
   ],
-  "patternCount": 48
+  "patternCount": 61
 }

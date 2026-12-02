@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rebuild the public typography map and push updates to GitHub Pages.
+# Rebuild the public typology map and push updates to GitHub Pages.
 # Does not edit about.md. Does not create posts.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -14,7 +14,7 @@ python3 build.py
 if [[ -n "$(git status --porcelain)" ]]; then
   git add -A
   git status --short
-  git commit -m "Update the living typography map"
+  git commit -m "Update the living typology map"
   git push origin main
   echo "Pushed to GitHub Pages."
 else

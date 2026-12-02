@@ -2,7 +2,7 @@
 
 Este es un mapa interactivo en crecimiento que traza cómo toda la Biblia apunta a Jesucristo, desde la promesa de Génesis 3:15 hasta el Cordero en Apocalipsis. Vincula cada tipo o sombra del Antiguo Testamento (personas, acontecimientos, instituciones y patrones) con su cumplimiento en Cristo en el Nuevo Testamento.
 
-Lo estoy construyendo día a día mientras leo las Escrituras. El estudio de cada día añade nuevas conexiones, y el mapa se actualiza a medida que crece, así que ahora abarca Génesis 1–14 y seguirá ampliándose. El estudio se hace desde una perspectiva bautista reformada (la Confesión Bautista de Londres de 1689). Uso herramientas de IA para ayudar a organizar mis notas y mantener el mapa al día, y reviso personalmente cada conexión.
+Lo estoy construyendo día a día mientras leo las Escrituras. El estudio de cada día añade nuevas conexiones, y el mapa se actualiza a medida que crece, así que ahora abarca Génesis 1–17 y seguirá ampliándose. El estudio se hace desde una perspectiva bautista reformada (la Confesión Bautista de Londres de 1689). Uso herramientas de IA para ayudar a organizar mis notas y mantener el mapa al día, y reviso personalmente cada conexión.
 
 Cada vínculo lleva una etiqueta honesta. O está declarado explícitamente en el Nuevo Testamento, o es una lectura reformada sólida e histórica, o es sugerente y especulativo. Así siempre se puede distinguir lo que dice la Escritura misma de lo que es interpretación. La Escritura es la autoridad final, así que compruébalo todo con la Palabra (Hechos 17:11).
 

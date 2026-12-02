@@ -87,7 +87,7 @@
   "title": "Cristo en todas las Escrituras",
   "subtitle": "Un mapa tipológico",
   "summary": "Un mapa vivo de tipos, motivos y prefiguraciones de Cristo, desde el Génesis en adelante, con anclas en el Antiguo Testamento, cumplimientos en el Nuevo Testamento y una etiqueta honesta de confianza en cada vínculo. Un estudio bautista reformado de 1689, actualizado a medida que avanzamos.",
-  "asOfNote": "Al 30 de noviembre de 2026, hora del Este, el mapa abarca Génesis 1–14, incluidos Babel, el llamamiento de Abram y Melquisedec, con las promesas posteriores a Abraham y a Judá ya trazadas de antemano. El estudio continúa con el pacto cortado de Génesis 15.",
+  "asOfNote": "Al 1 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–17, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, Agar y Sara, y la circuncisión, con las promesas posteriores a Abraham y a Judá ya trazadas de antemano. El estudio continúa con la visita de Jehová a Abraham en Génesis 18.",
   "quote": {
    "text": "en todas las Escrituras lo que de él decían."
   },
@@ -118,6 +118,7 @@
   "creation-fall": "Creación y caída (Gén 1–4)",
   "enoch-flood": "Enoc y el diluvio (Gén 5–9)",
   "babel-abram": "Babel, Abram y Melquisedec (Gén 10–14)",
+  "abraham-covenant": "Fe, Agar y circuncisión (Gén 15–17)",
   "promised-seed": "La simiente prometida (Gén 22, 49)"
  },
  "threads": {
@@ -168,6 +169,14 @@
   "priest-king": {
    "label": "Rey-sacerdote / Melquisedec",
    "traces": "Melquisedec, rey de justicia y de paz, sacerdote para siempre, cumplido en Cristo (Sal 110; Heb 7)."
+  },
+  "justification": {
+   "label": "Justicia por la fe",
+   "traces": "Abram creyó a Jehová y le fue contado por justicia; la circuncisión como sello de la fe; la justicia contada a todos los que creen en Cristo (Ro 4; Gál 3)."
+  },
+  "christophany": {
+   "label": "El ángel de Jehová",
+   "traces": "El ángel de Jehová que habla como Dios, leído por muchos intérpretes reformados como el Hijo antes de su encarnación (Jn 1:18)."
   }
  },
  "overviewNodes": {
@@ -218,6 +227,10 @@
   "ov-melchizedek": {
    "label": "Melquisedec, rey-sacerdote",
    "detail": "Gén 14; Sal 110; Heb 7"
+  },
+  "ov-faith": {
+   "label": "La fe y el pacto",
+   "detail": "Gén 15–17; Ro 4; Gál 3–4"
   },
   "ov-abraham": {
    "label": "Abraham y Judá",
@@ -1204,6 +1217,203 @@
     "“Mas os habéis llegado al monte de Sión, y á la ciudad del Dios vivo, Jerusalem la celestial”."
    ]
   },
+  "stars-offspring": {
+   "title": "Cuenta las estrellas: así será tu simiente",
+   "mapLabel": "Estrellas y simiente",
+   "summary": "Jehová saca fuera a Abram, que no tiene hijos, y le dice que cuente las estrellas: así será tu simiente. Pablo cita la promesa para mostrar a Abraham esperando contra esperanza, y dice que todos los que son de Cristo son simiente de Abraham, herederos conforme a la promesa.",
+   "otNote": "No temas, Abram; tu propio hijo será tu heredero; cuenta las estrellas, así será tu simiente.",
+   "ntNote": "Creyó en esperanza contra esperanza; una descendencia como las estrellas del cielo; si sois de Cristo, sois simiente de Abraham.",
+   "confidenceNote": "Romanos 4:18 cita Génesis 15:5, y Hebreos 11:12 recuerda las estrellas del cielo.",
+   "notes": [
+    "Gálatas 3:16 nombra a la Simiente singular, que es Cristo; Gálatas 3:29 cuenta a todos los que están en Cristo como esa simiente. Los muchos vienen por medio del Uno."
+   ],
+   "quotes": [
+    "“Mira ahora á los cielos, y cuenta las estrellas, si las puedes contar. Y le dijo: Así será tu simiente”.",
+    "“Y si vosotros sois de Cristo, ciertamente la simiente de Abraham sois, y conforme á la promesa los herederos”."
+   ]
+  },
+  "faith-counted": {
+   "title": "La justicia contada por la fe",
+   "mapLabel": "Contado por justicia",
+   "summary": "Abram creyó a Jehová, y Él se lo contó por justicia. Pablo hace de este versículo el modelo de la justificación por la fe, y dice que fue escrito también por nosotros: la justicia será contada a todos los que creen en Aquel que levantó de los muertos a Jesús, Señor nuestro.",
+   "otNote": "Creyó a Jehová, y se lo contó por justicia.",
+   "ntNote": "Creyó Abraham a Dios, y le fue contado por justicia; nos será contado a los que creemos.",
+   "confidenceNote": "Romanos 4, Gálatas 3 y Santiago 2 citan Génesis 15:6.",
+   "notes": [
+    "La Confesión de 1689 enseña que Dios justifica imputando la obediencia y la satisfacción de Cristo, recibidas solo por la fe (LBCF 11.1).",
+    "Abram fue contado justo antes de ser circuncidado (Génesis 15 viene antes que Génesis 17). Ese es el argumento de Pablo en Romanos 4:9–12."
+   ],
+   "quotes": [
+    "“Y creyó á Jehová, y contóselo por justicia”.",
+    "“Sino también por nosotros, á quienes será imputado, esto es, á los que creemos en el que levantó de los muertos á Jesús Señor nuestro”."
+   ]
+  },
+  "covenant-pieces": {
+   "title": "Solo Dios pasa entre los animales divididos",
+   "mapLabel": "Entre los animales divididos",
+   "summary": "Abram parte los animales por la mitad, cae sobre él un profundo sueño, y un horno humeante y una antorcha de fuego pasan entre los pedazos. Solo Jehová recorre el camino del pacto y se obliga a sí mismo a cumplir la promesa. Hebreos dice que Dios, no teniendo otro mayor por quien jurar, juró por sí mismo, para que los que hemos huido en busca de refugio tengamos un fuerte consuelo.",
+   "otNote": "Un horno humeante y una antorcha de fuego pasaron entre los animales divididos; aquel día Jehová hizo un pacto con Abram.",
+   "ntNote": "Juró por sí mismo; un pacto previamente confirmado por Dios, que la ley no anula.",
+   "confidenceNote": "Hebreos 6 y Gálatas 3 hablan del juramento de Dios y de la promesa del pacto con Abraham, pero no citan la ceremonia de Génesis 15. Leer esa ceremonia unilateral como Dios tomando el pacto sobre sí mismo es una lectura reformada sólida.",
+   "notes": [
+    "Jeremías 34:18–20 muestra lo que significaba pasar entre las mitades de un becerro partido: quien quebranta el pacto llega a ser como el animal. Muchos lectores reformados ven aquí al Dios que llevaría Él mismo la maldición (compárese Gál 3:13). Ese último paso es una inferencia que el texto no afirma.",
+    "Hebreos 6:13–14 cita el juramento de Génesis 22:16–17, la confirmación posterior de la misma promesa."
+   ],
+   "quotes": [
+    "“Dejóse ver un horno humeando, y una antorcha de fuego que pasó por entre los animales divididos”.",
+    "“No pudiendo jurar por otro mayor, juró por sí mismo”."
+   ]
+  },
+  "exodus-foretold": {
+   "title": "Peregrinos, afligidos y sacados",
+   "mapLabel": "El éxodo anunciado",
+   "summary": "Jehová le dice a Abram que su descendencia será peregrina y servirá en una tierra ajena durante cuatrocientos años, y que después saldrá con gran riqueza. Esteban vuelve a contar esta palabra en Hechos 7. Lucas llama a la muerte que Jesús iba a cumplir en Jerusalén su salida, en griego su éxodo.",
+   "otNote": "Tu simiente será peregrina y servirá; juzgaré a esa nación; saldrán con gran riqueza.",
+   "ntNote": "Esteban relata la promesa; Moisés y Elías hablan de la salida que Jesús había de cumplir en Jerusalén.",
+   "confidenceNote": "Hechos 7:6–7 relata explícitamente esta profecía del éxodo. Leer el éxodo como un patrón de la liberación mayor de Cristo (Lucas 9:31) es una lectura sólida, no una cita de Génesis 15.",
+   "notes": [
+    "La nota de la ESV a Lucas 9:31 da la palabra griega: éxodo. El éxodo mismo se trazará cuando el estudio llegue a Éxodo."
+   ],
+   "quotes": [
+    "“Y después de esto saldrán con grande riqueza”.",
+    "Moisés y Elías “hablaban de su salida, la cual había de cumplir en Jerusalem”."
+   ]
+  },
+  "hagar-sarah": {
+   "title": "Agar y Sara: dos pactos",
+   "mapLabel": "Dos hijos, dos pactos",
+   "summary": "Sarai da a Agar a Abram, e Ismael nace según la carne; Dios promete que Sara misma dará a luz al hijo del pacto. Pablo lee a las dos mujeres como dos pactos: Agar, la servidumbre desde el monte Sinaí; Sara, la Jerusalén de arriba, que es libre. Los creyentes, como Isaac, son hijos de la promesa.",
+   "otNote": "Sarai da a Agar a Abram; Agar da a luz a Ismael; estableceré mi pacto con Isaac.",
+   "ntNote": "Abraham tuvo dos hijos, uno de la sierva y otro de la libre; vosotros, como Isaac, sois hijos de la promesa.",
+   "confidenceNote": "Pablo hace explícita esta lectura en Gálatas 4.",
+   "notes": [
+    "Pablo dice que estas cosas son “dichas por alegoría” (Gál 4:24). Gálatas 4:30 cita Génesis 21:10, al que el estudio llegará más adelante."
+   ],
+   "quotes": [
+    "“Mas el de la sierva nació según la carne; pero el de la libre nació por la promesa”.",
+    "“Así que, hermanos, nosotros como Isaac somos hijos de la promesa”."
+   ]
+  },
+  "angel-of-the-lord": {
+   "title": "El ángel de Jehová y el Dios que ve",
+   "mapLabel": "El Dios que ve",
+   "summary": "El ángel de Jehová halla a Agar en el desierto y habla con la autoridad misma de Dios: multiplicaré tanto tu linaje. Agar nombra a Jehová que le hablaba: Tú eres el Dios de la vista. Muchos intérpretes reformados ven en el ángel de Jehová una aparición del Hijo antes de su encarnación, el que da a conocer al Dios invisible.",
+   "otNote": "La halló el ángel de Jehová; multiplicaré tanto tu linaje; Tú eres el Dios de la vista.",
+   "ntNote": "A Dios nadie le vio jamás; el unigénito Hijo, que está en el seno del Padre, él le ha dado a conocer.",
+   "confidenceNote": "Una lectura reformada muy extendida. El Nuevo Testamento no identifica al ángel de Jehová de Génesis 16 con Cristo, y algunos intérpretes lo leen como un ángel creado que habla en nombre de Dios.",
+   "notes": [
+    "El ángel habla en primera persona como Dios (Gén 16:10), y Agar nombra al que habla como Jehová (Gén 16:13). El patrón vuelve en apariciones posteriores del ángel de Jehová."
+   ],
+   "quotes": [
+    "“Entonces llamó el nombre de Jehová que con ella hablaba: Tú eres el Dios de la vista”.",
+    "“A Dios nadie le vió jamás: el unigénito Hijo, que está en el seno del Padre, él le declaró”."
+   ]
+  },
+  "named-before-birth": {
+   "title": "Nombrado por Dios antes de nacer",
+   "mapLabel": "Nombrado antes de nacer",
+   "summary": "El ángel de Jehová nombra a Ismael antes de que nazca, y Dios nombra a Isaac antes de que sea concebido. El patrón llega a su cumbre cuando el ángel le dice a José que llame Jesús al hijo de María, porque Él salvará a su pueblo de sus pecados.",
+   "otNote": "Llamarás su nombre Ismael; llamarás su nombre Isaac.",
+   "ntNote": "Llamarás su nombre Jesús, porque él salvará a su pueblo de sus pecados.",
+   "confidenceNote": "Un patrón literario de anuncios divinos de nacimiento. El Nuevo Testamento no cita Génesis 16 ni 17 aquí.",
+   "notes": [
+    "Lucas 2:21 señala que Jesús recibió el nombre “el cual le fué puesto por el ángel antes que él fuese concebido en el vientre”."
+   ],
+   "quotes": [
+    "“Y llamarás su nombre Ismael, porque oído ha Jehová tu aflicción”.",
+    "“Y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados”."
+   ]
+  },
+  "father-of-many": {
+   "title": "Abraham, padre de muchedumbre de gentes",
+   "mapLabel": "Padre de muchas gentes",
+   "summary": "Dios cambia el nombre de Abram por Abraham, porque te he puesto por padre de muchedumbre de gentes. Pablo cita este versículo: Abraham es padre de todos los que comparten su fe, judíos y gentiles, delante del Dios que da vida a los muertos.",
+   "otNote": "Será tu nombre Abraham, porque te he puesto por padre de muchedumbre de gentes.",
+   "ntNote": "El padre de todos nosotros; los que son de la fe son hijos de Abraham.",
+   "confidenceNote": "Romanos 4:17 cita Génesis 17:5.",
+   "notes": [
+    "La ESV anota que Abram significa padre enaltecido y Abraham significa padre de una multitud."
+   ],
+   "quotes": [
+    "“Será tu nombre Abraham, porque te he puesto por padre de muchedumbre de gentes”.",
+    "Como está escrito: “Que por padre de muchas gentes te he puesto”."
+   ]
+  },
+  "kings-from-you": {
+   "title": "Reyes saldrán de ti",
+   "mapLabel": "Reyes de Abraham",
+   "summary": "Dios promete a Abraham y a Sara que de ellos saldrán reyes. Mateo abre el Nuevo Testamento con la genealogía de Jesucristo, hijo de David, hijo de Abraham: el Rey prometido de la línea de Abraham.",
+   "otNote": "Reyes saldrán de ti; reyes de pueblos serán de ella.",
+   "ntNote": "Jesucristo, hijo de David, hijo de Abraham.",
+   "confidenceNote": "Mateo 1:1 une a Jesús tanto con Abraham como con David. Génesis 17:6 no se cita, pero la promesa real a la línea de Abraham es un vínculo sólido.",
+   "notes": [
+    "La línea real se traza más adelante en el cetro de Judá (Gén 49:10), ya presente en este mapa."
+   ],
+   "quotes": [
+    "“Y reyes saldrán de ti”.",
+    "“Libro de la generación de Jesucristo, hijo de David, hijo de Abraham”."
+   ]
+  },
+  "god-to-offspring": {
+   "title": "Para ser tu Dios y el de tu simiente",
+   "mapLabel": "Su Dios para siempre",
+   "summary": "Dios establece un pacto perpetuo: ser Dios de Abraham y de su simiente después de él. Pablo nombra a la Simiente, Cristo, y cuenta a todos los que son suyos como simiente de Abraham. La promesa termina donde termina Apocalipsis: el mismo Dios será su Dios con ellos.",
+   "otNote": "Un pacto perpetuo, para ser tu Dios y el de tu simiente después de ti; seré su Dios.",
+   "ntNote": "La Simiente, que es Cristo; el mismo Dios será su Dios con ellos.",
+   "confidenceNote": "Gálatas 3:16 lee las promesas a Abraham y a su simiente como cumplidas en Cristo. Apocalipsis 21:3 hace eco de la promesa del pacto, pero no cita Génesis 17.",
+   "notes": [
+    "La Confesión de 1689 entiende que el pacto de gracia fue revelado por pasos sucesivos hasta su plena manifestación en el Nuevo Testamento (LBCF 7.3). Los bautistas reformados entienden que la simiente del pacto de gracia son los que son de Cristo por la fe (Gál 3:29)."
+   ],
+   "quotes": [
+    "“Para serte á ti por Dios, y á tu simiente después de ti”.",
+    "“Y el mismo Dios será su Dios con ellos”."
+   ]
+  },
+  "circumcision-heart": {
+   "title": "La circuncisión: sello de la fe, cumplida en el corazón",
+   "mapLabel": "Circuncisión del corazón",
+   "summary": "Dios da la circuncisión como señal del pacto en la carne de Abraham. Pablo dice que Abraham la recibió como sello de la justicia que ya tenía por la fe, y que la verdadera circuncisión es la del corazón, en espíritu. En Cristo los creyentes son circuncidados con circuncisión no hecha con manos.",
+   "otNote": "Será circuncidado todo varón de entre vosotros; será por señal del pacto entre mí y vosotros.",
+   "ntNote": "Sello de la justicia de la fe que tuvo; la circuncisión del corazón; la circuncisión de Cristo.",
+   "confidenceNote": "Romanos 4:11 y Colosenses 2:11 interpretan la circuncisión explícitamente.",
+   "notes": [
+    "Según la lectura bautista reformada (1689), la señal dada a la descendencia física de Abraham apunta al corazón nuevo prometido en Deuteronomio 30:6 y dado por el Espíritu a todos los que son de Cristo; el bautismo es para los que profesan la fe (LBCF 29.2). Otras tradiciones reformadas trazan otra línea entre la circuncisión y el bautismo."
+   ],
+   "quotes": [
+    "“Y recibió la circuncisión por señal, por sello de la justicia de la fe que tuvo en la incircuncisión”.",
+    "“En el cual también sois circuncidados de circuncisión no hecha con manos”."
+   ]
+  },
+  "eighth-day": {
+   "title": "El octavo día",
+   "mapLabel": "El octavo día",
+   "summary": "Dios manda la circuncisión al octavo día. Jesús mismo fue circuncidado pasados los ocho días, nacido bajo la ley para redimir a los que estaban bajo la ley. Algunos lectores ven también el octavo día como el primer día de una nueva semana, el día de la resurrección y de la nueva creación.",
+   "otNote": "De edad de ocho días será circuncidado todo varón entre vosotros.",
+   "ntNote": "Pasados los ocho días para circuncidar al niño, llamaron su nombre Jesús.",
+   "confidenceNote": "Lucas 2:21 registra la circuncisión de Jesús al octavo día. El vínculo entre el octavo día y la resurrección en el primer día de la semana es una lectura tradicional, no afirmada en la Escritura.",
+   "notes": [
+    "El vínculo entre el octavo día y la nueva creación es una inferencia, etiquetada como sugerente."
+   ],
+   "quotes": [
+    "“Y de edad de ocho días será circuncidado todo varón entre vosotros”.",
+    "“Y pasados los ocho días para circuncidar al niño, llamaron su nombre JESÚS”."
+   ]
+  },
+  "isaac-promise": {
+   "title": "El hijo de la promesa de un vientre estéril",
+   "mapLabel": "Hijo de la promesa",
+   "summary": "Abraham tiene noventa y nueve años y Sara noventa cuando Dios promete que Sara dará a luz un hijo, Isaac, y establece el pacto con él. Abraham se ríe; sin embargo, Pablo dice que no se debilitó en la fe al considerar su propio cuerpo y la esterilidad de la matriz de Sara. El hijo prometido, dado por el poder de Dios, anticipa al Hijo prometido mayor, concebido por la virtud del Altísimo.",
+   "otNote": "Sara tu mujer te dará a luz un hijo, y llamarás su nombre Isaac; confirmaré mi pacto con él.",
+   "ntNote": "Consideró la matriz muerta de Sara; Sara recibió fuerza para concebir; ninguna cosa es imposible para Dios.",
+   "confidenceNote": "Romanos 4 y Hebreos 11 leen explícitamente la promesa de Isaac. El paso del nacimiento de Isaac al nacimiento virginal de Cristo es un patrón sugerente, no una cita del Nuevo Testamento.",
+   "notes": [
+    "Isaac significa él ríe (nota de la ESV). El nacimiento mismo llega en Génesis 21."
+   ],
+   "quotes": [
+    "“Ciertamente Sara tu mujer te parirá un hijo, y llamarás su nombre Isaac”.",
+    "“Y no se enflaqueció en la fe, ni consideró su cuerpo ya muerto (siendo ya de casi cien años), ni la matriz muerta de Sara”."
+   ]
+  },
   "abrahamic-seed": {
    "title": "La simiente de Abraham",
    "mapLabel": "Simiente de Abraham",
@@ -1234,10 +1444,10 @@
   }
  },
  "_src": {
-  "about": "4d5b8a038e",
-  "asOfNote": "754e95b5ff",
+  "about": "f7ca7fa46c",
+  "asOfNote": "4ecd556218",
   "summary": "1842baf56d",
-  "structure": "31ab49a3c4",
+  "structure": "97a85d9bf0",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -1285,6 +1495,19 @@
    "priest-forever": "106241fe56",
    "bread-and-wine": "8749c22dec",
    "salem-zion": "41569c1a4f",
+   "stars-offspring": "c27d33c6ea",
+   "faith-counted": "395e3961ff",
+   "covenant-pieces": "6b4d39eeb6",
+   "exodus-foretold": "db5b84629b",
+   "hagar-sarah": "b6652d8abb",
+   "angel-of-the-lord": "4e162c03c7",
+   "named-before-birth": "4863f7c2ce",
+   "father-of-many": "9822c9ce39",
+   "kings-from-you": "68f48e5745",
+   "god-to-offspring": "42deaca1ae",
+   "circumcision-heart": "dd1e7a9c9c",
+   "eighth-day": "95c25c9c90",
+   "isaac-promise": "d95e58037c",
    "abrahamic-seed": "1fc9e305ae",
    "judah-scepter": "49e8e94d1f"
   }
