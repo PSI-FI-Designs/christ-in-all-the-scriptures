@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "December 1, 2026",
-  "asOfNote": "As of December 1, 2026, Eastern Time, the map covers Genesis 1–17, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, Hagar and Sarah, and circumcision, with the later promises to Abraham and Judah already traced ahead. The study continues with the LORD’s visit to Abraham in Genesis 18.",
-  "coverage": "Genesis 1–17",
+  "asOf": "December 2, 2026",
+  "asOfNote": "As of December 2, 2026, Eastern Time, the map covers Genesis 1–20, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, Abraham’s intercession, and the judgment of Sodom and rescue of Lot, with the later promises to Abraham and Judah already traced ahead. The study continues with the birth of Isaac in Genesis 21.",
+  "coverage": "Genesis 1–20",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -86,6 +86,11 @@
       "id": "christophany",
       "label": "Angel of the LORD",
       "traces": "The Angel of the LORD who speaks as God, read by many Reformed interpreters as the Son before His incarnation (John 1:18)."
+    },
+    {
+      "id": "judgment-rescue",
+      "label": "Judgment and rescue",
+      "traces": "The Judge of all the earth, the days of Noah and of Lot as patterns of the day the Son of Man is revealed, and the Lord who rescues the godly (Luke 17:26–32; 2 Pet 2:5–9)."
     }
   ],
   "eras": {
@@ -93,6 +98,7 @@
     "enoch-flood": "Enoch & the Flood (Gen 5–9)",
     "babel-abram": "Babel, Abram & Melchizedek (Gen 10–14)",
     "abraham-covenant": "Faith, Hagar & circumcision (Gen 15–17)",
+    "mamre-sodom": "Mamre, Sodom & Gerar (Gen 18–20)",
     "promised-seed": "Promised seed (Gen 22, 49)"
   },
   "confidence": {
@@ -767,7 +773,8 @@
       "confidence": "explicit",
       "confidenceNote": "Jesus makes this link.",
       "threads": [
-        "flood"
+        "flood",
+        "judgment-rescue"
       ],
       "era": "enoch-flood",
       "canon": "Genesis 6–8",
@@ -1894,6 +1901,402 @@
       "era": "abraham-covenant"
     },
     {
+      "id": "lord-at-mamre",
+      "title": "The LORD appears at Mamre",
+      "summary": "The LORD appears to Abraham by the oaks of Mamre as three men stand before him. Abraham serves them a meal, the LORD repeats the promise of a son, and when the two men go on toward Sodom, Abraham still stands before the LORD. Many Reformed interpreters see here the Son before His incarnation, the One who said, Before Abraham was, I am.",
+      "otRefs": "Gen 18:1–2, 13–14, 22, 33; 19:1",
+      "otNote": "The LORD appeared to him by the oaks of Mamre; three men stood before him; Abraham still stood before the LORD.",
+      "ntRefs": "John 8:56–58; 1:18; Heb 13:2",
+      "ntNote": "Abraham rejoiced that he would see my day; before Abraham was, I am; some have entertained angels unawares.",
+      "confidence": "strong",
+      "confidenceNote": "A widely held Reformed reading: the LORD who stays and speaks with Abraham is distinct from the two angels who reach Sodom (Gen 19:1). The New Testament does not name Genesis 18 as an appearance of Christ; Hebrews 13:2 alludes to the hospitality.",
+      "threads": [
+        "christophany"
+      ],
+      "canon": "Genesis 18",
+      "order": 201,
+      "mapLabel": "The LORD at Mamre",
+      "otShort": "Gen 18:1, 22",
+      "ntShort": "Jn 8:56–58",
+      "quotes": [
+        {
+          "text": "“The LORD appeared to him by the oaks of Mamre, as he sat at the door of his tent in the heat of the day.”",
+          "cite": "Genesis 18:1"
+        },
+        {
+          "text": "“Truly, truly, I say to you, before Abraham was, I am.”",
+          "cite": "John 8:58"
+        }
+      ],
+      "notes": [
+        "Three men come (Gen 18:2). Two go on to Sodom while Abraham still stands before the LORD (18:22), and two angels arrive there in the evening (19:1). The LORD who eats at Abraham’s tent is the Judge who goes down to see Sodom (18:21)."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "nothing-too-hard",
+      "title": "Is anything too hard for the LORD?",
+      "summary": "Sarah laughs at the promise because she and Abraham are old. The LORD answers: Is anything too hard for the LORD? At the appointed time Sarah shall have a son. Paul quotes this promise in Romans 9 to show that the children of the promise are counted as offspring, and Gabriel’s word to Mary echoes it: nothing will be impossible with God.",
+      "otRefs": "Gen 18:9–15",
+      "otNote": "Sarah laughed; is anything too hard for the LORD? At the appointed time Sarah shall have a son.",
+      "ntRefs": "Rom 9:7–9; Heb 11:11; Luke 1:37",
+      "ntNote": "This is what the promise said; Sarah received power to conceive; nothing will be impossible with God.",
+      "confidence": "explicit",
+      "confidenceNote": "Romans 9:9 quotes the promise of Genesis 18:10 and 18:14. Luke 1:37 is a close verbal echo of Genesis 18:14 (closer still in the Greek Old Testament), not a formal citation.",
+      "threads": [
+        "seed"
+      ],
+      "canon": "Genesis 18",
+      "order": 202,
+      "mapLabel": "Nothing too hard",
+      "otShort": "Gen 18:14",
+      "ntShort": "Rom 9:9; Lk 1:37",
+      "quotes": [
+        {
+          "text": "“Is anything too hard for the LORD? At the appointed time I will return to you, about this time next year, and Sarah shall have a son.”",
+          "cite": "Genesis 18:14"
+        },
+        {
+          "text": "“For nothing will be impossible with God.”",
+          "cite": "Luke 1:37"
+        }
+      ],
+      "notes": [
+        "Romans 9:8 draws the lesson: “the children of the promise are counted as offspring.” The pattern runs from Sarah’s barren womb to the virgin’s womb (Luke 1:34–37)."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "friend-of-god",
+      "title": "Shall I hide from Abraham?",
+      "summary": "The LORD will not hide His purpose from Abraham, the man He has chosen and in whom all the nations of the earth will be blessed. Scripture later calls Abraham God’s friend. Jesus says to His disciples: I have called you friends, for all that I have heard from my Father I have made known to you.",
+      "otRefs": "Gen 18:17–19; 2 Chr 20:7; Isa 41:8",
+      "otNote": "Shall I hide from Abraham what I am about to do? For I have chosen him.",
+      "ntRefs": "Jas 2:23; John 15:15",
+      "ntNote": "He was called a friend of God; I have called you friends, for all that I have heard from my Father I have made known to you.",
+      "confidence": "suggestive",
+      "confidenceNote": "James 2:23 calls Abraham a friend of God, and Genesis 18:17 shows the LORD sharing His plan with him. Linking this to Christ making the Father known to His friends (John 15:15) is a fitting parallel, not a New Testament citation of Genesis 18.",
+      "threads": [
+        "covenant"
+      ],
+      "canon": "Genesis 18",
+      "order": 203,
+      "mapLabel": "Friend of God",
+      "otShort": "Gen 18:17",
+      "ntShort": "Jas 2:23; Jn 15:15",
+      "quotes": [
+        {
+          "text": "The LORD would not “hide from Abraham what I am about to do.”",
+          "cite": "Genesis 18:17"
+        },
+        {
+          "text": "“I have called you friends, for all that I have heard from my Father I have made known to you.”",
+          "cite": "John 15:15"
+        }
+      ],
+      "notes": [
+        "Abraham is called God’s friend in 2 Chronicles 20:7 and Isaiah 41:8 as well as James 2:23. Genesis 18:18 repeats the promise that all the nations of the earth shall be blessed in him, already mapped at Genesis 12."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "abraham-intercedes",
+      "title": "Abraham stands before the LORD and intercedes",
+      "summary": "Abraham draws near and pleads for Sodom, from fifty righteous down to ten, knowing he is but dust and ashes. In Gerar God calls him a prophet who will pray for Abimelech, and God heals when he prays. Abraham’s intercession is a shadow of Christ, who always lives to make intercession for those who draw near to God through Him.",
+      "otRefs": "Gen 18:22–33; 20:7, 17",
+      "otNote": "Abraham still stood before the LORD and drew near; he is a prophet, and he will pray for you.",
+      "ntRefs": "Heb 7:25; Rom 8:34; 1 John 2:1",
+      "ntNote": "He always lives to make intercession for them; Christ Jesus is interceding for us; we have an advocate with the Father.",
+      "confidence": "strong",
+      "confidenceNote": "Christ’s intercession is explicit in the New Testament. Reading Abraham’s intercession as a shadow of it is a strong and common reading, but the New Testament does not cite Genesis 18 or 20 here.",
+      "threads": [
+        "priest-king"
+      ],
+      "canon": "Genesis 18–20",
+      "order": 204,
+      "mapLabel": "Abraham intercedes",
+      "otShort": "Gen 18:22–33; 20:7",
+      "ntShort": "Heb 7:25; Rom 8:34",
+      "quotes": [
+        {
+          "text": "“Abraham still stood before the LORD.”",
+          "cite": "Genesis 18:22"
+        },
+        {
+          "text": "“He always lives to make intercession for them.”",
+          "cite": "Hebrews 7:25"
+        }
+      ],
+      "notes": [
+        "The shadow falls short: Abraham pleads as one who is “but dust and ashes” (Gen 18:27), and ten righteous are not found. Christ intercedes as “Jesus Christ the righteous,” whose own sacrifice is the ground of His plea (1 John 2:1–2)."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "judge-of-all-earth",
+      "title": "The Judge of all the earth",
+      "summary": "Abraham appeals to the justice of God: Shall not the Judge of all the earth do what is just? The New Testament says that the Father has given all judgment to the Son, and that God has fixed a day on which He will judge the world in righteousness by a man He has appointed and raised from the dead.",
+      "otRefs": "Gen 18:25",
+      "otNote": "Far be it from you to put the righteous to death with the wicked; shall not the Judge of all the earth do what is just?",
+      "ntRefs": "John 5:22, 27; Acts 17:31",
+      "ntNote": "The Father has given all judgment to the Son; he will judge the world in righteousness by a man whom he has appointed.",
+      "confidence": "strong",
+      "confidenceNote": "The New Testament explicitly names Christ as the appointed Judge. It does not quote Genesis 18:25; seeing the Judge of all the earth in Him is a strong reading, especially if the LORD who stands with Abraham is the Son.",
+      "threads": [
+        "judgment-rescue"
+      ],
+      "canon": "Genesis 18",
+      "order": 205,
+      "mapLabel": "Judge of all the earth",
+      "otShort": "Gen 18:25",
+      "ntShort": "Jn 5:22; Acts 17:31",
+      "quotes": [
+        {
+          "text": "“Shall not the Judge of all the earth do what is just?”",
+          "cite": "Genesis 18:25"
+        },
+        {
+          "text": "He “will judge the world in righteousness by a man whom he has appointed.”",
+          "cite": "Acts 17:31"
+        }
+      ],
+      "notes": [
+        "The Judge does what is just, and the cross shows how He can also save: God is “just and the justifier of the one who has faith in Jesus” (Rom 3:26)."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "for-the-righteous",
+      "title": "Spared for the sake of the righteous",
+      "summary": "The LORD agrees to spare the whole city for the sake of fifty righteous, and at last for the sake of ten. Not even ten are found. The gospel goes further than Abraham dared to ask: by the obedience of the one righteous Man the many are made righteous, the righteous for the unrighteous.",
+      "otRefs": "Gen 18:23–32",
+      "otNote": "I will spare the whole place for their sake; for the sake of ten I will not destroy it.",
+      "ntRefs": "Rom 5:19; 1 Pet 3:18",
+      "ntNote": "By the one man’s obedience the many will be made righteous; the righteous for the unrighteous.",
+      "confidence": "suggestive",
+      "confidenceNote": "A contrast many preachers draw from the text. The New Testament does not cite Genesis 18 for it.",
+      "threads": [
+        "justification",
+        "priest-king"
+      ],
+      "canon": "Genesis 18",
+      "order": 206,
+      "mapLabel": "For the sake of the righteous",
+      "otShort": "Gen 18:26, 32",
+      "ntShort": "Rom 5:19; 1 Pet 3:18",
+      "quotes": [
+        {
+          "text": "“For the sake of ten I will not destroy it.”",
+          "cite": "Genesis 18:32"
+        },
+        {
+          "text": "“By the one man’s obedience the many will be made righteous.”",
+          "cite": "Romans 5:19"
+        }
+      ],
+      "notes": [
+        "Isaiah 53:11 foretells the righteous Servant who will “make many to be accounted righteous.”"
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "days-of-lot",
+      "title": "As it was in the days of Lot",
+      "summary": "The LORD rains sulfur and fire on Sodom and Gomorrah, and Abraham sees the smoke go up like the smoke of a furnace. Jesus says the day of His revealing will be like this: people eating and drinking, buying and selling, until the day Lot went out from Sodom. Peter and Jude make Sodom an example of what is coming on the ungodly.",
+      "otRefs": "Gen 19:24–28",
+      "otNote": "The LORD rained on Sodom and Gomorrah sulfur and fire; the smoke went up like the smoke of a furnace.",
+      "ntRefs": "Luke 17:28–30; 2 Pet 2:6; Jude 7",
+      "ntNote": "So will it be on the day when the Son of Man is revealed; an example of what is going to happen to the ungodly.",
+      "confidence": "explicit",
+      "confidenceNote": "Jesus makes this link in Luke 17, and 2 Peter 2 and Jude 7 make Sodom an example.",
+      "threads": [
+        "judgment-rescue",
+        "flood"
+      ],
+      "canon": "Genesis 19",
+      "order": 207,
+      "mapLabel": "Days of Lot",
+      "otShort": "Gen 19:24–25",
+      "ntShort": "Lk 17:28–30; 2 Pet 2:6",
+      "quotes": [
+        {
+          "text": "“The LORD rained on Sodom and Gomorrah sulfur and fire from the LORD out of heaven.”",
+          "cite": "Genesis 19:24"
+        },
+        {
+          "text": "“So will it be on the day when the Son of Man is revealed.”",
+          "cite": "Luke 17:30"
+        }
+      ],
+      "notes": [
+        "Jesus sets the days of Noah and the days of Lot side by side (Luke 17:26–30), and so does Peter (2 Pet 2:5–7)."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "lot-rescued",
+      "title": "The Lord rescues righteous Lot",
+      "summary": "Lot lingers, so the angels seize him and his family by the hand, the LORD being merciful to him, and bring them out before the fire falls. The angel can do nothing until Lot reaches Zoar. Peter calls Lot righteous and draws the lesson: the Lord knows how to rescue the godly from trials and to keep the unrighteous under punishment until the day of judgment.",
+      "otRefs": "Gen 19:12–22, 29",
+      "otNote": "He lingered; the men seized him by the hand, the LORD being merciful to him; God remembered Abraham and sent Lot out.",
+      "ntRefs": "2 Pet 2:7–9",
+      "ntNote": "He rescued righteous Lot; the Lord knows how to rescue the godly from trials.",
+      "confidence": "explicit",
+      "confidenceNote": "2 Peter 2:7–9 names Lot’s rescue and draws the lesson for believers.",
+      "threads": [
+        "judgment-rescue",
+        "justification"
+      ],
+      "canon": "Genesis 19",
+      "order": 208,
+      "mapLabel": "Lot rescued",
+      "otShort": "Gen 19:16, 29",
+      "ntShort": "2 Pet 2:7–9",
+      "quotes": [
+        {
+          "text": "“The men seized him and his wife and his two daughters by the hand, the LORD being merciful to him.”",
+          "cite": "Genesis 19:16"
+        },
+        {
+          "text": "“The Lord knows how to rescue the godly from trials.”",
+          "cite": "2 Peter 2:9"
+        }
+      ],
+      "notes": [
+        "Lot is rescued by mercy, not merit: he lingers, pleads for a small city, and is pulled out by the hand (Gen 19:16–20). Yet Peter calls him “righteous Lot” (2 Pet 2:7).",
+        "Lot is brought out because “God remembered Abraham” (Gen 19:29), the one who had stood before the LORD. That believers are kept for the sake of the One who intercedes for them (Heb 7:25) is a suggestive echo, not stated in the text."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "lots-wife",
+      "title": "Remember Lot’s wife",
+      "summary": "Told to escape for her life and not look back, Lot’s wife looks back and becomes a pillar of salt. Jesus tells His disciples to remember her when the Son of Man is revealed: whoever seeks to preserve his life will lose it, but whoever loses his life will keep it.",
+      "otRefs": "Gen 19:17, 26",
+      "otNote": "Escape for your life; do not look back; she looked back and became a pillar of salt.",
+      "ntRefs": "Luke 17:31–33; 9:62",
+      "ntNote": "Remember Lot’s wife; no one who puts his hand to the plow and looks back is fit for the kingdom of God.",
+      "confidence": "explicit",
+      "confidenceNote": "Jesus Himself points to Lot’s wife in Luke 17:32. Luke 9:62 is a related saying that does not name her.",
+      "threads": [
+        "judgment-rescue"
+      ],
+      "canon": "Genesis 19",
+      "order": 209,
+      "mapLabel": "Remember Lot’s wife",
+      "otShort": "Gen 19:26",
+      "ntShort": "Lk 17:32",
+      "quotes": [
+        {
+          "text": "“But Lot’s wife, behind him, looked back, and she became a pillar of salt.”",
+          "cite": "Genesis 19:26"
+        },
+        {
+          "text": "“Remember Lot’s wife.”",
+          "cite": "Luke 17:32"
+        }
+      ],
+      "notes": [],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "more-bearable-sodom",
+      "title": "More bearable for Sodom",
+      "summary": "Sodom became the byword for judgment. Yet Jesus says it will be more bearable on the day of judgment for the land of Sodom than for the towns that saw His mighty works and did not repent. Greater light brings greater accountability.",
+      "otRefs": "Gen 18:20; 19:24–25",
+      "otNote": "The outcry against Sodom and Gomorrah is great; he overthrew those cities.",
+      "ntRefs": "Matt 10:15; 11:23–24",
+      "ntNote": "It will be more tolerable on the day of judgment for the land of Sodom than for you.",
+      "confidence": "explicit",
+      "confidenceNote": "Jesus Himself makes the comparison.",
+      "threads": [
+        "judgment-rescue"
+      ],
+      "canon": "Genesis 19",
+      "order": 210,
+      "mapLabel": "More bearable for Sodom",
+      "otShort": "Gen 19:24–25",
+      "ntShort": "Mt 10:15; 11:24",
+      "quotes": [
+        {
+          "text": "“If the mighty works done in you had been done in Sodom, it would have remained until this day.”",
+          "cite": "Matthew 11:23"
+        },
+        {
+          "text": "“It will be more tolerable on the day of judgment for the land of Sodom than for you.”",
+          "cite": "Matthew 11:24"
+        }
+      ],
+      "notes": [],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "moab-ammon-line",
+      "title": "Moab and Ammon: grace in the Messiah’s line",
+      "summary": "Lot’s daughters bear Moab and Ben-ammi, fathers of the Moabites and the Ammonites, born of a dark night and later barred from the assembly of the LORD. Yet Ruth the Moabite becomes the great-grandmother of David, and Naamah the Ammonite is the mother of Rehoboam. Matthew’s genealogy of Jesus runs through both.",
+      "otRefs": "Gen 19:30–38; Deut 23:3; Ruth 1:4; 4:13–17; 1 Kgs 14:21",
+      "otNote": "Moab, the father of the Moabites; Ben-ammi, the father of the Ammonites.",
+      "ntRefs": "Matt 1:5–7",
+      "ntNote": "Boaz the father of Obed by Ruth; Solomon the father of Rehoboam.",
+      "confidence": "strong",
+      "confidenceNote": "Matthew 1:5 names Ruth in the genealogy of Jesus, and Ruth 1:4 and 1 Kings 14:21 record that Ruth was a Moabite and Rehoboam’s mother an Ammonite. Reading this as grace reaching into the Messiah’s line is a strong reading; the New Testament does not point back to Genesis 19.",
+      "threads": [
+        "seed"
+      ],
+      "canon": "Genesis 19",
+      "order": 211,
+      "mapLabel": "Moab, Ammon, and Ruth",
+      "otShort": "Gen 19:37–38",
+      "ntShort": "Matt 1:5",
+      "quotes": [
+        {
+          "text": "“The firstborn bore a son and called his name Moab. He is the father of the Moabites to this day.”",
+          "cite": "Genesis 19:37"
+        },
+        {
+          "text": "“Boaz the father of Obed by Ruth, and Obed the father of Jesse.”",
+          "cite": "Matthew 1:5"
+        }
+      ],
+      "notes": [
+        "Deuteronomy 23:3 says no Ammonite or Moabite may enter the assembly of the LORD. Ruth comes in by faith and through a redeemer (Ruth 1:16; 4:14), which the study will trace when it reaches Ruth."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
+      "id": "promised-mother-guarded",
+      "title": "God guards the mother of the promised son",
+      "summary": "Abraham again calls Sarah his sister, and Abimelech takes her. God comes to Abimelech in a dream, keeps him from touching her, and returns her to Abraham, just before Isaac is born. The psalm remembers it: He rebuked kings on their account. Behind it lies the old conflict of Genesis 3:15, which Revelation shows as the dragon standing before the woman to devour her child.",
+      "otRefs": "Gen 20:1–18; Ps 105:14–15",
+      "otNote": "God came to Abimelech in a dream; it was I who kept you from sinning against me; I did not let you touch her.",
+      "ntRefs": "Gal 4:4; Rev 12:4–5",
+      "ntNote": "God sent forth his Son, born of woman; the dragon stood before the woman, but her child was caught up to God.",
+      "confidence": "suggestive",
+      "confidenceNote": "Genesis 20 does not say that the promised line is at stake, and the New Testament does not cite it. Reading God’s protection of Sarah as part of the conflict over the promised seed is a fitting inference, labeled as such.",
+      "threads": [
+        "seed"
+      ],
+      "canon": "Genesis 20",
+      "order": 212,
+      "mapLabel": "The mother guarded",
+      "otShort": "Gen 20:6",
+      "ntShort": "Gal 4:4; Rev 12:4–5",
+      "quotes": [
+        {
+          "text": "“It was I who kept you from sinning against me. Therefore I did not let you touch her.”",
+          "cite": "Genesis 20:6"
+        },
+        {
+          "text": "“The dragon stood before the woman who was about to give birth, so that when she bore her child he might devour it.”",
+          "cite": "Revelation 12:4"
+        }
+      ],
+      "notes": [
+        "Abraham fails here as he did in Egypt (Gen 12:10–20). The promise does not rest on his strength; God keeps it Himself. Abimelech is healed when Abraham prays (Gen 20:17), mapped under Abraham’s intercession."
+      ],
+      "era": "mamre-sodom"
+    },
+    {
       "id": "abrahamic-seed",
       "title": "Abraham’s offspring",
       "summary": "In Abraham’s offspring all the nations of the earth shall be blessed. Paul reads that promise as the gospel announced in advance, and as the singular Seed, who is Christ.",
@@ -1908,7 +2311,7 @@
       ],
       "era": "promised-seed",
       "canon": "Genesis 22",
-      "order": 200,
+      "order": 230,
       "mapLabel": "Abraham’s offspring",
       "otShort": "Gen 22:18",
       "ntShort": "Gal 3:8, 16",
@@ -1937,7 +2340,7 @@
       ],
       "era": "promised-seed",
       "canon": "Genesis 49",
-      "order": 210,
+      "order": 240,
       "mapLabel": "Judah’s scepter",
       "otShort": "Gen 49:10",
       "ntShort": "Rev 5:5",
@@ -2215,6 +2618,74 @@
     {
       "from": "stars-offspring",
       "to": "abrahamic-seed"
+    },
+    {
+      "from": "isaac-promise",
+      "to": "nothing-too-hard"
+    },
+    {
+      "from": "angel-of-the-lord",
+      "to": "lord-at-mamre"
+    },
+    {
+      "from": "lord-at-mamre",
+      "to": "nothing-too-hard"
+    },
+    {
+      "from": "lord-at-mamre",
+      "to": "friend-of-god"
+    },
+    {
+      "from": "friend-of-god",
+      "to": "abraham-intercedes"
+    },
+    {
+      "from": "priest-forever",
+      "to": "abraham-intercedes"
+    },
+    {
+      "from": "abraham-intercedes",
+      "to": "judge-of-all-earth"
+    },
+    {
+      "from": "abraham-intercedes",
+      "to": "for-the-righteous"
+    },
+    {
+      "from": "judge-of-all-earth",
+      "to": "days-of-lot"
+    },
+    {
+      "from": "days-of-noah",
+      "to": "days-of-lot"
+    },
+    {
+      "from": "days-of-lot",
+      "to": "lot-rescued"
+    },
+    {
+      "from": "days-of-lot",
+      "to": "lots-wife"
+    },
+    {
+      "from": "days-of-lot",
+      "to": "more-bearable-sodom"
+    },
+    {
+      "from": "lot-rescued",
+      "to": "moab-ammon-line"
+    },
+    {
+      "from": "moab-ammon-line",
+      "to": "judah-scepter"
+    },
+    {
+      "from": "nothing-too-hard",
+      "to": "promised-mother-guarded"
+    },
+    {
+      "from": "promised-mother-guarded",
+      "to": "abrahamic-seed"
     }
   ],
   "overviewNodes": [
@@ -2282,6 +2753,11 @@
       "id": "ov-faith",
       "label": "Faith and the covenant",
       "detail": "Gen 15–17; Rom 4; Gal 3–4"
+    },
+    {
+      "id": "ov-mamre",
+      "label": "Intercession and judgment",
+      "detail": "Gen 18–20; Luke 17; 2 Pet 2"
     },
     {
       "id": "ov-abraham",
@@ -2355,8 +2831,17 @@
     },
     {
       "from": "ov-faith",
+      "to": "ov-mamre"
+    },
+    {
+      "from": "ov-mamre",
       "to": "ov-abraham"
+    },
+    {
+      "from": "ov-noah",
+      "to": "ov-mamre",
+      "label": "days of Noah and Lot"
     }
   ],
-  "patternCount": 61
+  "patternCount": 73
 }

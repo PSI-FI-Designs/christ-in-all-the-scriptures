@@ -87,7 +87,7 @@
   "title": "Kristus i alle Skrifterne",
   "subtitle": "Et typologikort",
   "summary": "Et levende kort over forbilleder, motiver og forudskygninger af Kristus, fra Første Mosebog og fremad, med forankringer i Det Gamle Testamente, opfyldelser i Det Nye Testamente og en ærlig sikkerhedsmærkning på hver forbindelse. Et reformert baptistisk studium efter bekendelsen af 1689, opdateret undervejs.",
-  "asOfNote": "Pr. 1. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–17, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Hagar og Sara samt omskærelsen, med de senere løfter til Abraham og Juda allerede fulgt forud. Studiet fortsætter med Herrens besøg hos Abraham i 1 Mosebog 18.",
+  "asOfNote": "Pr. 2. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–20, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, Abrahams forbøn samt dommen over Sodoma og Lots redning, med de senere løfter til Abraham og Juda allerede fulgt forud. Studiet fortsætter med Isaks fødsel i 1 Mosebog 21.",
   "quote": {
    "text": "i alle Skrifterne det, som handlede om ham."
   },
@@ -119,6 +119,7 @@
   "enoch-flood": "Enok og syndfloden (1 Mos 5–9)",
   "babel-abram": "Babel, Abram og Melkisedek (1 Mos 10–14)",
   "abraham-covenant": "Tro, Hagar og omskærelse (1 Mos 15–17)",
+  "mamre-sodom": "Mamre, Sodoma og Gerar (1 Mos 18–20)",
   "promised-seed": "Det lovede afkom (1 Mos 22, 49)"
  },
  "threads": {
@@ -177,6 +178,10 @@
   "christophany": {
    "label": "Herrens Engel",
    "traces": "Herrens Engel, som taler som Gud, læst af mange reformerte fortolkere som Sønnen før hans menneskevordelse (Joh 1:18)."
+  },
+  "judgment-rescue": {
+   "label": "Dom og redning",
+   "traces": "Dommeren over den ganske jord, Noas og Lots dage som mønstre for den dag, Menneskesønnen åbenbares, og Herren, som udfrier de gudfrygtige (Luk 17:26–32; 2 Pet 2:5–9)."
   }
  },
  "overviewNodes": {
@@ -232,6 +237,10 @@
    "label": "Troen og pagten",
    "detail": "1 Mos 15–17; Rom 4; Gal 3–4"
   },
+  "ov-mamre": {
+   "label": "Forbøn og dom",
+   "detail": "1 Mos 18–20; Luk 17; 2 Pet 2"
+  },
   "ov-abraham": {
    "label": "Abraham og Juda",
    "detail": "1 Mos 22:18; 49:10 — allerede fulgt forud"
@@ -241,7 +250,8 @@
   "two cities": "to byer",
   "rest": "hvile",
   "new creation": "ny skabelse",
-  "seed line": "afkomslinje"
+  "seed line": "afkomslinje",
+  "days of Noah and Lot": "Noas og Lots dage"
  },
  "words": {
   "Adam": "Adam",
@@ -1421,6 +1431,183 @@
     "»Og uden at blive svag i Troen saa han paa sit eget allerede udlevede Legeme (han var nær hundrede Aar) og paa, at Saras Moderliv var udlevet.«"
    ]
   },
+  "lord-at-mamre": {
+   "title": "Herren åbenbarer sig ved Mamre",
+   "mapLabel": "Herren ved Mamre",
+   "summary": "Herren åbenbarer sig for Abraham i Mamre lund, mens tre mænd står for ham. Abraham sætter et måltid for dem, Herren gentager løftet om en søn, og da de to mænd går videre mod Sodoma, bliver Abraham endnu stående for Herrens åsyn. Mange reformerte fortolkere ser her Sønnen før hans menneskevordelse, ham, som sagde: Førend Abraham blev til, har jeg været.",
+   "otNote": "Herren åbenbaredes for ham i Mamre lund; tre mænd stod for ham; Abraham blev endnu stående for Herrens åsyn.",
+   "ntNote": "Abraham frydede sig til at se min dag; førend Abraham blev til, har jeg været; nogle har uden at vide det haft engle til gæster.",
+   "confidenceNote": "En udbredt reformert læsning: Herren, som bliver og taler med Abraham, er forskellig fra de to engle, der når Sodoma (1 Mos 19:1). Det Nye Testamente kalder ikke 1 Mosebog 18 en åbenbarelse af Kristus; Hebræerbrevet 13:2 hentyder til gæstfriheden.",
+   "notes": [
+    "Tre mænd kommer (1 Mos 18:2). To går videre mod Sodoma, mens Abraham endnu står for Herrens åsyn (18:22), og to engle når derhen om aftenen (19:1). Herren, som spiser ved Abrahams telt, er Dommeren, der farer ned for at se Sodoma (18:21)."
+   ],
+   "quotes": [
+    "»Og Herren aabenbaredes for ham i Mamre Lund, og han sad i sit Telts Dør, der Dagen var hed.«",
+    "»Sandelig, sandelig, siger jeg eder, førend Abraham blev til, har jeg været.«"
+   ]
+  },
+  "nothing-too-hard": {
+   "title": "Skulle nogen ting være underlig for Herren?",
+   "mapLabel": "Intet for underligt",
+   "summary": "Sara ler ad løftet, fordi hun og Abraham er gamle. Herren svarer: Skulle nogen ting være underlig for Herren? Til den bestemte tid skal Sara have en søn. Paulus citerer dette løfte i Romerbrevet 9 for at vise, at forjættelsens børn regnes for sæd, og Gabriels ord til Maria genlyder af det: intet vil være umuligt for Gud.",
+   "otNote": "Sara lo; skulle nogen ting være underlig for Herren? Til den bestemte tid skal Sara have en søn.",
+   "ntNote": "Dette er forjættelsesordet; Sara fik kraft til at undfange; intet vil være umuligt for Gud.",
+   "confidenceNote": "Romerbrevet 9:9 citerer løftet fra 1 Mosebog 18:10 og 18:14. Lukasevangeliet 1:37 er et nært ordret ekko af 1 Mosebog 18:14 (endnu nærmere i Det Gamle Testamente på græsk), ikke et formelt citat.",
+   "notes": [
+    "Romerbrevet 9:8 drager konklusionen: »Forjættelsens Børn regnes for Sæd.« Mønsteret går fra Saras ufrugtbare moderliv til jomfruens moderliv (Lukasevangeliet 1:34–37)."
+   ],
+   "quotes": [
+    "»Skulde nogen Ting være underlig for Herren? til den bestemte Tid vil jeg komme til dig igen, ved denne Aarsens Tid, og Sara skal have en Søn.«",
+    "»Thi intet vil være umuligt for Gud.«"
+   ]
+  },
+  "friend-of-god": {
+   "title": "Skulle jeg dølge for Abraham?",
+   "mapLabel": "Guds ven",
+   "summary": "Herren vil ikke skjule sin plan for Abraham, den mand, han har udvalgt, og i hvem alle jordens folk skal velsignes. Skriften kalder siden Abraham Guds ven. Jesus siger til sine disciple: Eder har jeg kaldt venner; thi alt det, som jeg har hørt af min Fader, har jeg kundgjort eder.",
+   "otNote": "Skulle jeg dølge for Abraham det, jeg gør? For jeg har udvalgt ham.",
+   "ntNote": "Han blev kaldet Guds ven; eder har jeg kaldt venner, thi alt det, som jeg har hørt af min Fader, har jeg kundgjort eder.",
+   "confidenceNote": "Jakobsbrevet 2:23 kalder Abraham Guds ven, og 1 Mosebog 18:17 viser Herren, der deler sin plan med ham. At knytte dette til Kristus, der kundgør Faderen for sine venner (Johannesevangeliet 15:15), er en passende parallel, ikke et citat af 1 Mosebog 18 i Det Nye Testamente.",
+   "notes": [
+    "Abraham kaldes Guds ven i 2 Krønikebog 20:7 og Esajas 41:8 såvel som i Jakobsbrevet 2:23. 1 Mosebog 18:18 gentager løftet om, at alle jordens folk skal velsignes i ham, som allerede er kortlagt ved 1 Mosebog 12."
+   ],
+   "quotes": [
+    "Herren sagde: »Skulde jeg dølge for Abraham det, jeg gør?«",
+    "»Eder har jeg kaldt Venner; thi alt det, som jeg har hørt af min Fader, har jeg kundgjort eder.«"
+   ]
+  },
+  "abraham-intercedes": {
+   "title": "Abraham står for Herrens åsyn og går i forbøn",
+   "mapLabel": "Abraham går i forbøn",
+   "summary": "Abraham træder frem og beder for Sodoma, fra halvtreds retfærdige ned til ti, vel vidende at han er støv og aske. I Gerar kalder Gud ham en profet, som skal bede for Abimelek, og Gud helbreder, da han beder. Abrahams forbøn er en skygge af Kristus, som lever altid til at gå i forbøn for dem, der kommer til Gud ved ham.",
+   "otNote": "Abraham blev endnu stående for Herrens åsyn og trådte frem; han er en profet, og han skal bede for dig.",
+   "ntNote": "Han lever altid til at gå i forbøn for dem; Kristus går i forbøn for os; vi har en talsmand hos Faderen.",
+   "confidenceNote": "Kristi forbøn er udtrykkelig i Det Nye Testamente. At læse Abrahams forbøn som en skygge af den er en stærk og almindelig læsning, men Det Nye Testamente citerer ikke 1 Mosebog 18 eller 20 her.",
+   "notes": [
+    "Skyggen rækker ikke helt: Abraham beder som en, der er »Støv og Aske« (1 Mos 18:27), og ti retfærdige findes ikke. Kristus går i forbøn som »Jesus Kristus, den retfærdige«, hvis eget offer er grundlaget for hans bøn (1 Johannesbrev 2:1–2)."
+   ],
+   "quotes": [
+    "»Men Abraham blev endnu staaende for Herrens Aasyn.«",
+    "»Efterdi han lever altid til at gaa i Forbøn for dem.«"
+   ]
+  },
+  "judge-of-all-earth": {
+   "title": "Dommeren over den ganske jord",
+   "mapLabel": "Den ganske jords dommer",
+   "summary": "Abraham appellerer til Guds retfærdighed: Den, som dømmer den ganske jord, skulle han ikke gøre ret? Det Nye Testamente siger, at Faderen har givet Sønnen hele dommen, og at Gud har fastsat en dag, på hvilken han vil dømme verden med retfærdighed ved en mand, som han har beskikket og oprejst fra de døde.",
+   "otNote": "Det være langt fra dig at slå den retfærdige ihjel med den ugudelige; den, som dømmer den ganske jord, skulle han ikke gøre ret?",
+   "ntNote": "Faderen har givet Sønnen hele dommen; han vil dømme jorderige med retfærdighed ved en mand, som han har beskikket dertil.",
+   "confidenceNote": "Det Nye Testamente nævner udtrykkeligt Kristus som den beskikkede Dommer. Det citerer ikke 1 Mosebog 18:25; at se den ganske jords Dommer i ham er en stærk læsning, især hvis Herren, som står hos Abraham, er Sønnen.",
+   "notes": [
+    "Dommeren gør ret, og korset viser, hvordan han også kan frelse: Gud kan »være retfærdig og retfærdiggøre den, som er af Tro paa Jesus« (Rom 3:26)."
+   ],
+   "quotes": [
+    "»Den, som dømmer den ganske Jord, skulde han ikke gøre Ret?«",
+    "Han »vil dømme Jorderige med Retfærdighed ved en Mand, som han har beskikket dertil«."
+   ]
+  },
+  "for-the-righteous": {
+   "title": "Sparet for de retfærdiges skyld",
+   "mapLabel": "For de retfærdiges skyld",
+   "summary": "Herren går med til at spare hele byen for halvtreds retfærdiges skyld og til sidst for tis skyld. Ikke engang ti findes. Evangeliet går længere, end Abraham turde bede om: ved den ene retfærdige mands lydighed bliver de mange til retfærdige, en retfærdig for uretfærdige.",
+   "otNote": "Jeg vil spare hele stedet for deres skyld; jeg vil ikke ødelægge den for de tis skyld.",
+   "ntNote": "Ved den enes lydighed skal de mange blive til retfærdige; en retfærdig for uretfærdige.",
+   "confidenceNote": "En kontrast, som mange prædikanter drager af teksten. Det Nye Testamente citerer ikke 1 Mosebog 18 for den.",
+   "notes": [
+    "Esajas 53:11 forudsiger den retfærdige Tjener: »naar han kendes, skal min retfærdige Tjener retfærdiggøre de mange«."
+   ],
+   "quotes": [
+    "»Jeg vil ikke ødelægge den for de tis Skyld.«",
+    "»Saa skulle ogsaa ved den enes Lydighed de mange blive til retfærdige.«"
+   ]
+  },
+  "days-of-lot": {
+   "title": "Som det skete i Lots dage",
+   "mapLabel": "Lots dage",
+   "summary": "Herren lader svovl og ild regne over Sodoma og Gomorra, og Abraham ser røgen stige op som røgen fra en ovn. Jesus siger, at den dag, han åbenbares, skal være sådan: folk spiste og drak, købte og solgte, indtil den dag, da Lot gik ud af Sodoma. Peter og Judas sætter Sodoma til et eksempel på, hvad der kommer over de ugudelige.",
+   "otNote": "Herren lod regne svovl og ild over Sodoma og Gomorra; røgen steg op som røgen fra en ovn.",
+   "ntNote": "Sådan skal det være på den dag, da Menneskesønnen åbenbares; sat til forbillede for dem, som ville leve ugudeligt.",
+   "confidenceNote": "Jesus drager selv denne forbindelse i Lukasevangeliet 17, og 2 Petersbrev 2 og Judasbrevet 7 sætter Sodoma til et eksempel.",
+   "notes": [
+    "Jesus stiller Noas dage og Lots dage side om side (Lukasevangeliet 17:26–30), og det gør Peter også (2 Pet 2:5–7)."
+   ],
+   "quotes": [
+    "»Herren lod regne over Sodoma og over Gomorra Svovl og Ild, fra Herren af Himmelen.«",
+    "»Paa samme Maade skal det være paa den Dag, da Menneskesønnen aabenbares.«"
+   ]
+  },
+  "lot-rescued": {
+   "title": "Herren udfrier den retfærdige Lot",
+   "mapLabel": "Lot udfriet",
+   "summary": "Lot tøver, så englene tager ham og hans familie ved hånden, fordi Herren ville spare ham, og fører dem ud, før ilden falder. Englen kan intet gøre, før Lot når Zoar. Peter kalder Lot retfærdig og drager konklusionen: Herren ved at udfri gudfrygtige af fristelse og at bevogte uretfærdige til dommens dag.",
+   "otNote": "Han tøvede; mændene tog ham ved hånden, fordi Herren ville spare ham; Gud kom Abraham i hu og lod Lot føre ud.",
+   "ntNote": "Han udfriede den retfærdige Lot; Herren ved at udfri gudfrygtige af fristelse.",
+   "confidenceNote": "2 Petersbrev 2:7–9 nævner Lots redning og drager konklusionen for de troende.",
+   "notes": [
+    "Lot reddes af barmhjertighed, ikke af fortjeneste: han tøver, beder om en lille by og trækkes ud ved hånden (1 Mos 19:16–20). Alligevel kalder Peter ham »den retfærdige Lot« (2 Pet 2:7).",
+    "Lot føres ud, fordi »Gud kom Abraham i Hu« (1 Mos 19:29), ham, som havde stået for Herrens åsyn. At de troende bevares for hans skyld, som går i forbøn for dem (Hebr 7:25), er et antydet ekko, som teksten ikke siger."
+   ],
+   "quotes": [
+    "»Da toge Mændene ham ved Haanden og hans Hustru ved Haanden og hans to Døtre ved Haanden, fordi Herren vilde spare ham.«",
+    "Herren ved »at udfri gudfrygtige af Fristelse«."
+   ]
+  },
+  "lots-wife": {
+   "title": "Kommer Lots hustru i hu",
+   "mapLabel": "Lots hustru",
+   "summary": "Hun får besked på at frelse sit liv og ikke se sig tilbage, men Lots hustru ser sig tilbage og bliver en saltstøtte. Jesus siger til sine disciple, at de skal komme hende i hu, når Menneskesønnen åbenbares: den, som søger at frelse sit liv, skal miste det, og den, som mister det, skal bevare det.",
+   "otNote": "Frels dit liv; se ikke bag dig; hun så sig tilbage og blev en saltstøtte.",
+   "ntNote": "Kommer Lots hustru i hu; ingen, som lægger sin hånd på ploven og ser tilbage, er vel skikket for Guds rige.",
+   "confidenceNote": "Jesus peger selv på Lots hustru i Lukasevangeliet 17:32. Lukasevangeliet 9:62 er et beslægtet ord, som ikke nævner hende.",
+   "notes": [],
+   "quotes": [
+    "»Da saa hans Hustru om bag ham og blev en Saltstøtte.«",
+    "»Kommer Loths Hustru i Hu!«"
+   ]
+  },
+  "more-bearable-sodom": {
+   "title": "Tåleligere for Sodoma",
+   "mapLabel": "Tåleligere for Sodoma",
+   "summary": "Sodoma blev selve billedet på dom. Alligevel siger Jesus, at det skal gå Sodomas land tåleligere på dommens dag end de byer, som så hans kraftige gerninger og ikke omvendte sig. Større lys giver større ansvar.",
+   "otNote": "Skriget over Sodoma og Gomorra er stort; han omstyrtede de stæder.",
+   "ntNote": "Det skal gå Sodomas land tåleligere på dommens dag end dig.",
+   "confidenceNote": "Jesus drager selv sammenligningen.",
+   "notes": [],
+   "quotes": [
+    "»Dersom de kraftige Gerninger, som ere skete i dig, vare skete i Sodoma, da var den bleven staaende indtil denne Dag.«",
+    "»Det skal gaa Sodomas Land taaleligere paa Dommens Dag end dig.«"
+   ]
+  },
+  "moab-ammon-line": {
+   "title": "Moab og Ammon: nåde i Messias’ slægtslinje",
+   "mapLabel": "Moab, Ammon og Ruth",
+   "summary": "Lots døtre føder Moab og Ben-Ammi, fædre til moabitterne og ammonitterne, født af en mørk nat og siden udelukket fra Herrens forsamling. Alligevel bliver moabitten Ruth oldemor til David, og ammonitten Naema er mor til Roboam. Matthæus’ slægtstavle for Jesus går gennem dem begge.",
+   "otNote": "Moab, moabitternes fader; Ben-Ammi, Ammons børns fader.",
+   "ntNote": "Boas avlede Obed med Ruth; Salomo avlede Roboam.",
+   "confidenceNote": "Matthæusevangeliet 1:5 nævner Ruth i Jesu slægtstavle, og Ruths Bog 1:4 og 1 Kongebog 14:21 oplyser, at Ruth var moabit, og at Roboams mor var ammonit. At læse dette som nåde, der når ind i Messias’ slægtslinje, er en stærk læsning; Det Nye Testamente peger ikke tilbage på 1 Mosebog 19.",
+   "notes": [
+    "5 Mosebog 23:3 siger, at ingen ammonit eller moabit må komme ind i Herrens forsamling. Ruth kommer ind ved tro og ved en løser (Ruth 1:16; 4:14), hvilket studiet vil følge, når det når til Ruths Bog."
+   ],
+   "quotes": [
+    "»Og den førstefødte fødte en Søn, og hun kaldte hans Navn Moab; han er de Moabiters Fader indtil denne Dag.«",
+    "»Og Boas avlede Obed med Ruth; og Obed avlede Isaj.«"
+   ]
+  },
+  "promised-mother-guarded": {
+   "title": "Gud vogter den lovede søns mor",
+   "mapLabel": "Moderen bevaret",
+   "summary": "Abraham kalder igen Sara sin søster, og Abimelek tager hende. Gud kommer til Abimelek i en drøm, hindrer ham i at røre hende og giver hende tilbage til Abraham, lige før Isak bliver født. Salmen husker det: han revsede konger for deres skyld. Bag det ligger den gamle kamp fra 1 Mosebog 3:15, som Johannes’ Åbenbaring viser som dragen, der står foran kvinden for at sluge hendes barn.",
+   "otNote": "Gud kom til Abimelek i en drøm; jeg har forhindret dig i at synde mod mig; jeg har ikke tilstedt dig at røre ved hende.",
+   "ntNote": "Gud udsendte sin Søn, født af en kvinde; dragen stod foran kvinden, men hendes barn blev bortrykket til Gud.",
+   "confidenceNote": "1 Mosebog 20 siger ikke, at den lovede slægtslinje står på spil, og Det Nye Testamente citerer det ikke. At læse Guds beskyttelse af Sara som en del af kampen om det lovede afkom er en passende slutning, mærket som sådan.",
+   "notes": [
+    "Abraham svigter her, som han gjorde i Egypten (1 Mos 12:10–20). Løftet hviler ikke på hans styrke; Gud holder det selv. Abimelek helbredes, da Abraham beder (1 Mos 20:17), kortlagt under Abrahams forbøn."
+   ],
+   "quotes": [
+    "»Derfor har jeg ogsaa forhindret dig, at du ikke skulde synde mod mig, derfor har jeg ikke tilstedt dig at røre ved hende.«",
+    "»Og Dragen stod foran Kvinden, som skulde føde, for at sluge hendes Barn, naar hun havde født det.«"
+   ]
+  },
   "abrahamic-seed": {
    "title": "Abrahams afkom",
    "mapLabel": "Abrahams afkom",
@@ -1451,10 +1638,10 @@
   }
  },
  "_src": {
-  "about": "f7ca7fa46c",
-  "asOfNote": "4ecd556218",
+  "about": "7ddff0105f",
+  "asOfNote": "f7205c3fa7",
   "summary": "1842baf56d",
-  "structure": "97a85d9bf0",
+  "structure": "5841371e04",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -1515,6 +1702,18 @@
    "circumcision-heart": "b49942c459",
    "eighth-day": "95c25c9c90",
    "isaac-promise": "d95e58037c",
+   "lord-at-mamre": "aa0468b43b",
+   "nothing-too-hard": "1e9b8edeb8",
+   "friend-of-god": "67550a4b81",
+   "abraham-intercedes": "a95d9a8a66",
+   "judge-of-all-earth": "c4f0407a12",
+   "for-the-righteous": "7132b3ac94",
+   "days-of-lot": "ae65576dd9",
+   "lot-rescued": "4cd2aa194c",
+   "lots-wife": "e7e0a4c8d6",
+   "more-bearable-sodom": "e6a7534053",
+   "moab-ammon-line": "e726e960e8",
+   "promised-mother-guarded": "92af3a9892",
    "abrahamic-seed": "1fc9e305ae",
    "judah-scepter": "49e8e94d1f"
   }

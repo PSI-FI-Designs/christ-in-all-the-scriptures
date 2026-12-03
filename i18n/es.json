@@ -87,7 +87,7 @@
   "title": "Cristo en todas las Escrituras",
   "subtitle": "Un mapa tipológico",
   "summary": "Un mapa vivo de tipos, motivos y prefiguraciones de Cristo, desde el Génesis en adelante, con anclas en el Antiguo Testamento, cumplimientos en el Nuevo Testamento y una etiqueta honesta de confianza en cada vínculo. Un estudio bautista reformado de 1689, actualizado a medida que avanzamos.",
-  "asOfNote": "Al 1 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–17, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, Agar y Sara, y la circuncisión, con las promesas posteriores a Abraham y a Judá ya trazadas de antemano. El estudio continúa con la visita de Jehová a Abraham en Génesis 18.",
+  "asOfNote": "Al 2 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–20, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, la intercesión de Abraham, y el juicio de Sodoma y el rescate de Lot, con las promesas posteriores a Abraham y a Judá ya trazadas de antemano. El estudio continúa con el nacimiento de Isaac en Génesis 21.",
   "quote": {
    "text": "en todas las Escrituras lo que de él decían."
   },
@@ -119,6 +119,7 @@
   "enoch-flood": "Enoc y el diluvio (Gén 5–9)",
   "babel-abram": "Babel, Abram y Melquisedec (Gén 10–14)",
   "abraham-covenant": "Fe, Agar y circuncisión (Gén 15–17)",
+  "mamre-sodom": "Mamre, Sodoma y Gerar (Gén 18–20)",
   "promised-seed": "La simiente prometida (Gén 22, 49)"
  },
  "threads": {
@@ -177,6 +178,10 @@
   "christophany": {
    "label": "El ángel de Jehová",
    "traces": "El ángel de Jehová que habla como Dios, leído por muchos intérpretes reformados como el Hijo antes de su encarnación (Jn 1:18)."
+  },
+  "judgment-rescue": {
+   "label": "Juicio y rescate",
+   "traces": "El Juez de toda la tierra, los días de Noé y de Lot como patrones del día en que el Hijo del hombre se manifestará, y el Señor que libra a los piadosos (Lc 17:26–32; 2 Pe 2:5–9)."
   }
  },
  "overviewNodes": {
@@ -232,6 +237,10 @@
    "label": "La fe y el pacto",
    "detail": "Gén 15–17; Ro 4; Gál 3–4"
   },
+  "ov-mamre": {
+   "label": "Intercesión y juicio",
+   "detail": "Gén 18–20; Lc 17; 2 Pe 2"
+  },
   "ov-abraham": {
    "label": "Abraham y Judá",
    "detail": "Gén 22:18; 49:10 — ya trazado de antemano"
@@ -241,7 +250,8 @@
   "two cities": "dos ciudades",
   "rest": "reposo",
   "new creation": "nueva creación",
-  "seed line": "línea de la simiente"
+  "seed line": "línea de la simiente",
+  "days of Noah and Lot": "días de Noé y de Lot"
  },
  "words": {
   "Adam": "Adán",
@@ -1414,6 +1424,183 @@
     "“Y no se enflaqueció en la fe, ni consideró su cuerpo ya muerto (siendo ya de casi cien años), ni la matriz muerta de Sara”."
    ]
   },
+  "lord-at-mamre": {
+   "title": "Jehová se aparece en Mamre",
+   "mapLabel": "Jehová en Mamre",
+   "summary": "Jehová se aparece a Abraham en el valle de Mamre mientras tres varones están junto a él. Abraham les sirve una comida, Jehová repite la promesa de un hijo, y cuando los dos varones siguen hacia Sodoma, Abraham está aún delante de Jehová. Muchos intérpretes reformados ven aquí al Hijo antes de su encarnación, el que dijo: Antes que Abraham fuese, yo soy.",
+   "otNote": "Jehová se le apareció en el valle de Mamre; tres varones estaban junto a él; Abraham estaba aún delante de Jehová.",
+   "ntNote": "Abraham se gozó por ver mi día; antes que Abraham fuese, yo soy; algunos, sin saberlo, hospedaron ángeles.",
+   "confidenceNote": "Una lectura reformada muy extendida: Jehová, que se queda y habla con Abraham, es distinto de los dos ángeles que llegan a Sodoma (Gén 19:1). El Nuevo Testamento no nombra Génesis 18 como una aparición de Cristo; Hebreos 13:2 alude a la hospitalidad.",
+   "notes": [
+    "Llegan tres varones (Gén 18:2). Dos siguen hacia Sodoma mientras Abraham está aún delante de Jehová (18:22), y dos ángeles llegan allí a la caída de la tarde (19:1). Jehová, que come en la tienda de Abraham, es el Juez que desciende a ver Sodoma (18:21)."
+   ],
+   "quotes": [
+    "“Y aparecióle Jehová en el valle de Mamre, estando él sentado á la puerta de su tienda en el calor del día”.",
+    "“De cierto, de cierto os digo: Antes que Abraham fuese, yo soy”."
+   ]
+  },
+  "nothing-too-hard": {
+   "title": "¿Hay para Dios alguna cosa difícil?",
+   "mapLabel": "Nada es difícil para Dios",
+   "summary": "Sara se ríe de la promesa porque ella y Abraham son viejos. Jehová responde: ¿Hay para Dios alguna cosa difícil? Al tiempo señalado Sara tendrá un hijo. Pablo cita esta promesa en Romanos 9 para mostrar que los hijos de la promesa son contados en la generación, y la palabra de Gabriel a María la recuerda: ninguna cosa es imposible para Dios.",
+   "otNote": "Sara se rió; ¿hay para Dios alguna cosa difícil? Al tiempo señalado Sara tendrá un hijo.",
+   "ntNote": "Esta es la palabra de la promesa; Sara recibió fuerza para concebir; ninguna cosa es imposible para Dios.",
+   "confidenceNote": "Romanos 9:9 cita la promesa de Génesis 18:10 y 18:14. Lucas 1:37 es un eco verbal cercano de Génesis 18:14 (aún más cercano en el Antiguo Testamento griego), no una cita formal.",
+   "notes": [
+    "Romanos 9:8 saca la lección: “los que son hijos de la promesa, son contados en la generación”. El patrón va del vientre estéril de Sara al vientre de la virgen (Lucas 1:34–37)."
+   ],
+   "quotes": [
+    "“¿Hay para Dios alguna cosa difícil? Al tiempo señalado volveré á ti, según el tiempo de la vida, y Sara tendrá un hijo”.",
+    "“Porque ninguna cosa es imposible para Dios”."
+   ]
+  },
+  "friend-of-god": {
+   "title": "¿Encubriré yo a Abraham?",
+   "mapLabel": "Amigo de Dios",
+   "summary": "Jehová no quiere encubrir su propósito a Abraham, el hombre que ha escogido y en quien serán benditas todas las gentes de la tierra. Más adelante la Escritura llama a Abraham amigo de Dios. Jesús dice a sus discípulos: os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.",
+   "otNote": "¿Encubriré yo a Abraham lo que voy a hacer? Porque yo lo he escogido.",
+   "ntNote": "Fue llamado amigo de Dios; os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.",
+   "confidenceNote": "Santiago 2:23 llama a Abraham amigo de Dios, y Génesis 18:17 muestra a Jehová compartiendo su plan con él. Unir esto a Cristo que da a conocer al Padre a sus amigos (Juan 15:15) es un paralelo armonioso, no una cita de Génesis 18 en el Nuevo Testamento.",
+   "notes": [
+    "Abraham es llamado amigo de Dios en 2 Crónicas 20:7 e Isaías 41:8, además de Santiago 2:23. Génesis 18:18 repite la promesa de que en él serán benditas todas las gentes de la tierra, ya trazada en Génesis 12."
+   ],
+   "quotes": [
+    "Jehová no quiso encubrir á Abraham “lo que voy á hacer”.",
+    "“Os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias”."
+   ]
+  },
+  "abraham-intercedes": {
+   "title": "Abraham está delante de Jehová e intercede",
+   "mapLabel": "Abraham intercede",
+   "summary": "Abraham se acerca y ruega por Sodoma, desde cincuenta justos hasta diez, sabiendo que es polvo y ceniza. En Gerar Dios lo llama profeta que orará por Abimelech, y Dios sana cuando él ora. La intercesión de Abraham es una sombra de Cristo, que vive siempre para interceder por los que por él se allegan a Dios.",
+   "otNote": "Abraham estaba aún delante de Jehová y se acercó; es profeta, y orará por ti.",
+   "ntNote": "Vive siempre para interceder por ellos; Cristo intercede por nosotros; abogado tenemos para con el Padre.",
+   "confidenceNote": "La intercesión de Cristo es explícita en el Nuevo Testamento. Leer la intercesión de Abraham como una sombra de ella es una lectura sólida y común, pero el Nuevo Testamento no cita Génesis 18 ni 20 aquí.",
+   "notes": [
+    "La sombra se queda corta: Abraham ruega como quien es “polvo y ceniza” (Gén 18:27), y no se hallan diez justos. Cristo intercede como “Jesucristo el justo”, cuyo propio sacrificio es el fundamento de su ruego (1 Juan 2:1–2)."
+   ],
+   "quotes": [
+    "“Abraham estaba aún delante de Jehová”.",
+    "“Viviendo siempre para interceder por ellos”."
+   ]
+  },
+  "judge-of-all-earth": {
+   "title": "El Juez de toda la tierra",
+   "mapLabel": "Juez de toda la tierra",
+   "summary": "Abraham apela a la justicia de Dios: El juez de toda la tierra, ¿no ha de hacer lo que es justo? El Nuevo Testamento dice que el Padre dio todo el juicio al Hijo, y que Dios ha establecido un día en el cual juzgará al mundo con justicia por aquel varón que determinó y levantó de los muertos.",
+   "otNote": "Lejos de ti hacer morir al justo con el impío; el juez de toda la tierra, ¿no ha de hacer lo que es justo?",
+   "ntNote": "El Padre dio todo el juicio al Hijo; ha de juzgar al mundo con justicia por aquel varón al cual determinó.",
+   "confidenceNote": "El Nuevo Testamento nombra explícitamente a Cristo como el Juez señalado. No cita Génesis 18:25; ver en él al Juez de toda la tierra es una lectura sólida, sobre todo si Jehová, que está con Abraham, es el Hijo.",
+   "notes": [
+    "El Juez hace lo que es justo, y la cruz muestra cómo puede también salvar: Dios es “el justo, y el que justifica al que es de la fe de Jesús” (Ro 3:26)."
+   ],
+   "quotes": [
+    "“El juez de toda la tierra, ¿no ha de hacer lo que es justo?”",
+    "Él “ha de juzgar al mundo con justicia, por aquel varón al cual determinó”."
+   ]
+  },
+  "for-the-righteous": {
+   "title": "Perdonada por amor de los justos",
+   "mapLabel": "Por amor de los justos",
+   "summary": "Jehová accede a perdonar toda la ciudad por amor de cincuenta justos, y al final por amor de diez. Ni siquiera se hallan diez. El evangelio va más allá de lo que Abraham se atrevió a pedir: por la obediencia del único Hombre justo los muchos son constituidos justos, el justo por los injustos.",
+   "otNote": "Perdonaré a todo este lugar por amor de ellos; no la destruiré por amor de los diez.",
+   "ntNote": "Por la obediencia de uno los muchos serán constituidos justos; el justo por los injustos.",
+   "confidenceNote": "Un contraste que muchos predicadores sacan del texto. El Nuevo Testamento no cita Génesis 18 para ello.",
+   "notes": [
+    "Isaías 53:11 anuncia al Siervo justo: “con su conocimiento justificará mi siervo justo á muchos”."
+   ],
+   "quotes": [
+    "“No la destruiré, respondió, por amor de los diez”.",
+    "“Por la obediencia de uno los muchos serán constituídos justos”."
+   ]
+  },
+  "days-of-lot": {
+   "title": "Como fue en los días de Lot",
+   "mapLabel": "Días de Lot",
+   "summary": "Jehová hace llover azufre y fuego sobre Sodoma y Gomorra, y Abraham ve subir el humo como el humo de un horno. Jesús dice que el día de su manifestación será así: la gente comía y bebía, compraba y vendía, hasta el día en que Lot salió de Sodoma. Pedro y Judas ponen a Sodoma por ejemplo de lo que viene sobre los impíos.",
+   "otNote": "Jehová llovió sobre Sodoma y Gomorra azufre y fuego; el humo subía como el humo de un horno.",
+   "ntNote": "Así será el día en que el Hijo del hombre se manifestará; puestas por ejemplo a los que habían de vivir sin temor de Dios.",
+   "confidenceNote": "Jesús establece este vínculo en Lucas 17, y 2 Pedro 2 y Judas 7 ponen a Sodoma por ejemplo.",
+   "notes": [
+    "Jesús pone lado a lado los días de Noé y los días de Lot (Lucas 17:26–30), y Pedro también (2 Pe 2:5–7)."
+   ],
+   "quotes": [
+    "“Llovió Jehová sobre Sodoma y sobre Gomorra azufre y fuego de parte de Jehová desde los cielos”.",
+    "“Como esto será el día en que el Hijo del hombre se manifestará”."
+   ]
+  },
+  "lot-rescued": {
+   "title": "El Señor libra al justo Lot",
+   "mapLabel": "Lot librado",
+   "summary": "Lot se detiene, así que los ángeles lo toman de la mano a él y a su familia, según la misericordia de Jehová para con él, y los sacan antes de que caiga el fuego. El ángel nada puede hacer hasta que Lot llegue a Zoar. Pedro llama justo a Lot y saca la lección: el Señor sabe librar de tentación a los piadosos y reservar a los injustos para el día del juicio.",
+   "otNote": "Se detuvo; los varones lo asieron de la mano, según la misericordia de Jehová para con él; Dios se acordó de Abraham y envió fuera a Lot.",
+   "ntNote": "Libró al justo Lot; sabe el Señor librar de tentación a los piadosos.",
+   "confidenceNote": "2 Pedro 2:7–9 nombra el rescate de Lot y saca la lección para los creyentes.",
+   "notes": [
+    "Lot es librado por misericordia, no por mérito: se detiene, ruega por una ciudad pequeña y es sacado de la mano (Gén 19:16–20). Sin embargo, Pedro lo llama “el justo Lot” (2 Pe 2:7).",
+    "Lot es sacado porque “acordóse Dios de Abraham” (Gén 19:29), el que había estado delante de Jehová. Que los creyentes sean guardados por causa de Aquel que intercede por ellos (Heb 7:25) es un eco sugerente, no afirmado en el texto."
+   ],
+   "quotes": [
+    "“Los varones asieron de su mano, y de la mano de su mujer, y de las manos de sus dos hijas, según la misericordia de Jehová para con él”.",
+    "“Sabe el Señor librar de tentación á los píos”."
+   ]
+  },
+  "lots-wife": {
+   "title": "Acordaos de la mujer de Lot",
+   "mapLabel": "La mujer de Lot",
+   "summary": "Se le dice que escape por su vida y no mire atrás, pero la mujer de Lot mira atrás y se vuelve estatua de sal. Jesús manda a sus discípulos que se acuerden de ella cuando el Hijo del hombre se manifieste: el que procure salvar su vida, la perderá, y el que la pierda, la salvará.",
+   "otNote": "Escapa por tu vida; no mires tras ti; miró atrás y se volvió estatua de sal.",
+   "ntNote": "Acordaos de la mujer de Lot; ninguno que poniendo su mano al arado mira atrás es apto para el reino de Dios.",
+   "confidenceNote": "Jesús mismo señala a la mujer de Lot en Lucas 17:32. Lucas 9:62 es un dicho relacionado que no la nombra.",
+   "notes": [],
+   "quotes": [
+    "“Entonces la mujer de Lot miró atrás, á espaldas de él, y se volvió estatua de sal”.",
+    "“Acordaos de la mujer de Lot”."
+   ]
+  },
+  "more-bearable-sodom": {
+   "title": "Más tolerable para Sodoma",
+   "mapLabel": "Más tolerable para Sodoma",
+   "summary": "Sodoma llegó a ser el ejemplo proverbial del juicio. Sin embargo, Jesús dice que en el día del juicio será más tolerable el castigo para la tierra de Sodoma que para las ciudades que vieron sus maravillas y no se arrepintieron. Mayor luz trae mayor responsabilidad.",
+   "otNote": "El clamor de Sodoma y Gomorra se aumenta; trastornó aquellas ciudades.",
+   "ntNote": "A la tierra de los de Sodoma será más tolerable el castigo en el día del juicio que a ti.",
+   "confidenceNote": "Jesús mismo hace la comparación.",
+   "notes": [],
+   "quotes": [
+    "“Si en los de Sodoma fueran hechas las maravillas que han sido hechas en ti, hubieran quedado hasta el día de hoy”.",
+    "“Á la tierra de los de Sodoma será más tolerable el castigo en el día del juicio, que á ti”."
+   ]
+  },
+  "moab-ammon-line": {
+   "title": "Moab y Ammón: la gracia en la línea del Mesías",
+   "mapLabel": "Moab, Ammón y Rut",
+   "summary": "Las hijas de Lot dan a luz a Moab y a Ben-ammí, padres de los moabitas y de los ammonitas, nacidos de una noche oscura y excluidos después de la congregación de Jehová. Sin embargo, Rut la moabita llega a ser bisabuela de David, y Naama la ammonita es la madre de Roboam. La genealogía de Jesús en Mateo pasa por ambas.",
+   "otNote": "Moab, padre de los moabitas; Ben-ammí, padre de los ammonitas.",
+   "ntNote": "Booz engendró de Rut a Obed; Salomón engendró a Roboam.",
+   "confidenceNote": "Mateo 1:5 nombra a Rut en la genealogía de Jesús, y Rut 1:4 y 1 Reyes 14:21 registran que Rut era moabita y que la madre de Roboam era ammonita. Leer esto como la gracia que alcanza la línea del Mesías es una lectura sólida; el Nuevo Testamento no remite a Génesis 19.",
+   "notes": [
+    "Deuteronomio 23:3 dice que ningún ammonita ni moabita entrará en la congregación de Jehová. Rut entra por la fe y por medio de un redentor (Rut 1:16; 4:14), algo que el estudio trazará cuando llegue a Rut."
+   ],
+   "quotes": [
+    "“Y parió la mayor un hijo, y llamó su nombre Moab, el cual es padre de los Moabitas hasta hoy”.",
+    "“Booz engendró de Ruth á Obed: y Obed engendró á Jessé”."
+   ]
+  },
+  "promised-mother-guarded": {
+   "title": "Dios guarda a la madre del hijo prometido",
+   "mapLabel": "La madre guardada",
+   "summary": "Abraham vuelve a llamar a Sara su hermana, y Abimelech la toma. Dios viene a Abimelech en sueños, lo detiene para que no la toque y la devuelve a Abraham, justo antes del nacimiento de Isaac. El salmo lo recuerda: por causa de ellos castigó a los reyes. Detrás está el antiguo conflicto de Génesis 3:15, que Apocalipsis muestra como el dragón parado delante de la mujer para devorar a su hijo.",
+   "otNote": "Dios vino a Abimelech en sueños; yo también te detuve de pecar contra mí; no te permití que la tocases.",
+   "ntNote": "Dios envió su Hijo, hecho de mujer; el dragón se paró delante de la mujer, pero su hijo fue arrebatado para Dios.",
+   "confidenceNote": "Génesis 20 no dice que la línea prometida esté en juego, y el Nuevo Testamento no lo cita. Leer la protección de Sara por Dios como parte del conflicto por la simiente prometida es una inferencia armoniosa, etiquetada como tal.",
+   "notes": [
+    "Abraham falla aquí como falló en Egipto (Gén 12:10–20). La promesa no descansa en su fuerza; Dios mismo la guarda. Abimelech es sanado cuando Abraham ora (Gén 20:17), trazado bajo la intercesión de Abraham."
+   ],
+   "quotes": [
+    "“Yo también te detuve de pecar contra mí, y así no te permití que la tocases”.",
+    "“Y el dragón se paró delante de la mujer que estaba para parir, á fin de devorar á su hijo cuando hubiese parido”."
+   ]
+  },
   "abrahamic-seed": {
    "title": "La simiente de Abraham",
    "mapLabel": "Simiente de Abraham",
@@ -1444,10 +1631,10 @@
   }
  },
  "_src": {
-  "about": "f7ca7fa46c",
-  "asOfNote": "4ecd556218",
+  "about": "7ddff0105f",
+  "asOfNote": "f7205c3fa7",
   "summary": "1842baf56d",
-  "structure": "97a85d9bf0",
+  "structure": "5841371e04",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -1508,6 +1695,18 @@
    "circumcision-heart": "b49942c459",
    "eighth-day": "95c25c9c90",
    "isaac-promise": "d95e58037c",
+   "lord-at-mamre": "aa0468b43b",
+   "nothing-too-hard": "1e9b8edeb8",
+   "friend-of-god": "67550a4b81",
+   "abraham-intercedes": "a95d9a8a66",
+   "judge-of-all-earth": "c4f0407a12",
+   "for-the-righteous": "7132b3ac94",
+   "days-of-lot": "ae65576dd9",
+   "lot-rescued": "4cd2aa194c",
+   "lots-wife": "e7e0a4c8d6",
+   "more-bearable-sodom": "e6a7534053",
+   "moab-ammon-line": "e726e960e8",
+   "promised-mother-guarded": "92af3a9892",
    "abrahamic-seed": "1fc9e305ae",
    "judah-scepter": "49e8e94d1f"
   }
