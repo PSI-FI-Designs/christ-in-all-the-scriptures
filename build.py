@@ -5,7 +5,7 @@ Sources of truth:
   data/map.json  — patterns, threads, eras, confidence labels
   about.md       — approved About text (do not overwrite)
 
-Writes index.html, styles.css, app.js, fonts/, og.png, favicon.svg,
+Writes index.html, styles.css, app.js, fonts/, og-v2.png (and language variants), favicon.svg,
 and (by default) preview.png. Does not publish or deploy.
 """
 
@@ -31,6 +31,7 @@ from pathlib import Path
 
 from radial import BOOKS as RING_BOOKS, build_radial
 import glassart
+import og_card
 import i18n
 from fontTools.subset import Options, Subsetter
 from fontTools.ttLib import TTFont
@@ -327,7 +328,7 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
     title = data["title"]
     desc = about["first_sentence"]
     canonical = (data.get("canonicalUrl") or "").rstrip("/")
-    og_name = "og.png" if code == "en" else f"og-{code}.png"
+    og_name = og_card.og_filename(code)
     og_image = f"{canonical}/{og_name}" if canonical else f"{pfx}{og_name}"
     page_url = f"{canonical}/{meta['path']}"
     canon_link = f'<link rel="canonical" href="{esc(page_url)}">' if canonical else ""
@@ -396,7 +397,7 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
   <meta property="og:description" content="{esc(desc)}">
   <meta property="og:image" content="{esc(og_image)}">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="675">
+  <meta property="og:image:height" content="630">
   {og_url}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@InterDweller">
@@ -631,46 +632,15 @@ def wrap_text(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont
     return lines
 
 
-def make_og(about: dict, data: dict, ui: dict, radial: dict, out_name: str = "og.png") -> None:
-    W, H = 1200, 675
-    img = Image.new("RGB", (W, H), BG)
-    # Soft violet glow behind the ring
-    glow = Image.new("RGB", (W, H), BG)
-    gd = ImageDraw.Draw(glow)
-    gd.ellipse((560, 40, 1180, 660), fill=(48, 22, 86))
-    glow = glow.filter(ImageFilter.GaussianBlur(90))
-    img = Image.blend(img, glow, 0.9)
-
-    ring = glassart.ring_image(radial, sel=0, size=560)
-    img.paste(ring, (600, 58), ring)
-    emb = glassart.emblem_image(54)
-    img.paste(emb, (64, 64), emb)
-
-    draw = ImageDraw.Draw(img)
-    # Fraunces axes order in the font file: opsz, wght, SOFT, WONK
-    display = pil_font(FONT_FRAUNCES, 72, [60, 600, 40, 0])
-    italic = pil_font(FONT_FRAUNCES_IT, 27, [30, 400, 40, 0])
-    small = pil_font(FONT_GEIST, 17, [600])
-    meta_f = pil_font(FONT_GEIST, 22, [500])
-
-    draw.text((130, 100), ui["og_eyebrow"].upper(), font=small, fill=GOLD, anchor="lm")
-    y = 238
-    for ln in [ui["hero_line1"], ui["hero_line2"]]:
-        draw.text((64, y), ln, font=display, fill=INK, anchor="ls")
-        y += 84
-    y += 8
-    draw.line((64, y, 144, y), fill=GOLD, width=3)
-    y += 44
-    for ln in wrap_text(draw, about["first_sentence"], italic, 470)[:4]:
-        draw.text((64, y), ln, font=italic, fill=INK_SOFT, anchor="ls")
-        y += 38
-
-    coverage = f"{data.get('coverage', '')}  \u00b7  {ui['og_count'].format(n=data.get('patternCount', len(data['patterns'])))}"
-    draw.text((64, 638), coverage, font=meta_f, fill=GOLD_TEXT, anchor="ls")
-
+def make_og(about: dict, data: dict, ui: dict, radial: dict, out_name: str = "og-v2.png") -> None:
+    """Write a 1200x630 stained-glass link-preview card. No Typewheel."""
     out = ROOT / out_name
-    img.save(out, "PNG", optimize=True)
-    print(f"  wrote {out} ({out.stat().st_size} bytes)")
+    og_card.make_og(
+        out,
+        [ui["hero_line1"], ui["hero_line2"]],
+        ui["og_tagline"],
+        ui.get("og_eyebrow"),
+    )
 
 
 # --- Headless Chrome screenshot (CDP over a tiny WebSocket client) ---
@@ -975,7 +945,7 @@ def build(skip_preview: bool = False) -> None:
     print("Rendering og images…")
     for code in i18n.LANGS:
         pg = pages[code]
-        make_og(pg["about"], pg["data"], pg["ui"]["html"], pg["radial"], "og.png" if code == "en" else f"og-{code}.png")
+        make_og(pg["about"], pg["data"], pg["ui"]["html"], pg["radial"], og_card.og_filename(code))
 
     if skip_preview:
         print("Skipping preview.png")
