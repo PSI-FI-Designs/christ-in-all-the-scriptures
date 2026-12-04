@@ -100,6 +100,8 @@
    "sum_one": "{book}: {chapters}, {n} forbindelseslinje",
    "sum_other": "{book}: {chapters}, {n} forbindelseslinjer",
    "ring_match": "{m} af {n} forbindelser matcher kortet",
+   "ring_none_match": "Ingen linjer passer til dette filter",
+   "ring_none_hint": "Ingen linjer i denne bog passer til filteret. Prøv en anden bog, eller ryd filteret.",
    "ring_chip_search": "Kortsøgning: {what}",
    "ring_chip_filter": "Kortfilter: {what}",
    "ring_chip_none": "Kortfiltre: ingen · alle forbindelser vises",

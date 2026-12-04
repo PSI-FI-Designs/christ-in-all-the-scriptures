@@ -390,7 +390,7 @@ section > h2, .section-h {
 .ring-wrap .ln { cursor: pointer; }
 .ring-wrap .ln-hit { fill: none; stroke: transparent; stroke-width: 14; }
 .ring-wrap .ln-case { fill: none; stroke: var(--lead); stroke-width: 2.1; stroke-linecap: round; opacity: 0.7; }
-.ring-wrap .ln-vis { fill: none; stroke-width: 1.15; stroke-linecap: round; transition: opacity 0.15s, stroke-width 0.15s; }
+.ring-wrap .ln-vis { fill: none; stroke-width: 1.15; stroke-linecap: round; opacity: 0.85; transition: opacity 0.15s, stroke-width 0.15s; }
 .ring-wrap .ln.explicit .ln-vis { stroke: var(--explicit); }
 .ring-wrap .ln.strong .ln-vis { stroke: var(--strong); }
 .ring-wrap .ln.suggestive .ln-vis { stroke: var(--suggestive); stroke-dasharray: 5 4; stroke-width: 1.05; }
@@ -400,23 +400,21 @@ section > h2, .section-h {
 .ring-wrap .ln.suggestive .dot, .ring-wrap .ln.suggestive .band { fill: var(--suggestive); }
 .ring-wrap .ln .band { opacity: 0.85; pointer-events: none; }
 
-/* Map filter: matching lines glow a little, the rest fade to ghosts (no re-render) */
-.ring-wrap.filtered .lines { filter: url(#ring-glow); }
-.ring-wrap.filtered .ln:not(.ghost) .ln-vis { stroke-width: 1.7; }
-.ring-wrap.filtered .ln.suggestive:not(.ghost) .ln-vis { stroke-width: 1.5; }
-.ring-wrap.filtered.few .ln:not(.ghost) .ln-vis { stroke-width: 2.4; }
-.ring-wrap.filtered.few .ln.suggestive:not(.ghost) .ln-vis { stroke-width: 2.1; }
-.ring-wrap .ln.ghost { pointer-events: none; }
-.ring-wrap .ln.ghost .ln-vis { opacity: 0.13; }
-.ring-wrap .ln.ghost .ln-case { opacity: 0; }
-.ring-wrap .ln.ghost .dot, .ring-wrap .ln.ghost .band { opacity: 0.1; }
+/* Map filter: lines outside the filter are removed from the wheel entirely (no ghosts).
+   Normal lines are thin and crisp; only a hovered / tapped / pinned line glows. */
+.ring-wrap.filtered .ln:not(.ghost) .ln-vis { stroke-width: 1.4; }
+.ring-wrap.filtered .ln.suggestive:not(.ghost) .ln-vis { stroke-width: 1.25; }
+.ring-wrap.filtered.few .ln:not(.ghost) .ln-vis { stroke-width: 1.9; }
+.ring-wrap.filtered.few .ln.suggestive:not(.ghost) .ln-vis { stroke-width: 1.7; }
+.ring-wrap .ln.ghost { display: none; }
+.ring-wrap .ring-none-t { fill: var(--muted); font-family: var(--font-body); font-weight: 500; pointer-events: none; }
 
-/* Hover / tap on one line */
+/* Hover / tap on one line: the others step back, the chosen one brightens and glows */
 .ring-wrap.has-active .ln:not(.on) .ln-vis { opacity: 0.1; }
 .ring-wrap.has-active .ln:not(.on) .ln-case { opacity: 0; }
 .ring-wrap.has-active .ln:not(.on) .dot, .ring-wrap.has-active .ln:not(.on) .band { opacity: 0.1; }
-.ring-wrap.has-active .ln.on .ln-vis { opacity: 1; stroke-width: 2.4; }
-.ring-wrap.has-active .lines { filter: url(#ring-glow); }
+.ring-wrap.has-active .ln.on .ln-vis { opacity: 1; stroke-width: 2.4; filter: url(#ring-glow); }
+.ring-wrap.has-active .ln.on .dot, .ring-wrap.has-active .ln.on .band { opacity: 1; filter: url(#ring-glow); }
 
 .ring-legend { justify-content: center; }
 .ring-legend i.line { width: 1.6rem; height: 0; border-radius: 0; border-top: 2px solid; background: none; vertical-align: middle; }
@@ -441,7 +439,7 @@ section > h2, .section-h {
   color: inherit; font: inherit; padding: 0.6rem 0.3rem; cursor: pointer; min-height: 2.75rem;
 }
 .ring-item:hover, .ring-item.on { background: var(--bg-elev); }
-.ring-item.ghost { opacity: 0.35; }
+.ring-item.ghost { opacity: 0.35; pointer-events: none; }
 .ring-item .sw { grid-area: sw; width: 0.6rem; height: 0.6rem; border-radius: 50%; align-self: center; background: var(--gold); }
 .ring-item .sw.explicit { background: var(--explicit); }
 .ring-item .sw.strong { background: var(--strong); }

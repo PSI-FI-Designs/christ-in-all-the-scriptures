@@ -199,7 +199,7 @@
     const summary = fmt(plural(lines.length, UI.sum_one, UI.sum_other), { book: book.name, chapters: plural(n, UI.chapters_one, UI.chapters_other) });
     host.innerHTML =
       `<svg viewBox="0 0 ${f(size)} ${f(size)}" width="${f(size)}" height="${f(size)}" role="img" aria-label="${esc(summary)}">` +
-      `<defs><filter id="ring-glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.7" result="b"/>` +
+      `<defs><filter id="ring-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="${f(size)}" height="${f(size)}"><feGaussianBlur stdDeviation="1.7" result="b"/>` +
       `<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>` +
       `<circle class="guide" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn)}"/>` +
       `<g class="lines">${lineSvg.join("")}</g>` +
@@ -222,8 +222,13 @@
     const F = FILTER;
     const on = !!(F && F.active) && state.mode === "match";
     const ids = new Set((F && F.ids) || []);
+    const shown = on ? curLines.filter((l) => ids.has(l.p)).length : curLines.length;
     host.classList.toggle("filtered", on);
-    host.classList.toggle("few", on && curLines.filter((l) => ids.has(l.p)).length <= 8);
+    host.classList.toggle("few", on && shown <= 8);
+    // A pinned / hovered line that the filter just removed can no longer be active.
+    if (on && state.pin && !ids.has(state.pin)) state.pin = null;
+    if (on && state.hover && !ids.has(state.hover)) state.hover = null;
+    state.noMatch = on && curLines.length > 0 && shown === 0;
     const live = new Set();
     host.querySelectorAll(".ln").forEach((g) => {
       const ghost = on && !ids.has(g.dataset.p);
@@ -236,9 +241,35 @@
     if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => b.classList.toggle("ghost", on && !ids.has(b.dataset.p)));
     renderMeta(BOOKS[state.sel], curLines);
     renderChip();
+    renderNoMatch();
     const bm = document.getElementById("ring-mode-match"), ba = document.getElementById("ring-mode-all");
     if (bm) bm.setAttribute("aria-pressed", String(state.mode === "match"));
     if (ba) ba.setAttribute("aria-pressed", String(state.mode === "all"));
+    applyActive();
+  }
+
+  // When the filter leaves this book with no lines, say so inside the wheel (short hint).
+  function renderNoMatch() {
+    const svg = host.querySelector("svg");
+    if (!svg) return;
+    const old = svg.querySelector(".ring-none-t");
+    if (old) old.remove();
+    if (!state.noMatch || !UI.ring_none_match) return;
+    const vb = svg.viewBox.baseVal, cx = vb.width / 2, cy = vb.height * 0.42;
+    const words = UI.ring_none_match.split(" ");
+    let cut = Math.ceil(words.length / 2);
+    const rows = [words.slice(0, cut).join(" "), words.slice(cut).join(" ")];
+    const fs = host.classList.contains("compact") ? 13 : 16;
+    const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    t.setAttribute("class", "ring-none-t");
+    t.setAttribute("text-anchor", "middle");
+    t.setAttribute("font-size", String(fs));
+    rows.forEach((r, i) => {
+      const s = document.createElementNS("http://www.w3.org/2000/svg", "tspan");
+      s.setAttribute("x", String(cx)); s.setAttribute("y", String(cy + (i - 0.3) * fs * 1.4));
+      s.textContent = r; t.appendChild(s);
+    });
+    svg.appendChild(t);
   }
 
   function renderChip() {
@@ -303,9 +334,8 @@
     const id = state.hover || state.pin;
     if (!id) {
       const empty = host.dataset.empty === "1";
-      els.detail.innerHTML = `<p class="ring-hint">${empty
-        ? esc(UI.hint_empty)
-        : esc(UI.hint)}</p>`;
+      const msg = state.noMatch && UI.ring_none_hint ? UI.ring_none_hint : (empty ? UI.hint_empty : UI.hint);
+      els.detail.innerHTML = `<p class="ring-hint">${esc(msg)}</p>`;
       return;
     }
     const p = PATTERNS[id];

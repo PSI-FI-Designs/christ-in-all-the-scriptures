@@ -100,6 +100,8 @@
    "sum_one": "{book}: {chapters}, {n} línea de conexión",
    "sum_other": "{book}: {chapters}, {n} líneas de conexión",
    "ring_match": "{m} de {n} conexiones coinciden con el mapa",
+   "ring_none_match": "Ninguna línea coincide con este filtro",
+   "ring_none_hint": "Ninguna línea de este libro coincide con el filtro. Prueba otro libro o quita el filtro.",
    "ring_chip_search": "Búsqueda en el mapa: {what}",
    "ring_chip_filter": "Filtro del mapa: {what}",
    "ring_chip_none": "Filtros del mapa: ninguno · se muestran todas las conexiones",

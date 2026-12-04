@@ -100,6 +100,8 @@
    "sum_one": "{book}: {chapters}, {n} connection line",
    "sum_other": "{book}: {chapters}, {n} connection lines",
    "ring_match": "{m} of {n} connections match the map",
+   "ring_none_match": "No lines match this filter",
+   "ring_none_hint": "No lines for this book match the filter. Try another book, or clear the filter.",
    "ring_chip_search": "Map search: {what}",
    "ring_chip_filter": "Map filter: {what}",
    "ring_chip_none": "Map filters: none · every connection shown",
