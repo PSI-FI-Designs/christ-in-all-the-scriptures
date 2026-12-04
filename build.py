@@ -415,8 +415,8 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
         <span>{esc(data["subtitle"])}</span></span>
       </a>
       <nav class="nav" aria-label="{u["nav_aria"]}">
-        <a href="#book-ring">{u["nav_ring"]}</a>
         <a href="#about">{u["nav_about"]}</a>
+        <a href="#book-ring">{u["nav_ring"]}</a>
         <a href="#how-to-read">{u["nav_how"]}</a>
         <a href="#theme-threads">{u["nav_threads"]}</a>
         <a href="#the-map">{u["nav_map"]}</a>
@@ -441,9 +441,12 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
       </div>
     </section>
 
+    <section class="about wrap-narrow" id="about" aria-labelledby="about-heading">
+{render_about_html(about)}
+    </section>
+
     <section class="wrap" id="book-ring" aria-labelledby="ring-h">
       <h2 class="section-h" id="ring-h">{u["ring_h"]}</h2>
-      <p class="section-cap">{u["ring_cap"]}</p>
       <div class="filters">
         <div class="field grow">
           <label for="q">{u["search"]}</label>
@@ -501,10 +504,6 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
       </p>
       <div class="ring-detail" id="ring-detail" aria-live="polite"></div>
       <div id="ring-list"></div>
-    </section>
-
-    <section class="about wrap-narrow" id="about" aria-labelledby="about-heading">
-{render_about_html(about)}
     </section>
 
     <section class="wrap" id="how-to-read" aria-labelledby="how-to-read-h">

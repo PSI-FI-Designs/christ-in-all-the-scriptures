@@ -20,7 +20,51 @@
     confSel: "all",
     diagMode: "patterns",
     selectedId: (location.hash || "").replace(/^#/, "") || "word-creation",
+    clusterId: null,
   };
+
+  // Patterns that belong to each overview (cluster) node. Groups follow
+  // the node's own label and Bible references, so a click opens that
+  // stretch of the study rather than a whole theme thread.
+  const OVERVIEW_PATTERNS = {
+    "ov-word": ["word-creation", "light-darkness"],
+    "ov-sabbath": ["sabbath-rest"],
+    "ov-adam": ["adam-type", "marriage-mystery", "bride-side"],
+    "ov-gospel": ["proto-seed", "heel-head", "seed-of-woman", "satan-crushed"],
+    "ov-covering": ["garments-christ", "skins-sacrifice", "curse-bearing", "thorns-sweat", "abel-blood"],
+    "ov-eden": ["tree-of-life", "cherubim-veil"],
+    "ov-enoch": ["enoch-taken", "enoch-prophecy", "enoch-caught-up"],
+    "ov-noah": ["ark-baptism", "days-of-noah", "noah-herald", "pitch-atonement", "one-door", "flood-new-creation", "ark-rest-nisan", "dove-spirit"],
+    "ov-covenant": ["rainbow-covenant", "shem-blessing", "shem-abram-line"],
+    "ov-nations": ["table-of-nations", "babel-pentecost", "babel-name"],
+    "ov-call": ["abram-gospel", "abram-faith-city", "land-better-country"],
+    "ov-melchizedek": ["melchizedek-priest", "king-righteousness-peace", "greater-than-levi", "priest-forever", "bread-and-wine", "salem-zion"],
+    "ov-faith": ["stars-offspring", "faith-counted", "covenant-pieces", "exodus-foretold", "hagar-sarah", "angel-of-the-lord", "named-before-birth", "father-of-many", "kings-from-you", "god-to-offspring", "circumcision-heart", "eighth-day", "isaac-promise"],
+    "ov-mamre": ["lord-at-mamre", "nothing-too-hard", "friend-of-god", "abraham-intercedes", "judge-of-all-earth", "for-the-righteous", "days-of-lot", "lot-rescued", "lots-wife", "more-bearable-sodom", "moab-ammon-line", "promised-mother-guarded"],
+    "ov-moriah": ["born-by-promise", "cast-out-slave-woman", "well-in-wilderness", "only-son-loved", "third-day-received-back", "isaac-carries-wood", "lamb-provided", "ram-in-his-place", "mount-of-the-lord", "faith-shown-offering", "oath-by-himself", "stranger-grave"],
+    "ov-abraham": ["abrahamic-seed", "judah-scepter"],
+  };
+
+  function clusterLabel(id) {
+    const n = (MAP.overviewNodes || []).find((x) => x.id === id);
+    return n ? n.label : id;
+  }
+
+  function applyCluster(id) {
+    if (!OVERVIEW_PATTERNS[id] || !OVERVIEW_PATTERNS[id].length) return;
+    state.clusterId = id;
+    state.threadSel = "all";
+    const threadSel = $("#thread-sel");
+    if (threadSel) threadSel.value = "all";
+    draw();
+  }
+
+  function syncThreadRows() {
+    $$(".thread-row").forEach((btn) => {
+      const on = btn.getAttribute("data-thread") === state.threadSel && state.threadSel !== "all";
+      btn.setAttribute("aria-pressed", String(on));
+    });
+  }
 
   const $ = (sel, root) => (root || document).querySelector(sel);
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
@@ -44,6 +88,10 @@
     return MAP.patterns.filter((p) => {
       if (state.mapSel !== "overview" && p.era !== state.mapSel) return false;
       if (state.threadSel !== "all" && p.threads.indexOf(state.threadSel) === -1) return false;
+      if (state.clusterId) {
+        const allow = OVERVIEW_PATTERNS[state.clusterId];
+        if (allow && allow.indexOf(p.id) === -1) return false;
+      }
       if (state.confSel !== "all" && p.confidence !== state.confSel) return false;
       if (q && searchBlob(p).indexOf(q) === -1) return false;
       return true;
@@ -55,7 +103,8 @@
       state.mapSel === "overview" &&
       state.threadSel === "all" &&
       state.confSel === "all" &&
-      state.query.trim() === ""
+      state.query.trim() === "" &&
+      !state.clusterId
     );
   }
 
@@ -287,7 +336,9 @@
       const detail = hasDetail
         ? `<text class="detail" text-anchor="middle" x="${n.x}" y="${startY + lines.length * 15 + 2}">${escapeXml(truncate(n.detail, 32))}</text>`
         : "";
-      const clickId = n.patternId || (n.id.startsWith("ov-") ? "" : n.id);
+      let clickId = n.patternId || "";
+      if (!clickId && n.id.startsWith("ov-")) clickId = OVERVIEW_PATTERNS[n.id] ? n.id : "";
+      else if (!clickId) clickId = n.id;
       const tab = clickId ? `tabindex="0" role="button" data-id="${escapeXml(clickId)}"` : `data-id="${escapeXml(n.id)}"`;
       const dotClass = "node-dot" + (conf ? " " + conf : "");
       const dot = `<circle class="${dotClass}" cx="${left + 10}" cy="${top + 10}" r="3.2" />`;
@@ -380,6 +431,7 @@
     if (q) parts.push("\u201c" + q + "\u201d");
     if (state.mapSel !== "overview" && MAP.eras && MAP.eras[state.mapSel]) parts.push(MAP.eras[state.mapSel]);
     if (state.threadSel !== "all") parts.push(threadLabel(state.threadSel));
+    if (state.clusterId) parts.push(clusterLabel(state.clusterId));
     if (state.confSel !== "all" && MAP.confidence[state.confSel]) parts.push(MAP.confidence[state.confSel].label);
     const detail = {
       ids: items.map((p) => p.id),
@@ -416,6 +468,17 @@
     wrap.innerHTML = renderDiagram(layout);
     $$(".node[data-id]", wrap).forEach((g) => {
       const id = g.getAttribute("data-id");
+      if (id && id.indexOf("ov-") === 0) {
+        const go = () => applyCluster(id);
+        g.addEventListener("click", go);
+        g.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            go();
+          }
+        });
+        return;
+      }
       if (!MAP.patterns.some((p) => p.id === id)) return;
       const go = () => openPattern(id, true);
       g.addEventListener("click", go);
@@ -426,6 +489,7 @@
         }
       });
     });
+    syncThreadRows();
   }
 
   function bind() {
@@ -433,10 +497,10 @@
     const mapSel = $("#map-sel");
     const threadSel = $("#thread-sel");
     const confSel = $("#conf-sel");
-    if (q) q.addEventListener("input", () => { state.query = q.value; draw(); });
-    if (mapSel) mapSel.addEventListener("change", () => { state.mapSel = mapSel.value; draw(); });
-    if (threadSel) threadSel.addEventListener("change", () => { state.threadSel = threadSel.value; draw(); });
-    if (confSel) confSel.addEventListener("change", () => { state.confSel = confSel.value; draw(); });
+    if (q) q.addEventListener("input", () => { state.query = q.value; state.clusterId = null; draw(); });
+    if (mapSel) mapSel.addEventListener("change", () => { state.mapSel = mapSel.value; state.clusterId = null; draw(); });
+    if (threadSel) threadSel.addEventListener("change", () => { state.threadSel = threadSel.value; state.clusterId = null; draw(); });
+    if (confSel) confSel.addEventListener("change", () => { state.confSel = confSel.value; state.clusterId = null; draw(); });
 
     $$("#diag-mode button").forEach((b) => {
       b.addEventListener("click", () => {
@@ -453,6 +517,7 @@
         state.mapSel = "overview";
         state.threadSel = "all";
         state.confSel = "all";
+        state.clusterId = null;
         state.diagMode = "patterns";
         if (q) q.value = "";
         if (mapSel) mapSel.value = "overview";
@@ -468,10 +533,9 @@
     $$(".thread-row").forEach((btn) => {
       btn.addEventListener("click", () => {
         const id = btn.getAttribute("data-thread");
+        state.clusterId = null;
         state.threadSel = id;
         if (threadSel) threadSel.value = id;
-        const ring = $("#book-ring");
-        if (ring) ring.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
         draw();
       });
     });
