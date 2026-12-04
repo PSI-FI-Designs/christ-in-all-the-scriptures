@@ -372,9 +372,30 @@
     return UI.cap_patterns;
   }
 
+  // Tell the Book ring which patterns the map currently shows. The ring reads
+  // window.MAP_VISIBLE on start-up and listens for "map:filter" afterwards.
+  function publishFilter(items) {
+    const parts = [];
+    const q = state.query.trim();
+    if (q) parts.push("\u201c" + q + "\u201d");
+    if (state.mapSel !== "overview" && MAP.eras && MAP.eras[state.mapSel]) parts.push(MAP.eras[state.mapSel]);
+    if (state.threadSel !== "all") parts.push(threadLabel(state.threadSel));
+    if (state.confSel !== "all" && MAP.confidence[state.confSel]) parts.push(MAP.confidence[state.confSel].label);
+    const detail = {
+      ids: items.map((p) => p.id),
+      active: !showOverview(),
+      onlyQuery: !!q && parts.length === 1,
+      parts: parts,
+    };
+    window.MAP_VISIBLE = detail.ids;
+    window.MAP_FILTER = detail;
+    window.dispatchEvent(new CustomEvent("map:filter", { detail: detail }));
+  }
+
   function draw() {
     const items = visiblePatterns();
     applyCatalogFilter(items);
+    publishFilter(items);
     const wrap = $("#diagram");
     const cap = $("#map-caption");
     const modeWrap = $("#diag-mode");

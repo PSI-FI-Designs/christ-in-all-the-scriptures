@@ -30,6 +30,7 @@ import urllib.request
 from pathlib import Path
 
 from radial import BOOKS as RING_BOOKS, build_radial
+import glassart
 import i18n
 from fontTools.subset import Options, Subsetter
 from fontTools.ttLib import TTFont
@@ -42,15 +43,37 @@ DATA_PATH = ROOT / "data" / "map.json"
 ABOUT_PATH = ROOT / "about.md"
 FONTS_DIR = ROOT / "fonts"
 
-FONT_CINZEL = Path("/usr/share/fonts/truetype/sand-box/google/Cinzel/Cinzel-VariableFont_wght.ttf")
-FONT_EBG = Path("/usr/share/fonts/truetype/sand-box/google/EB Garamond/EBGaramond-VariableFont_wght.ttf")
-FONT_EBG_IT = Path("/usr/share/fonts/truetype/sand-box/google/EB Garamond/EBGaramond-Italic-VariableFont_wght.ttf")
+GF = Path("/usr/share/fonts/truetype/sand-box/google")
+FONT_FRAUNCES = GF / "Fraunces" / "Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf"
+FONT_FRAUNCES_IT = GF / "Fraunces" / "Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf"
+FONT_GEIST = GF / "Geist" / "Geist-VariableFont_wght.ttf"
 
-CREAM = (244, 234, 211)
-CREAM_SOFT = (220, 205, 176)
-GOLD = (212, 181, 122)
-GOLD_DIM = (138, 115, 72)
-GOLD_LINE = (196, 164, 104)
+# Stained-glass palette (flat jewel tones on a deep aubergine-black ground)
+BG = (10, 7, 18)
+INK = (255, 246, 230)
+INK_SOFT = (217, 205, 235)
+MUTED = (163, 148, 188)
+GOLD = (255, 184, 28)
+GOLD_TEXT = (255, 211, 107)
+LEAD = (8, 6, 14)
+SEC_RGB = {
+    "law": (42, 108, 255), "hist": (160, 60, 240), "poet": (243, 228, 190),
+    "proph": (240, 30, 60), "gosp": (255, 184, 28), "let": (42, 108, 255),
+}
+DIM_RGB = {
+    "law": (18, 41, 107), "hist": (51, 18, 87), "poet": (74, 64, 40),
+    "proph": (90, 16, 32), "gosp": (79, 58, 8), "let": (18, 41, 107),
+}
+CONF_RGB = {"explicit": (77, 255, 160), "strong": (255, 210, 63), "suggestive": (201, 216, 255)}
+
+
+def book_section(i: int) -> str:
+    if i <= 4: return "law"
+    if i <= 16: return "hist"
+    if i <= 21: return "poet"
+    if i <= 38: return "proph"
+    if i <= 43: return "gosp"
+    return "let"
 
 
 def load_map() -> dict:
@@ -91,7 +114,7 @@ def collect_charset(blobs: list[str]) -> str:
     chars = set(
         "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
         " .,;:!?“”‘’'\"-–—…()[]/&@#*†·•→←+©®°«»„"
-        "ÁÉÍÓÚÜÑáéíóúüñ¿¡ÆØÅæøå"
+        "ÁÉÍÓÚÜÑáéíóúüñ¿¡ÆØÅæøå×"
         "\n"
     )
     for b in blobs:
@@ -100,10 +123,10 @@ def collect_charset(blobs: list[str]) -> str:
     return "".join(sorted(chars))
 
 
-def subset_font(src: Path, dest: Path, weight: float, charset: str, italic: bool = False) -> None:
+def subset_font(src: Path, dest: Path, axes: dict, charset: str) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
     font = TTFont(src)
-    inst = instantiateVariableFont(font, {"wght": weight}, overlap=True)
+    inst = instantiateVariableFont(font, axes, overlap=True)
     options = Options()
     options.desubroutinize = True
     options.flavor = "woff"
@@ -119,14 +142,16 @@ def subset_font(src: Path, dest: Path, weight: float, charset: str, italic: bool
 
 def build_fonts(charset: str) -> None:
     FONTS_DIR.mkdir(parents=True, exist_ok=True)
-    subset_font(FONT_CINZEL, FONTS_DIR / "cinzel-700.woff", 700, charset)
-    subset_font(FONT_EBG, FONTS_DIR / "ebgaramond-400.woff", 400, charset)
-    subset_font(FONT_EBG, FONTS_DIR / "ebgaramond-500.woff", 500, charset)
-    subset_font(FONT_EBG, FONTS_DIR / "ebgaramond-600.woff", 600, charset)
-    subset_font(FONT_EBG_IT, FONTS_DIR / "ebgaramond-italic-400.woff", 400, charset)
+    for old in FONTS_DIR.glob("*.woff"):
+        old.unlink()
+    disp = {"opsz": 48, "SOFT": 40, "WONK": 0}
+    subset_font(FONT_FRAUNCES, FONTS_DIR / "fraunces-600.woff", {**disp, "wght": 600}, charset)
+    subset_font(FONT_FRAUNCES_IT, FONTS_DIR / "fraunces-italic-400.woff", {**disp, "opsz": 30, "wght": 400}, charset)
+    for w in (400, 500, 600):
+        subset_font(FONT_GEIST, FONTS_DIR / f"geist-{w}.woff", {"wght": w}, charset)
     notice = FONTS_DIR / "LICENSE-OFL.txt"
     notice.write_text(
-        "Cinzel and EB Garamond are licensed under the SIL Open Font License, Version 1.1.\n"
+        "Fraunces and Geist are licensed under the SIL Open Font License, Version 1.1.\n"
         "https://scripts.sil.org/OFL\n",
         encoding="utf-8",
     )
@@ -153,6 +178,27 @@ def render_about_html(about: dict) -> str:
             parts.append(f"        <p>{text}</p>")
     parts.append("      </div>")
     return "\n".join(parts)
+
+
+def emblem_svg(size: int = 28, cls: str = "emblem") -> str:
+    """Twelve-pane rose, the site's mark (flat glass panes, fine lead)."""
+    import math
+    c = 32.0
+    names = ["law", "hist", "proph", "gosp"]
+    hexes = {k: "#%02x%02x%02x" % v for k, v in SEC_RGB.items()}
+    parts = []
+    for i in range(12):
+        a0, a1 = math.radians(i * 30 + 1.5), math.radians(i * 30 + 28.5)
+        r0, r1 = 11.0, 30.5
+        P = lambda a, r: (c + r * math.sin(a), c - r * math.cos(a))
+        x0, y0 = P(a0, r1); x1, y1 = P(a1, r1); x2, y2 = P(a1, r0); x3, y3 = P(a0, r0)
+        parts.append(
+            f'<path d="M{x0:.1f},{y0:.1f}A{r1},{r1} 0 0 1 {x1:.1f},{y1:.1f}L{x2:.1f},{y2:.1f}A{r0},{r0} 0 0 0 {x3:.1f},{y3:.1f}Z" '
+            f'fill="{hexes[names[i % 4]]}" stroke="#08060e" stroke-width="1.6" stroke-linejoin="round"/>'
+        )
+    parts.append(f'<circle cx="32" cy="32" r="9" fill="{hexes["gosp"]}" stroke="#08060e" stroke-width="1.6"/>')
+    parts.append('<circle cx="32" cy="32" r="31" fill="none" stroke="#08060e" stroke-width="2"/>')
+    return f'<svg class="{cls}" width="{size}" height="{size}" viewBox="0 0 64 64" aria-hidden="true">{"".join(parts)}</svg>'
 
 
 def badge(conf: str, label: str) -> str:
@@ -345,7 +391,7 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
   {boot}
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}">
-  <meta name="theme-color" content="#0b0f16">
+  <meta name="theme-color" content="#0a0712">
   <meta name="author" content="@InterDweller">
   {canon_link}
   {alternates}
@@ -369,8 +415,9 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
   <header class="site-header">
     <div class="inner">
       <a class="brand" href="#top">
-        <strong>{esc(data["title"])}</strong>
-        <span>{esc(data["subtitle"])}</span>
+        {emblem_svg(34)}
+        <span class="brand-text"><strong>{esc(data["title"])}</strong>
+        <span>{esc(data["subtitle"])}</span></span>
       </a>
       <nav class="nav" aria-label="{u["nav_aria"]}">
         <a href="#about">{u["nav_about"]}</a>
@@ -388,8 +435,6 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
 
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-frame">{hero_svg}
-      </div>
       <div class="hero-inner wrap">
         <p class="eyebrow">{u["eyebrow"]}</p>
         <h1 id="hero-title">{u["hero_line1"]}<br>{u["hero_line2"]}</h1>
@@ -481,6 +526,14 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
         <button type="button" class="btn" id="ring-next" aria-label="{u["ring_next"]}">→</button>
       </div>
       <p class="ring-meta" id="ring-meta" aria-live="polite"></p>
+      <div class="ring-scope">
+        <span class="scope-l" id="ring-scope-l">{u["ring_scope"]}</span>
+        <div class="seg" role="group" aria-labelledby="ring-scope-l">
+          <button type="button" id="ring-mode-match" aria-pressed="true">{u["ring_mode_match"]}</button>
+          <button type="button" id="ring-mode-all" aria-pressed="false">{u["ring_mode_all"]}</button>
+        </div>
+      </div>
+      <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
       <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
       <p class="legend ring-legend">
         <span><i class="line l-ex"></i>{esc(conf["explicit"]["label"])}</span>
@@ -518,23 +571,18 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
 
 
 def write_favicon() -> None:
-    svg = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="10" fill="#0b0f16"/>
-  <text x="32" y="44" text-anchor="middle" font-family="Cinzel, serif" font-size="34" fill="#f4ead3">C</text>
-  <circle cx="14" cy="14" r="1.6" fill="#d4b57a"/>
-  <circle cx="50" cy="12" r="1.6" fill="#d4b57a"/>
-  <circle cx="52" cy="50" r="1.6" fill="#d4b57a"/>
-  <circle cx="12" cy="50" r="1.6" fill="#d4b57a"/>
-</svg>
-"""
+    inner = emblem_svg(64, "x").split(">", 1)[1].rsplit("</svg>", 1)[0]
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+           '<rect width="64" height="64" rx="12" fill="#0a0712"/>'
+           '<g transform="translate(6 6) scale(0.8125)">' + inner + "</g></svg>\n")
     (ROOT / "favicon.svg").write_text(svg, encoding="utf-8")
 
 
-def pil_font(path: str | Path, size: float, weight: float | None = None) -> ImageFont.FreeTypeFont:
+def pil_font(path: str | Path, size: float, axes: list[float] | None = None) -> ImageFont.FreeTypeFont:
     f = ImageFont.truetype(str(path), size=size)
-    if weight is not None and hasattr(f, "set_variation_by_axes"):
+    if axes and hasattr(f, "set_variation_by_axes"):
         try:
-            f.set_variation_by_axes([weight])
+            f.set_variation_by_axes(axes)
         except Exception:
             pass
     return f
@@ -557,58 +605,42 @@ def wrap_text(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont
     return lines
 
 
-def make_og(about: dict, data: dict, ui: dict, out_name: str = "og.png") -> None:
+def make_og(about: dict, data: dict, ui: dict, radial: dict, out_name: str = "og.png") -> None:
     W, H = 1200, 675
-    img = Image.new("RGB", (W, H), (11, 15, 22))
-    px = img.load()
-    # Soft vertical gradient and vignette
-    for y in range(H):
-        t = y / (H - 1)
-        r = int(11 + 6 * t)
-        g = int(15 + 4 * t)
-        b = int(22 + 2 * (1 - t))
-        for x in range(W):
-            vx = abs(x - W / 2) / (W / 2)
-            vy = abs(y - H / 2) / (H / 2)
-            v = 1 - 0.22 * (vx * vx + vy * vy)
-            px[x, y] = (int(r * v), int(g * v), int(b * v))
+    img = Image.new("RGB", (W, H), BG)
+    # Soft violet glow behind the ring
+    glow = Image.new("RGB", (W, H), BG)
+    gd = ImageDraw.Draw(glow)
+    gd.ellipse((560, 40, 1180, 660), fill=(48, 22, 86))
+    glow = glow.filter(ImageFilter.GaussianBlur(90))
+    img = Image.blend(img, glow, 0.9)
+
+    ring = glassart.ring_image(radial, sel=0, size=560)
+    img.paste(ring, (600, 58), ring)
+    emb = glassart.emblem_image(54)
+    img.paste(emb, (64, 64), emb)
 
     draw = ImageDraw.Draw(img)
-    # Constellation frame
-    frame = [
-        (70, 60), (200, 32), (420, 48), (700, 28), (990, 58), (1130, 110),
-        (1150, 330), (1120, 540), (980, 630), (600, 650), (220, 635),
-        (70, 550), (40, 300),
-    ]
-    draw.line(frame + [frame[0]], fill=GOLD_LINE, width=1)
-    for x, y in frame:
-        draw.ellipse((x - 3, y - 3, x + 3, y + 3), fill=GOLD)
+    # Fraunces axes order in the font file: opsz, wght, SOFT, WONK
+    display = pil_font(FONT_FRAUNCES, 72, [60, 600, 40, 0])
+    italic = pil_font(FONT_FRAUNCES_IT, 27, [30, 400, 40, 0])
+    small = pil_font(FONT_GEIST, 17, [600])
+    meta_f = pil_font(FONT_GEIST, 22, [500])
 
-    display = pil_font(FONT_CINZEL, 68, 700)
-    italic = pil_font(FONT_EBG_IT, 28, 400)
-    small = pil_font(FONT_CINZEL, 18, 600)
-    credit_f = pil_font(FONT_EBG, 26, 500)
+    draw.text((130, 100), ui["og_eyebrow"].upper(), font=small, fill=GOLD, anchor="lm")
+    y = 238
+    for ln in [ui["hero_line1"], ui["hero_line2"]]:
+        draw.text((64, y), ln, font=display, fill=INK, anchor="ls")
+        y += 84
+    y += 8
+    draw.line((64, y, 144, y), fill=GOLD, width=3)
+    y += 44
+    for ln in wrap_text(draw, about["first_sentence"], italic, 470)[:4]:
+        draw.text((64, y), ln, font=italic, fill=INK_SOFT, anchor="ls")
+        y += 38
 
-    draw.text((W / 2, 95), ui["og_eyebrow"], font=small, fill=GOLD, anchor="ms")
-
-    title_lines = [ui["hero_line1"], ui["hero_line2"]]
-    y = 175
-    for i, ln in enumerate(title_lines):
-        draw.text((W / 2, y), ln, font=display, fill=CREAM, anchor="ms")
-        y += 78 if i == 0 else 72
-
-    # gold rule
-    draw.line((520, y + 6, 680, y + 6), fill=GOLD_LINE, width=1)
-    y += 40
-
-    # First sentence of the approved About text, used as the share description
-    desc_lines = wrap_text(draw, about["first_sentence"], italic, 860)
-    for ln in desc_lines:
-        draw.text((W / 2, y), ln, font=italic, fill=CREAM_SOFT, anchor="ms")
-        y += 36
-
-    coverage = f"{data.get('coverage', 'Genesis 1–9')}  ·  {ui['og_count'].format(n=data.get('patternCount', 35))}  ·  @InterDweller"
-    draw.text((W / 2, 580), coverage, font=credit_f, fill=GOLD, anchor="ms")
+    coverage = f"{data.get('coverage', '')}  \u00b7  {ui['og_count'].format(n=data.get('patternCount', len(data['patterns'])))}"
+    draw.text((64, 638), coverage, font=meta_f, fill=GOLD_TEXT, anchor="ls")
 
     out = ROOT / out_name
     img.save(out, "PNG", optimize=True)
@@ -917,7 +949,7 @@ def build(skip_preview: bool = False) -> None:
     print("Rendering og images…")
     for code in i18n.LANGS:
         pg = pages[code]
-        make_og(pg["about"], pg["data"], pg["ui"]["html"], "og.png" if code == "en" else f"og-{code}.png")
+        make_og(pg["about"], pg["data"], pg["ui"]["html"], pg["radial"], "og.png" if code == "en" else f"og-{code}.png")
 
     if skip_preview:
         print("Skipping preview.png")

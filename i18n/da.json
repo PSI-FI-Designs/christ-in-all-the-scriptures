@@ -56,7 +56,10 @@
    "footer_public": "En offentlig skrivebeskyttet kopi af et levende typologisk studium. Prøv alt med Ordet (Apostlenes Gerninger 17:11).",
    "back_top": "Til toppen",
    "og_eyebrow": "ET LEVENDE TYPOLOGIKORT",
-   "og_count": "{n} mønstre"
+   "og_count": "{n} mønstre",
+   "ring_scope": "Ringen viser",
+   "ring_mode_match": "Følg kortet",
+   "ring_mode_all": "Hele kataloget"
   },
   "js": {
    "map_aria": "Typologikort",
@@ -80,14 +83,19 @@
    "no_nt_ring": "Endnu ingen henvisning i Det Nye Testamente registreret.",
    "read_catalog": "Læs det i kataloget",
    "sum_one": "{book}: {chapters}, {n} forbindelseslinje",
-   "sum_other": "{book}: {chapters}, {n} forbindelseslinjer"
+   "sum_other": "{book}: {chapters}, {n} forbindelseslinjer",
+   "ring_match": "{m} af {n} forbindelser matcher kortet",
+   "ring_chip_search": "Kortsøgning: {what}",
+   "ring_chip_filter": "Kortfilter: {what}",
+   "ring_chip_none": "Kortfiltre: ingen · alle forbindelser vises",
+   "ring_clear": "Ryd"
   }
  },
  "map": {
   "title": "Kristus i alle Skrifterne",
   "subtitle": "Et typologikort",
   "summary": "Et levende kort over forbilleder, motiver og forudskygninger af Kristus, fra Første Mosebog og fremad, med forankringer i Det Gamle Testamente, opfyldelser i Det Nye Testamente og en ærlig sikkerhedsmærkning på hver forbindelse. Et reformert baptistisk studium efter bekendelsen af 1689, opdateret undervejs.",
-  "asOfNote": "Pr. 2. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–20, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, Abrahams forbøn samt dommen over Sodoma og Lots redning, med de senere løfter til Abraham og Juda allerede fulgt forud. Studiet fortsætter med Isaks fødsel i 1 Mosebog 21.",
+  "asOfNote": "Pr. 3. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–23, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, Isaks fødsel, det lam, Gud sørger for på Moria, og Abrahams ed, med Judas scepter allerede fulgt forud. Studiet fortsætter med en brud til Isak i 1 Mosebog 24.",
   "quote": {
    "text": "i alle Skrifterne det, som handlede om ham."
   },
@@ -120,7 +128,8 @@
   "babel-abram": "Babel, Abram og Melkisedek (1 Mos 10–14)",
   "abraham-covenant": "Tro, Hagar og omskærelse (1 Mos 15–17)",
   "mamre-sodom": "Mamre, Sodoma og Gerar (1 Mos 18–20)",
-  "promised-seed": "Det lovede afkom (1 Mos 22, 49)"
+  "promised-seed": "Det lovede afkom (1 Mos 22, 49)",
+  "moriah-machpelah": "Isak, Moria og Makpela (1 Mos 21–23)"
  },
  "threads": {
   "word-light": {
@@ -244,6 +253,10 @@
   "ov-abraham": {
    "label": "Abraham og Juda",
    "detail": "1 Mos 22:18; 49:10 — allerede fulgt forud"
+  },
+  "ov-moriah": {
+   "label": "Isak, Moria og lammet",
+   "detail": "1 Mos 21–23; Gal 4; Hebr 11; Rom 8:32"
   }
  },
  "edgeLabels": {
@@ -1635,13 +1648,184 @@
    "quotes": [
     "»Der skal ikke vige Kongespir fra Juda og ikke Herskerstav fra hans Fødder, førend Silo skal komme, og Folkene skulle hænge ved ham.«"
    ]
+  },
+  "born-by-promise": {
+   "title": "Herren besøger Sara: født ved løftet",
+   "mapLabel": "Født ved løftet",
+   "summary": "Isak fødes på det tidspunkt, Gud havde talt om, nøjagtig som lovet. Paulus siger, at den frie kvindes søn blev født ved løftet, og at de troende ligesom Isak er løftets børn. Hebræerbrevet citerer ordene fra 1 Mosebog 21:12.",
+   "otNote": "Herren besøgte Sara, som han havde sagt; i Isak skal dit afkom kaldes.",
+   "ntNote": "Den frie kvindes søn blev født ved løftet; som Isak er vi løftets børn; Hebræerbrevet citerer 1 Mosebog 21:12.",
+   "confidenceNote": "Paulus og Hebræerbrevet læser begge Isaks fødsel som et opfyldt løfte, og Hebræerbrevet 11:18 citerer 1 Mosebog 21:12 direkte.",
+   "notes": [
+    "»Besøgelses«-sproget gentages i Zakarias’ lovsang (»han har besøgt og forløst sit folk«, Lukas 1:68), blot nævnt som et ekko og ikke kortlagt som forbindelse."
+   ],
+   "quotes": [
+    "»Og Herren besøgte Sara, ligesom han havde sagt, og Herren gjorde ved Sara, efter som han havde talet.«",
+    "»Men vi, Brødre! ere Forjættelsens Børn i Lighed med Isak.«"
+   ]
+  },
+  "cast-out-slave-woman": {
+   "title": "Uddriv tjenestekvinden og hendes søn",
+   "mapLabel": "Uddriv tjenestekvinden",
+   "summary": "Sara ser Hagars søn le og beder Abraham om at uddrive tjenestekvinden og hendes søn. Paulus citerer dette vers i Galaterbrevet som Skriftens egen dom: løftets børn er frie, og sønnen født efter kødet arver ikke.",
+   "otNote": "Uddriv denne tjenestekvinde og hendes søn, for denne tjenestekvindes søn skal ikke arve med min søn Isak.",
+   "ntNote": "Uddriv tjenestekvinden og hendes søn; vi er ikke tjenestekvindens børn, men den frie kvindes.",
+   "confidenceNote": "Paulus citerer 1 Mosebog 21:10 i Galaterbrevet 4:30 og anvender det på de to pagter (han kalder det en allegori, Gal 4:24).",
+   "notes": [
+    "Gud lover også at gøre Ismael til et folk (21:13) og hører drengens røst (21:17). Dette udvider det tidligere mønster om Hagar og Sara."
+   ],
+   "quotes": [
+    "»Uddriv denne Tjenestekvinde og hendes Søn; thi denne Tjenestekvindes Søn skal ikke arve med min Søn, med Isak.«",
+    "»Uddriv Tjenestekvinden og hendes Søn; thi Tjenestekvindens Søn skal ingenlunde arve med den frie Kvindes Søn.«"
+   ]
+  },
+  "well-in-wilderness": {
+   "title": "Gud åbner hendes øjne: en brønd i ørkenen",
+   "mapLabel": "En brønd for den bortstødte",
+   "summary": "Hagar og hendes dreng sendes bort med brød og en vandsæk. Da vandet er brugt op, hører Gud drengen og åbner hendes øjne for en brønd. Jesus tilbyder levende vand til enhver, der tørster. Forbindelsen er et træffende billede på den frie nåde, ikke et citat i Det Nye Testamente.",
+   "otNote": "Gud har hørt drengens røst; Gud åbnede hendes øjne, og hun så en vandbrønd.",
+   "ntNote": "Den, der drikker af det vand, jeg giver, skal aldrig mere tørste; om nogen tørster, han komme til mig og drikke.",
+   "confidenceNote": "Et træffende mønster, ikke udtalt af Det Nye Testamente. 1 Mosebog 21 citeres ikke i disse tekster.",
+   "notes": [
+    "Ismaels navn betyder »Gud hører«."
+   ],
+   "quotes": [
+    "»Gud har hørt Drengens Røst, der hvor han er.«",
+    "»Om nogen tørster, han komme til mig og drikke!«"
+   ]
+  },
+  "only-son-loved": {
+   "title": "Din søn, din eneste, som du har kær",
+   "mapLabel": "Eneste søn, som du har kær",
+   "summary": "Gud siger til Abraham, at han skal tage sin søn, sin eneste Isak, som han har kær, og ofre ham. Faderen taler om Jesus med de samme ord ved hans dåb, og Hebræerbrevet kalder Isak Abrahams enbårne. Abraham gav i hensigt; Faderen gav i virkeligheden.",
+   "otNote": "Tag din søn, din eneste, Isak, som du har kær.",
+   "ntNote": "Han gav sin enbårne Søn; Abraham ofrede sin enbårne; du er min elskede Søn.",
+   "confidenceNote": "Hebræerbrevet 11:17 siger, at Abraham ofrede sin enbårne. At læse Faderens hengivelse af Sønnen som opfyldelsen er en stærk og dybt rodfæstet læsning; Det Nye Testamente citerer ikke 1 Mosebog 22:2 i Johannes 3:16 eller Markus 1:11.",
+   "notes": [],
+   "quotes": [
+    "»Tag nu din Søn, din eneste, som du har kær, Isak«",
+    "»Thi saaledes elskede Gud Verden, at han gav sin Søn den enbaarne«"
+   ]
+  },
+  "third-day-received-back": {
+   "title": "På den tredje dag: modtaget tilbage fra de døde",
+   "mapLabel": "Tredje dag, modtaget tilbage",
+   "summary": "Abraham når stedet på den tredje dag og siger til sine tjenere: »vi komme igen til eder«. Hebræerbrevet siger, at han regnede med, at Gud kunne oprejse Isak fra de døde, og at han fik ham tilbage billedligt talt. Ekkoet af den tredje dag med Kristi opstandelse er kun antydet.",
+   "otNote": "På den tredje dag så Abraham stedet langt borte; drengen og jeg vil tilbede og komme igen til eder.",
+   "ntNote": "Gud var mægtig til at oprejse fra de døde, hvorfra han billedligt talt fik ham tilbage; opstanden på den tredje dag.",
+   "confidenceNote": "Hebræerbrevet 11:19 læser episoden som et billede på opstandelsen. Parallellen med »den tredje dag« i 1 Korinther 15:4 er et antydet ekko, som Paulus ikke drager frem.",
+   "notes": [
+    "Den udtrykkelige forbindelse er Hebræerbrevet 11:19 (opstandelsen som billede); detaljen om den tredje dag er kun antydet."
+   ],
+   "quotes": [
+    "»Thi han betænkte, at Gud var mægtig endog til at oprejse fra de døde, hvorfra han jo ogsaa lignelsesvis fik ham tilbage.«"
+   ]
+  },
+  "isaac-carries-wood": {
+   "title": "Isak bærer veddet",
+   "mapLabel": "Isak bærer veddet",
+   "summary": "Abraham lægger brændofferets ved på Isak, og de to går videre sammen. Kristne har længe set den elskede søn, der bærer veddet til sit eget offer, som et billede på Jesus, der bærer sit kors, selv om ingen forfatter i Det Nye Testamente drager forbindelsen.",
+   "otNote": "Abraham tog veddet til brændofferet og lagde det på Isak, sin søn.",
+   "ntNote": "Han bar selv sit kors og gik ud til det såkaldte Hovedskalsted.",
+   "confidenceNote": "En meget gammel læsning, men ikke udtalt i Det Nye Testamente, så den holdes løst.",
+   "notes": [],
+   "quotes": [
+    "»Og Abraham tog Veddet til Brændofferet og lagde paa Isak, sin Søn«",
+    "»Og han bar selv sit Kors og gik ud til det saakaldte „Hovedskalsted‟«"
+   ]
+  },
+  "lamb-provided": {
+   "title": "Gud skal selv udse sig lammet",
+   "mapLabel": "Gud sørger for lammet",
+   "summary": "Isak spørger, hvor lammet til offeret er, og Abraham svarer, at Gud selv vil udse sig det. Johannes Døberen peger på Jesus som Guds Lam, og Peter siger, at forløserens blod er som et lams uden lyde og plet. Til sidst er det lam, Gud sørger for, hans egen Søn.",
+   "otNote": "Gud skal selv udse sig lammet til brændofferet, min søn.",
+   "ntNote": "Se, Guds Lam, som bærer verdens synd; Kristi dyrebare blod som af et lam uden lyde og plet.",
+   "confidenceNote": "En stærk og længe vedtagen reformert læsning. Det Nye Testamente kalder Jesus Lammet, men citerer ikke 1 Mosebog 22:8.",
+   "notes": [],
+   "quotes": [
+    "»Gud skal selv udse sig Lammet til Brændofferet, min Søn«",
+    "»Se det Guds Lam, som bærer Verdens Synd!«"
+   ]
+  },
+  "ram-in-his-place": {
+   "title": "Væderen i hans sted",
+   "mapLabel": "En vædder i stedet for hans søn",
+   "summary": "En vædder, der sidder fast i et krat, ofres »i sin søns sted«. Isak lever, fordi en stedfortræder dør. Paulus siger, at Faderen ikke sparede sin egen Søn, men gav ham hen for os alle, og Jesus gav sit liv som en løsesum for mange.",
+   "otNote": "Abraham ofrede væderen som brændoffer i sin søns sted.",
+   "ntNote": "Han, som ikke sparede sin egen Søn, men gav ham hen for os alle; for at give sit liv som en løsesum for mange.",
+   "confidenceNote": "Romerbrevet 8:32 ekkoer ordene i 1 Mosebog 22:16 og læses bredt som en hentydning, selv om Paulus ikke anfører det som et formelt citat.",
+   "notes": [
+    "Isak blev skånet, fordi en stedfortræder døde; for Kristus var der ingen."
+   ],
+   "quotes": [
+    "»Og Abraham gik og tog Vædderen og ofrede den til Brændoffer i sin Søns Sted.«",
+    "»Han, som jo ikke sparede sin egen Søn, men gav ham hen for os alle, hvorledes skulde han ikke ogsaa med ham skænke os alle Ting?«"
+   ]
+  },
+  "mount-of-the-lord": {
+   "title": "»På Herrens bjerg skal ses«",
+   "mapLabel": "På Herrens bjerg",
+   "summary": "Abraham kalder stedet »Herren skal se«, og ordsproget lever videre: »På Herrens bjerg skal ses«. Anden Krønikebog knytter Moria til tempelbjerget i Jerusalem. At Jesus led i den samme egn, uden for porten, og fuldbyrdede det, tempeloffrene pegede på, er en slutning.",
+   "otNote": "Herren skal se; på Herrens bjerg skal ses.",
+   "ntNote": "Også Jesus led uden for porten for at hellige folket ved sit eget blod.",
+   "confidenceNote": "Det Gamle Testamente knytter selv Moria til templet. Skridtet til Golgata er en slutning, og Skriften nævner ikke Golgatas nøjagtige sted.",
+   "notes": [],
+   "quotes": [
+    "»Paa Herrens Bjerg skal ses.«",
+    "»Derfor led ogsaa Jesus uden for Porten, for at han kunde hellige Folket ved sit eget Blod.«"
+   ]
+  },
+  "faith-shown-offering": {
+   "title": "Troen vist i offeret",
+   "mapLabel": "Troen gjort synlig",
+   "summary": "Gud siger: »nu ved jeg, at du frygter Gud«, efter at Abraham ikke har holdt sin eneste søn tilbage. Hebræerbrevet siger, at han ofrede Isak ved tro, og Jakobs brev siger, at hans tro virkede sammen med hans gerninger og blev fuldkommet ved dem. Forbindelsen går til den troendes tro og dens frugt, ikke direkte til Kristus.",
+   "otNote": "Nu ved jeg, at du frygter Gud, da du ikke har sparet din søn, din eneste, for mig.",
+   "ntNote": "Troen virkede sammen med hans gerninger, og ved gerningerne blev troen fuldkommet; ved tro ofrede Abraham Isak.",
+   "confidenceNote": "Både Jakobs brev og Hebræerbrevet læser 1 Mosebog 22 som tro gjort synlig. Bekendelsen af 1689 (11.2) fastholder, at troen alene retfærdiggør, men aldrig er alene hos den retfærdiggjorte.",
+   "notes": [
+    "Dette mønster handler om den troendes tro, ikke om et forbillede på Kristus. Det hører sammen med tråden om retfærdighed ved tro."
+   ],
+   "quotes": [
+    "»Ved Tro har Abraham ofret Isak, da han blev prøvet«",
+    "»Du ser, at Troen virkede sammen med hans Gerninger, og ved Gerningerne blev Troen fuldkommet«"
+   ]
+  },
+  "oath-by-himself": {
+   "title": "Gud sværger ved sig selv",
+   "mapLabel": "Eden ved ham selv",
+   "summary": "Efter offeret siger Herrens engel: »Jeg har svoret ved mig selv« og lover at velsigne og mangfoldiggøre Abrahams afkom. Hebræerbrevet siger, at Gud svor ved sig selv, fordi han ingen større havde, så løftets arvinger fik to uforanderlige ting at holde fast ved. Zakarias’ lovsang nævner den samme ed.",
+   "otNote": "Jeg har svoret ved mig selv, siger Herren; jeg vil sandelig velsigne dig og mangfoldiggøre dit afkom.",
+   "ntNote": "Han svor ved sig selv og sagde: »Sandelig, jeg vil velsigne dig og mangfoldiggøre dig«; den ed, han svor vor fader Abraham.",
+   "confidenceNote": "Hebræerbrevet 6:13–14 og Lukas 1:73 peger begge tilbage på denne ed.",
+   "notes": [
+    "Det ledsagende løfte i 1 Mosebog 22:18 er kortlagt for sig som Abrahams afkom."
+   ],
+   "quotes": [
+    "»Jeg har svoret ved mig, siger Herren«",
+    "»Thi da Gud gav Abraham Forjættelsen, svor han ved sig selv, fordi han ingen større havde at sværge ved«"
+   ]
+  },
+  "stranger-grave": {
+   "title": "En fremmed og gæst, der kun ejer en grav",
+   "mapLabel": "Gæst, der ejer en grav",
+   "summary": "Abraham kalder sig »en fremmed og gæst« og køber en gravhule i Makpela til Sara, det første stykke af det lovede land, han ejer. Hebræerbrevet siger, at patriarkerne døde i tro og bekendte, at de var fremmede og gæster, som higede efter et bedre land, et himmelsk.",
+   "otNote": "Jeg er en fremmed og gæst hos eder; giv mig en ejendom til en begravelse hos eder.",
+   "ntNote": "De bekendte, at de var fremmede og gæster på jorden; de higer efter et bedre land, det er et himmelsk.",
+   "confidenceNote": "ESV’s krydshenvisninger knytter Hebræerbrevet 11:13 til 1 Mosebog 23:4, men Det Nye Testamente citerer ikke 1 Mosebog 23 ved navn.",
+   "notes": [
+    "1 Mosebog 22:23 nævner Rebekka, hvis historie begynder i 1 Mosebog 24."
+   ],
+   "quotes": [
+    "»Jeg er en fremmed og Gæst hos eder, giver mig en Ejendom til en Begravelse hos eder«",
+    "»Men nu hige de efter et bedre, det er et himmelsk«"
+   ]
   }
  },
  "_src": {
-  "about": "7ddff0105f",
-  "asOfNote": "f7205c3fa7",
+  "about": "6c8bab3d27",
+  "asOfNote": "ffac007ed2",
   "summary": "1842baf56d",
-  "structure": "5841371e04",
+  "structure": "827ca4c2bf",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -1654,12 +1838,12 @@
    "heel-head": "21c14799cc",
    "seed-of-woman": "48d8e9f071",
    "satan-crushed": "39c36cf143",
-   "seed-line": "7f5e09081c",
    "garments-christ": "50fea649a2",
    "skins-sacrifice": "2854a516f1",
    "curse-bearing": "0655cdcf1a",
    "thorns-sweat": "7aa84428d1",
    "cherubim-veil": "b14c095362",
+   "seed-line": "7f5e09081c",
    "abel-blood": "e632201695",
    "enoch-taken": "9c66d916a2",
    "enoch-prophecy": "c5629c2f5f",
@@ -1671,11 +1855,11 @@
    "pitch-atonement": "767d741187",
    "one-door": "e98364c1f6",
    "flood-new-creation": "1aff46c715",
+   "ark-rest-nisan": "f861e18490",
    "dove-spirit": "183a4b968c",
    "noah-aroma": "53ced1318a",
    "rainbow-covenant": "99e5d1dec4",
    "shem-blessing": "80333c939a",
-   "ark-rest-nisan": "f861e18490",
    "table-of-nations": "28062146ac",
    "shem-abram-line": "b9caae7e20",
    "babel-pentecost": "6eff348538",
@@ -1714,7 +1898,19 @@
    "more-bearable-sodom": "e6a7534053",
    "moab-ammon-line": "e726e960e8",
    "promised-mother-guarded": "92af3a9892",
+   "born-by-promise": "a5da160516",
+   "cast-out-slave-woman": "7e4ce1e030",
+   "well-in-wilderness": "c25e638fe2",
+   "only-son-loved": "db9a5d8e40",
+   "third-day-received-back": "928f9ecc3f",
+   "isaac-carries-wood": "483be5f449",
+   "lamb-provided": "b235c48dc2",
+   "ram-in-his-place": "8c5bd11b54",
+   "mount-of-the-lord": "60cdba5b16",
+   "faith-shown-offering": "4303bab344",
+   "oath-by-himself": "f57393271d",
    "abrahamic-seed": "1fc9e305ae",
+   "stranger-grave": "7c791f352f",
    "judah-scepter": "49e8e94d1f"
   }
  }

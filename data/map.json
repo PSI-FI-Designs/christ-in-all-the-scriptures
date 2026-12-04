@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "December 2, 2026",
-  "asOfNote": "As of December 2, 2026, Eastern Time, the map covers Genesis 1–20, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, Abraham’s intercession, and the judgment of Sodom and rescue of Lot, with the later promises to Abraham and Judah already traced ahead. The study continues with the birth of Isaac in Genesis 21.",
-  "coverage": "Genesis 1–20",
+  "asOf": "December 3, 2026",
+  "asOfNote": "As of December 3, 2026, Eastern Time, the map covers Genesis 1–23, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the birth of Isaac, the lamb God provides on Moriah, and Abraham’s oath, with Judah’s scepter already traced ahead. The study continues with a bride for Isaac in Genesis 24.",
+  "coverage": "Genesis 1–23",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -50,7 +50,7 @@
     {
       "id": "sacrifice",
       "label": "Sacrifice / blood",
-      "traces": "Implied substitution, Abel’s blood, the ark’s covering, and a pleasing aroma."
+      "traces": "Implied substitution, Abel’s blood, the ark’s covering, a pleasing aroma, and the lamb God provides on Moriah."
     },
     {
       "id": "eden",
@@ -60,7 +60,7 @@
     {
       "id": "death-undone",
       "label": "Death undone",
-      "traces": "Enoch taken without seeing death, his prophecy of the Lord’s coming, and a suggestive picture of the saints caught up."
+      "traces": "Enoch taken without seeing death, his prophecy of the Lord’s coming, a suggestive picture of the saints caught up, and Isaac received back from the dead in a figure."
     },
     {
       "id": "flood",
@@ -99,7 +99,8 @@
     "babel-abram": "Babel, Abram & Melchizedek (Gen 10–14)",
     "abraham-covenant": "Faith, Hagar & circumcision (Gen 15–17)",
     "mamre-sodom": "Mamre, Sodom & Gerar (Gen 18–20)",
-    "promised-seed": "Promised seed (Gen 22, 49)"
+    "moriah-machpelah": "Isaac, Moriah & Machpelah (Gen 21–23)",
+    "promised-seed": "Promised seed (Gen 49)"
   },
   "confidence": {
     "explicit": {
@@ -424,39 +425,6 @@
       ]
     },
     {
-      "id": "seed-line",
-      "title": "The seed line under threat",
-      "summary": "Genesis traces the seed like a thread under pressure. Cain, of the evil one, kills Abel, and God appoints another offspring, Seth. The line runs through Noah, Shem, Abraham, Isaac, Jacob, and Judah.",
-      "otRefs": "Gen 4:25; also the line through Noah, Shem, Abraham, Isaac, Jacob, and Judah",
-      "otNote": "God appoints Seth as another offspring after Abel is killed.",
-      "ntRefs": "1 John 3:12",
-      "ntNote": "Cain is of the evil one. The later Abraham and Judah links are traced in their own patterns.",
-      "confidence": "strong",
-      "confidenceNote": "Cain’s identification is explicit in 1 John 3:12. The line itself is the narrative thread under the promise.",
-      "threads": [
-        "seed"
-      ],
-      "era": "creation-fall",
-      "canon": "Genesis 4",
-      "order": 40,
-      "mapLabel": "Seed line threatened",
-      "otShort": "Gen 4:25",
-      "ntShort": "1 Jn 3:12",
-      "quotes": [
-        {
-          "text": "Cain “of the evil one.”",
-          "cite": "1 John 3:12"
-        },
-        {
-          "text": "“Another offspring,” Seth.",
-          "cite": "Genesis 4:25"
-        }
-      ],
-      "notes": [
-        "The line continues through Noah, Shem, Abraham, Isaac, Jacob, and Judah, taken up again in later patterns on this map."
-      ]
-    },
-    {
       "id": "garments-christ",
       "title": "Fig leaves and garments of skin",
       "summary": "Adam and Eve cover themselves with fig leaves they sewed themselves, and then God clothes them with garments of skin. Our own covering fails, and God provides one. The Bible then follows that clothing thread to the end.",
@@ -591,6 +559,39 @@
         }
       ],
       "notes": []
+    },
+    {
+      "id": "seed-line",
+      "title": "The seed line under threat",
+      "summary": "Genesis traces the seed like a thread under pressure. Cain, of the evil one, kills Abel, and God appoints another offspring, Seth. The line runs through Noah, Shem, Abraham, Isaac, Jacob, and Judah.",
+      "otRefs": "Gen 4:25; also the line through Noah, Shem, Abraham, Isaac, Jacob, and Judah",
+      "otNote": "God appoints Seth as another offspring after Abel is killed.",
+      "ntRefs": "1 John 3:12",
+      "ntNote": "Cain is of the evil one. The later Abraham and Judah links are traced in their own patterns.",
+      "confidence": "strong",
+      "confidenceNote": "Cain’s identification is explicit in 1 John 3:12. The line itself is the narrative thread under the promise.",
+      "threads": [
+        "seed"
+      ],
+      "era": "creation-fall",
+      "canon": "Genesis 4",
+      "order": 40,
+      "mapLabel": "Seed line threatened",
+      "otShort": "Gen 4:25",
+      "ntShort": "1 Jn 3:12",
+      "quotes": [
+        {
+          "text": "Cain “of the evil one.”",
+          "cite": "1 John 3:12"
+        },
+        {
+          "text": "“Another offspring,” Seth.",
+          "cite": "Genesis 4:25"
+        }
+      ],
+      "notes": [
+        "The line continues through Noah, Shem, Abraham, Isaac, Jacob, and Judah, taken up again in later patterns on this map."
+      ]
     },
     {
       "id": "abel-blood",
@@ -904,6 +905,35 @@
       ]
     },
     {
+      "id": "ark-rest-nisan",
+      "title": "The ark rests on the seventeenth day",
+      "summary": "The ark rests in the seventh month, on the seventeenth day. Some note that after the Exodus the calendar was reset, which would make that Nisan 17, the day of Christ’s resurrection. That depends on calendar assumptions the text does not settle.",
+      "otRefs": "Gen 8:4",
+      "otNote": "The ark rested in the seventh month, on the seventeenth day.",
+      "ntRefs": "",
+      "ntNote": "A calendar inference toward the day of the resurrection, not a New Testament citation.",
+      "confidence": "suggestive",
+      "confidenceNote": "Speculative. It depends on calendar assumptions the text does not settle.",
+      "threads": [
+        "flood"
+      ],
+      "era": "enoch-flood",
+      "canon": "Genesis 8",
+      "order": 71,
+      "mapLabel": "Ark rests, Nisan 17?",
+      "otShort": "Gen 8:4",
+      "ntShort": "Nisan 17?",
+      "quotes": [
+        {
+          "text": "The ark rested “in the seventh month, on the seventeenth day.”",
+          "cite": "Genesis 8:4"
+        }
+      ],
+      "notes": [
+        "Labeled speculative: it depends on reading this date through the later Exodus calendar reset as Nisan 17, the day of Christ’s resurrection."
+      ]
+    },
+    {
       "id": "dove-spirit",
       "title": "The dove and the Spirit",
       "summary": "A dove brings back an olive leaf. At Jesus’ baptism the Spirit descends like a dove, right after He comes up out of the water. The link is suggestive, and it fits Peter’s baptism connection well.",
@@ -1011,35 +1041,6 @@
       ],
       "notes": [
         "The Abrahamic and Judah promises, already on this map, continue the same line."
-      ]
-    },
-    {
-      "id": "ark-rest-nisan",
-      "title": "The ark rests on the seventeenth day",
-      "summary": "The ark rests in the seventh month, on the seventeenth day. Some note that after the Exodus the calendar was reset, which would make that Nisan 17, the day of Christ’s resurrection. That depends on calendar assumptions the text does not settle.",
-      "otRefs": "Gen 8:4",
-      "otNote": "The ark rested in the seventh month, on the seventeenth day.",
-      "ntRefs": "",
-      "ntNote": "A calendar inference toward the day of the resurrection, not a New Testament citation.",
-      "confidence": "suggestive",
-      "confidenceNote": "Speculative. It depends on calendar assumptions the text does not settle.",
-      "threads": [
-        "flood"
-      ],
-      "era": "enoch-flood",
-      "canon": "Genesis 8",
-      "order": 71,
-      "mapLabel": "Ark rests, Nisan 17?",
-      "otShort": "Gen 8:4",
-      "ntShort": "Nisan 17?",
-      "quotes": [
-        {
-          "text": "The ark rested “in the seventh month, on the seventeenth day.”",
-          "cite": "Genesis 8:4"
-        }
-      ],
-      "notes": [
-        "Labeled speculative: it depends on reading this date through the later Exodus calendar reset as Nisan 17, the day of Christ’s resurrection."
       ]
     },
     {
@@ -2297,6 +2298,362 @@
       "era": "mamre-sodom"
     },
     {
+      "id": "born-by-promise",
+      "title": "The LORD visits Sarah: born through promise",
+      "summary": "Isaac is born at the time God had spoken, exactly as promised. Paul says the son of the free woman was born through promise, and that believers, like Isaac, are children of promise. Hebrews quotes the very words of Genesis 21:12.",
+      "otRefs": "Gen 21:1–7, 12",
+      "otNote": "The LORD visited Sarah as he had said; through Isaac shall your offspring be named.",
+      "ntRefs": "Gal 4:23, 28; Heb 11:11, 18",
+      "ntNote": "The son of the free woman was born through promise; like Isaac, we are children of promise; Hebrews quotes Genesis 21:12.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul and Hebrews both read the birth of Isaac as promise fulfilled, and Hebrews 11:18 quotes Genesis 21:12 directly.",
+      "threads": [
+        "seed",
+        "justification"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 21",
+      "order": 213,
+      "mapLabel": "Born through promise",
+      "otShort": "Gen 21:1, 12",
+      "ntShort": "Gal 4:28; Heb 11:18",
+      "quotes": [
+        {
+          "text": "“The LORD visited Sarah as he had said, and the LORD did to Sarah as he had promised.”",
+          "cite": "Genesis 21:1"
+        },
+        {
+          "text": "“Now you, brothers, like Isaac, are children of promise.”",
+          "cite": "Galatians 4:28"
+        }
+      ],
+      "notes": [
+        "The “visit” language is echoed in Zechariah’s song (“he has visited and redeemed his people,” Luke 1:68), offered only as an echo and not mapped as a link."
+      ]
+    },
+    {
+      "id": "cast-out-slave-woman",
+      "title": "Cast out the slave woman and her son",
+      "summary": "Sarah sees Hagar’s son laughing and asks Abraham to cast out the slave woman and her son. Paul quotes this verse in Galatians as Scripture’s own verdict: the children of promise are free, and the son born according to the flesh does not inherit.",
+      "otRefs": "Gen 21:8–14",
+      "otNote": "Cast out this slave woman with her son, for the son of this slave woman shall not be heir with my son Isaac.",
+      "ntRefs": "Gal 4:28–31",
+      "ntNote": "Cast out the slave woman and her son; we are not children of the slave but of the free woman.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul quotes Genesis 21:10 in Galatians 4:30 and applies it to the two covenants (he calls it an allegory, Gal 4:24).",
+      "threads": [
+        "seed",
+        "justification"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 21",
+      "order": 214,
+      "mapLabel": "Cast out the slave woman",
+      "otShort": "Gen 21:10",
+      "ntShort": "Gal 4:30",
+      "quotes": [
+        {
+          "text": "“Cast out this slave woman with her son, for the son of this slave woman shall not be heir with my son Isaac.”",
+          "cite": "Genesis 21:10"
+        },
+        {
+          "text": "“Cast out the slave woman and her son, for the son of the slave woman shall not inherit with the son of the free woman.”",
+          "cite": "Galatians 4:30"
+        }
+      ],
+      "notes": [
+        "God also promises to make a nation of Ishmael (21:13) and hears the boy’s voice (21:17). This extends the earlier pattern on Hagar and Sarah."
+      ]
+    },
+    {
+      "id": "well-in-wilderness",
+      "title": "God opens her eyes: a well in the wilderness",
+      "summary": "Hagar and her boy are sent away with bread and a skin of water. When the water is gone, God hears the boy and opens her eyes to a well. Jesus offers living water to everyone who thirsts. The link is a fitting picture of free grace, not a New Testament citation.",
+      "otRefs": "Gen 21:14–20",
+      "otNote": "God has heard the voice of the boy; God opened her eyes, and she saw a well of water.",
+      "ntRefs": "John 4:13–14; 7:37–38",
+      "ntNote": "Whoever drinks of the water I give will never be thirsty again; if anyone thirsts, let him come to me and drink.",
+      "confidence": "suggestive",
+      "confidenceNote": "A fitting pattern, not stated by the New Testament. Genesis 21 is not cited in these passages.",
+      "threads": [
+        "seed"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 21",
+      "order": 215,
+      "mapLabel": "A well for the outcast",
+      "otShort": "Gen 21:17, 19",
+      "ntShort": "John 4:14; 7:37",
+      "quotes": [
+        {
+          "text": "“God has heard the voice of the boy where he is.”",
+          "cite": "Genesis 21:17"
+        },
+        {
+          "text": "“If anyone thirsts, let him come to me and drink.”",
+          "cite": "John 7:37"
+        }
+      ],
+      "notes": [
+        "Ishmael’s name means “God hears.”"
+      ]
+    },
+    {
+      "id": "only-son-loved",
+      "title": "Your son, your only son, whom you love",
+      "summary": "God tells Abraham to take his son, his only son Isaac, whom he loves, and offer him. The Father speaks of Jesus in the same language at his baptism and Hebrews calls Isaac Abraham’s only son. Abraham gave in intent; the Father gave in fact.",
+      "otRefs": "Gen 22:2, 12, 16",
+      "otNote": "Take your son, your only son Isaac, whom you love.",
+      "ntRefs": "Heb 11:17; John 3:16; Mark 1:11",
+      "ntNote": "He gave his only Son; Abraham was offering up his only son; you are my beloved Son.",
+      "confidence": "strong",
+      "confidenceNote": "Hebrews 11:17 says Abraham offered up his only son. Reading the Father’s giving of the Son as the fulfillment is a strong and deeply rooted reading; the New Testament does not cite Genesis 22:2 in John 3:16 or Mark 1:11.",
+      "threads": [
+        "sacrifice",
+        "seed"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 22",
+      "order": 216,
+      "mapLabel": "Only son, whom you love",
+      "otShort": "Gen 22:2",
+      "ntShort": "John 3:16; Heb 11:17",
+      "quotes": [
+        {
+          "text": "“Take your son, your only son Isaac, whom you love.”",
+          "cite": "Genesis 22:2"
+        },
+        {
+          "text": "“God so loved the world, that he gave his only Son.”",
+          "cite": "John 3:16"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "third-day-received-back",
+      "title": "On the third day: received back from the dead",
+      "summary": "Abraham reaches the place on the third day and tells his young men, “we will come again to you.” Hebrews says he considered that God was able to raise Isaac from the dead, and that he received him back figuratively. The third-day echo of Christ’s resurrection is only suggestive.",
+      "otRefs": "Gen 22:4–5",
+      "otNote": "On the third day Abraham saw the place from afar; the boy and I will worship and come again to you.",
+      "ntRefs": "Heb 11:17–19; 1 Cor 15:4",
+      "ntNote": "God was able to raise him from the dead, from which, figuratively speaking, he did receive him back; raised on the third day.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11:19 reads the episode as a figure of resurrection. The “third day” parallel with 1 Corinthians 15:4 is a suggestive echo that Paul does not draw.",
+      "threads": [
+        "death-undone",
+        "sacrifice"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 22",
+      "order": 217,
+      "mapLabel": "Third day, received back",
+      "otShort": "Gen 22:4–5",
+      "ntShort": "Heb 11:19; 1 Cor 15:4",
+      "quotes": [
+        {
+          "text": "“He considered that God was able even to raise him from the dead, from which, figuratively speaking, he did receive him back.”",
+          "cite": "Hebrews 11:19"
+        }
+      ],
+      "notes": [
+        "The explicit link is Hebrews 11:19 (resurrection as a figure); the third-day detail is suggestive only."
+      ]
+    },
+    {
+      "id": "isaac-carries-wood",
+      "title": "Isaac carries the wood",
+      "summary": "Abraham lays the wood of the burnt offering on Isaac, and the two go on together. Christians have long seen the beloved son carrying the wood of his own sacrifice as a picture of Jesus bearing his cross, though no New Testament author draws the link.",
+      "otRefs": "Gen 22:6",
+      "otNote": "Abraham took the wood of the burnt offering and laid it on Isaac his son.",
+      "ntRefs": "John 19:17",
+      "ntNote": "He went out, bearing his own cross, to the place called The Place of a Skull.",
+      "confidence": "suggestive",
+      "confidenceNote": "A very old reading, but not stated in the New Testament, so it is held loosely.",
+      "threads": [
+        "sacrifice"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 22",
+      "order": 218,
+      "mapLabel": "Isaac carries the wood",
+      "otShort": "Gen 22:6",
+      "ntShort": "John 19:17",
+      "quotes": [
+        {
+          "text": "“Abraham took the wood of the burnt offering and laid it on Isaac his son.”",
+          "cite": "Genesis 22:6"
+        },
+        {
+          "text": "“He went out, bearing his own cross, to the place called The Place of a Skull.”",
+          "cite": "John 19:17"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "lamb-provided",
+      "title": "God will provide for himself the lamb",
+      "summary": "Isaac asks where the lamb for the offering is, and Abraham answers that God will provide it for himself. John the Baptist points to Jesus as the Lamb of God, and Peter says the redeemer’s blood is that of a lamb without blemish. In the end the lamb God provides is his own Son.",
+      "otRefs": "Gen 22:7–8, 13–14",
+      "otNote": "God will provide for himself the lamb for a burnt offering, my son.",
+      "ntRefs": "John 1:29, 36; 1 Pet 1:18–20; Rev 5:6; 13:8",
+      "ntNote": "Behold, the Lamb of God, who takes away the sin of the world; the precious blood of Christ, like that of a lamb without blemish.",
+      "confidence": "strong",
+      "confidenceNote": "A strong and long-standing Reformed reading. The New Testament calls Jesus the Lamb but does not cite Genesis 22:8.",
+      "threads": [
+        "sacrifice"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 22",
+      "order": 219,
+      "mapLabel": "God provides the lamb",
+      "otShort": "Gen 22:8",
+      "ntShort": "John 1:29; 1 Pet 1:19",
+      "quotes": [
+        {
+          "text": "“God will provide for himself the lamb for a burnt offering, my son.”",
+          "cite": "Genesis 22:8"
+        },
+        {
+          "text": "“Behold, the Lamb of God, who takes away the sin of the world!”",
+          "cite": "John 1:29"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "ram-in-his-place",
+      "title": "The ram in his place",
+      "summary": "A ram caught in a thicket is offered “instead of his son.” Isaac lives because a substitute dies. Paul says the Father did not spare his own Son but gave him up for us all, and Jesus gave his life as a ransom for many.",
+      "otRefs": "Gen 22:12–13",
+      "otNote": "Abraham offered up the ram as a burnt offering instead of his son.",
+      "ntRefs": "Rom 8:32; Mark 10:45; 1 Pet 3:18",
+      "ntNote": "He who did not spare his own Son but gave him up for us all; to give his life as a ransom for many.",
+      "confidence": "strong",
+      "confidenceNote": "Romans 8:32 echoes the wording of Genesis 22:16 and is widely read as an allusion, though Paul does not cite it as a formal quotation.",
+      "threads": [
+        "sacrifice"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 22",
+      "order": 220,
+      "mapLabel": "A ram instead of his son",
+      "otShort": "Gen 22:13",
+      "ntShort": "Rom 8:32; Mark 10:45",
+      "quotes": [
+        {
+          "text": "“Abraham went and took the ram and offered it up as a burnt offering instead of his son.”",
+          "cite": "Genesis 22:13"
+        },
+        {
+          "text": "“He who did not spare his own Son but gave him up for us all, how will he not also with him graciously give us all things?”",
+          "cite": "Romans 8:32"
+        }
+      ],
+      "notes": [
+        "Isaac was spared because a substitute died; for Christ there was none."
+      ]
+    },
+    {
+      "id": "mount-of-the-lord",
+      "title": "“On the mount of the LORD it shall be provided”",
+      "summary": "Abraham names the place “The LORD will provide,” and the saying lives on: “On the mount of the LORD it shall be provided.” Second Chronicles ties Moriah to the temple mount in Jerusalem. That Jesus suffered in the same region, outside the gate, completing what the temple sacrifices pointed to, is an inference.",
+      "otRefs": "Gen 22:2, 14",
+      "otNote": "The LORD will provide; on the mount of the LORD it shall be provided.",
+      "ntRefs": "2 Chr 3:1; John 19:17–18; Heb 13:12",
+      "ntNote": "Jesus also suffered outside the gate in order to sanctify the people through his own blood.",
+      "confidence": "suggestive",
+      "confidenceNote": "The Old Testament itself ties Moriah to the temple. The step to Calvary is an inference, and Scripture does not name the exact site of Golgotha.",
+      "threads": [
+        "sacrifice"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 22",
+      "order": 221,
+      "mapLabel": "On the mount of the LORD",
+      "otShort": "Gen 22:14",
+      "ntShort": "Heb 13:12; John 19:17",
+      "quotes": [
+        {
+          "text": "“On the mount of the LORD it shall be provided.”",
+          "cite": "Genesis 22:14"
+        },
+        {
+          "text": "“Jesus also suffered outside the gate in order to sanctify the people through his own blood.”",
+          "cite": "Hebrews 13:12"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "faith-shown-offering",
+      "title": "Faith shown in the offering",
+      "summary": "God says, “now I know that you fear God,” after Abraham does not withhold his only son. Hebrews says he offered Isaac by faith, and James says his faith was active along with his works and completed by them. The link is to the believer’s faith and its fruit, not to Christ directly.",
+      "otRefs": "Gen 22:9–12",
+      "otNote": "Now I know that you fear God, seeing you have not withheld your son, your only son, from me.",
+      "ntRefs": "Jas 2:21–24; Heb 11:17",
+      "ntNote": "Faith was active along with his works, and faith was completed by his works; by faith Abraham offered up Isaac.",
+      "confidence": "explicit",
+      "confidenceNote": "Both James and Hebrews read Genesis 22 as faith made visible. The 1689 Confession (11.2) holds that faith alone justifies, yet is never alone in the person justified.",
+      "threads": [
+        "justification"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 22",
+      "order": 222,
+      "mapLabel": "Faith made visible",
+      "otShort": "Gen 22:12",
+      "ntShort": "Jas 2:22; Heb 11:17",
+      "quotes": [
+        {
+          "text": "“By faith Abraham, when he was tested, offered up Isaac.”",
+          "cite": "Hebrews 11:17"
+        },
+        {
+          "text": "“Faith was active along with his works, and faith was completed by his works.”",
+          "cite": "James 2:22"
+        }
+      ],
+      "notes": [
+        "This pattern is about the believer’s faith, not a type of Christ. It sits with the righteousness-by-faith thread."
+      ]
+    },
+    {
+      "id": "oath-by-himself",
+      "title": "God swears by himself",
+      "summary": "After the offering, the angel of the LORD says, “By myself I have sworn,” and promises to bless and multiply Abraham’s offspring. Hebrews says God swore by himself because he had no one greater, giving heirs of the promise two unchangeable things to hold. Zechariah’s song names the same oath.",
+      "otRefs": "Gen 22:15–18",
+      "otNote": "By myself I have sworn, declares the LORD, I will surely bless you and multiply your offspring.",
+      "ntRefs": "Heb 6:13–18; Luke 1:72–73",
+      "ntNote": "He swore by himself, saying, “Surely I will bless you and multiply you”; the oath that he swore to our father Abraham.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 6:13–14 and Luke 1:73 both point back to this oath.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 22",
+      "order": 223,
+      "mapLabel": "The oath by himself",
+      "otShort": "Gen 22:16",
+      "ntShort": "Heb 6:13–18; Luke 1:73",
+      "quotes": [
+        {
+          "text": "“By myself I have sworn, declares the LORD.”",
+          "cite": "Genesis 22:16"
+        },
+        {
+          "text": "“Since he had no one greater by whom to swear, he swore by himself.”",
+          "cite": "Hebrews 6:13"
+        }
+      ],
+      "notes": [
+        "The companion promise in Genesis 22:18 is mapped separately as Abraham’s offspring."
+      ]
+    },
+    {
       "id": "abrahamic-seed",
       "title": "Abraham’s offspring",
       "summary": "In Abraham’s offspring all the nations of the earth shall be blessed. Paul reads that promise as the gospel announced in advance, and as the singular Seed, who is Christ.",
@@ -2309,9 +2666,9 @@
       "threads": [
         "seed"
       ],
-      "era": "promised-seed",
+      "era": "moriah-machpelah",
       "canon": "Genesis 22",
-      "order": 230,
+      "order": 224,
       "mapLabel": "Abraham’s offspring",
       "otShort": "Gen 22:18",
       "ntShort": "Gal 3:8, 16",
@@ -2323,6 +2680,39 @@
       ],
       "notes": [
         "The “in you” form of the promise appears first at Genesis 12:3 (see the call of Abram). This pattern keeps the later “offspring” form in Genesis 22:18, which Paul reads as the singular Seed."
+      ]
+    },
+    {
+      "id": "stranger-grave",
+      "title": "A sojourner and foreigner who owns only a grave",
+      "summary": "Abraham calls himself “a sojourner and foreigner” and buys a burial cave at Machpelah for Sarah, the first piece of the promised land he owns. Hebrews says the patriarchs died in faith, confessing they were strangers and exiles, seeking a better country, a heavenly one.",
+      "otRefs": "Gen 23:4, 19–20",
+      "otNote": "I am a sojourner and foreigner among you; give me property among you for a burying place.",
+      "ntRefs": "Heb 11:13–16; 1 Pet 2:11",
+      "ntNote": "They acknowledged that they were strangers and exiles on the earth; they desire a better country, that is, a heavenly one.",
+      "confidence": "strong",
+      "confidenceNote": "The ESV cross-references link Hebrews 11:13 to Genesis 23:4, but the New Testament does not quote Genesis 23 by name.",
+      "threads": [
+        "seed"
+      ],
+      "era": "moriah-machpelah",
+      "canon": "Genesis 23",
+      "order": 225,
+      "mapLabel": "Sojourner who owns a grave",
+      "otShort": "Gen 23:4",
+      "ntShort": "Heb 11:13–16",
+      "quotes": [
+        {
+          "text": "“I am a sojourner and foreigner among you; give me property among you for a burying place.”",
+          "cite": "Genesis 23:4"
+        },
+        {
+          "text": "“They desire a better country, that is, a heavenly one.”",
+          "cite": "Hebrews 11:16"
+        }
+      ],
+      "notes": [
+        "Genesis 22:23 names Rebekah, whose story begins in Genesis 24."
       ]
     },
     {
@@ -2686,6 +3076,66 @@
     {
       "from": "promised-mother-guarded",
       "to": "abrahamic-seed"
+    },
+    {
+      "from": "isaac-promise",
+      "to": "born-by-promise"
+    },
+    {
+      "from": "nothing-too-hard",
+      "to": "born-by-promise"
+    },
+    {
+      "from": "hagar-sarah",
+      "to": "cast-out-slave-woman"
+    },
+    {
+      "from": "born-by-promise",
+      "to": "cast-out-slave-woman"
+    },
+    {
+      "from": "cast-out-slave-woman",
+      "to": "well-in-wilderness"
+    },
+    {
+      "from": "born-by-promise",
+      "to": "only-son-loved"
+    },
+    {
+      "from": "only-son-loved",
+      "to": "third-day-received-back"
+    },
+    {
+      "from": "only-son-loved",
+      "to": "isaac-carries-wood"
+    },
+    {
+      "from": "isaac-carries-wood",
+      "to": "lamb-provided"
+    },
+    {
+      "from": "lamb-provided",
+      "to": "ram-in-his-place"
+    },
+    {
+      "from": "ram-in-his-place",
+      "to": "mount-of-the-lord"
+    },
+    {
+      "from": "only-son-loved",
+      "to": "faith-shown-offering"
+    },
+    {
+      "from": "ram-in-his-place",
+      "to": "oath-by-himself"
+    },
+    {
+      "from": "oath-by-himself",
+      "to": "abrahamic-seed"
+    },
+    {
+      "from": "oath-by-himself",
+      "to": "stranger-grave"
     }
   ],
   "overviewNodes": [
@@ -2760,9 +3210,14 @@
       "detail": "Gen 18–20; Luke 17; 2 Pet 2"
     },
     {
+      "id": "ov-moriah",
+      "label": "Isaac, Moriah, and the lamb",
+      "detail": "Gen 21–23; Gal 4; Heb 11; Rom 8:32"
+    },
+    {
       "id": "ov-abraham",
-      "label": "Abraham and Judah",
-      "detail": "Gen 22:18; 49:10 — already traced ahead"
+      "label": "Judah’s scepter",
+      "detail": "Gen 49:10 — already traced ahead"
     }
   ],
   "overviewEdges": [
@@ -2834,14 +3289,19 @@
       "to": "ov-mamre"
     },
     {
-      "from": "ov-mamre",
-      "to": "ov-abraham"
-    },
-    {
       "from": "ov-noah",
       "to": "ov-mamre",
       "label": "days of Noah and Lot"
+    },
+    {
+      "from": "ov-mamre",
+      "to": "ov-moriah"
+    },
+    {
+      "from": "ov-moriah",
+      "to": "ov-abraham",
+      "label": "seed line"
     }
   ],
-  "patternCount": 73
+  "patternCount": 85
 }

@@ -56,7 +56,10 @@
    "footer_public": "Una copia pública, de solo lectura, de un estudio tipológico vivo. Compruébalo todo con la Palabra (Hechos 17:11).",
    "back_top": "Volver arriba",
    "og_eyebrow": "UN MAPA TIPOLÓGICO VIVO",
-   "og_count": "{n} patrones"
+   "og_count": "{n} patrones",
+   "ring_scope": "El anillo muestra",
+   "ring_mode_match": "Seguir el mapa",
+   "ring_mode_all": "Todo el catálogo"
   },
   "js": {
    "map_aria": "Mapa tipológico",
@@ -80,14 +83,19 @@
    "no_nt_ring": "Aún no se ha registrado ninguna cita del Nuevo Testamento.",
    "read_catalog": "Léelo en el catálogo",
    "sum_one": "{book}: {chapters}, {n} línea de conexión",
-   "sum_other": "{book}: {chapters}, {n} líneas de conexión"
+   "sum_other": "{book}: {chapters}, {n} líneas de conexión",
+   "ring_match": "{m} de {n} conexiones coinciden con el mapa",
+   "ring_chip_search": "Búsqueda en el mapa: {what}",
+   "ring_chip_filter": "Filtro del mapa: {what}",
+   "ring_chip_none": "Filtros del mapa: ninguno · se muestran todas las conexiones",
+   "ring_clear": "Quitar"
   }
  },
  "map": {
   "title": "Cristo en todas las Escrituras",
   "subtitle": "Un mapa tipológico",
   "summary": "Un mapa vivo de tipos, motivos y prefiguraciones de Cristo, desde el Génesis en adelante, con anclas en el Antiguo Testamento, cumplimientos en el Nuevo Testamento y una etiqueta honesta de confianza en cada vínculo. Un estudio bautista reformado de 1689, actualizado a medida que avanzamos.",
-  "asOfNote": "Al 2 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–20, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, la intercesión de Abraham, y el juicio de Sodoma y el rescate de Lot, con las promesas posteriores a Abraham y a Judá ya trazadas de antemano. El estudio continúa con el nacimiento de Isaac en Génesis 21.",
+  "asOfNote": "Al 3 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–23, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, el juicio de Sodoma y el rescate de Lot, el nacimiento de Isaac, el cordero que Dios provee en Moriah y el juramento de Abraham, con el cetro de Judá ya trazado de antemano. El estudio continúa con una esposa para Isaac en Génesis 24.",
   "quote": {
    "text": "en todas las Escrituras lo que de él decían."
   },
@@ -120,7 +128,8 @@
   "babel-abram": "Babel, Abram y Melquisedec (Gén 10–14)",
   "abraham-covenant": "Fe, Agar y circuncisión (Gén 15–17)",
   "mamre-sodom": "Mamre, Sodoma y Gerar (Gén 18–20)",
-  "promised-seed": "La simiente prometida (Gén 22, 49)"
+  "promised-seed": "La simiente prometida (Gén 22, 49)",
+  "moriah-machpelah": "Isaac, Moriah y Macpela (Gén 21–23)"
  },
  "threads": {
   "word-light": {
@@ -244,6 +253,10 @@
   "ov-abraham": {
    "label": "Abraham y Judá",
    "detail": "Gén 22:18; 49:10 — ya trazado de antemano"
+  },
+  "ov-moriah": {
+   "label": "Isaac, Moriah y el cordero",
+   "detail": "Gén 21–23; Gál 4; Heb 11; Ro 8:32"
   }
  },
  "edgeLabels": {
@@ -1628,13 +1641,184 @@
    "quotes": [
     "“No será quitado el cetro de Judá, y el legislador de entre sus piés, hasta que venga Shiloh; y á él se congregarán los pueblos”."
    ]
+  },
+  "born-by-promise": {
+   "title": "Jehová visita a Sara: nacido por la promesa",
+   "mapLabel": "Nacido por la promesa",
+   "summary": "Isaac nace en el tiempo que Dios había dicho, tal como se prometió. Pablo dice que el hijo de la libre nació por la promesa, y que los creyentes, como Isaac, son hijos de la promesa. Hebreos cita las mismas palabras de Génesis 21:12.",
+   "otNote": "Jehová visitó a Sara como había dicho; en Isaac te será llamada simiente.",
+   "ntNote": "El hijo de la libre nació por la promesa; como Isaac, somos hijos de la promesa; Hebreos cita Génesis 21:12.",
+   "confidenceNote": "Pablo y Hebreos leen ambos el nacimiento de Isaac como promesa cumplida, y Hebreos 11:18 cita directamente Génesis 21:12.",
+   "notes": [
+    "El lenguaje de la “visita” resuena en el cántico de Zacarías (“ha visitado y redimido a su pueblo”, Lucas 1:68), ofrecido solo como eco y no trazado como vínculo."
+   ],
+   "quotes": [
+    "“Y visitó Jehová á Sara, como había dicho, é hizo Jehová con Sara como había hablado”.",
+    "“Así que, hermanos, nosotros como Isaac somos hijos de la promesa”."
+   ]
+  },
+  "cast-out-slave-woman": {
+   "title": "Echa fuera a la sierva y a su hijo",
+   "mapLabel": "Echa fuera a la sierva",
+   "summary": "Sara ve reír al hijo de Agar y pide a Abraham que eche fuera a la sierva y a su hijo. Pablo cita este versículo en Gálatas como el propio veredicto de la Escritura: los hijos de la promesa son libres, y el hijo nacido según la carne no hereda.",
+   "otNote": "Echa a esta sierva y a su hijo, porque el hijo de esta sierva no ha de heredar con mi hijo Isaac.",
+   "ntNote": "Echa fuera a la sierva y a su hijo; no somos hijos de la sierva sino de la libre.",
+   "confidenceNote": "Pablo cita Génesis 21:10 en Gálatas 4:30 y lo aplica a los dos pactos (lo llama alegoría, Gál 4:24).",
+   "notes": [
+    "Dios también promete hacer de Ismael una nación (21:13) y oye la voz del muchacho (21:17). Esto amplía el patrón anterior sobre Agar y Sara."
+   ],
+   "quotes": [
+    "“Echa á esta sierva y á su hijo; que el hijo de esta sierva no ha de heredar con mi hijo, con Isaac”.",
+    "“Echa fuera á la sierva y á su hijo; porque no será heredero el hijo de la sierva con el hijo de la libre”."
+   ]
+  },
+  "well-in-wilderness": {
+   "title": "Dios le abre los ojos: un pozo en el desierto",
+   "mapLabel": "Un pozo para la desterrada",
+   "summary": "Agar y su hijo son despedidos con pan y un odre de agua. Cuando se acaba el agua, Dios oye al muchacho y le abre los ojos a un pozo. Jesús ofrece agua viva a todo el que tiene sed. El vínculo es una imagen apropiada de la gracia gratuita, no una cita del Nuevo Testamento.",
+   "otNote": "Dios ha oído la voz del muchacho; Dios le abrió los ojos, y vio un pozo de agua.",
+   "ntNote": "El que beba del agua que yo le daré no tendrá sed jamás; si alguno tiene sed, venga a mí y beba.",
+   "confidenceNote": "Un patrón apropiado, no declarado por el Nuevo Testamento. Génesis 21 no se cita en estos pasajes.",
+   "notes": [
+    "El nombre de Ismael significa “Dios oye”."
+   ],
+   "quotes": [
+    "“Dios ha oído la voz del muchacho en donde está”.",
+    "“Si alguno tiene sed, venga á mí y beba”."
+   ]
+  },
+  "only-son-loved": {
+   "title": "Tu hijo, tu único, a quien amas",
+   "mapLabel": "Hijo único, a quien amas",
+   "summary": "Dios dice a Abraham que tome a su hijo, su único Isaac, a quien ama, y lo ofrezca. El Padre habla de Jesús con el mismo lenguaje en su bautismo, y Hebreos llama a Isaac el unigénito de Abraham. Abraham dio en intención; el Padre dio en realidad.",
+   "otNote": "Toma a tu hijo, tu único Isaac, a quien amas.",
+   "ntNote": "Dio a su Hijo unigénito; Abraham ofrecía a su unigénito; tú eres mi Hijo amado.",
+   "confidenceNote": "Hebreos 11:17 dice que Abraham ofreció a su unigénito. Leer la entrega del Hijo por el Padre como el cumplimiento es una lectura sólida y profundamente arraigada; el Nuevo Testamento no cita Génesis 22:2 en Juan 3:16 ni en Marcos 1:11.",
+   "notes": [],
+   "quotes": [
+    "“Toma ahora tu hijo, tu único, Isaac, á quien amas”.",
+    "“Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito”."
+   ]
+  },
+  "third-day-received-back": {
+   "title": "Al tercer día: recibido de vuelta de entre los muertos",
+   "mapLabel": "Tercer día, recibido de vuelta",
+   "summary": "Abraham llega al lugar al tercer día y dice a sus mozos: “volveremos a vosotros”. Hebreos dice que consideró que Dios era poderoso para levantar a Isaac de entre los muertos, y que lo recibió de vuelta figuradamente. El eco del tercer día con la resurrección de Cristo es solo sugerente.",
+   "otNote": "Al tercer día Abraham vio el lugar de lejos; el muchacho y yo adoraremos y volveremos a vosotros.",
+   "ntNote": "Dios es poderoso para levantar aun de los muertos, de donde también lo volvió a recibir figuradamente; resucitado al tercer día.",
+   "confidenceNote": "Hebreos 11:19 lee el episodio como figura de la resurrección. El paralelo del “tercer día” con 1 Corintios 15:4 es un eco sugerente que Pablo no traza.",
+   "notes": [
+    "El vínculo explícito es Hebreos 11:19 (la resurrección como figura); el detalle del tercer día es solo sugerente."
+   ],
+   "quotes": [
+    "“Pensando que aun de los muertos es Dios poderoso para levantar; de donde también le volvió á recibir por figura”."
+   ]
+  },
+  "isaac-carries-wood": {
+   "title": "Isaac lleva la leña",
+   "mapLabel": "Isaac lleva la leña",
+   "summary": "Abraham pone la leña del holocausto sobre Isaac, y los dos siguen juntos. Los cristianos han visto desde hace mucho al hijo amado cargando la leña de su propio sacrificio como imagen de Jesús llevando su cruz, aunque ningún autor del Nuevo Testamento traza el vínculo.",
+   "otNote": "Abraham tomó la leña del holocausto y la puso sobre Isaac su hijo.",
+   "ntNote": "Llevando su cruz, salió al lugar que se llama de la Calavera.",
+   "confidenceNote": "Una lectura muy antigua, pero no declarada en el Nuevo Testamento, por lo que se sostiene con reserva.",
+   "notes": [],
+   "quotes": [
+    "“Y tomó Abraham la leña del holocausto, y púsola sobre Isaac su hijo”.",
+    "“Y llevando su cruz, salió al lugar que se dice de la Calavera”."
+   ]
+  },
+  "lamb-provided": {
+   "title": "Dios se proveerá de cordero",
+   "mapLabel": "Dios provee el cordero",
+   "summary": "Isaac pregunta dónde está el cordero para el holocausto, y Abraham responde que Dios se lo proveerá. Juan el Bautista señala a Jesús como el Cordero de Dios, y Pedro dice que la sangre del redentor es la de un cordero sin mancha. Al final, el cordero que Dios provee es su propio Hijo.",
+   "otNote": "Dios se proveerá de cordero para el holocausto, hijo mío.",
+   "ntNote": "He aquí el Cordero de Dios, que quita el pecado del mundo; la preciosa sangre de Cristo, como de un cordero sin mancha.",
+   "confidenceNote": "Una lectura reformada sólida y de larga tradición. El Nuevo Testamento llama a Jesús el Cordero, pero no cita Génesis 22:8.",
+   "notes": [],
+   "quotes": [
+    "“Dios se proveerá de cordero para el holocausto, hijo mío”.",
+    "“He aquí el Cordero de Dios, que quita el pecado del mundo”."
+   ]
+  },
+  "ram-in-his-place": {
+   "title": "El carnero en su lugar",
+   "mapLabel": "Un carnero en lugar de su hijo",
+   "summary": "Un carnero trabado en un zarzal es ofrecido “en lugar de su hijo”. Isaac vive porque muere un sustituto. Pablo dice que el Padre no perdonó a su propio Hijo, sino que lo entregó por todos nosotros, y Jesús dio su vida en rescate por muchos.",
+   "otNote": "Abraham ofreció el carnero en holocausto en lugar de su hijo.",
+   "ntNote": "El que no perdonó a su propio Hijo, sino que lo entregó por todos nosotros; para dar su vida en rescate por muchos.",
+   "confidenceNote": "Romanos 8:32 resuena con las palabras de Génesis 22:16 y se lee ampliamente como una alusión, aunque Pablo no la cita como cita formal.",
+   "notes": [
+    "Isaac fue perdonado porque murió un sustituto; para Cristo no hubo ninguno."
+   ],
+   "quotes": [
+    "“Y fué Abraham, y tomó el carnero, y ofrecióle en holocausto en lugar de su hijo”.",
+    "“El que aun á su propio Hijo no perdonó, antes le entregó por todos nosotros, ¿cómo no nos dará también con él todas las cosas?”."
+   ]
+  },
+  "mount-of-the-lord": {
+   "title": "“En el monte de Jehová será provisto”",
+   "mapLabel": "En el monte de Jehová",
+   "summary": "Abraham llama al lugar “Jehová proveerá”, y el dicho perdura: “En el monte de Jehová será provisto”. Segunda de Crónicas vincula Moriah con el monte del templo en Jerusalén. Que Jesús padeciera en la misma región, fuera de la puerta, completando lo que señalaban los sacrificios del templo, es una inferencia.",
+   "otNote": "Jehová proveerá; en el monte de Jehová será provisto.",
+   "ntNote": "También Jesús padeció fuera de la puerta para santificar al pueblo por su propia sangre.",
+   "confidenceNote": "El propio Antiguo Testamento vincula Moriah con el templo. El paso hacia el Calvario es una inferencia, y la Escritura no nombra el sitio exacto del Gólgota.",
+   "notes": [],
+   "quotes": [
+    "“En el monte de Jehová será provisto”.",
+    "“Por lo cual también Jesús, para santificar al pueblo por su propia sangre, padeció fuera de la puerta”."
+   ]
+  },
+  "faith-shown-offering": {
+   "title": "La fe mostrada en la ofrenda",
+   "mapLabel": "La fe hecha visible",
+   "summary": "Dios dice: “ahora conozco que temes a Dios”, después de que Abraham no rehúsa a su hijo único. Hebreos dice que ofreció a Isaac por la fe, y Santiago dice que su fe obró con sus obras y fue perfeccionada por ellas. El vínculo es con la fe del creyente y su fruto, no directamente con Cristo.",
+   "otNote": "Ahora conozco que temes a Dios, pues no me rehusaste tu hijo, tu único.",
+   "ntNote": "La fe obró con sus obras, y la fe fue perfecta por las obras; por la fe Abraham ofreció a Isaac.",
+   "confidenceNote": "Tanto Santiago como Hebreos leen Génesis 22 como fe hecha visible. La Confesión de 1689 (11.2) sostiene que la fe sola justifica, pero nunca está sola en la persona justificada.",
+   "notes": [
+    "Este patrón trata de la fe del creyente, no de un tipo de Cristo. Va junto con el hilo de la justicia por la fe."
+   ],
+   "quotes": [
+    "“Por fe ofreció Abraham á Isaac cuando fué probado”.",
+    "“¿No ves que la fe obró con sus obras, y que la fe fué perfecta por las obras?”."
+   ]
+  },
+  "oath-by-himself": {
+   "title": "Dios jura por sí mismo",
+   "mapLabel": "El juramento por sí mismo",
+   "summary": "Después de la ofrenda, el ángel de Jehová dice: “Por mí mismo he jurado”, y promete bendecir y multiplicar la descendencia de Abraham. Hebreos dice que Dios juró por sí mismo porque no tenía a nadie mayor, y así dio a los herederos de la promesa dos cosas inmutables a las que aferrarse. El cántico de Zacarías nombra el mismo juramento.",
+   "otNote": "Por mí mismo he jurado, dice Jehová; de cierto te bendeciré y multiplicaré tu descendencia.",
+   "ntNote": "Juró por sí mismo, diciendo: “De cierto te bendeciré y te multiplicaré”; el juramento que juró a nuestro padre Abraham.",
+   "confidenceNote": "Hebreos 6:13–14 y Lucas 1:73 apuntan ambos a este juramento.",
+   "notes": [
+    "La promesa complementaria de Génesis 22:18 se traza aparte como la simiente de Abraham."
+   ],
+   "quotes": [
+    "“Por mí mismo he jurado, dice Jehová”.",
+    "“Porque prometiendo Dios á Abraham, no pudiendo jurar por otro mayor, juró por sí mismo”."
+   ]
+  },
+  "stranger-grave": {
+   "title": "Un peregrino y advenedizo que solo posee una sepultura",
+   "mapLabel": "Peregrino dueño de una sepultura",
+   "summary": "Abraham se llama a sí mismo “peregrino y advenedizo” y compra una cueva sepulcral en Macpela para Sara, la primera porción de la tierra prometida que posee. Hebreos dice que los patriarcas murieron en fe, confesando que eran extranjeros y peregrinos, y buscando una mejor patria, la celestial.",
+   "otNote": "Peregrino y advenedizo soy entre vosotros; dadme heredad de sepultura con vosotros.",
+   "ntNote": "Confesaron que eran extranjeros y peregrinos sobre la tierra; desean una mejor patria, esto es, la celestial.",
+   "confidenceNote": "Las referencias cruzadas de la ESV vinculan Hebreos 11:13 con Génesis 23:4, pero el Nuevo Testamento no cita Génesis 23 por nombre.",
+   "notes": [
+    "Génesis 22:23 nombra a Rebeca, cuya historia comienza en Génesis 24."
+   ],
+   "quotes": [
+    "“Peregrino y advenedizo soy entre vosotros; dadme heredad de sepultura con vosotros”.",
+    "“Empero deseaban la mejor, es á saber, la celestial”."
+   ]
   }
  },
  "_src": {
-  "about": "7ddff0105f",
-  "asOfNote": "f7205c3fa7",
+  "about": "6c8bab3d27",
+  "asOfNote": "ffac007ed2",
   "summary": "1842baf56d",
-  "structure": "5841371e04",
+  "structure": "827ca4c2bf",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -1647,12 +1831,12 @@
    "heel-head": "21c14799cc",
    "seed-of-woman": "48d8e9f071",
    "satan-crushed": "39c36cf143",
-   "seed-line": "7f5e09081c",
    "garments-christ": "50fea649a2",
    "skins-sacrifice": "2854a516f1",
    "curse-bearing": "0655cdcf1a",
    "thorns-sweat": "7aa84428d1",
    "cherubim-veil": "b14c095362",
+   "seed-line": "7f5e09081c",
    "abel-blood": "e632201695",
    "enoch-taken": "9c66d916a2",
    "enoch-prophecy": "c5629c2f5f",
@@ -1664,11 +1848,11 @@
    "pitch-atonement": "767d741187",
    "one-door": "e98364c1f6",
    "flood-new-creation": "1aff46c715",
+   "ark-rest-nisan": "f861e18490",
    "dove-spirit": "183a4b968c",
    "noah-aroma": "53ced1318a",
    "rainbow-covenant": "99e5d1dec4",
    "shem-blessing": "80333c939a",
-   "ark-rest-nisan": "f861e18490",
    "table-of-nations": "28062146ac",
    "shem-abram-line": "b9caae7e20",
    "babel-pentecost": "6eff348538",
@@ -1707,7 +1891,19 @@
    "more-bearable-sodom": "e6a7534053",
    "moab-ammon-line": "e726e960e8",
    "promised-mother-guarded": "92af3a9892",
+   "born-by-promise": "a5da160516",
+   "cast-out-slave-woman": "7e4ce1e030",
+   "well-in-wilderness": "c25e638fe2",
+   "only-son-loved": "db9a5d8e40",
+   "third-day-received-back": "928f9ecc3f",
+   "isaac-carries-wood": "483be5f449",
+   "lamb-provided": "b235c48dc2",
+   "ram-in-his-place": "8c5bd11b54",
+   "mount-of-the-lord": "60cdba5b16",
+   "faith-shown-offering": "4303bab344",
+   "oath-by-himself": "f57393271d",
    "abrahamic-seed": "1fc9e305ae",
+   "stranger-grave": "7c791f352f",
    "judah-scepter": "49e8e94d1f"
   }
  }

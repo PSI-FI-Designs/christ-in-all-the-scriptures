@@ -56,7 +56,10 @@
    "footer_public": "A public, read-only copy of a living typological study. Check everything against the Word (Acts 17:11).",
    "back_top": "Back to top",
    "og_eyebrow": "A LIVING TYPOLOGY MAP",
-   "og_count": "{n} patterns"
+   "og_count": "{n} patterns",
+   "ring_scope": "Ring shows",
+   "ring_mode_match": "Match the map",
+   "ring_mode_all": "Whole catalog"
   },
   "js": {
    "map_aria": "Typology map",
@@ -80,7 +83,12 @@
    "no_nt_ring": "No New Testament citation recorded yet.",
    "read_catalog": "Read it in the catalog",
    "sum_one": "{book}: {chapters}, {n} connection line",
-   "sum_other": "{book}: {chapters}, {n} connection lines"
+   "sum_other": "{book}: {chapters}, {n} connection lines",
+   "ring_match": "{m} of {n} connections match the map",
+   "ring_chip_search": "Map search: {what}",
+   "ring_chip_filter": "Map filter: {what}",
+   "ring_chip_none": "Map filters: none · every connection shown",
+   "ring_clear": "Clear"
   }
  }
 }

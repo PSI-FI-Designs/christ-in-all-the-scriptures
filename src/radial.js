@@ -34,7 +34,19 @@
     list: document.getElementById("ring-list"),
   };
 
-  const state = { sel: 0, pin: null, hover: null };
+  const state = { sel: 0, pin: null, hover: null, mode: "match" };
+  let FILTER = window.MAP_FILTER || null;   // published by app.js: {ids, active, parts, onlyQuery}
+  let curLines = [];
+
+  // Canon sections colour the rim panes (the tabernacle colours).
+  function secOf(b) {
+    if (b <= 4) return "law";
+    if (b <= 16) return "hist";
+    if (b <= 21) return "poet";
+    if (b <= 38) return "proph";
+    if (b <= 43) return "gosp";
+    return "let";
+  }
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -66,16 +78,17 @@
     const bi = state.sel;
     const book = BOOKS[bi];
     const lines = linesFor(bi);
+    curLines = lines;
     const W = host.clientWidth || 320;
     const size = Math.min(W - 8, 760);
     const compact = size < 560;
     host.classList.toggle("compact", compact);
-    const pad = compact ? 24 : 34;
+    const pad = compact ? 30 : 38;          // room for the book name under the ring
     const cx = size / 2, cy = size / 2;
     const rOut = size / 2 - pad;
-    const band = clamp(size * 0.05, 17, 32);
+    const band = clamp(size * 0.055, 22, 40);
     const rIn = rOut - band;
-    const rEnd = rIn - 3;
+    const rEnd = rIn - 5;
 
     const pt = (deg, r) => [cx + r * Math.sin(rad(deg)), cy - r * Math.cos(rad(deg))];
     const f = (n) => n.toFixed(2);
@@ -92,44 +105,44 @@
     const connected = new Set(lines.map((l) => l.other.b));
     const parts = [];
 
-    // Other 65 slices: plain, labeled, no ticks.
-    const gap = 0.35;
-    const sliceW = rad(REST_EACH) * (rOut + 8);
-    const labelSize = clamp(sliceW * 0.8, 8, 12.5);
+    // Other 65 books: flat glass panes. Lit (jewel colour) when the map ties them to this book,
+    // dark glass otherwise. Labels sit inside the panes.
+    const sliceW = rad(REST_EACH) * (rIn + band / 2);
+    const labelSize = compact ? 8.6 : clamp(sliceW * 0.54, 8.5, 12.2);
+    const rMidB = (rIn + rOut) / 2;
     for (let k = 0; k < N - 1; k++) {
       const b = (bi + 1 + k) % N;
       const a0 = slot[b];
       const hot = connected.has(b);
-      const cls = "slice " + (BOOKS[b].t === "NT" ? "nt" : "ot") + (hot ? " hot" : "");
+      const sec = secOf(b);
       parts.push(
-        `<g class="slice-g" data-b="${b}" role="button" tabindex="-1" aria-label="${esc(BOOKS[b].name)}">` +
-        `<path class="${cls}" d="${arcPath(a0 + gap / 2, a0 + REST_EACH - gap / 2, rIn, rOut)}"><title>${esc(BOOKS[b].name)}</title></path>`
+        `<g class="slice-g" data-b="${b}" data-hot="${hot ? 1 : 0}" role="button" tabindex="-1" aria-label="${esc(BOOKS[b].name)}">` +
+        `<path class="slice sec-${sec}${hot ? " hot" : ""}" d="${arcPath(a0, a0 + REST_EACH, rIn, rOut)}"><title>${esc(BOOKS[b].name)}</title></path>`
       );
-      const showLabel = !compact || hot || LANDMARKS.has(b);
-      if (showLabel) {
+      if (!compact || hot || LANDMARKS.has(b)) {
         const am = a0 + REST_EACH / 2;
         const left = am > 180 && am < 360;
-        const [lx, ly] = pt(am, rOut + 5);
+        const [lx, ly] = pt(am, rMidB);
         const rot = left ? am + 90 : am - 90;
         parts.push(
-          `<text class="slice-label${hot ? " hot" : ""}" font-size="${f(labelSize)}" ` +
-          `transform="translate(${f(lx)},${f(ly)}) rotate(${f(rot)})" text-anchor="${left ? "end" : "start"}" dominant-baseline="central">${esc(BOOKS[b].abbr)}</text>`
+          `<text class="slice-label sec-${sec}${hot ? " hot" : ""}" font-size="${f(labelSize)}" ` +
+          `transform="translate(${f(lx)},${f(ly)}) rotate(${f(rot)})" text-anchor="middle" dominant-baseline="central">${esc(BOOKS[b].abbr)}</text>`
         );
       }
       parts.push("</g>");
     }
 
     // Selected book: bottom third, a tick for every chapter.
-    parts.push(`<path class="slice sel" d="${arcPath(SEL_START + gap / 2, SEL_START + SEL_SPAN - gap / 2, rIn, rOut)}"><title>${esc(book.name)}</title></path>`);
+    parts.push(`<path class="slice sel" d="${arcPath(SEL_START, SEL_START + SEL_SPAN, rIn, rOut)}"><title>${esc(book.name)}</title></path>`);
     const n = book.ch;
     const chAngle = (c) => SEL_START + ((c - 0.5) / n) * SEL_SPAN;
-    const rMid = rIn + band * 0.7;
+    const rMid = rIn + band * 0.66;
     const arcPer = rad(SEL_SPAN) * rMid / n;
     const minGap = compact ? 15 : 19;
     let step = 1;
     [1, 2, 5, 10, 20, 25, 50].some((s) => { step = s; return s * arcPer >= minGap; });
-    const tickLen = band * 0.38;
-    const numSize = compact ? 8.5 : 10.5;
+    const tickLen = band * 0.36;
+    const numSize = compact ? 8.8 : 11;
     for (let c = 1; c <= n; c++) {
       const a = chAngle(c);
       const [x0, y0] = pt(a, rIn), [x1, y1] = pt(a, rIn + tickLen);
@@ -139,9 +152,11 @@
         parts.push(`<text class="tick-num" x="${f(tx)}" y="${f(ty)}" font-size="${numSize}" text-anchor="middle" dominant-baseline="central">${c}</text>`);
       }
     }
-    // Book name along the selected band's outer edge.
-    const [nx, ny] = pt(180, rOut + (compact ? 14 : 18));
-    parts.push(`<text class="sel-name" x="${f(nx)}" y="${f(ny)}" text-anchor="middle" dominant-baseline="central" font-size="${compact ? 12 : 14}">${esc(book.name)}</text>`);
+    // Fine lead came at the outer and inner edge of the rim.
+    parts.push(`<circle class="came" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut)}"/><circle class="came thin" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn)}"/>`);
+    // Book name just outside the gold band.
+    const [nx, ny] = pt(180, rOut + (compact ? 17 : 21));
+    parts.push(`<text class="sel-name" x="${f(nx)}" y="${f(ny)}" text-anchor="middle" dominant-baseline="central" font-size="${compact ? 12.5 : 15}">${esc(book.name)}</text>`);
 
     // Lines (suggestive first so explicit ends up on top).
     const order = { suggestive: 0, strong: 1, explicit: 2 };
@@ -174,17 +189,19 @@
         }
       });
       lineSvg.push(
-        `<g class="ln ${l.c}" data-p="${esc(l.p)}">` +
-        `<path class="ln-hit" d="${path}"/><path class="ln-vis" d="${path}"/>` +
+        `<g class="ln ${l.c}" data-p="${esc(l.p)}" data-o="${l.other.b}">` +
+        `<path class="ln-hit" d="${path}"/><path class="ln-case" d="${path}"/><path class="ln-vis" d="${path}"/>` +
         bands +
-        `<circle class="dot" cx="${f(P1[0])}" cy="${f(P1[1])}" r="2.3"/><circle class="dot" cx="${f(P2[0])}" cy="${f(P2[1])}" r="2.3"/></g>`
+        `<circle class="dot" cx="${f(P1[0])}" cy="${f(P1[1])}" r="2"/><circle class="dot" cx="${f(P2[0])}" cy="${f(P2[1])}" r="2"/></g>`
       );
     });
 
     const summary = fmt(plural(lines.length, UI.sum_one, UI.sum_other), { book: book.name, chapters: plural(n, UI.chapters_one, UI.chapters_other) });
     host.innerHTML =
       `<svg viewBox="0 0 ${f(size)} ${f(size)}" width="${f(size)}" height="${f(size)}" role="img" aria-label="${esc(summary)}">` +
-      `<circle class="guide" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn - 1)}"/>` +
+      `<defs><filter id="ring-glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.7" result="b"/>` +
+      `<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>` +
+      `<circle class="guide" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn)}"/>` +
       `<g class="lines">${lineSvg.join("")}</g>` +
       parts.join("") +
       `</svg>`;
@@ -196,7 +213,47 @@
     host.dataset.empty = lines.length ? "0" : "1";
     renderMeta(book, lines);
     renderList(lines);
+    applyFilter();
     applyActive();
+  }
+
+  // ---- Map filter wiring: ghost lines (CSS class, no re-render) -----------
+  function applyFilter() {
+    const F = FILTER;
+    const on = !!(F && F.active) && state.mode === "match";
+    const ids = new Set((F && F.ids) || []);
+    host.classList.toggle("filtered", on);
+    host.classList.toggle("few", on && curLines.filter((l) => ids.has(l.p)).length <= 8);
+    const live = new Set();
+    host.querySelectorAll(".ln").forEach((g) => {
+      const ghost = on && !ids.has(g.dataset.p);
+      g.classList.toggle("ghost", ghost);
+      if (!ghost) live.add(parseInt(g.dataset.o, 10));
+    });
+    host.querySelectorAll(".slice-g").forEach((g) => {
+      g.classList.toggle("dim", on && g.dataset.hot === "1" && !live.has(parseInt(g.dataset.b, 10)));
+    });
+    if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => b.classList.toggle("ghost", on && !ids.has(b.dataset.p)));
+    renderMeta(BOOKS[state.sel], curLines);
+    renderChip();
+    const bm = document.getElementById("ring-mode-match"), ba = document.getElementById("ring-mode-all");
+    if (bm) bm.setAttribute("aria-pressed", String(state.mode === "match"));
+    if (ba) ba.setAttribute("aria-pressed", String(state.mode === "all"));
+  }
+
+  function renderChip() {
+    const chip = document.getElementById("ring-chip");
+    if (!chip) return;
+    const F = FILTER;
+    if (!F || !F.active) {
+      chip.classList.remove("on");
+      chip.textContent = UI.ring_chip_none || "";
+      return;
+    }
+    const label = F.onlyQuery ? UI.ring_chip_search : UI.ring_chip_filter;
+    const txt = fmt(label, { what: F.parts.join(" · ") }) + " · " + plural(F.ids.length, UI.count_one, UI.count_other).replace(/^\s+/, "");
+    chip.classList.add("on");
+    chip.innerHTML = `<span class="chip-t">${esc(txt)}</span><button type="button" class="chip-x" id="ring-chip-clear">${esc(UI.ring_clear)} <span aria-hidden="true">×</span></button>`;
   }
 
   function patternIds(lines) {
@@ -209,9 +266,17 @@
     const pats = patternIds(lines).length;
     if (els.meta) {
       const chapters = plural(book.ch, UI.chapters_one, UI.chapters_other);
-      els.meta.textContent = lines.length
-        ? `${chapters} · ${plural(pats, UI.traced_one, UI.traced_other)}`
-        : `${chapters} · ${UI.no_conn}`;
+      const F = FILTER;
+      const on = !!(F && F.active) && state.mode === "match";
+      if (lines.length && on) {
+        const ids = new Set(F.ids);
+        const m = patternIds(lines).filter((l) => ids.has(l.p)).length;
+        els.meta.textContent = `${chapters} · ${fmt(UI.ring_match, { m: m, n: pats })}`;
+      } else {
+        els.meta.textContent = lines.length
+          ? `${chapters} · ${plural(pats, UI.traced_one, UI.traced_other)}`
+          : `${chapters} · ${UI.no_conn}`;
+      }
     }
     if (els.sel) els.sel.value = String(state.sel);
   }
@@ -313,6 +378,17 @@
       });
       els.list.addEventListener("pointerleave", () => { if (state.hover) { state.hover = null; applyActive(); } });
     }
+    const bm = document.getElementById("ring-mode-match"), ba = document.getElementById("ring-mode-all");
+    if (bm) bm.addEventListener("click", () => { state.mode = "match"; applyFilter(); });
+    if (ba) ba.addEventListener("click", () => { state.mode = "all"; applyFilter(); });
+    const chip = document.getElementById("ring-chip");
+    if (chip) chip.addEventListener("click", (e) => {
+      if (e.target.closest && e.target.closest("#ring-chip-clear")) {
+        const r = document.getElementById("reset-view");
+        if (r) r.click();
+      }
+    });
+    window.addEventListener("map:filter", (e) => { FILTER = e.detail; applyFilter(); });
     let t, lastW = host.clientWidth;
     window.addEventListener("resize", () => {
       clearTimeout(t);
