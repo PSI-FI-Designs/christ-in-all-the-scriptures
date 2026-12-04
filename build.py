@@ -224,6 +224,8 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
     pfx = "" if code == "en" else "../"
     ui = ctx["ui"]["html"]
     u = {k: esc(v) for k, v in ui.items()}
+    covenant_label = next((th["label"] for th in data["threads"] if th["id"] == "covenant"), "Covenant promise")
+    how_filters = u["how_filters"].replace("{thread}", esc(covenant_label))
     conf = data["confidence"]
     eras = data["eras"]
     threads = data["threads"]
@@ -322,15 +324,6 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
     if current_canon is not None:
         catalog.append("        </div>")
 
-    conf_cards = []
-    for key in ("explicit", "strong", "suggestive"):
-        conf_cards.append(
-            "          <div class='conf-card'>"
-            f"{badge(key, conf[key]['label'])}"
-            f"<p>{esc(conf[key]['meaning'])}</p>"
-            "</div>"
-        )
-
     title = data["title"]
     desc = about["first_sentence"]
     canonical = (data.get("canonicalUrl") or "").rstrip("/")
@@ -422,11 +415,11 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
         <span>{esc(data["subtitle"])}</span></span>
       </a>
       <nav class="nav" aria-label="{u["nav_aria"]}">
+        <a href="#book-ring">{u["nav_ring"]}</a>
         <a href="#about">{u["nav_about"]}</a>
         <a href="#how-to-read">{u["nav_how"]}</a>
         <a href="#theme-threads">{u["nav_threads"]}</a>
         <a href="#the-map">{u["nav_map"]}</a>
-        <a href="#book-ring">{u["nav_ring"]}</a>
         <a href="#catalog">{u["nav_catalog"]}</a>
       </nav>
       <div class="lang" role="group" aria-label="{u["lang_label"]}">
@@ -448,33 +441,9 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
       </div>
     </section>
 
-    <section class="about wrap-narrow" id="about" aria-labelledby="about-heading">
-{render_about_html(about)}
-    </section>
-
-    <section class="wrap" id="how-to-read" aria-labelledby="how-to-read-h">
-      <h2 class="section-h" id="how-to-read-h">{u["how_h"]}</h2>
-      <p class="section-cap">{u["how_cap"]}</p>
-      <div class="conf-grid">
-{os.linesep.join(conf_cards)}
-      </div>
-      <aside class="callout">
-        <strong>{u["living_map"]}</strong>
-        <p>{esc(data["asOfNote"])}</p>
-      </aside>
-    </section>
-
-    <section class="wrap" id="theme-threads" aria-labelledby="threads-h">
-      <h2 class="section-h" id="threads-h">{u["threads_h"]}</h2>
-      <p class="section-cap">{u["threads_cap"]}</p>
-      <div class="thread-list">
-{os.linesep.join(thread_rows)}
-      </div>
-    </section>
-
-    <section class="wrap" id="the-map" aria-labelledby="map-h">
-      <h2 class="section-h" id="map-h">{u["map_h"]}</h2>
-      <p class="map-caption" id="map-caption">{u["map_caption_initial"]}</p>
+    <section class="wrap" id="book-ring" aria-labelledby="ring-h">
+      <h2 class="section-h" id="ring-h">{u["ring_h"]}</h2>
+      <p class="section-cap">{u["ring_cap"]}</p>
       <div class="filters">
         <div class="field grow">
           <label for="q">{u["search"]}</label>
@@ -505,21 +474,6 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
         </div>
         <button type="button" class="btn" id="reset-view">{u["reset"]}</button>
       </div>
-      <div class="seg" id="diag-mode" hidden>
-        <button type="button" data-mode="patterns" aria-pressed="true">{u["pattern_map"]}</button>
-        <button type="button" data-mode="fulfillment" aria-pressed="false">{u["ot_to_nt"]}</button>
-      </div>
-      <div class="diagram-wrap" id="diagram"></div>
-      <p class="legend">
-        <span><i class="l-ex"></i>{esc(conf["explicit"]["label"])}</span>
-        <span><i class="l-st"></i>{esc(conf["strong"]["label"])}</span>
-        <span><i class="l-su"></i>{esc(conf["suggestive"]["label"])}</span>
-      </p>
-    </section>
-
-    <section class="wrap" id="book-ring" aria-labelledby="ring-h">
-      <h2 class="section-h" id="ring-h">{u["ring_h"]}</h2>
-      <p class="section-cap">{u["ring_cap"]}</p>
       <div class="ring-controls">
         <button type="button" class="btn" id="ring-prev" aria-label="{u["ring_prev"]}">←</button>
         <select id="ring-sel" aria-label="{u["ring_choose"]}">
@@ -538,7 +492,7 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
       <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
       <div class="ring-stage">
       <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
-      <p class="ring-credit">{u["ring_credit"]}</p>
+      <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span> <span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
       </div>
       <p class="legend ring-legend">
         <span><i class="line l-ex"></i>{esc(conf["explicit"]["label"])}</span>
@@ -547,6 +501,74 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
       </p>
       <div class="ring-detail" id="ring-detail" aria-live="polite"></div>
       <div id="ring-list"></div>
+    </section>
+
+    <section class="about wrap-narrow" id="about" aria-labelledby="about-heading">
+{render_about_html(about)}
+    </section>
+
+    <section class="wrap" id="how-to-read" aria-labelledby="how-to-read-h">
+      <h2 class="section-h" id="how-to-read-h">{u["how_h"]}</h2>
+      <p class="how-lead">{u["how_lead"]}</p>
+      <ol class="how-list">
+        <li>
+          <strong>{u["how_wheel_h"]}</strong>
+          <p>{u["how_wheel"]}</p>
+        </li>
+        <li>
+          <strong>{u["how_lines_h"]}</strong>
+          <ul class="how-lines">
+            <li><i class="line l-ex" aria-hidden="true"></i><span><b>{esc(conf["explicit"]["label"])}.</b> {esc(conf["explicit"]["meaning"])}</span></li>
+            <li><i class="line l-st" aria-hidden="true"></i><span><b>{esc(conf["strong"]["label"])}.</b> {esc(conf["strong"]["meaning"])}</span></li>
+            <li><i class="line l-su" aria-hidden="true"></i><span><b>{esc(conf["suggestive"]["label"])}.</b> {esc(conf["suggestive"]["meaning"])}</span></li>
+          </ul>
+        </li>
+        <li>
+          <strong>{u["how_rim_h"]}</strong>
+          <ul class="how-rim">
+            <li><i class="r-law" aria-hidden="true"></i>{u["how_rim_law"]}</li>
+            <li><i class="r-hist" aria-hidden="true"></i>{u["how_rim_hist"]}</li>
+            <li><i class="r-poet" aria-hidden="true"></i>{u["how_rim_poet"]}</li>
+            <li><i class="r-proph" aria-hidden="true"></i>{u["how_rim_proph"]}</li>
+            <li><i class="r-gosp" aria-hidden="true"></i>{u["how_rim_gosp"]}</li>
+            <li><i class="r-let" aria-hidden="true"></i>{u["how_rim_let"]}</li>
+          </ul>
+        </li>
+        <li>
+          <strong>{u["how_filters_h"]}</strong>
+          <p>{how_filters}</p>
+        </li>
+        <li>
+          <p>{u["how_sources"]}</p>
+        </li>
+      </ol>
+      <aside class="callout">
+        <strong>{u["living_map"]}</strong>
+        <p>{esc(data["asOfNote"])}</p>
+      </aside>
+    </section>
+
+    <section class="wrap" id="theme-threads" aria-labelledby="threads-h">
+      <h2 class="section-h" id="threads-h">{u["threads_h"]}</h2>
+      <p class="section-cap">{u["threads_cap"]}</p>
+      <div class="thread-list">
+{os.linesep.join(thread_rows)}
+      </div>
+    </section>
+
+    <section class="wrap" id="the-map" aria-labelledby="map-h">
+      <h2 class="section-h" id="map-h">{u["map_h"]}</h2>
+      <p class="map-caption" id="map-caption">{u["map_caption_initial"]}</p>
+      <div class="seg" id="diag-mode" hidden>
+        <button type="button" data-mode="patterns" aria-pressed="true">{u["pattern_map"]}</button>
+        <button type="button" data-mode="fulfillment" aria-pressed="false">{u["ot_to_nt"]}</button>
+      </div>
+      <div class="diagram-wrap" id="diagram"></div>
+      <p class="legend">
+        <span><i class="l-ex"></i>{esc(conf["explicit"]["label"])}</span>
+        <span><i class="l-st"></i>{esc(conf["strong"]["label"])}</span>
+        <span><i class="l-su"></i>{esc(conf["suggestive"]["label"])}</span>
+      </p>
     </section>
 
     <section class="wrap" id="catalog" aria-labelledby="catalog-h">

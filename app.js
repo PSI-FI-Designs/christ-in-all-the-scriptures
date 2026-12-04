@@ -470,8 +470,8 @@
         const id = btn.getAttribute("data-thread");
         state.threadSel = id;
         if (threadSel) threadSel.value = id;
-        const map = $("#the-map");
-        if (map) map.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
+        const ring = $("#book-ring");
+        if (ring) ring.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
         draw();
       });
     });
