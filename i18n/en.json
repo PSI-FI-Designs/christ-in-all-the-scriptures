@@ -59,7 +59,8 @@
    "og_count": "{n} patterns",
    "ring_scope": "Ring shows",
    "ring_mode_match": "Match the map",
-   "ring_mode_all": "Whole catalog"
+   "ring_mode_all": "Whole catalog",
+   "ring_credit": "Ring design © PSI-FI Designs"
   },
   "js": {
    "map_aria": "Typology map",

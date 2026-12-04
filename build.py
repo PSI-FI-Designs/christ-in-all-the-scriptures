@@ -208,12 +208,14 @@ def badge(conf: str, label: str) -> str:
 LANG_BOOT = """<script>(function(){var cur="%(cur)s",base="%(base)s",ok={en:1,es:1,da:1};
 var q=location.search,m=/[?&]lang=([a-z]{2})(?=&|$)/.exec(q),want=null;
 function strip(s){return s.replace(/([?&])lang=[^&]*&?/,"$1").replace(/[?&]$/,"");}
+try{if(sessionStorage.getItem("langToggle")){sessionStorage.removeItem("langToggle");if("scrollRestoration"in history)history.scrollRestoration="manual";var toTop=function(){scrollTo(0,0);};toTop();addEventListener("DOMContentLoaded",toTop);addEventListener("load",toTop);}}catch(e){}
 try{if(m&&ok[m[1]]){want=m[1];localStorage.setItem("lang",want);}else if(cur==="en"){want=localStorage.getItem("lang");}}catch(e){if(m&&ok[m[1]])want=m[1];}
 if(want&&ok[want]&&want!==cur){location.replace(base+(want==="en"?"":want+"/")+strip(q)+location.hash);return;}
 if(m){try{history.replaceState(null,"",location.pathname+strip(q)+location.hash);}catch(e){}}
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".lang a");if(!a)return;e.preventDefault();
 if(a.getAttribute("aria-current"))return;try{localStorage.setItem("lang",a.getAttribute("data-lang"));}catch(_){}
-location.href=a.getAttribute("href")+strip(location.search)+location.hash;});})();</script>"""
+try{sessionStorage.setItem("langToggle","1");}catch(_){}
+location.href=a.getAttribute("href")+strip(location.search);});})();</script>"""
 
 
 def render_html(data: dict, about: dict, ctx: dict) -> str:
@@ -534,7 +536,10 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
         </div>
       </div>
       <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
+      <div class="ring-stage">
       <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
+      <p class="ring-credit">{u["ring_credit"]}</p>
+      </div>
       <p class="legend ring-legend">
         <span><i class="line l-ex"></i>{esc(conf["explicit"]["label"])}</span>
         <span><i class="line l-st"></i>{esc(conf["strong"]["label"])}</span>

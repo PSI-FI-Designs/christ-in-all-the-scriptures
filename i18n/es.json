@@ -59,7 +59,8 @@
    "og_count": "{n} patrones",
    "ring_scope": "El anillo muestra",
    "ring_mode_match": "Seguir el mapa",
-   "ring_mode_all": "Todo el catálogo"
+   "ring_mode_all": "Todo el catálogo",
+   "ring_credit": "Diseño del anillo © PSI-FI Designs"
   },
   "js": {
    "map_aria": "Mapa tipológico",

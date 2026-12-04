@@ -6,12 +6,14 @@
   <script>(function(){var cur="en",base="",ok={en:1,es:1,da:1};
 var q=location.search,m=/[?&]lang=([a-z]{2})(?=&|$)/.exec(q),want=null;
 function strip(s){return s.replace(/([?&])lang=[^&]*&?/,"$1").replace(/[?&]$/,"");}
+try{if(sessionStorage.getItem("langToggle")){sessionStorage.removeItem("langToggle");if("scrollRestoration"in history)history.scrollRestoration="manual";var toTop=function(){scrollTo(0,0);};toTop();addEventListener("DOMContentLoaded",toTop);addEventListener("load",toTop);}}catch(e){}
 try{if(m&&ok[m[1]]){want=m[1];localStorage.setItem("lang",want);}else if(cur==="en"){want=localStorage.getItem("lang");}}catch(e){if(m&&ok[m[1]])want=m[1];}
 if(want&&ok[want]&&want!==cur){location.replace(base+(want==="en"?"":want+"/")+strip(q)+location.hash);return;}
 if(m){try{history.replaceState(null,"",location.pathname+strip(q)+location.hash);}catch(e){}}
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".lang a");if(!a)return;e.preventDefault();
 if(a.getAttribute("aria-current"))return;try{localStorage.setItem("lang",a.getAttribute("data-lang"));}catch(_){}
-location.href=a.getAttribute("href")+strip(location.search)+location.hash;});})();</script>
+try{sessionStorage.setItem("langToggle","1");}catch(_){}
+location.href=a.getAttribute("href")+strip(location.search);});})();</script>
   <title>Christ in All the Scriptures</title>
   <meta name="description" content="This is a growing, interactive map that traces how the whole Bible points to Jesus Christ, from the promise in Genesis 3:15 to the Lamb in Revelation.">
   <meta name="theme-color" content="#0a0712">
@@ -270,7 +272,10 @@ location.href=a.getAttribute("href")+strip(location.search)+location.hash;});})(
         </div>
       </div>
       <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
+      <div class="ring-stage">
       <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="Book ring. Left and right arrow keys change the book."></div>
+      <p class="ring-credit">Ring design © PSI-FI Designs</p>
+      </div>
       <p class="legend ring-legend">
         <span><i class="line l-ex"></i>Explicit in NT</span>
         <span><i class="line l-st"></i>Strong/Reformed consensus</span>

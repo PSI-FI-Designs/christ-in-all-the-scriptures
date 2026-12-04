@@ -59,7 +59,8 @@
    "og_count": "{n} mønstre",
    "ring_scope": "Ringen viser",
    "ring_mode_match": "Følg kortet",
-   "ring_mode_all": "Hele kataloget"
+   "ring_mode_all": "Hele kataloget",
+   "ring_credit": "Bogringens design © PSI-FI Designs"
   },
   "js": {
    "map_aria": "Typologikort",
