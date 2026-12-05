@@ -9,8 +9,8 @@
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
   "asOf": "December 4, 2026",
-  "asOfNote": "As of December 4, 2026, Eastern Time, the map covers Genesis 1–26, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the lamb God provides on Moriah, a bride for Isaac, Jacob and Esau, and the oath renewed to Isaac, with Judah’s scepter already traced ahead. The study continues with Jacob’s blessing and Bethel in Genesis 27–28.",
-  "coverage": "Genesis 1–26",
+  "asOfNote": "As of December 4, 2026, Eastern Time, the map covers Genesis 1–35, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the lamb God provides on Moriah, a bride for Isaac, Jacob and Esau, Jacob’s ladder at Bethel, the birth of Judah, Jacob wrestling at Peniel, Jacob’s well at Shechem, and Rachel’s burial on the way to Bethlehem, with Judah’s scepter already traced ahead. The study continues with Esau’s line, Joseph sold, and Judah and Tamar in Genesis 36–38.",
+  "coverage": "Genesis 1–35",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -40,7 +40,7 @@
     {
       "id": "seed",
       "label": "Seed / serpent conflict",
-      "traces": "The protoevangelium, the threatened seed line, Shem, the nations, Abram, Judah, and Satan’s defeat."
+      "traces": "The protoevangelium, the threatened seed line, Shem, the nations, Abram, the birth of Judah, Rachel’s tomb on the way to Bethlehem, and Satan’s defeat."
     },
     {
       "id": "garments",
@@ -55,7 +55,7 @@
     {
       "id": "eden",
       "label": "Eden / temple access",
-      "traces": "The tree of life, the cherubim, the veil, and the new and living way."
+      "traces": "The tree of life, the cherubim, the veil, Jacob’s ladder as the gate of heaven, and the new and living way."
     },
     {
       "id": "death-undone",
@@ -70,7 +70,7 @@
     {
       "id": "covenant",
       "label": "Covenant promise",
-      "traces": "The rainbow, the God of Shem, and the promise that in Abram all the families of the earth shall be blessed."
+      "traces": "The rainbow, the God of Shem, and the promise that in Abram, then Isaac, then Jacob at Bethel, all the families of the earth shall be blessed, with kings promised from Jacob’s own body."
     },
     {
       "id": "priest-king",
@@ -85,7 +85,7 @@
     {
       "id": "christophany",
       "label": "Angel of the LORD",
-      "traces": "The Angel of the LORD who speaks as God, read by many Reformed interpreters as the Son before His incarnation (John 1:18)."
+      "traces": "The Angel of the LORD who speaks as God, the LORD who stood above Jacob’s ladder, the angel who says “I am the God of Bethel,” and the man who wrestles Jacob at Peniel, read by many Reformed interpreters as the Son before His incarnation (John 1:18; 1:51)."
     },
     {
       "id": "judgment-rescue",
@@ -101,6 +101,9 @@
     "mamre-sodom": "Mamre, Sodom & Gerar (Gen 18–20)",
     "moriah-machpelah": "Isaac, Moriah & Machpelah (Gen 21–23)",
     "isaac-rebekah": "Rebekah, Jacob & Esau (Gen 24–26)",
+    "jacob-bethel": "Blessing, Bethel & Judah (Gen 27–29)",
+    "jacob-peniel": "Laban, return & Peniel (Gen 30–32)",
+    "jacob-shechem": "Shechem, Bethel & Benjamin (Gen 33–35)",
     "promised-seed": "Promised seed (Gen 49)"
   },
   "confidence": {
@@ -2981,6 +2984,346 @@
       ]
     },
     {
+      "id": "isaac-blesses-jacob",
+      "title": "By faith Isaac blessed Jacob and Esau",
+      "summary": "Isaac blesses Jacob, first under deceit and then openly with the blessing of Abraham, and he also blesses Esau. Hebrews says that by faith Isaac invoked future blessings on both sons. The blessing is not a picture of Jacob as Christ; it is faith laying hold of the promise God had already decreed, which Isaac then confirmed: “Yes, and he shall be blessed.”",
+      "otRefs": "Gen 27:27–29, 33, 39–40; 28:1–4",
+      "otNote": "Let peoples serve you; blessed be everyone who blesses you. Yes, and he shall be blessed. May he give the blessing of Abraham to you and to your offspring with you.",
+      "ntRefs": "Heb 11:20",
+      "ntNote": "By faith Isaac invoked future blessings on Jacob and Esau.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11:20 names this event directly.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "jacob-bethel",
+      "canon": "Genesis 27–28",
+      "order": 234,
+      "mapLabel": "Isaac blesses Jacob",
+      "otShort": "Gen 27:27–29",
+      "ntShort": "Heb 11:20",
+      "quotes": [
+        {
+          "text": "“Yes, and he shall be blessed.”",
+          "cite": "Genesis 27:33"
+        },
+        {
+          "text": "“By faith Isaac invoked future blessings on Jacob and Esau.”",
+          "cite": "Hebrews 11:20"
+        }
+      ],
+      "notes": [
+        "The first blessing was obtained by deceit (Gen 27:35). That deceit is not a type of Christ. Isaac later gives the blessing of Abraham to Jacob in the open (Gen 28:3–4)."
+      ]
+    },
+    {
+      "id": "esau-seeks-blessing",
+      "title": "Esau seeks the blessing with tears",
+      "summary": "When Esau finds the blessing already given, he cries out with a bitter cry, “Bless me, even me also, O my father,” and weeps. Hebrews looks back to this moment: afterward, when he desired to inherit the blessing, he was rejected, and he found no chance to repent, though he sought it with tears. It is a warning, not a picture of Christ.",
+      "otRefs": "Gen 27:30–38",
+      "otNote": "He cried out with an exceedingly great and bitter cry; Bless me, even me also, O my father. Esau lifted up his voice and wept.",
+      "ntRefs": "Heb 12:17",
+      "ntNote": "When he desired to inherit the blessing, he was rejected, for he found no chance to repent, though he sought it with tears.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 12:17 names this event directly. It is a warning pattern rather than a picture of Christ.",
+      "threads": [
+        "seed"
+      ],
+      "era": "jacob-bethel",
+      "canon": "Genesis 27",
+      "order": 235,
+      "mapLabel": "Esau’s tears",
+      "otShort": "Gen 27:34, 38",
+      "ntShort": "Heb 12:17",
+      "quotes": [
+        {
+          "text": "“Bless me, even me also, O my father!”",
+          "cite": "Genesis 27:34"
+        },
+        {
+          "text": "“He found no chance to repent, though he sought it with tears.”",
+          "cite": "Hebrews 12:17"
+        }
+      ],
+      "notes": [
+        "This completes the warning begun when Esau sold his birthright (Gen 25:29–34; Heb 12:16)."
+      ]
+    },
+    {
+      "id": "jacobs-ladder",
+      "title": "Jacob’s ladder: heaven opened on the Son of Man",
+      "summary": "Fleeing to Haran, Jacob dreams of a ladder set up on the earth, its top reaching to heaven, and the angels of God ascending and descending on it. The LORD stands above it, and Jacob wakes to say the place is the house of God and the gate of heaven. Jesus takes up that unique wording and places the traffic of heaven on himself: the angels of God ascend and descend on the Son of Man. The ladder points to Christ, the true meeting place of heaven and earth.",
+      "otRefs": "Gen 28:10–17",
+      "otNote": "A ladder set up on the earth, the top of it reached to heaven; the angels of God were ascending and descending on it. This is none other than the house of God, and this is the gate of heaven.",
+      "ntRefs": "John 1:51",
+      "ntNote": "You will see heaven opened, and the angels of God ascending and descending on the Son of Man.",
+      "confidence": "strong",
+      "confidenceNote": "Jesus alludes to Genesis 28:12 in John 1:51 with the same unique wording, “the angels of God ascending and descending.” He does not name Jacob or Bethel, so this is a strong reading rather than an explicit citation.",
+      "threads": [
+        "eden",
+        "christophany"
+      ],
+      "era": "jacob-bethel",
+      "canon": "Genesis 28",
+      "order": 236,
+      "mapLabel": "Jacob’s ladder",
+      "otShort": "Gen 28:12",
+      "ntShort": "John 1:51",
+      "quotes": [
+        {
+          "text": "“The angels of God were ascending and descending on it!”",
+          "cite": "Genesis 28:12"
+        },
+        {
+          "text": "“The angels of God ascending and descending on the Son of Man.”",
+          "cite": "John 1:51"
+        }
+      ],
+      "notes": [
+        "Jacob also calls the place “the gate of heaven” (Gen 28:17). That Jesus is the door (John 10:9) is a fitting echo, noted here as suggestive, not as a second mapped link. The LORD standing above the ladder is a theophany; the New Testament does not identify the speaker beyond what John 1:51 says of the Son of Man."
+      ]
+    },
+    {
+      "id": "promise-renewed-jacob",
+      "title": "The promise renewed to Jacob",
+      "summary": "From the ladder the LORD gives Jacob the oath sworn to Abraham and Isaac: the land, offspring like the dust of the earth, and the word that in him and his offspring all the families of the earth shall be blessed. He adds, “Behold, I am with you… I will not leave you until I have done what I have promised you.” Hebrews names Jacob as an heir of the same promise, and Acts and Galatians apply that offspring promise to Christ.",
+      "otRefs": "Gen 28:13–15",
+      "otNote": "In you and your offspring shall all the families of the earth be blessed. Behold, I am with you; I will not leave you until I have done what I have promised you.",
+      "ntRefs": "Heb 11:9; Acts 3:25; Gal 3:16",
+      "ntNote": "Living in tents with Isaac and Jacob, heirs with him of the same promise; and to your offspring, who is Christ.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11:9 names Jacob as an heir of the same promise. Acts 3:25 and Galatians 3:16 apply the offspring promise to Christ; Genesis 28:14 gives that promise to Jacob.",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "era": "jacob-bethel",
+      "canon": "Genesis 28",
+      "order": 237,
+      "mapLabel": "Promise renewed to Jacob",
+      "otShort": "Gen 28:14–15",
+      "ntShort": "Heb 11:9; Gal 3:16",
+      "quotes": [
+        {
+          "text": "“In you and your offspring shall all the families of the earth be blessed.”",
+          "cite": "Genesis 28:14"
+        },
+        {
+          "text": "“Living in tents with Isaac and Jacob, heirs with him of the same promise.”",
+          "cite": "Hebrews 11:9"
+        }
+      ],
+      "notes": [
+        "“I am with you” continues the word first spoken to Isaac (Gen 26:24). The fuller “I will not leave you” is the same covenant assurance later given to Israel; Hebrews 13:5 cites Joshua 1:5, not this verse, so that later wording is not mapped here as a citation."
+      ]
+    },
+    {
+      "id": "judah-born",
+      "title": "Judah is born: “This time I will praise the LORD”",
+      "summary": "The LORD sees that Leah is hated and opens her womb. Her fourth son she names Judah, saying, “This time I will praise the LORD.” Matthew’s genealogy records that Jacob was the father of Judah and his brothers, and Hebrews says it is evident that our Lord was descended from Judah. The messianic line comes, by grace, through the unloved wife.",
+      "otRefs": "Gen 29:31–35",
+      "otNote": "When the LORD saw that Leah was hated, he opened her womb. This time I will praise the LORD. Therefore she called his name Judah.",
+      "ntRefs": "Matt 1:2–3; Heb 7:14",
+      "ntNote": "Jacob the father of Judah and his brothers. It is evident that our Lord was descended from Judah.",
+      "confidence": "explicit",
+      "confidenceNote": "Matthew 1:2 names this birth in the genealogy of Jesus. Hebrews 7:14 states that our Lord was descended from Judah.",
+      "threads": [
+        "seed"
+      ],
+      "era": "jacob-bethel",
+      "canon": "Genesis 29",
+      "order": 238,
+      "mapLabel": "Judah is born",
+      "otShort": "Gen 29:35",
+      "ntShort": "Matt 1:2; Heb 7:14",
+      "quotes": [
+        {
+          "text": "“This time I will praise the LORD.”",
+          "cite": "Genesis 29:35"
+        },
+        {
+          "text": "“It is evident that our Lord was descended from Judah.”",
+          "cite": "Hebrews 7:14"
+        }
+      ],
+      "notes": [
+        "The scepter promise of Genesis 49:10 and the Lion of the tribe of Judah (Rev 5:5) are already mapped and are taken up again when the study reaches Genesis 49. Levi, the priestly tribe, is also born to Leah in this chapter (Gen 29:34); that line is left for later study."
+      ]
+    },
+    {
+      "id": "god-of-bethel",
+      "title": "The angel of God, the God of Bethel",
+      "summary": "As Jacob prepares to leave Laban, the LORD tells him to return, and “I will be with you.” In a dream the angel of God calls him by name and then says, “I am the God of Bethel, where you anointed a pillar and made a vow to me.” The angel speaks as the same LORD who stood above the ladder. Many Reformed interpreters see here, as at the other appearances of the Angel of the LORD, the Son before His incarnation, the One who makes the unseen God known.",
+      "otRefs": "Gen 31:3, 11–13",
+      "otNote": "Return to the land of your fathers, and I will be with you. The angel of God said, I am the God of Bethel, where you anointed a pillar and made a vow to me.",
+      "ntRefs": "John 1:18",
+      "ntNote": "No one has ever seen God; God the only Son, who is at the Father’s side, he has made him known.",
+      "confidence": "strong",
+      "confidenceNote": "A widely held Reformed reading, in line with the other Angel of the LORD appearances on this map. The New Testament does not identify the angel of God in Genesis 31 as Christ.",
+      "threads": [
+        "christophany",
+        "covenant"
+      ],
+      "era": "jacob-peniel",
+      "canon": "Genesis 31",
+      "order": 239,
+      "mapLabel": "The God of Bethel",
+      "otShort": "Gen 31:11–13",
+      "ntShort": "Jn 1:18",
+      "quotes": [
+        {
+          "text": "“I am the God of Bethel, where you anointed a pillar and made a vow to me.”",
+          "cite": "Genesis 31:13"
+        },
+        {
+          "text": "“No one has ever seen God; God the only Son, who is at the Father’s side, he has made him known.”",
+          "cite": "John 1:18"
+        }
+      ],
+      "notes": [
+        "God also warns Laban in a dream not to harm Jacob (Gen 31:24, 29, 42), guarding the promised line. That protection is noted here, not mapped as a separate link.",
+        "Hosea 12:4 looks back to both Bethel and the wrestling at Peniel: “He strove with the angel and prevailed… He met God at Bethel.”"
+      ]
+    },
+    {
+      "id": "peniel-face-to-face",
+      "title": "Peniel: “I have seen God face to face”",
+      "summary": "Left alone at the Jabbok, Jacob wrestles until daybreak with a man who touches his hip, blesses him, and renames him Israel: “you have striven with God and with men, and have prevailed.” Jacob names the place Peniel: “For I have seen God face to face, and yet my life has been delivered.” Hosea says he strove with God, and that he strove with the angel. The man is the angel, and the angel is God. Many Reformed interpreters see here the Son before His incarnation. That is how a man can see God face to face and live: the unseen God is made known in the One who wrestles, wounds, and blesses him. This appearance points to Christ; Jacob himself is the one who needs the blessing, not a type of Christ.",
+      "otRefs": "Gen 32:24–32; Hos 12:3–4",
+      "otNote": "A man wrestled with him until the breaking of the day. Your name shall no longer be called Jacob, but Israel. I have seen God face to face, and yet my life has been delivered. Hosea: he strove with God; he strove with the angel and prevailed.",
+      "ntRefs": "John 1:18",
+      "ntNote": "No one has ever seen God; God the only Son, who is at the Father’s side, he has made him known.",
+      "confidence": "strong",
+      "confidenceNote": "Hosea 12:3–4 identifies the man as both God and the angel. The New Testament does not cite Genesis 32, so this is a strong Reformed reading rather than an explicit citation. Some interpreters read the wrestler as a created angel.",
+      "threads": [
+        "christophany"
+      ],
+      "era": "jacob-peniel",
+      "canon": "Genesis 32",
+      "order": 241,
+      "mapLabel": "Peniel",
+      "otShort": "Gen 32:24–30",
+      "ntShort": "Jn 1:18",
+      "quotes": [
+        {
+          "text": "“For I have seen God face to face, and yet my life has been delivered.”",
+          "cite": "Genesis 32:30"
+        },
+        {
+          "text": "“No one has ever seen God; God the only Son, who is at the Father’s side, he has made him known.”",
+          "cite": "John 1:18"
+        }
+      ],
+      "notes": [
+        "The new name Israel (“he strives with God,” or “God strives”) becomes the name of the people. Christ as the true Israel (Matt 2:15, citing Hos 11:1) belongs with the exodus, not with this renaming, and is left for later study.",
+        "“I will not let you go unless you bless me” (Gen 32:26) is often read as a pattern of persistent prayer. The New Testament does not cite it, so it is noted as suggestive, not mapped separately.",
+        "Exodus 33:20 says man shall not see God’s face and live. Jacob sees God and is delivered, which fits the reading that he meets God in the Mediator. The glory of God in the face of Jesus Christ (2 Cor 4:6) is a fitting later echo, not a citation of Peniel."
+      ]
+    },
+    {
+      "id": "jacobs-well",
+      "title": "Jacob’s well: greater than our father Jacob",
+      "summary": "Jacob buys a piece of land at Shechem and pitches his tent there. John later names that field, and Jacob’s well in it, as the place where Jesus sits, wearied, and asks a Samaritan woman for a drink. She asks whether he is greater than Jacob, who gave them the well. He is: he gives living water that becomes a spring welling up to eternal life. The earlier well pictures on this map were fitting echoes; this one John names.",
+      "otRefs": "Gen 33:18–20",
+      "otNote": "Jacob bought from the sons of Hamor the piece of land on which he had pitched his tent, and erected an altar there. Genesis 33 does not name a well; John does.",
+      "ntRefs": "John 4:5–6, 12–14",
+      "ntNote": "He came to Sychar, near the field that Jacob had given to his son Joseph. Jacob’s well was there. Are you greater than our father Jacob? The water that I will give him will become in him a spring of water welling up to eternal life.",
+      "confidence": "explicit",
+      "confidenceNote": "John 4:5–6 names the field Jacob had given to Joseph and Jacob’s well. Jesus’ claim to give living water is spoken at that well.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "jacob-shechem",
+      "canon": "Genesis 33",
+      "order": 242,
+      "mapLabel": "Jacob’s well",
+      "otShort": "Gen 33:19",
+      "ntShort": "John 4:5–14",
+      "quotes": [
+        {
+          "text": "“He bought… the piece of land on which he had pitched his tent.”",
+          "cite": "Genesis 33:19"
+        },
+        {
+          "text": "“Are you greater than our father Jacob?”",
+          "cite": "John 4:12"
+        }
+      ],
+      "notes": [
+        "A companion to the wells of Genesis 21 and 26, now with an explicit New Testament setting. Joshua 24:32 later buries Joseph’s bones in this same field; that thread is left for the end of Genesis and the exodus.",
+        "Acts 7:16 also names Shechem and the sons of Hamor. Stephen’s wording about the purchase is a known difficulty beside Genesis 23 and 33 and is not forced here."
+      ]
+    },
+    {
+      "id": "kings-from-jacob",
+      "title": "Kings shall come from Jacob’s body",
+      "summary": "God appears to Jacob again at Bethel, confirms the name Israel, and says, “kings shall come from your own body,” the same word first spoken to Abraham. Judah is already born. Matthew opens the New Testament with the genealogy of Jesus Christ, the son of David, the son of Abraham, traced through Jacob and Judah.",
+      "otRefs": "Gen 35:9–13",
+      "otNote": "God appeared to Jacob again and blessed him. No longer shall your name be called Jacob, but Israel. I am God Almighty; kings shall come from your own body.",
+      "ntRefs": "Matt 1:1–3",
+      "ntNote": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham. Isaac the father of Jacob, and Jacob the father of Judah and his brothers.",
+      "confidence": "strong",
+      "confidenceNote": "The New Testament does not cite Genesis 35:11 itself. The kingly promise is the same word as Genesis 17:6, already read in the light of Matthew 1, and it is now spoken to Jacob, from whom Judah comes.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "jacob-shechem",
+      "canon": "Genesis 35",
+      "order": 243,
+      "mapLabel": "Kings from Jacob",
+      "otShort": "Gen 35:11",
+      "ntShort": "Matt 1:1–3",
+      "quotes": [
+        {
+          "text": "“Kings shall come from your own body.”",
+          "cite": "Genesis 35:11"
+        },
+        {
+          "text": "“The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.”",
+          "cite": "Matthew 1:1"
+        }
+      ],
+      "notes": [
+        "This confirms the renaming first given at Peniel (Gen 32:28) and the promise first given at Bethel (Gen 28:13–15). It continues the royal word spoken to Abraham in Genesis 17:6."
+      ]
+    },
+    {
+      "id": "rachel-bethlehem",
+      "title": "Rachel buried on the way to Bethlehem",
+      "summary": "Rachel dies in hard labor and is buried on the way to Ephrath, that is, Bethlehem. As her soul departs she names the child Ben-oni, son of my sorrow; Jacob names him Benjamin, son of the right hand. Jeremiah hears Rachel weeping for her children, and Matthew says that word is fulfilled when Herod kills the boys of Bethlehem, as the Christ child’s life is under threat. The naming is a suggestive echo of the Man of Sorrows who is then exalted to the right hand, not a New Testament citation.",
+      "otRefs": "Gen 35:16–20; Jer 31:15",
+      "otNote": "Rachel died, and she was buried on the way to Ephrath (that is, Bethlehem). She called his name Ben-oni, but his father called him Benjamin. Jeremiah: Rachel is weeping for her children.",
+      "ntRefs": "Matt 2:16–18",
+      "ntNote": "Then was fulfilled what was spoken by the prophet Jeremiah: Rachel weeping for her children; she refused to be comforted, because they are no more.",
+      "confidence": "strong",
+      "confidenceNote": "Matthew 2:18 quotes Jeremiah 31:15, which names Rachel. Genesis 35:19 is the narrative of her death and burial on the way to Bethlehem. Matthew does not quote Genesis 35 itself, so this is a strong reading rather than an explicit citation of the chapter.",
+      "threads": [
+        "seed"
+      ],
+      "era": "jacob-shechem",
+      "canon": "Genesis 35",
+      "order": 244,
+      "mapLabel": "Rachel and Bethlehem",
+      "otShort": "Gen 35:19; Jer 31:15",
+      "ntShort": "Matt 2:18",
+      "quotes": [
+        {
+          "text": "“Rachel died, and she was buried on the way to Ephrath (that is, Bethlehem).”",
+          "cite": "Genesis 35:19"
+        },
+        {
+          "text": "“Rachel weeping for her children.”",
+          "cite": "Matthew 2:18"
+        }
+      ],
+      "notes": [
+        "The ESV notes that Ben-oni can mean “son of my sorrow,” and Benjamin means “son of the right hand.” Reading those names as a picture of Christ, the man of sorrows (Isa 53:3) exalted to the right hand (Ps 110:1; Acts 2:33), is suggestive only and is not mapped as a second link.",
+        "This continues the threatened-seed thread: God guards the promised child when kings seek his life."
+      ]
+    },
+    {
       "id": "judah-scepter",
       "title": "Judah’s scepter",
       "summary": "The scepter belongs to Judah until tribute comes to him. Revelation names the victorious Lamb the Lion of the tribe of Judah.",
@@ -3437,6 +3780,90 @@
     {
       "from": "well-in-wilderness",
       "to": "wells-room"
+    },
+    {
+      "from": "older-serves-younger",
+      "to": "isaac-blesses-jacob"
+    },
+    {
+      "from": "birthright-despised",
+      "to": "esau-seeks-blessing"
+    },
+    {
+      "from": "isaac-blesses-jacob",
+      "to": "esau-seeks-blessing"
+    },
+    {
+      "from": "isaac-blesses-jacob",
+      "to": "jacobs-ladder"
+    },
+    {
+      "from": "jacobs-ladder",
+      "to": "promise-renewed-jacob"
+    },
+    {
+      "from": "oath-renewed-isaac",
+      "to": "promise-renewed-jacob"
+    },
+    {
+      "from": "with-you",
+      "to": "promise-renewed-jacob"
+    },
+    {
+      "from": "promise-renewed-jacob",
+      "to": "judah-born"
+    },
+    {
+      "from": "judah-born",
+      "to": "judah-scepter"
+    },
+    {
+      "from": "jacobs-ladder",
+      "to": "god-of-bethel"
+    },
+    {
+      "from": "promise-renewed-jacob",
+      "to": "god-of-bethel"
+    },
+    {
+      "from": "angel-of-the-lord",
+      "to": "god-of-bethel"
+    },
+    {
+      "from": "god-of-bethel",
+      "to": "peniel-face-to-face"
+    },
+    {
+      "from": "well-in-wilderness",
+      "to": "jacobs-well"
+    },
+    {
+      "from": "wells-room",
+      "to": "jacobs-well"
+    },
+    {
+      "from": "kings-from-you",
+      "to": "kings-from-jacob"
+    },
+    {
+      "from": "promise-renewed-jacob",
+      "to": "kings-from-jacob"
+    },
+    {
+      "from": "judah-born",
+      "to": "kings-from-jacob"
+    },
+    {
+      "from": "kings-from-jacob",
+      "to": "judah-scepter"
+    },
+    {
+      "from": "promised-mother-guarded",
+      "to": "rachel-bethlehem"
+    },
+    {
+      "from": "rachel-bethlehem",
+      "to": "judah-scepter"
     }
   ],
   "overviewNodes": [
@@ -3519,6 +3946,21 @@
       "id": "ov-rebekah",
       "label": "A bride for Isaac; Jacob and Esau",
       "detail": "Gen 24–26; Rom 9; Heb 11:9; Heb 12"
+    },
+    {
+      "id": "ov-bethel",
+      "label": "Blessing, Bethel, and Judah",
+      "detail": "Gen 27–29; Heb 11:20; John 1:51; Matt 1:2"
+    },
+    {
+      "id": "ov-peniel",
+      "label": "The God of Bethel and Peniel",
+      "detail": "Gen 30–32; Hos 12:3–4; John 1:18"
+    },
+    {
+      "id": "ov-shechem",
+      "label": "Jacob’s well and Rachel’s tomb",
+      "detail": "Gen 33–35; John 4; Matt 2:18"
     },
     {
       "id": "ov-abraham",
@@ -3614,9 +4056,24 @@
     },
     {
       "from": "ov-rebekah",
+      "to": "ov-bethel",
+      "label": "seed line"
+    },
+    {
+      "from": "ov-bethel",
+      "to": "ov-peniel",
+      "label": "seed line"
+    },
+    {
+      "from": "ov-peniel",
+      "to": "ov-shechem",
+      "label": "seed line"
+    },
+    {
+      "from": "ov-shechem",
       "to": "ov-abraham",
       "label": "seed line"
     }
   ],
-  "patternCount": 93
+  "patternCount": 103
 }

@@ -112,7 +112,7 @@
   "title": "Cristo en todas las Escrituras",
   "subtitle": "Un mapa tipológico",
   "summary": "Un mapa vivo de tipos, motivos y prefiguraciones de Cristo, desde el Génesis en adelante, con anclas en el Antiguo Testamento, cumplimientos en el Nuevo Testamento y una etiqueta honesta de confianza en cada vínculo. Un estudio bautista reformado de 1689, actualizado a medida que avanzamos.",
-  "asOfNote": "Al 4 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–26, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, el juicio de Sodoma y el rescate de Lot, el cordero que Dios provee en Moriah, una esposa para Isaac, Jacob y Esaú, y el juramento renovado a Isaac, con el cetro de Judá ya trazado de antemano. El estudio continúa con la bendición de Jacob y Betel en Génesis 27–28.",
+  "asOfNote": "Al 4 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–35, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, el juicio de Sodoma y el rescate de Lot, el cordero que Dios provee en Moriah, una esposa para Isaac, Jacob y Esaú, la escala de Jacob en Betel, el nacimiento de Judá, la lucha de Jacob en Peniel, el pozo de Jacob en Siquem y la sepultura de Raquel en el camino de Belén, con el cetro de Judá ya trazado de antemano. El estudio continúa con la línea de Esaú, José vendido, y Judá y Tamar en Génesis 36–38.",
   "quote": {
    "text": "en todas las Escrituras lo que de él decían."
   },
@@ -147,7 +147,10 @@
   "mamre-sodom": "Mamre, Sodoma y Gerar (Gén 18–20)",
   "promised-seed": "La simiente prometida (Gén 49)",
   "moriah-machpelah": "Isaac, Moriah y Macpela (Gén 21–23)",
-  "isaac-rebekah": "Rebeca, Jacob y Esaú (Gén 24–26)"
+  "isaac-rebekah": "Rebeca, Jacob y Esaú (Gén 24–26)",
+  "jacob-bethel": "Bendición, Betel y Judá (Gén 27–29)",
+  "jacob-peniel": "Labán, el retorno y Peniel (Gén 30–32)",
+  "jacob-shechem": "Siquem, Betel y Benjamín (Gén 33–35)"
  },
  "threads": {
   "word-light": {
@@ -168,7 +171,7 @@
   },
   "seed": {
    "label": "Simiente / conflicto con la serpiente",
-   "traces": "El protoevangelio, la línea amenazada de la simiente, Sem, las naciones, Abram, Judá y la derrota de Satanás."
+   "traces": "El protoevangelio, la línea amenazada de la simiente, Sem, las naciones, Abram, el nacimiento de Judá, la tumba de Raquel en el camino de Belén y la derrota de Satanás."
   },
   "garments": {
    "label": "Vestiduras / cobertura",
@@ -176,15 +179,15 @@
   },
   "sacrifice": {
    "label": "Sacrificio / sangre",
-   "traces": "Sustitución implícita, la sangre de Abel, la cobertura del arca y un aroma agradable."
+   "traces": "Sustitución implícita, la sangre de Abel, la cobertura del arca, un aroma agradable y el cordero que Dios provee en Moriah."
   },
   "eden": {
    "label": "Edén / acceso al templo",
-   "traces": "El árbol de la vida, los querubines, el velo y el camino nuevo y vivo."
+   "traces": "El árbol de la vida, los querubines, el velo, la escala de Jacob como puerta del cielo, y el camino nuevo y vivo."
   },
   "death-undone": {
    "label": "La muerte deshecha",
-   "traces": "Enoc llevado sin ver la muerte, su profecía de la venida del Señor y una imagen sugerente de los santos arrebatados."
+   "traces": "Enoc llevado sin ver la muerte, su profecía de la venida del Señor, una imagen sugerente de los santos arrebatados, e Isaac recibido de entre los muertos en figura."
   },
   "flood": {
    "label": "Diluvio / arca / bautismo",
@@ -192,7 +195,7 @@
   },
   "covenant": {
    "label": "Promesa del pacto",
-   "traces": "El arco iris, el Dios de Sem y la promesa de que en Abram serán benditas todas las familias de la tierra."
+   "traces": "El arco iris, el Dios de Sem y la promesa de que en Abram, luego en Isaac, luego en Jacob en Betel, serán benditas todas las familias de la tierra, con reyes prometidos del propio cuerpo de Jacob."
   },
   "priest-king": {
    "label": "Rey-sacerdote / Melquisedec",
@@ -204,7 +207,7 @@
   },
   "christophany": {
    "label": "El ángel de Jehová",
-   "traces": "El ángel de Jehová que habla como Dios, leído por muchos intérpretes reformados como el Hijo antes de su encarnación (Jn 1:18)."
+   "traces": "El ángel de Jehová que habla como Dios, Jehová que estaba en lo alto de la escala de Jacob, el ángel que dice “Yo soy el Dios de Beth-el”, y el varón que lucha con Jacob en Peniel, leídos por muchos intérpretes reformados como el Hijo antes de su encarnación (Jn 1:18; 1:51)."
   },
   "judgment-rescue": {
    "label": "Juicio y rescate",
@@ -269,8 +272,8 @@
    "detail": "Gén 18–20; Lc 17; 2 Pe 2"
   },
   "ov-abraham": {
-   "label": "Abraham y Judá",
-   "detail": "Gén 22:18; 49:10 — ya trazado de antemano"
+   "label": "El cetro de Judá",
+   "detail": "Gén 49:10 — ya trazado de antemano"
   },
   "ov-moriah": {
    "label": "Isaac, Moriah y el cordero",
@@ -279,6 +282,18 @@
   "ov-rebekah": {
    "label": "Una esposa para Isaac; Jacob y Esaú",
    "detail": "Gén 24–26; Ro 9; Heb 11:9; Heb 12"
+  },
+  "ov-bethel": {
+   "label": "Bendición, Betel y Judá",
+   "detail": "Gén 27–29; Heb 11:20; Jn 1:51; Mt 1:2"
+  },
+  "ov-peniel": {
+   "label": "El Dios de Betel y Peniel",
+   "detail": "Gén 30–32; Os 12:4–5; Jn 1:18"
+  },
+  "ov-shechem": {
+   "label": "El pozo de Jacob y la tumba de Raquel",
+   "detail": "Gén 33–35; Jn 4; Mt 2:18"
   }
  },
  "edgeLabels": {
@@ -1953,13 +1968,169 @@
     "“Porque ahora nos ha hecho ensanchar Jehová, y fructificaremos en la tierra”.",
     "“El agua que yo le daré, será en él una fuente de agua que salte para vida eterna”."
    ]
+  },
+  "isaac-blesses-jacob": {
+   "title": "Por la fe Isaac bendijo a Jacob y a Esaú",
+   "mapLabel": "Isaac bendice a Jacob",
+   "summary": "Isaac bendice a Jacob, primero bajo engaño y luego abiertamente con la bendición de Abraham, y también bendice a Esaú. Hebreos dice que por fe Isaac invocó bendiciones futuras sobre ambos hijos. La bendición no es un cuadro de Jacob como Cristo; es la fe que echa mano de la promesa que Dios ya había decretado, y que Isaac confirmó después: “Yo le bendije, y será bendito.”",
+   "otNote": "Sírvante pueblos; benditos los que te bendijeren. Yo le bendije, y será bendito. Y te dé la bendición de Abraham, y a tu simiente contigo.",
+   "ntNote": "Por fe bendijo Isaac a Jacob y a Esaú respecto a cosas que habían de ser.",
+   "confidenceNote": "Hebreos 11:20 nombra este acontecimiento directamente.",
+   "notes": [
+    "La primera bendición se obtuvo con engaño (Gén 27:35). Ese engaño no es un tipo de Cristo. Isaac más tarde da la bendición de Abraham a Jacob abiertamente (Gén 28:3–4)."
+   ],
+   "quotes": [
+    "“Yo le bendije, y será bendito.”",
+    "“Por fe bendijo Isaac á Jacob y á Esaú respecto á cosas que habían de ser.”"
+   ]
+  },
+  "esau-seeks-blessing": {
+   "title": "Esaú busca la bendición con lágrimas",
+   "mapLabel": "Las lágrimas de Esaú",
+   "summary": "Cuando Esaú halla que la bendición ya ha sido dada, clama con un grito amargo: “Bendíceme también a mí, padre mío”, y llora. Hebreos mira a este momento: después, cuando deseó heredar la bendición, fue rechazado, y no halló lugar de arrepentimiento, aunque la procuró con lágrimas. Es una advertencia, no un cuadro de Cristo.",
+   "otNote": "Clamó con una muy grande y muy amarga exclamación; Bendíceme también a mí, padre mío. Y alzó Esaú su voz, y lloró.",
+   "ntNote": "Después, deseando heredar la bendición, fue reprobado; no halló lugar de arrepentimiento, aunque la procuró con lágrimas.",
+   "confidenceNote": "Hebreos 12:17 nombra este acontecimiento directamente. Es un patrón de advertencia, no un cuadro de Cristo.",
+   "notes": [
+    "Esto completa la advertencia comenzada cuando Esaú vendió su primogenitura (Gén 25:29–34; Heb 12:16)."
+   ],
+   "quotes": [
+    "“Bendíceme también á mí, padre mío.”",
+    "“No halló lugar de arrepentimiento, aunque la procuró con lágrimas.”"
+   ]
+  },
+  "jacobs-ladder": {
+   "title": "La escala de Jacob: el cielo abierto sobre el Hijo del hombre",
+   "mapLabel": "La escala de Jacob",
+   "summary": "Huyendo hacia Harán, Jacob sueña con una escala apoyada en la tierra, cuya cabeza toca el cielo, y ángeles de Dios que suben y descienden por ella. Jehová está en lo alto de ella, y Jacob despierta diciendo que el lugar es casa de Dios y puerta del cielo. Jesús toma esa expresión única y pone el tráfico del cielo sobre sí mismo: los ángeles de Dios suben y descienden sobre el Hijo del hombre. La escala apunta a Cristo, el verdadero lugar de encuentro del cielo y de la tierra.",
+   "otNote": "Una escala apoyada en tierra, su cabeza tocaba en el cielo; ángeles de Dios que subían y descendían por ella. No es otra cosa que casa de Dios, y puerta del cielo.",
+   "ntNote": "De aquí adelante veréis el cielo abierto, y los ángeles de Dios que suben y descienden sobre el Hijo del hombre.",
+   "confidenceNote": "Jesús alude a Génesis 28:12 en Juan 1:51 con la misma expresión única, “ángeles de Dios que suben y descienden”. No nombra a Jacob ni a Betel, así que esta es una lectura sólida, no una cita explícita.",
+   "notes": [
+    "Jacob también llama al lugar “puerta del cielo” (Gén 28:17). Que Jesús es la puerta (Jn 10:9) es un eco apropiado, anotado aquí como sugerente, no como un segundo vínculo mapeado. Jehová en lo alto de la escala es una teofanía; el Nuevo Testamento no identifica al que habla más allá de lo que Juan 1:51 dice del Hijo del hombre."
+   ],
+   "quotes": [
+    "“Y he aquí ángeles de Dios que subían y descendían por ella.”",
+    "“Los ángeles de Dios que suben y descienden sobre el Hijo del hombre.”"
+   ]
+  },
+  "promise-renewed-jacob": {
+   "title": "La promesa renovada a Jacob",
+   "mapLabel": "Promesa renovada a Jacob",
+   "summary": "Desde la escala, Jehová da a Jacob el juramento jurado a Abraham y a Isaac: la tierra, una simiente como el polvo de la tierra, y la palabra de que en él y en su simiente serán benditas todas las familias de la tierra. Añade: “Yo soy contigo… no te dejaré hasta tanto que haya hecho lo que te he dicho.” Hebreos nombra a Jacob como heredero de la misma promesa, y Hechos y Gálatas aplican esa promesa de la simiente a Cristo.",
+   "otNote": "Todas las familias de la tierra serán benditas en ti y en tu simiente. Yo soy contigo; no te dejaré hasta tanto que haya hecho lo que te he dicho.",
+   "ntNote": "Morando en cabañas con Isaac y Jacob, herederos juntamente de la misma promesa; y a tu simiente, que es Cristo.",
+   "confidenceNote": "Hebreos 11:9 nombra a Jacob como heredero de la misma promesa. Hechos 3:25 y Gálatas 3:16 aplican la promesa de la simiente a Cristo; Génesis 28:14 da esa promesa a Jacob.",
+   "notes": [
+    "“Yo soy contigo” continúa la palabra dicha primero a Isaac (Gén 26:24). El “no te dejaré” más pleno es la misma seguridad del pacto dada luego a Israel; Hebreos 13:5 cita Josué 1:5, no este versículo, así que esa formulación posterior no se mapea aquí como una cita."
+   ],
+   "quotes": [
+    "“Y todas las familias de la tierra serán benditas en ti y en tu simiente.”",
+    "“Morando en cabañas con Isaac y Jacob, herederos juntamente de la misma promesa.”"
+   ]
+  },
+  "judah-born": {
+   "title": "Nace Judá: “Esta vez alabaré a Jehová”",
+   "mapLabel": "Nace Judá",
+   "summary": "Jehová ve que Lea es aborrecida y le abre la matriz. A su cuarto hijo lo llama Judá, diciendo: “Esta vez alabaré a Jehová.” La genealogía de Mateo registra que Jacob engendró a Judá y a sus hermanos, y Hebreos dice que es notorio que nuestro Señor nació de la tribu de Judá. La línea mesiánica viene, por gracia, a través de la esposa no amada.",
+   "otNote": "Vio Jehová que Lea era aborrecida, y abrió su matriz. Esta vez alabaré a Jehová. Por esto llamó su nombre Judá.",
+   "ntNote": "Jacob engendró a Judá y a sus hermanos. Notorio es que el Señor nuestro nació de la tribu de Judá.",
+   "confidenceNote": "Mateo 1:2 nombra este nacimiento en la genealogía de Jesús. Hebreos 7:14 declara que nuestro Señor nació de la tribu de Judá.",
+   "notes": [
+    "La promesa del cetro de Génesis 49:10 y el León de la tribu de Judá (Ap 5:5) ya están mapeados y se retoman cuando el estudio llegue a Génesis 49. Leví, la tribu sacerdotal, también nace de Lea en este capítulo (Gén 29:34); esa línea se deja para un estudio posterior."
+   ],
+   "quotes": [
+    "“Esta vez alabaré á Jehová.”",
+    "“Porque notorio es que el Señor nuestro nació de la tribu de Judá.”"
+   ]
+  },
+  "god-of-bethel": {
+   "title": "El ángel de Dios, el Dios de Betel",
+   "mapLabel": "El Dios de Betel",
+   "summary": "Cuando Jacob se prepara para dejar a Labán, Jehová le dice que vuelva, y “yo seré contigo.” En un sueño el ángel de Dios lo llama por nombre y luego dice: “Yo soy el Dios de Beth-el, donde tú ungiste el título, y donde me hiciste un voto.” El ángel habla como el mismo Jehová que estaba en lo alto de la escala. Muchos intérpretes reformados ven aquí, como en las demás apariciones del ángel de Jehová, al Hijo antes de su encarnación, el que da a conocer al Dios invisible.",
+   "otNote": "Vuélvete a la tierra de tus padres, y yo seré contigo. El ángel de Dios dijo: Yo soy el Dios de Beth-el, donde tú ungiste el título, y donde me hiciste un voto.",
+   "ntNote": "A Dios nadie le vio jamás; el unigénito Hijo, que está en el seno del Padre, él le declaró.",
+   "confidenceNote": "Una lectura reformada ampliamente sostenida, en línea con las demás apariciones del ángel de Jehová en este mapa. El Nuevo Testamento no identifica al ángel de Dios en Génesis 31 como Cristo.",
+   "notes": [
+    "Dios también advierte a Labán en un sueño que no haga daño a Jacob (Gén 31:24, 29, 42), guardando la línea prometida. Esa protección se anota aquí, no se mapea como un vínculo aparte.",
+    "Oseas 12:4–5 mira tanto a Betel como a la lucha en Peniel: “Venció al ángel, y prevaleció… en Beth-el le halló.”"
+   ],
+   "quotes": [
+    "“Yo soy el Dios de Beth-el, donde tú ungiste el título, y donde me hiciste un voto.”",
+    "“A Dios nadie le vió jamás: el unigénito Hijo, que está en el seno del Padre, él le declaró”."
+   ]
+  },
+  "peniel-face-to-face": {
+   "title": "Peniel: “Vi a Dios cara a cara”",
+   "mapLabel": "Peniel",
+   "summary": "Quedándose solo junto al Jaboc, Jacob lucha hasta el alba con un varón que le toca el muslo, lo bendice y le cambia el nombre a Israel: “has peleado con Dios y con los hombres, y has vencido.” Jacob llama al lugar Peniel: “Vi a Dios cara a cara, y fue librada mi alma.” Oseas dice que luchó con Dios, y que luchó con el ángel. El varón es el ángel, y el ángel es Dios. Muchos intérpretes reformados ven aquí al Hijo antes de su encarnación. Así puede un hombre ver a Dios cara a cara y vivir: el Dios invisible es dado a conocer en Aquel que lucha, hiere y bendice. Esta aparición apunta a Cristo; Jacob mismo es quien necesita la bendición, no un tipo de Cristo.",
+   "otNote": "Un varón luchó con él hasta que rayaba el alba. No se dirá más tu nombre Jacob, sino Israel. Vi a Dios cara a cara, y fue librada mi alma. Oseas: luchó con Dios; luchó con el ángel, y prevaleció.",
+   "ntNote": "A Dios nadie le vio jamás; el unigénito Hijo, que está en el seno del Padre, él le declaró.",
+   "confidenceNote": "Oseas 12:4–5 identifica al varón como Dios y como el ángel. El Nuevo Testamento no cita Génesis 32, así que esta es una lectura reformada sólida, no una cita explícita. Algunos intérpretes leen al que lucha como un ángel creado.",
+   "notes": [
+    "El nuevo nombre Israel (el que lucha con Dios, o Dios lucha) llega a ser el nombre del pueblo. Cristo como el verdadero Israel (Mt 2:15, que cita Os 11:1) pertenece al éxodo, no a este cambio de nombre, y se deja para un estudio posterior.",
+    "“No te dejaré, si no me bendices” (Gén 32:26) se lee a menudo como un patrón de oración perseverante. El Nuevo Testamento no lo cita, así que se anota como sugerente, no se mapea por separado.",
+    "Éxodo 33:20 dice que el hombre no verá la cara de Dios y vivirá. Jacob ve a Dios y es librado, lo cual encaja con la lectura de que encuentra a Dios en el Mediador. La gloria de Dios en la faz de Jesucristo (2 Co 4:6) es un eco posterior apropiado, no una cita de Peniel."
+   ],
+   "quotes": [
+    "“Porque vi á Dios cara á cara, y fué librada mi alma.”",
+    "“A Dios nadie le vió jamás: el unigénito Hijo, que está en el seno del Padre, él le declaró”."
+   ],
+   "otRefs": "Gén 32:24–32; Os 12:4–5"
+  },
+  "jacobs-well": {
+   "title": "El pozo de Jacob: ¿mayor que nuestro padre Jacob?",
+   "mapLabel": "El pozo de Jacob",
+   "summary": "Jacob compra una parte del campo en Siquem y tiende allí su tienda. Juan nombra después aquel campo, y el pozo de Jacob en él, como el lugar donde Jesús se sienta, cansado, y pide de beber a una mujer samaritana. Ella pregunta si él es mayor que Jacob, que les dio el pozo. Lo es: da agua viva que llega a ser una fuente que salta para vida eterna. Los pozos anteriores de este mapa eran ecos apropiados; este, Juan lo nombra.",
+   "otNote": "Jacob compró de los hijos de Hamor una parte del campo donde tendió su tienda, y levantó allí un altar. Génesis 33 no nombra un pozo; Juan sí.",
+   "ntNote": "Vino a Sichâr, junto a la heredad que Jacob dio a José su hijo. Estaba allí la fuente de Jacob. ¿Eres tú mayor que nuestro padre Jacob? El agua que yo le daré será en él una fuente de agua que salte para vida eterna.",
+   "confidenceNote": "Juan 4:5–6 nombra el campo que Jacob había dado a José y el pozo de Jacob. La afirmación de Jesús de dar agua viva se pronuncia junto a aquel pozo.",
+   "notes": [
+    "Es un compañero de los pozos de Génesis 21 y 26, ahora con un escenario explícito en el Nuevo Testamento. Josué 24:32 sepulta más tarde los huesos de José en este mismo campo; aquel hilo se deja para el final de Génesis y el éxodo.",
+    "Hechos 7:16 también nombra a Siquem y a los hijos de Hamor. La formulación de Esteban sobre la compra es una dificultad conocida junto a Génesis 23 y 33, y no se fuerza aquí."
+   ],
+   "quotes": [
+    "“Y compró una parte del campo, donde tendió su tienda.”",
+    "“¿Eres tú mayor que nuestro padre Jacob?”"
+   ]
+  },
+  "kings-from-jacob": {
+   "title": "Reyes saldrán de los lomos de Jacob",
+   "mapLabel": "Reyes de Jacob",
+   "summary": "Dios se aparece de nuevo a Jacob en Betel, confirma el nombre Israel y dice: “reyes saldrán de tus lomos”, la misma palabra dicha primero a Abraham. Judá ya ha nacido. Mateo abre el Nuevo Testamento con la genealogía de Jesucristo, hijo de David, hijo de Abraham, trazada por Jacob y Judá.",
+   "otNote": "Dios se apareció otra vez a Jacob y le bendijo. No se llamará más tu nombre Jacob, sino Israel. Yo soy el Dios Omnipotente; reyes saldrán de tus lomos.",
+   "ntNote": "Libro de la generación de Jesucristo, hijo de David, hijo de Abraham. Isaac engendró a Jacob, y Jacob engendró a Judá y a sus hermanos.",
+   "confidenceNote": "El Nuevo Testamento no cita Génesis 35:11 mismo. La promesa real es la misma palabra de Génesis 17:6, ya leída a la luz de Mateo 1, y ahora se dice a Jacob, de quien viene Judá.",
+   "notes": [
+    "Esto confirma el cambio de nombre dado primero en Peniel (Gén 32:28) y la promesa dada primero en Betel (Gén 28:13–15). Continúa la palabra real dicha a Abraham en Génesis 17:6."
+   ],
+   "quotes": [
+    "“Y reyes saldrán de tus lomos.”",
+    "“Libro de la generación de Jesucristo, hijo de David, hijo de Abraham”."
+   ]
+  },
+  "rachel-bethlehem": {
+   "title": "Raquel sepultada en el camino de Belén",
+   "mapLabel": "Raquel y Belén",
+   "summary": "Raquel muere de un parto difícil y es sepultada en el camino de Efrata, esto es, Belén. Al salírsele el alma llama al niño Benoni, hijo de mi dolor; Jacob lo llama Benjamín, hijo de la mano derecha. Jeremías oye a Raquel que llora por sus hijos, y Mateo dice que esa palabra se cumple cuando Herodes mata a los niños de Belén, mientras la vida del niño Cristo está amenazada. Los nombres son un eco sugerente del Varón de dolores que luego es exaltado a la diestra, no una cita del Nuevo Testamento.",
+   "otNote": "Así murió Raquel, y fue sepultada en el camino de Efrata, la cual es Belén. Llamó su nombre Benoni, mas su padre lo llamó Benjamín. Jeremías: Raquel que lamenta por sus hijos.",
+   "ntNote": "Entonces fue cumplido lo que se había dicho por el profeta Jeremías: Raquel que llora sus hijos; y no quiso ser consolada, porque perecieron.",
+   "confidenceNote": "Mateo 2:18 cita Jeremías 31:15, que nombra a Raquel. Génesis 35:19 es el relato de su muerte y sepultura en el camino de Belén. Mateo no cita Génesis 35 mismo, así que esta es una lectura sólida, no una cita explícita del capítulo.",
+   "notes": [
+    "La nota de la ESV indica que Benoni puede significar “hijo de mi dolor”, y Benjamín significa “hijo de la mano derecha”. Leer esos nombres como un cuadro de Cristo, el varón de dolores (Is 53:3) exaltado a la diestra (Sal 110:1; Hch 2:33), es solo sugerente y no se mapea como un segundo vínculo.",
+    "Esto continúa el hilo de la simiente amenazada: Dios guarda al niño prometido cuando los reyes buscan su vida."
+   ],
+   "quotes": [
+    "“Así murió Rachêl, y fué sepultada en el camino de Ephrata, la cual es Beth-lehem.”",
+    "“Rachêl que llora sus hijos.”"
+   ]
   }
  },
  "_src": {
-  "about": "26457f6138",
-  "asOfNote": "4b32f919cd",
+  "about": "266b3241fb",
+  "asOfNote": "2d9302f5a7",
   "summary": "1842baf56d",
-  "structure": "240cf13b5f",
+  "structure": "e64c5d91d9",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -2053,6 +2224,16 @@
    "oath-renewed-isaac": "5c1e08d5f8",
    "with-you": "31ffc96dd5",
    "wells-room": "18b70ae6dc",
+   "isaac-blesses-jacob": "9e96ee2e39",
+   "esau-seeks-blessing": "802e04fabd",
+   "jacobs-ladder": "172a79fab9",
+   "promise-renewed-jacob": "d7d1169e3c",
+   "judah-born": "aa9f8c17be",
+   "god-of-bethel": "1e644c5fc8",
+   "peniel-face-to-face": "85fe4c6510",
+   "jacobs-well": "a814a4dfdc",
+   "kings-from-jacob": "e0623dca4a",
+   "rachel-bethlehem": "2f772943db",
    "judah-scepter": "49e8e94d1f"
   }
  }

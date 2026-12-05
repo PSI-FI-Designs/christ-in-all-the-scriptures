@@ -42,6 +42,10 @@
     "ov-faith": ["stars-offspring", "faith-counted", "covenant-pieces", "exodus-foretold", "hagar-sarah", "angel-of-the-lord", "named-before-birth", "father-of-many", "kings-from-you", "god-to-offspring", "circumcision-heart", "eighth-day", "isaac-promise"],
     "ov-mamre": ["lord-at-mamre", "nothing-too-hard", "friend-of-god", "abraham-intercedes", "judge-of-all-earth", "for-the-righteous", "days-of-lot", "lot-rescued", "lots-wife", "more-bearable-sodom", "moab-ammon-line", "promised-mother-guarded"],
     "ov-moriah": ["born-by-promise", "cast-out-slave-woman", "well-in-wilderness", "only-son-loved", "third-day-received-back", "isaac-carries-wood", "lamb-provided", "ram-in-his-place", "mount-of-the-lord", "faith-shown-offering", "oath-by-himself", "stranger-grave"],
+    "ov-rebekah": ["bride-for-the-son", "i-will-go", "heir-of-all", "older-serves-younger", "birthright-despised", "oath-renewed-isaac", "with-you", "wells-room"],
+    "ov-bethel": ["isaac-blesses-jacob", "esau-seeks-blessing", "jacobs-ladder", "promise-renewed-jacob", "judah-born"],
+    "ov-peniel": ["god-of-bethel", "peniel-face-to-face"],
+    "ov-shechem": ["jacobs-well", "kings-from-jacob", "rachel-bethlehem"],
     "ov-abraham": ["abrahamic-seed", "judah-scepter"],
   };
 

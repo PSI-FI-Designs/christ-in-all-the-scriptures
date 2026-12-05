@@ -2,6 +2,7 @@
 
 A short public record of the map and this repository. Study findings themselves are on the live map.
 
+- **2026-12-04** — About coverage sentence updated to Genesis 1–35 after three research rounds (Genesis 27–35). The live map has 103 patterns, including Jacob’s ladder (Genesis 28:12; John 1:51), Peniel (Genesis 32:30; John 1:18), Jacob’s well (Genesis 33:19; John 4:5–14), and Rachel’s burial on the way to Bethlehem (Genesis 35:19; Matthew 2:18).
 - **2026-12-04** — About coverage sentence updated to Genesis 1–26 as the map grew through Day 6 of the study. The live map has 93 patterns, including the older serving the younger (Genesis 25:23; Romans 9:12), Esau’s birthright (Hebrews 12:16–17), and the oath renewed to Isaac (Genesis 26; Hebrews 11:9).
 - **2026-12-04** — Typewheel: when the wheel is set to "Match the map", connections outside the current filter now disappear from the wheel instead of fading, so a filled-in book shows only what you filtered for (with a short note when nothing matches). Lines are drawn thin and crisp; only the line you hover or tap glows.
 - **2026-12-01** — About coverage sentence updated to Genesis 1–17 as the map grew through Day 3 of the study. The live map has 61 patterns, including righteousness counted by faith (Genesis 15:6; Romans 4), Hagar and Sarah (Galatians 4), and circumcision of the heart (Genesis 17; Colossians 2:11). Two new threads: Righteousness by faith, and Angel of the LORD.

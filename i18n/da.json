@@ -112,7 +112,7 @@
   "title": "Kristus i alle Skrifterne",
   "subtitle": "Et typologikort",
   "summary": "Et levende kort over forbilleder, motiver og forudskygninger af Kristus, fra Første Mosebog og fremad, med forankringer i Det Gamle Testamente, opfyldelser i Det Nye Testamente og en ærlig sikkerhedsmærkning på hver forbindelse. Et reformert baptistisk studium efter bekendelsen af 1689, opdateret undervejs.",
-  "asOfNote": "Pr. 4. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–26, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, det lam, Gud sørger for på Moria, en brud til Isak, Jakob og Esau og eden fornyet for Isak, med Judas scepter allerede fulgt forud. Studiet fortsætter med Jakobs velsignelse og Betel i 1 Mosebog 27–28.",
+  "asOfNote": "Pr. 4. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–35, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, det lam, Gud sørger for på Moria, en brud til Isak, Jakob og Esau, Jakobs stige i Betel, Judas fødsel, Jakobs kamp ved Peniel, Jakobs brønd i Sikem og Rakels begravelse på vejen til Bethlehem, med Judas scepter allerede fulgt forud. Studiet fortsætter med Esaus slægt, Josef solgt, og Juda og Tamar i 1 Mosebog 36–38.",
   "quote": {
    "text": "i alle Skrifterne det, som handlede om ham."
   },
@@ -147,7 +147,10 @@
   "mamre-sodom": "Mamre, Sodoma og Gerar (1 Mos 18–20)",
   "promised-seed": "Det lovede afkom (1 Mos 49)",
   "moriah-machpelah": "Isak, Moria og Makpela (1 Mos 21–23)",
-  "isaac-rebekah": "Rebekka, Jakob og Esau (1 Mos 24–26)"
+  "isaac-rebekah": "Rebekka, Jakob og Esau (1 Mos 24–26)",
+  "jacob-bethel": "Velsignelse, Betel og Juda (1 Mos 27–29)",
+  "jacob-peniel": "Laban, hjemkomsten og Peniel (1 Mos 30–32)",
+  "jacob-shechem": "Sikem, Betel og Benjamin (1 Mos 33–35)"
  },
  "threads": {
   "word-light": {
@@ -168,7 +171,7 @@
   },
   "seed": {
    "label": "Afkom / konflikten med slangen",
-   "traces": "Protoevangeliet, den truede afkomslinje, Sem, folkene, Abram, Juda og Satans nederlag."
+   "traces": "Protoevangeliet, den truede afkomslinje, Sem, folkene, Abram, Judas fødsel, Rakels grav på vejen til Bethlehem og Satans nederlag."
   },
   "garments": {
    "label": "Klæder / dækning",
@@ -176,15 +179,15 @@
   },
   "sacrifice": {
    "label": "Offer / blod",
-   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning og en behagelig duft."
+   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning, en behagelig duft og det lam, Gud sørger for på Moria."
   },
   "eden": {
    "label": "Eden / adgang til templet",
-   "traces": "Livets træ, keruberne, forhænget og den nye og levende vej."
+   "traces": "Livets træ, keruberne, forhænget, Jakobs stige som Himmelens port, og den nye og levende vej."
   },
   "death-undone": {
    "label": "Døden omstødt",
-   "traces": "Enok taget bort uden at se døden, hans profeti om Herrens komme og et antydet billede af de hellige, der rykkes op."
+   "traces": "Enok taget bort uden at se døden, hans profeti om Herrens komme, et antydet billede af de hellige, der rykkes op, og Isak, som i et forbillede blev givet tilbage fra de døde."
   },
   "flood": {
    "label": "Syndflod / ark / dåb",
@@ -192,7 +195,7 @@
   },
   "covenant": {
    "label": "Pagtsløfte",
-   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram skal alle jordens slægter velsignes."
+   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram, dernæst Isak, dernæst Jakob i Betel, skal alle jordens slægter velsignes, med konger lovet fra Jakobs eget legeme."
   },
   "priest-king": {
    "label": "Præst-konge / Melkisedek",
@@ -204,7 +207,7 @@
   },
   "christophany": {
    "label": "Herrens Engel",
-   "traces": "Herrens Engel, som taler som Gud, læst af mange reformerte fortolkere som Sønnen før hans menneskevordelse (Joh 1:18)."
+   "traces": "Herrens Engel, som taler som Gud, Herren, som stod oven over Jakobs stige, englen, som siger »Jeg er den Gud fra Bethel«, og manden, som kæmper med Jakob ved Peniel, læst af mange reformerte fortolkere som Sønnen før hans menneskevordelse (Joh 1:18; 1:51)."
   },
   "judgment-rescue": {
    "label": "Dom og redning",
@@ -269,8 +272,8 @@
    "detail": "1 Mos 18–20; Luk 17; 2 Pet 2"
   },
   "ov-abraham": {
-   "label": "Abraham og Juda",
-   "detail": "1 Mos 22:18; 49:10 — allerede fulgt forud"
+   "label": "Judas scepter",
+   "detail": "1 Mos 49:10 — allerede fulgt forud"
   },
   "ov-moriah": {
    "label": "Isak, Moria og lammet",
@@ -279,6 +282,18 @@
   "ov-rebekah": {
    "label": "En brud til Isak; Jakob og Esau",
    "detail": "1 Mos 24–26; Rom 9; Hebr 11:9; Hebr 12"
+  },
+  "ov-bethel": {
+   "label": "Velsignelse, Betel og Juda",
+   "detail": "1 Mos 27–29; Hebr 11:20; Joh 1:51; Matt 1:2"
+  },
+  "ov-peniel": {
+   "label": "Guden fra Betel og Peniel",
+   "detail": "1 Mos 30–32; Hos 12:4–5; Joh 1:18"
+  },
+  "ov-shechem": {
+   "label": "Jakobs brønd og Rakels grav",
+   "detail": "1 Mos 33–35; Joh 4; Matt 2:18"
   }
  },
  "edgeLabels": {
@@ -1960,13 +1975,169 @@
     "»thi nu har Herren gjort Rum for os, og vi ere voksede i Landet«",
     "»det Vand, som jeg giver ham, skal blive i ham en Kilde af Vand, som fremvælder til et evigt Liv«"
    ]
+  },
+  "isaac-blesses-jacob": {
+   "title": "Ved tro velsignede Isak Jakob og Esau",
+   "mapLabel": "Isak velsigner Jakob",
+   "summary": "Isak velsigner Jakob, først under bedrag og siden åbent med Abrahams velsignelse, og han velsigner også Esau. Hebræerbrevet siger, at Isak ved tro udtalte velsignelse over begge sønner angående kommende ting. Velsignelsen er ikke et billede af Jakob som Kristus; den er tro, der holder fast ved det løfte, Gud allerede havde besluttet, og som Isak siden bekræftede: »og han skal ogsaa være velsignet.«",
+   "otNote": "Folkene skal tjene dig; den, som velsigner dig, være velsignet. Han skal også være velsignet. Måtte han give dig Abrahams velsignelse, dig og dit afkom med dig.",
+   "ntNote": "Ved tro udtalte Isak velsignelse over Jakob og Esau angående kommende ting.",
+   "confidenceNote": "Hebræerbrevet 11:20 nævner denne begivenhed direkte.",
+   "notes": [
+    "Den første velsignelse blev opnået ved bedrag (1 Mos 27:35). Det bedrag er ikke et forbillede på Kristus. Isak giver senere Abrahams velsignelse til Jakob i det åbne (1 Mos 28:3–4)."
+   ],
+   "quotes": [
+    "»og jeg har velsignet ham; og han skal ogsaa være velsignet.«",
+    "»Ved Tro udtalte Isak Velsignelse over Jakob og Esau angaaende kommende Ting.«"
+   ]
+  },
+  "esau-seeks-blessing": {
+   "title": "Esau søger velsignelsen med tårer",
+   "mapLabel": "Esaus tårer",
+   "summary": "Da Esau opdager, at velsignelsen allerede er givet, skriger han med et bittert skrig: »Velsign mig, ogsaa mig, min Fader!« og græder. Hebræerbrevet ser tilbage til dette øjeblik: bagefter, da han ønskede at arve velsignelsen, blev han forkastet, og han fandt ikke rum for omvendelse, skønt han begærede den med tårer. Det er en advarsel, ikke et billede af Kristus.",
+   "otNote": "Han skreg med et stort og overmåde bittert skrig; velsign mig, også mig, min fader. Og Esau opløftede sin røst og græd.",
+   "ntNote": "Siden, da han ønskede at arve velsignelsen, blev han forkastet; thi han fandt ikke rum for omvendelse, skønt han begærede den med tårer.",
+   "confidenceNote": "Hebræerbrevet 12:17 nævner denne begivenhed direkte. Det er et advarselsmønster, ikke et billede af Kristus.",
+   "notes": [
+    "Dette fuldender den advarsel, der begyndte, da Esau solgte sin førstefødselsret (1 Mos 25:29–34; Hebr 12:16)."
+   ],
+   "quotes": [
+    "»Velsign mig, ogsaa mig, min Fader!«",
+    "»thi han fandt ikke Rum for Omvendelse, omendskønt han begærede den med Taarer.«"
+   ]
+  },
+  "jacobs-ladder": {
+   "title": "Jakobs stige: himlen åbnet over Menneskesønnen",
+   "mapLabel": "Jakobs stige",
+   "summary": "På flugt til Haran drømmer Jakob om en stige, rejst på jorden, hvis øverste når til himlen, og om Guds engle, der stiger op og ned ad den. Herren står oven over den, og Jakob vågner og siger, at stedet er Guds hus og himmelens port. Jesus tager denne enestående formulering op og sætter himlens færdsel på sig selv: Guds engle stiger op og stiger ned over Menneskesønnen. Stigen peger på Kristus, det sande mødested mellem himmel og jord.",
+   "otNote": "En stige var oprejst på jorden, det øverste deraf nåede til himlen; Guds engle stege op og ned ad den. Dette er ikke andet end Guds hus, og dette er himmelens port.",
+   "ntNote": "I skulle fra nu af se himmelen åbnet og Guds engle stige op og stige ned over Menneskesønnen.",
+   "confidenceNote": "Jesus alluderer til 1 Mosebog 28:12 i Johannesevangeliet 1:51 med den samme enestående formulering, »Guds Engle stige op og stige ned«. Han nævner ikke Jakob eller Betel, så dette er en stærk læsning, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Jakob kalder også stedet »Himmelens Port« (1 Mos 28:17). At Jesus er døren (Joh 10:9), er et passende ekko, anført her som antydet, ikke som et andet kortlagt bindeled. Herren, som står oven over stigen, er en teofani; Det Nye Testamente identificerer ikke den talende ud over det, Johannesevangeliet 1:51 siger om Menneskesønnen."
+   ],
+   "quotes": [
+    "»og se, Guds Engle stege op og ned ad den.«",
+    "»Guds Engle stige op og stige ned over Menneskesønnen.«"
+   ]
+  },
+  "promise-renewed-jacob": {
+   "title": "Løftet fornyet for Jakob",
+   "mapLabel": "Løftet fornyet for Jakob",
+   "summary": "Fra stigen giver Herren Jakob den ed, der blev svoret til Abraham og Isak: landet, et afkom som støv på jorden, og ordet om, at i ham og i hans afkom skal alle slægter på jorden velsignes. Han tilføjer: »jeg er med dig… jeg vil ikke forlade dig, før jeg har fuldkommet det, jeg har sagt dig.« Hebræerbrevet nævner Jakob som medarving til samme forjættelse, og Apostlenes Gerninger og Galaterbrevet anvender dette afkomsløfte på Kristus.",
+   "otNote": "I dig og i din sæd skulle alle slægter på jorden velsignes. Jeg er med dig; jeg vil ikke forlade dig, før jeg har fuldkommet det, jeg har sagt dig.",
+   "ntNote": "Boede i telte med Isak og Jakob, som var medarvinger til samme forjættelse; og til dit afkom, som er Kristus.",
+   "confidenceNote": "Hebræerbrevet 11:9 nævner Jakob som medarving til samme forjættelse. Apostlenes Gerninger 3:25 og Galaterbrevet 3:16 anvender afkomsløftet på Kristus; 1 Mosebog 28:14 giver det løfte til Jakob.",
+   "notes": [
+    "»Jeg er med dig« fortsætter det ord, der først blev talt til Isak (1 Mos 26:24). Det fyldigere »jeg vil ikke forlade dig« er den samme pagtssikkerhed, som senere gives Israel; Hebræerbrevet 13:5 citerer Josvabogen 1:5, ikke dette vers, så den senere formulering kortlægges ikke her som et citat."
+   ],
+   "quotes": [
+    "»og i dig og i din Sæd skulle alle Slægter paa Jorden velsignes.«",
+    "»boede i Telte med Isak og Jakob, som vare Medarvinger til samme Forjættelse«"
+   ]
+  },
+  "judah-born": {
+   "title": "Juda fødes: »Denne Sinde vil jeg prise Herren«",
+   "mapLabel": "Juda fødes",
+   "summary": "Herren ser, at Lea er foragtet, og åbner hendes moderliv. Sin fjerde søn kalder hun Juda og siger: »Denne Sinde vil jeg prise Herren.« Matthæus’ slægtebog beretter, at Jakob avlede Juda og hans brødre, og Hebræerbrevet siger, at det er vitterligt, at vor Herre er oprundet af Juda. Den messianske linje kommer, af nåde, gennem den uelskede hustru.",
+   "otNote": "Der Herren så, at Lea var foragtet, da åbnede han hendes moderliv. Denne sinde vil jeg prise Herren. Derfor kaldte hun hans navn Juda.",
+   "ntNote": "Jakob avlede Juda og hans brødre. Det er vitterligt, at af Juda er vor Herre oprunden.",
+   "confidenceNote": "Matthæusevangeliet 1:2 nævner denne fødsel i Jesu slægtebog. Hebræerbrevet 7:14 siger, at vor Herre er oprundet af Juda.",
+   "notes": [
+    "Scepterløftet i 1 Mosebog 49:10 og Løven af Judas stamme (Åb 5:5) er allerede kortlagt og tages op igen, når studiet når 1 Mosebog 49. Levi, den præstelige stamme, fødes også af Lea i dette kapitel (1 Mos 29:34); den linje tages op senere."
+   ],
+   "quotes": [
+    "»Denne Sinde vil jeg prise Herren«",
+    "»Thi det er vitterligt, at af Juda er vor Herre oprunden«"
+   ]
+  },
+  "god-of-bethel": {
+   "title": "Guds engel, Guden fra Betel",
+   "mapLabel": "Guden fra Betel",
+   "summary": "Da Jakob gør sig rede til at forlade Laban, siger Herren til ham, at han skal vende tilbage, og »jeg vil være med dig.« I en drøm kalder Guds engel ham ved navn og siger dernæst: »Jeg er den Gud fra Bethel, hvor du salvede en Mindesten, hvor du gjorde mig Løfte.« Englen taler som den samme Herre, der stod oven over stigen. Mange reformerte fortolkere ser her, som ved de øvrige tilsynekomster af Herrens Engel, Sønnen før hans menneskevordelse, ham der kundgør den usynlige Gud.",
+   "otNote": "Drag tilbage til dine fædres land, og jeg vil være med dig. Guds engel sagde: Jeg er den Gud fra Bethel, hvor du salvede en mindensten, hvor du gjorde mig løfte.",
+   "ntNote": "Ingen har nogen sinde set Gud; den enbårne Søn, som er i Faderens skød, han har kundgjort ham.",
+   "confidenceNote": "En almindeligt holdt reformert læsning, i tråd med de øvrige tilsynekomster af Herrens Engel på dette kort. Det Nye Testamente identificerer ikke Guds engel i 1 Mosebog 31 som Kristus.",
+   "notes": [
+    "Gud advarede også Laban i en drøm om ikke at gøre Jakob fortræd (1 Mos 31:24, 29, 42) og vogtede derved den lovede linje. Den beskyttelse anføres her, ikke som et særskilt bindeled.",
+    "Hoseas’ Bog 12:4–5 ser tilbage både til Betel og kampen ved Peniel: »han kæmpede med en Engel og sejrede… han fandt ham i Bethel.«"
+   ],
+   "quotes": [
+    "»Jeg er den Gud fra Bethel, hvor du salvede en Mindesten, hvor du gjorde mig Løfte.«",
+    "»Ingen har nogen Sinde set Gud; den enbaarne Søn, som er i Faderens Skød, han har kundgjort ham.«"
+   ]
+  },
+  "peniel-face-to-face": {
+   "title": "Peniel: »jeg har set Gud Ansigt til Ansigt«",
+   "mapLabel": "Peniel",
+   "summary": "Alene ved Jabbok kæmper Jakob indtil det dages med en mand, som rører ved hans hofte, velsigner ham og giver ham navnet Israel: »du har kæmpet med Gud og med mennesker og fået overhånd.« Jakob kalder stedet Peniel: »jeg har set Gud Ansigt til Ansigt, og min Sjæl er frelst.« Hoseas siger, at han kæmpede med Gud, og at han kæmpede med englen. Manden er englen, og englen er Gud. Mange reformerte fortolkere ser her Sønnen før hans menneskevordelse. Sådan kan et menneske se Gud ansigt til ansigt og leve: den usynlige Gud kundgøres i ham, som kæmper, sårer og velsigner. Denne tilsynekomst peger på Kristus; Jakob selv er den, der trænger til velsignelsen, ikke et forbillede på Kristus.",
+   "otNote": "En mand brødes med ham, indtil det dagedes. Dit navn skal ikke fremdeles kaldes Jakob, men Israel. Jeg har set Gud ansigt til ansigt, og min sjæl er frelst. Hoseas: han kæmpede med Gud; han kæmpede med en engel og sejrede.",
+   "ntNote": "Ingen har nogen sinde set Gud; den enbårne Søn, som er i Faderens skød, han har kundgjort ham.",
+   "confidenceNote": "Hoseas’ Bog 12:4–5 identificerer manden som både Gud og englen. Det Nye Testamente citerer ikke 1 Mosebog 32, så dette er en stærk reformert læsning, ikke et udtrykkeligt citat. Nogle fortolkere læser den kæmpende som en skabt engel.",
+   "notes": [
+    "Det nye navn Israel (han kæmper med Gud, eller Gud kæmper) bliver folkets navn. Kristus som det sande Israel (Matt 2:15, der citerer Hos 11:1) hører til udgangen af Egypten, ikke til denne navngivning, og tages op senere.",
+    "»Jeg vil ikke lade dig gaa, uden du har velsignet mig« (1 Mos 32:26) læses ofte som et mønster for udholdende bøn. Det Nye Testamente citerer det ikke, så det anføres som antydet, ikke som et særskilt bindeled.",
+    "2 Mosebog 33:20 siger, at intet menneske kan se Guds ansigt og leve. Jakob ser Gud og frelses, hvilket passer til læsningen, at han møder Gud i Midleren. Guds herlighed i Jesu Kristi ansigt (2 Kor 4:6) er et senere, passende ekko, ikke et citat af Peniel."
+   ],
+   "quotes": [
+    "»jeg har set Gud Ansigt til Ansigt, og min Sjæl er frelst.«",
+    "»Ingen har nogen Sinde set Gud; den enbaarne Søn, som er i Faderens Skød, han har kundgjort ham.«"
+   ],
+   "otRefs": "1 Mos 32:24–32; Hos 12:4–5"
+  },
+  "jacobs-well": {
+   "title": "Jakobs brønd: større end vor fader Jakob?",
+   "mapLabel": "Jakobs brønd",
+   "summary": "Jakob køber et stykke ager ved Sikem og slår sit telt op dér. Johannes nævner senere den mark, og Jakobs brønd på den, som det sted, hvor Jesus sætter sig, træt, og beder en samaritansk kvinde om en drink. Hun spørger, om han er større end Jakob, som gav dem brønden. Det er han: han giver levende vand, som bliver en kilde, der fremvælder til et evigt liv. De tidligere brøndbilleder på dette kort var passende ekkoer; denne brønd nævner Johannes ved navn.",
+   "otNote": "Jakob købte af Hemors sønner det stykke ager, på hvilket han havde slået telt op, og rejste der et alter. 1 Mosebog 33 nævner ikke en brønd; Johannes gør.",
+   "ntNote": "Han kommer til Sykar, nær ved det stykke land, som Jakob gav sin søn Josef. Der var Jakobs brønd. Mon du er større end vor fader Jakob? Det vand, som jeg giver ham, skal blive i ham en kilde af vand, som fremvælder til et evigt liv.",
+   "confidenceNote": "Johannesevangeliet 4:5–6 nævner den mark, Jakob havde givet Josef, og Jakobs brønd. Jesu ord om at give levende vand tales ved den brønd.",
+   "notes": [
+    "Et følgeled til brøndene i 1 Mosebog 21 og 26, nu med en udtrykkelig nytestamentlig ramme. Josvabogen 24:32 begravede senere Josefs ben på denne samme mark; den tråd tages op ved afslutningen af 1 Mosebog og udgangen af Egypten.",
+    "Apostlenes Gerninger 7:16 nævner også Sikem og Hemors sønner. Stefanus’ formulering om købet er en kendt vanskelighed ved siden af 1 Mosebog 23 og 33 og tvinges ikke her."
+   ],
+   "quotes": [
+    "»Og han købte det Stykke Ager, paa hvilket han havde slaget Telt op«",
+    "»Mon du er større end vor Fader Jakob?«"
+   ]
+  },
+  "kings-from-jacob": {
+   "title": "Konger skal udkomme af Jakobs lænder",
+   "mapLabel": "Konger af Jakob",
+   "summary": "Gud viser sig igen for Jakob i Betel, stadfæster navnet Israel og siger: »Konger skulle udkomme af dine Lænder,« det samme ord, der først blev talt til Abraham. Juda er allerede født. Matthæus åbner Det Nye Testamente med Jesu Kristi, Davids søns, Abrahams søns slægtebog, ført gennem Jakob og Juda.",
+   "otNote": "Gud viste sig igen for Jakob og velsignede ham. Dit navn skal ikke ydermere kaldes Jakob, men Israel. Jeg er den almægtige Gud; konger skulle udkomme af dine lænder.",
+   "ntNote": "Jesu Kristi, Davids søns, Abrahams søns slægtebog. Isak avlede Jakob, og Jakob avlede Juda og hans brødre.",
+   "confidenceNote": "Det Nye Testamente citerer ikke 1 Mosebog 35:11 selv. Det kongelige løfte er det samme ord som 1 Mosebog 17:6, allerede læst i lyset af Matthæusevangeliet 1, og det tales nu til Jakob, fra hvem Juda kommer.",
+   "notes": [
+    "Dette stadfæster navneændringen, der først blev givet ved Peniel (1 Mos 32:28), og løftet, der først blev givet i Betel (1 Mos 28:13–15). Det fortsætter det kongelige ord, talt til Abraham i 1 Mosebog 17:6."
+   ],
+   "quotes": [
+    "»og Konger skulle udkomme af dine Lænder.«",
+    "»Jesu Kristi, Davids Søns, Abrahams Søns, Slægtebog.«"
+   ]
+  },
+  "rachel-bethlehem": {
+   "title": "Rakel begravet på vejen til Bethlehem",
+   "mapLabel": "Rakel og Bethlehem",
+   "summary": "Rakel dør i en hård fødsel og bliver begravet på vejen til Efrat, det er Bethlehem. Idet hendes sjæl farer ud, kalder hun barnet Ben-Oni, min smertes søn; Jakob kalder ham Benjamin, højre hånds søn. Jeremias hører Rakel græde over sine børn, og Matthæus siger, at det ord opfyldes, da Herodes slår drengene i Bethlehem ihjel, mens Kristusbarnets liv er truet. Navngivningen er et antydet ekko af smertens mand, som dernæst ophøjes til den højre hånd, ikke et nytestamentligt citat.",
+   "otNote": "Så døde Rakel og blev begravet på vejen til Efrat, det er Bethlehem. Hun kaldte hans navn Ben-Oni, men hans fader kaldte ham Benjamin. Jeremias: Rakel græder over sine børn.",
+   "ntNote": "Da blev det opfyldt, som er talt ved profeten Jeremias: Rakel græd over sine børn og vilde ikke lade sig trøste, thi de ere ikke mere.",
+   "confidenceNote": "Matthæusevangeliet 2:18 citerer Jeremias’ Bog 31:15, som nævner Rakel. 1 Mosebog 35:19 er beretningen om hendes død og begravelse på vejen til Bethlehem. Matthæus citerer ikke 1 Mosebog 35 selv, så dette er en stærk læsning, ikke et udtrykkeligt citat af kapitlet.",
+   "notes": [
+    "ESV-noten angiver, at Ben-Oni kan betyde »min smertes søn«, og at Benjamin betyder »højre hånds søn«. At læse disse navne som et billede af Kristus, smertens mand (Es 53:3), ophøjet til den højre hånd (Sl 110:1; ApG 2:33), er kun antydet og kortlægges ikke som et andet bindeled.",
+    "Dette fortsætter tråden om det truede afkom: Gud vogter det lovede barn, når konger søger dets liv."
+   ],
+   "quotes": [
+    "»Saa døde Rakel og blev begraven paa Vejen til Efrat, det er Bethlehem.«",
+    "»Rakel græd over sine Børn«"
+   ]
   }
  },
  "_src": {
-  "about": "26457f6138",
-  "asOfNote": "4b32f919cd",
+  "about": "266b3241fb",
+  "asOfNote": "2d9302f5a7",
   "summary": "1842baf56d",
-  "structure": "240cf13b5f",
+  "structure": "e64c5d91d9",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -2060,6 +2231,16 @@
    "oath-renewed-isaac": "5c1e08d5f8",
    "with-you": "31ffc96dd5",
    "wells-room": "18b70ae6dc",
+   "isaac-blesses-jacob": "9e96ee2e39",
+   "esau-seeks-blessing": "802e04fabd",
+   "jacobs-ladder": "172a79fab9",
+   "promise-renewed-jacob": "d7d1169e3c",
+   "judah-born": "aa9f8c17be",
+   "god-of-bethel": "1e644c5fc8",
+   "peniel-face-to-face": "85fe4c6510",
+   "jacobs-well": "a814a4dfdc",
+   "kings-from-jacob": "e0623dca4a",
+   "rachel-bethlehem": "2f772943db",
    "judah-scepter": "49e8e94d1f"
   }
  }
