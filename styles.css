@@ -246,6 +246,9 @@ section > h2, .section-h {
 .pattern-meta { color: var(--muted); font-size: 0.98rem; }
 .pattern-body { padding: 0.2rem 1.1rem 1.4rem; }
 .pattern-body .summary { margin: 0 0 1.1rem; color: var(--cream-soft); font-size: 1.12rem; line-height: 1.65; max-width: 46rem; }
+.leads { margin: 0 0 1.2rem; padding: 0.15rem 0 0.2rem 1.1rem; border-left: 2px solid var(--gold); max-width: 46rem; }
+.leads-h { margin: 0 0 0.3rem; color: var(--gold); font-family: var(--font-body); font-size: 0.74rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; }
+.leads p { margin: 0; color: var(--cream-soft); font-size: 1.04rem; line-height: 1.6; }
 .props { display: grid; gap: 0.6rem 1.4rem; margin: 0 0 1.1rem; }
 @media (min-width: 640px) {
   .pattern > summary { grid-template-columns: 1.3fr 1fr auto; align-items: baseline; }
@@ -469,6 +472,7 @@ section > h2, .section-h {
   .pattern-title { font-size: 1.18rem; }
   .quote { font-size: 1.2rem; }
   .pattern-body .summary { font-size: 1.07rem; }
+  .leads p { font-size: 1rem; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

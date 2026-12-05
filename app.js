@@ -80,7 +80,7 @@
     return [
       p.title, p.summary, p.otRefs, p.otNote, p.ntRefs, p.ntNote,
       p.confidenceNote, MAP.confidence[p.confidence].label, p.canon,
-      p.mapLabel, p.notes.join(" "),
+      p.mapLabel, p.notes.join(" "), p.leadsToChrist || "",
       p.threads.map((id) => threadLabel(id)).join(" "),
     ].join(" ").toLowerCase();
   }

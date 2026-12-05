@@ -43,6 +43,10 @@ LANG_META = {
 }
 
 PATTERN_TEXT_FIELDS = ("title", "mapLabel", "summary", "otNote", "ntNote", "confidenceNote")
+# Optional text field: "How it leads to Christ". Present only on entries that are not true
+# types of Christ (see docs/how-the-map-is-built.md). Translated like the fields above, but
+# only required when the English entry has it.
+OPTIONAL_PATTERN_TEXT_FIELDS = ("leadsToChrist",)
 # Fields that hold Bible references and are converted automatically (book names only).
 REF_FIELDS = ("otRefs", "ntRefs", "otShort", "ntShort")
 OVERRIDABLE = REF_FIELDS  # a translation may supply its own (e.g. prose inside otRefs)
@@ -56,11 +60,16 @@ def _h(obj) -> str:
 # --- source hashes (what the translation was made from) ---------------------
 
 def pattern_source(p: dict) -> dict:
-    return {
+    src = {
         **{k: p.get(k, "") for k in PATTERN_TEXT_FIELDS},
         "notes": p.get("notes", []),
         "quotes": [q["text"] for q in p.get("quotes", [])],
     }
+    # Optional field: only entries that are not true types carry it, so patterns without
+    # it keep exactly the hash they had before it existed.
+    if p.get("leadsToChrist"):
+        src["leadsToChrist"] = p["leadsToChrist"]
+    return src
 
 
 def source_hashes(data: dict, about_raw: str) -> dict:
@@ -251,6 +260,12 @@ def localize(data: dict, code: str, warnings: list[str]):
                 p[f] = t[f]
             else:
                 warn(f"pattern {p['id']}: missing {f} (English used)")
+        for f in OPTIONAL_PATTERN_TEXT_FIELDS:
+            if p.get(f):
+                if t.get(f):
+                    p[f] = t[f]
+                else:
+                    warn(f"pattern {p['id']}: missing {f} (English used)")
         en_notes, en_quotes = p["notes"], p["quotes"]
         if len(t.get("notes", [])) >= len(en_notes) and (t.get("notes") or not en_notes):
             p["notes"] = t.get("notes", [])
