@@ -25,7 +25,7 @@
    "how_rim_poet": "Creme, Poesi",
    "how_rim_proph": "Skarlagen, Profeter",
    "how_rim_gosp": "Guld, Evangelier og Apostlenes Gerninger",
-   "how_rim_let": "Blå, Breve og Johannes’ Åbenbaring",
+   "how_rim_let": "Sølv, Breve og Johannes’ Åbenbaring",
    "how_filters_h": "Følg kortet",
    "how_filters": "»Følg kortet« følger din søgning og tematrådene — prøv {thread} for kun at se de linjer. »Hele kataloget« viser alle forbindelser i den valgte bog.",
    "how_sources": "Bibelcitaterne er fra Bibelen 1871/1907. Intet placeres her uden en kilde, som allerede er gennemgået i studiet.",
@@ -112,7 +112,7 @@
   "title": "Kristus i alle Skrifterne",
   "subtitle": "Et typologikort",
   "summary": "Et levende kort over forbilleder, motiver og forudskygninger af Kristus, fra Første Mosebog og fremad, med forankringer i Det Gamle Testamente, opfyldelser i Det Nye Testamente og en ærlig sikkerhedsmærkning på hver forbindelse. Et reformert baptistisk studium efter bekendelsen af 1689, opdateret undervejs.",
-  "asOfNote": "Pr. 4. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–35, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, det lam, Gud sørger for på Moria, en brud til Isak, Jakob og Esau, Jakobs stige i Betel, Judas fødsel, Jakobs kamp ved Peniel, Jakobs brønd i Sikem og Rakels begravelse på vejen til Bethlehem, med Judas scepter allerede fulgt forud. Studiet fortsætter med Esaus slægt, Josef solgt, og Juda og Tamar i 1 Mosebog 36–38.",
+  "asOfNote": "Pr. 5. december 2026, østamerikansk tid, dækker kortet hele 1 Mosebog (kapitel 1–50). 1 Mosebog er færdig. Det omfatter Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, det lam, Gud sørger for på Moria, en brud til Isak, Jakob og Esau, Jakobs stige i Betel, Judas fødsel, Jakobs kamp ved Peniel, Jakobs brønd i Sikem, Rakels begravelse på vejen til Bethlehem, Josef hadet og solgt af sine brødre, Juda og Tamar i Kristi slægtslinje, Herren med Josef i Ægypten, Josef gjort til hersker, med korn til hele jorden, brødrenes komme, Judas tilbud om sig selv, Josef, der giver sig til kende og siger, at Gud tænkte at vende det til det gode, Jakobs velsignelse af Josefs sønner, Judas kongespir, løve, føl og klæder, og Josefs ben og løftet om, at Gud skal besøge sit folk. Studiet fortsætter med 2 Mosebog 1–4.",
   "quote": {
    "text": "i alle Skrifterne det, som handlede om ham."
   },
@@ -150,7 +150,11 @@
   "isaac-rebekah": "Rebekka, Jakob og Esau (1 Mos 24–26)",
   "jacob-bethel": "Velsignelse, Betel og Juda (1 Mos 27–29)",
   "jacob-peniel": "Laban, hjemkomsten og Peniel (1 Mos 30–32)",
-  "jacob-shechem": "Sikem, Betel og Benjamin (1 Mos 33–35)"
+  "jacob-shechem": "Sikem, Betel og Benjamin (1 Mos 33–35)",
+  "joseph-judah": "Josef solgt, Juda og Tamar (1 Mos 36–38)",
+  "joseph-egypt": "Potifar, fængslet og Farao (1 Mos 39–41)",
+  "joseph-brothers": "Brødrene kommer; Josef giver sig til kende (1 Mos 42–45)",
+  "goshen-blessings": "Gosen, velsignelser og Josefs ben (1 Mos 46–50)"
  },
  "threads": {
   "word-light": {
@@ -171,7 +175,7 @@
   },
   "seed": {
    "label": "Afkom / konflikten med slangen",
-   "traces": "Protoevangeliet, den truede afkomslinje, Sem, folkene, Abram, Judas fødsel, Rakels grav på vejen til Bethlehem og Satans nederlag."
+   "traces": "Protoevangeliet, den truede afkomslinje, Sem, folkene, Abram, Judas fødsel, Rakels grav på vejen til Bethlehem, Benjamin som højre hånds søn, Josef hadet og solgt af sine brødre, Juda og Tamar, Josef gjort til hersker i Ægypten og korn til hele jorden, Josef, der giver sig til kende og er sendt for at holde folk i live, Juda, der tilbyder sig selv i stedet for drengen, Judas kongespir, føl og klæder, Jakobs venten på frelsen, Josefs svar om, at Gud tænkte at vende det til det gode, og Satans nederlag."
   },
   "garments": {
    "label": "Klæder / dækning",
@@ -179,11 +183,11 @@
   },
   "sacrifice": {
    "label": "Offer / blod",
-   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning, en behagelig duft og det lam, Gud sørger for på Moria."
+   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning, en behagelig duft, det lam, Gud sørger for på Moria, og Judas tilbud om sig selv i stedet for drengen."
   },
   "eden": {
    "label": "Eden / adgang til templet",
-   "traces": "Livets træ, keruberne, forhænget, Jakobs stige som Himmelens port, og den nye og levende vej."
+   "traces": "Livets træ, keruberne, forhænget, Jakobs stige som Himmelens port og døren for fårene, og den nye og levende vej."
   },
   "death-undone": {
    "label": "Døden omstødt",
@@ -195,7 +199,7 @@
   },
   "covenant": {
    "label": "Pagtsløfte",
-   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram, dernæst Isak, dernæst Jakob i Betel, skal alle jordens slægter velsignes, med konger lovet fra Jakobs eget legeme."
+   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram, dernæst Isak, dernæst Jakob i Betel, skal alle jordens slægter velsignes, med konger lovet fra Jakobs eget legeme; Herren med Josef i Ægypten, som sættes over landet og giver folkene føde, og som er sendt forud for at holde folk i live; Jakobs velsignelse af Josefs sønner, og Josefs ben og løftet om, at Gud skal besøge sit folk."
   },
   "priest-king": {
    "label": "Præst-konge / Melkisedek",
@@ -207,7 +211,7 @@
   },
   "christophany": {
    "label": "Herrens Engel",
-   "traces": "Herrens Engel, som taler som Gud, Herren, som stod oven over Jakobs stige, englen, som siger »Jeg er den Gud fra Bethel«, og manden, som kæmper med Jakob ved Peniel, læst af mange reformerte fortolkere som Sønnen før hans menneskevordelse (Joh 1:18; 1:51)."
+   "traces": "Herrens Engel, som taler som Gud, Herren, som stod oven over Jakobs stige, englen, som siger »Jeg er den Gud fra Bethel«, og manden, som kæmper med Jakob ved Peniel, læst af mange reformerte fortolkere som Sønnen før hans menneskevordelse (Joh 1:18; 1:51), og Hyrden og den udløsende Engel i Jakobs sidste velsignelse, med Hyrden, Israels Klippe, som et antydet ekko."
   },
   "judgment-rescue": {
    "label": "Dom og redning",
@@ -285,7 +289,7 @@
   },
   "ov-bethel": {
    "label": "Velsignelse, Betel og Juda",
-   "detail": "1 Mos 27–29; Hebr 11:20; Joh 1:51; Matt 1:2"
+   "detail": "1 Mos 27–29; Hebr 11:20; Joh 1:51; Joh 10:9; Matt 1:2"
   },
   "ov-peniel": {
    "label": "Guden fra Betel og Peniel",
@@ -293,7 +297,23 @@
   },
   "ov-shechem": {
    "label": "Jakobs brønd og Rakels grav",
-   "detail": "1 Mos 33–35; Joh 4; Matt 2:18"
+   "detail": "1 Mos 33–35; Joh 4; Luk 15:20; Matt 2:18; ApG 2:33"
+  },
+  "ov-joseph": {
+   "label": "Josef solgt; Juda og Tamar",
+   "detail": "1 Mos 36–38; ApG 7:9; Matt 1:3; Matt 21:38"
+  },
+  "ov-joseph-egypt": {
+   "label": "Josef i Ægypten; brød til jorden",
+   "detail": "1 Mos 39–41; ApG 7:9–10; Joh 2:5; 6:35; Fil 2:10"
+  },
+  "ov-joseph-known": {
+   "label": "Josef giver sig til kende; Judas borgen",
+   "detail": "1 Mos 42–45; ApG 7:11–13; ApG 2:23; Joh 3:17; 1 Pet 3:18"
+  },
+  "ov-goshen": {
+   "label": "Jakobs velsignelser; Josefs ben",
+   "detail": "1 Mos 46–50; Hebr 11:21–22; Åb 5:5; Luk 2:30; Luk 1:68"
   }
  },
  "edgeLabels": {
@@ -1676,15 +1696,18 @@
   "judah-scepter": {
    "title": "Judas kongespir",
    "mapLabel": "Judas kongespir",
-   "summary": "Kongespiret tilhører Juda, indtil Silo kommer eller, ifølge andre oversættelser, indtil tribut kommer til ham. Johannes’ Åbenbaring kalder det sejrende Lam løven af Judas stamme.",
-   "otNote": "Spiret skal ikke vige fra Juda.",
+   "summary": "Jakob velsigner Juda: »Juda er en ung Løve … Der skal ikke vige Kongespir fra Juda og ikke Herskerstav fra hans Fødder, førend Silo skal komme, og Folkene skulle hænge ved ham.« Johannes’ Åbenbaring kalder det sejrende Lam Løven af Judas Stamme, Davids Rodskud.",
+   "otNote": "Juda er en ung løve. Der skal ikke vige kongespir fra Juda og ikke herskerstav fra hans fødder, førend Silo skal komme, og folkene skulle hænge ved ham.",
    "ntNote": "Løven af Judas stamme.",
-   "confidenceNote": "Johannes’ Åbenbaring 5:5 nævner løven af Judas stamme. Spirløftet i 1 Mosebog 49:10 er en stærk forbindelse til den kongelige linje.",
+   "confidenceNote": "Johannes’ Åbenbaring 5:5 nævner Løven af Judas Stamme. Spirløftet i 1 Mosebog 49:10 er en stærk forbindelse til den kongelige linje.",
    "notes": [
-    "Fulgt forud for de senere studier i Første Mosebog, som endnu mangler."
+    "ESV-noten til 1 Mosebog 49:10 nævner andre læsemåder: »indtil han kommer, som det tilhører« (jf. Septuaginta, den syriske oversættelse og Targum) og, på hebraisk, »indtil Silo kommer«, som er sådan den danske oversættelse af 1871 læser. ESV oversætter »indtil tribut kommer til ham«. Mærkatet Stærk hviler på Johannes’ Åbenbaring 5:5, ikke på at afgøre det tekstspørgsmål.",
+    "Judas pris (49:8) er det navn, han fik ved sin fødsel (1 Mos 29:35). Resten af velsignelsen, føllet og klæderne (49:11), er kortlagt som sin egen antydede linje og gentages ikke her."
    ],
    "quotes": [
-    "»Der skal ikke vige Kongespir fra Juda og ikke Herskerstav fra hans Fødder, førend Silo skal komme, og Folkene skulle hænge ved ham.«"
+    "»Juda er en ung Løve«",
+    "»Der skal ikke vige Kongespir fra Juda og ikke Herskerstav fra hans Fødder, førend Silo skal komme, og Folkene skulle hænge ved ham.«",
+    "»se, sejret har Løven af Judas Stamme, Davids Rodskud«"
    ]
   },
   "born-by-promise": {
@@ -2119,25 +2142,407 @@
   "rachel-bethlehem": {
    "title": "Rakel begravet på vejen til Bethlehem",
    "mapLabel": "Rakel og Bethlehem",
-   "summary": "Rakel dør i en hård fødsel og bliver begravet på vejen til Efrat, det er Bethlehem. Idet hendes sjæl farer ud, kalder hun barnet Ben-Oni, min smertes søn; Jakob kalder ham Benjamin, højre hånds søn. Jeremias hører Rakel græde over sine børn, og Matthæus siger, at det ord opfyldes, da Herodes slår drengene i Bethlehem ihjel, mens Kristusbarnets liv er truet. Navngivningen er et antydet ekko af smertens mand, som dernæst ophøjes til den højre hånd, ikke et nytestamentligt citat.",
+   "summary": "Rakel dør i en hård fødsel og bliver begravet på vejen til Efrat, det er Bethlehem. Idet hendes sjæl farer ud, kalder hun barnet Ben-Oni, men hans fader kalder ham Benjamin. Jeremias hører Rakel græde over sine børn, og Matthæus siger, at det ord opfyldes, da Herodes slår drengene i Bethlehem ihjel, mens Kristusbarnets liv er truet.",
    "otNote": "Så døde Rakel og blev begravet på vejen til Efrat, det er Bethlehem. Hun kaldte hans navn Ben-Oni, men hans fader kaldte ham Benjamin. Jeremias: Rakel græder over sine børn.",
    "ntNote": "Da blev det opfyldt, som er talt ved profeten Jeremias: Rakel græd over sine børn og vilde ikke lade sig trøste, thi de ere ikke mere.",
    "confidenceNote": "Matthæusevangeliet 2:18 citerer Jeremias’ Bog 31:15, som nævner Rakel. 1 Mosebog 35:19 er beretningen om hendes død og begravelse på vejen til Bethlehem. Matthæus citerer ikke 1 Mosebog 35 selv, så dette er en stærk læsning, ikke et udtrykkeligt citat af kapitlet.",
    "notes": [
-    "ESV-noten angiver, at Ben-Oni kan betyde »min smertes søn«, og at Benjamin betyder »højre hånds søn«. At læse disse navne som et billede af Kristus, smertens mand (Es 53:3), ophøjet til den højre hånd (Sl 110:1; ApG 2:33), er kun antydet og kortlægges ikke som et andet bindeled.",
+    "ESV-noten angiver, at Ben-Oni kan betyde »min smertes søn« eller »min krafts søn«, og at Benjamin betyder »højre hånds søn«. Navngivningen er kortlagt for sig som en antydet forbindelse (Benjamin, højre hånds søn).",
     "Dette fortsætter tråden om det truede afkom: Gud vogter det lovede barn, når konger søger dets liv."
    ],
    "quotes": [
     "»Saa døde Rakel og blev begraven paa Vejen til Efrat, det er Bethlehem.«",
     "»Rakel græd over sine Børn«"
    ]
+  },
+  "bethel-gate-door": {
+   "title": "Betel: Himmelens port og døren",
+   "mapLabel": "Betels port og døren",
+   "summary": "Da Jakob vågner af drømmen om stigen, kalder han stedet »Guds Hus« og »Himmelens Port«. Jesus siger: »jeg er Faarenes Dør … dersom nogen gaar ind igennem mig, han skal frelses.« Stigen i Betel er allerede knyttet til Kristus ved Johannesevangeliet 1:51; dette tilføjer billedet af vejen ind. Et passende ekko, ikke et nytestamentligt citat af 1 Mosebog 28:17.",
+   "otNote": "Sandelig, Herren er paa dette sted. Dette er ikke andet end Guds hus, og dette er Himmelens port.",
+   "ntNote": "Jeg er døren for fårene. Dersom nogen går ind igennem mig, han skal frelses; og han skal gå ind og gå ud og finde føde.",
+   "confidenceNote": "Bindeleddet er et fælles billede, vejen ind til Guds nærhed, og Johannesevangeliet 1:51 sætter allerede Jesus ved Jakobs stige. Ordene er forskellige (port i 1 Mosebog, dør i Johannes), og ingen forfatter i Det Nye Testamente citerer 1 Mosebog 28:17 for dette.",
+   "notes": [
+    "Hebræerbrevet 3:6 tilføjer et andet ekko af de samme ord: »Kristus er det som en Søn over hans Hus.« Det er noteret, ikke kortlagt som endnu en linje.",
+    "Sammenlign arkens ene dør (1 Mos 6:16; Joh 10:9), som bruger det samme ord af Jesus."
+   ],
+   "quotes": [
+    "»dette er ikke andet end Guds Hus, og dette er Himmelens Port«",
+    "»Jeg er Døren; dersom nogen gaar ind igennem mig, han skal frelses«"
+   ]
+  },
+  "esau-embraces-jacob": {
+   "title": "Esau løber, omfavner og kysser",
+   "mapLabel": "Esaus omfavnelse",
+   "summary": "Jakob kommer tilbage og venter Esaus vrede, fordi han har forurettet ham. I stedet »løb Esau mod ham og tog ham i Favn og faldt om hans Hals og kyssede ham«. I Jesu lignelse om den fortabte søn ser faderen sin søn vende hjem, »da han endnu var langt borte«, og »han løb til og faldt ham om Halsen og kyssede ham«. Ordlyden ligner, og ESV henviser fra det ene sted til det andet. Esau er ikke et forbillede på Kristus; ekkoet er en velkomst givet til den, der forurettede giveren.",
+   "otNote": "Esau løb mod ham og tog ham i favn og faldt om hans hals og kyssede ham, og de græd. Jeg har set dit ansigt, ligesom man ser Guds ansigt, og du har taget venligt imod mig.",
+   "ntNote": "Hans fader så ham og ynkedes inderligt, og han løb til og faldt ham om halsen og kyssede ham.",
+   "confidenceNote": "De fælles ord (løb, faldt om halsen, kyssede) er et reelt bindeled, men Lukas citerer ikke 1 Mosebog 33, og Esau er ikke et billede på Faderen. Et passende ekko, ikke et forbillede på Kristus.",
+   "notes": [
+    "Jakobs »ligesom man ser Guds ansigt« (33:10) er hans eget ekko af Peniel (32:30), ikke en ny tilsynekomst af Englen.",
+    "Dette forbinder med Lukas 15; det peger ikke på Kristus som et forbillede."
+   ],
+   "quotes": [
+    "»Og Esau løb mod ham og tog ham i Favn og faldt om hans Hals og kyssede ham, og de græd.«",
+    "»han løb til og faldt ham om Halsen og kyssede ham«"
+   ]
+  },
+  "benjamin-right-hand": {
+   "title": "Benjamin: højre hånds søn",
+   "mapLabel": "Højre hånds søn",
+   "summary": "Idet Rakel dør, kalder hun sin nyfødte Ben-Oni, men hans fader kalder ham Benjamin, hvilket ifølge ESV-noten betyder »højre hånds søn«. Det Nye Testamente siger om Kristus, at han »ved Guds højre Haand er ophøjet« og »har sat sig ved Majestætens højre Haand i det høje«. De fælles ord er et passende ekko, ikke et nytestamentligt citat.",
+   "otNote": "Hun kaldte hans navn Ben-Oni; men hans fader kaldte ham Benjamin.",
+   "ntNote": "Ophøjet ved Guds højre hånd; han har sat sig ved Majestætens højre hånd i det høje.",
+   "confidenceNote": "Bindeleddet er navnets betydning og det fælles udtryk »højre hånd«, men ingen forfatter i Det Nye Testamente drager forbindelsen, og Benjamin er ikke et forbillede på Kristus. Det hebraiske ord for højre hånd kan også betyde syd, og ESV-noten angiver, at Ben-Oni kan betyde enten »min smertes søn« eller »min krafts søn«. Læsningen »smerte«, som et billede på smertens mand (Es 53:3), er kun én mulig læsning.",
+   "notes": [
+    "ESV-noten angiver, at Benjamin betyder »højre hånds søn«. Dette forbinder kun med den ophøjede Kristus i ordlyden."
+   ],
+   "quotes": [
+    "»men hans Fader kaldte ham Ben-Jamin«",
+    "»han ved Guds højre Haand er ophøjet«"
+   ]
+  },
+  "joseph-hated-sold": {
+   "title": "Josef: den elskede søn, hadet og solgt af sine brødre",
+   "mapLabel": "Josef hadet og solgt",
+   "summary": "Israel elskede Josef mere end alle sine sønner og sendte ham til hans brødre, og de hadede ham, lagde råd op om at slå ham ihjel, klædte ham af og solgte ham til Ægypten. Stefanus genfortæller det: »Patriarkerne bare Avind imod Josef og solgte ham til Ægypten; og Gud var med ham.« Johannes siger om Jesus: »Han kom til sit eget, og hans egne toge ikke imod ham«, og »heller ikke hans Brødre troede paa ham«. Ingen forfatter i Det Nye Testamente kalder Josef et forbillede på Kristus, men mønsteret (faderens elskede, sendt til sine brødre og forkastet af dem) er det, Jesu egen historie følger.",
+   "otNote": "Israel elskede Josef mere end alle sine sønner. Hans brødre fik had til ham og kunde ikke tale fredeligen til ham. De lagde råd op imod ham for at slå ham ihjel og solgte ham så til ismaeliterne for tyve sekel sølv.",
+   "ntNote": "Patriarkerne bare avind imod Josef og solgte ham til Ægypten; og Gud var med ham. Han kom til sit eget, og hans egne toge ikke imod ham. Heller ikke hans brødre troede på ham.",
+   "confidenceNote": "Apostlenes Gerninger 7:9 nævner denne begivenhed, og Johannes siger, at Jesus blev forkastet af sine egne, ja af sine brødre, men ingen forfatter i Det Nye Testamente kalder Josef et forbillede på Kristus. En veletableret reformert læsning, derfor Stærk og ikke Udtrykkelig.",
+   "notes": [
+    "Mønsteret solgt og ophøjet fortsætter i 1 Mosebog 39–45, hvor Gud er med Josef, han bliver gjort til hersker, brødrene kommer, og han giver sig til kende og siger, at Gud sendte ham for at holde folk i live. De senere ord »I tænkte ondt imod mig; Gud tænkte at vende det til det gode« (1 Mos 50:20) gemmes til slutningen af bogen.",
+    "Stefanus’ tale stiller Josef ved siden af Moses og den Retfærdige som forkastede befriere (ApG 7:9, 35, 52), men han kalder ikke Josef et forbillede."
+   ],
+   "quotes": [
+    "»da fik de Had til ham og kunde ikke tale fredeligen til ham«",
+    "»Og Patriarkerne bare Avind imod Josef og solgte ham til Ægypten; og Gud var med ham«",
+    "»Han kom til sit eget, og hans egne toge ikke imod ham.«"
+   ]
+  },
+  "come-let-us-kill-him": {
+   "title": "»Lader os ihjel slaa ham«: den udsendte søn og vingårdsmændene",
+   "mapLabel": "Lad os slå ham ihjel",
+   "summary": "Israel siger til Josef: »gak, og jeg vil sende dig til dem«, og Josef svarer: »Se, jeg er rede.« Da hans brødre ser ham langt borte, siger de: »Og nu, kommer og lader os ihjel slaa ham.« I Jesu lignelse om vingårdsmændene sender ejeren sin elskede søn, og vingårdsmændene siger: »Det er Arvingen; kommer, lader os slaa ham ihjel.« Ordlyden og mønsteret ligner hinanden; ingen forfatter i Det Nye Testamente citerer 1 Mosebog 37.",
+   "otNote": "Gak, og jeg vil sende dig til dem. De lagde råd op imod ham for at slå ham ihjel. Kommer og lader os ihjel slaa ham.",
+   "ntNote": "Han havde endnu én, en elsket søn. Til sidst sendte han sin søn til dem. Det er arvingen; kommer, lader os slå ham ihjel.",
+   "confidenceNote": "Bindeleddet er den fælles ordlyd (kommer, lad os slå ham ihjel) og det samme forløb (en faders elskede sendt til sine brødre, set og truet af deres rådslagning). Jesus nævner ikke Josef, så dette er et passende ekko, ikke et citat.",
+   "notes": [
+    "Dette forbinder med Jesu lignelse; Josef er den udsendte søn i beretningen, men lignelsens søn er Kristus."
+   ],
+   "quotes": [
+    "»Og nu, kommer og lader os ihjel slaa ham«",
+    "»Det er Arvingen; kommer, lader os slaa ham ihjel og faa hans Arv!«"
+   ]
+  },
+  "reign-over-us": {
+   "title": "»Skulde du virkelig regere over os?«",
+   "mapLabel": "Regere over os",
+   "summary": "Efter Josefs drømme siger hans brødre: »Skulde du virkelig regere over os? eller skulde du virkelig herske over os?« I Jesu lignelse om den højbårne mand, der drager bort for at få kongemagt, siger hans medborgere: »Vi ville ikke, at denne skal være Konge over os.« De fælles ord er et passende ekko; ingen forfatter i Det Nye Testamente citerer 1 Mosebog 37:8.",
+   "otNote": "Skulde du virkelig regere over os? eller skulde du virkelig herske over os? Så fik de end mere had til ham for hans drømme og for hans tale.",
+   "ntNote": "En højbåren mand drog til et fjernt land for at få kongemagt. Hans medborgere hadede ham og lod sige: Vi ville ikke, at denne skal være konge over os.",
+   "confidenceNote": "Bindeleddet er det fælles udtryk om at regere eller være konge »over os« sammen med det samme had til den, der er udset til at herske. Lukas citerer ikke 1 Mosebog 37, og Josefs senere herredømme læses i de følgende kapitler.",
+   "notes": [
+    "Drømmene om negene og om solen, månen og de elleve stjerner går i opfyldelse i 1 Mosebog 42–50, så den fulde læsning gemmes til det studium."
+   ],
+   "quotes": [
+    "»Skulde du virkelig regere over os?«",
+    "»Vi ville ikke, at denne skal være Konge over os.«"
+   ]
+  },
+  "sold-for-silver-by-judah": {
+   "title": "Solgt for sølv af Juda, »vort Kød«",
+   "mapLabel": "Solgt for sølv",
+   "summary": "Det er Juda, der siger: »Hvad gavner det, om vi ihjelslaa vor Broder og dølge hans Blod? Kommer og lader os sælge ham til Ismaeliterne … thi han er vor Broder, vort Kød«, og Josef bliver solgt for tyve sekel sølv. I evangelierne forråder Judas (den græske form af navnet Juda) Jesus for tredive sølvpenge og siger: »Jeg har syndet, idet jeg forraadte uskyldigt Blod.« Bindeleddet er virkeligt, men detaljerne er forskellige, og ingen forfatter i Det Nye Testamente citerer 1 Mosebog 37.",
+   "otNote": "Hvad gavner det, om vi ihjelslå vor broder og dølge hans blod? Kommer og lader os sælge ham til ismaeliterne, thi han er vor broder, vort kød. De solgte Josef for tyve sekel sølv.",
+   "ntNote": "Judas gik til ypperstepræsterne og sagde: Hvad ville I give mig, så skal jeg forråde ham til eder? De betalte ham tredive sølvpenge. Jeg har syndet, idet jeg forrådte uskyldigt blod.",
+   "confidenceNote": "Bindeleddet er en broder solgt for sølv af en mand ved navn Juda/Judas og de fælles ord »blod« og »sølv«. Men beløbene er forskellige (tyve sekel, tredive sølvpenge), Matthæus citerer Zakarias og Jeremias og ikke 1 Mosebog, og ingen forfatter i Det Nye Testamente drager forbindelsen.",
+   "notes": [
+    "Judas navn føres ind i Kristi slægtslinje (1 Mos 38; Matt 1:3), så den Juda, der sælger sin broder, er også stamfader til ham, der bliver solgt. Den ironi er noteret, ikke presset.",
+    "2 Mosebog 21:32 fastsætter tredive sekel som prisen for en træl; 1 Mosebog nævner tyve. Tallene passer ikke sammen, og der drages ingen forbindelse ud fra dem."
+   ],
+   "quotes": [
+    "»Kommer og lader os sælge ham til Ismaeliterne … thi han er vor Broder, vort Kød«",
+    "»Men de betalte ham tredive Sølvpenge.«"
+   ]
+  },
+  "judah-tamar-perez": {
+   "title": "Juda og Tamar: Perez i Kristi slægtslinje",
+   "mapLabel": "Juda, Tamar, Perez",
+   "summary": "Juda forurætter Tamar ved at holde sin søn Sela tilbage, og hun undfanger tvillinger med Juda selv. Stillet over for sit eget signet, sin snor og sin stav siger han: »Hun er retfærdigere end jeg.« Perez fødes, og Matthæus sætter begge navne i Jesu slægtstavle: »Juda avlede Fares og Zara med Thamar.« Messias’ slægtslinje går gennem en synd, som Juda bekendte, og en kvinde, der blev forurettet.",
+   "otNote": "Hun er retfærdigere end jeg, thi jeg gav hende ikke til min søn Sela. Der var tvillinger i hendes liv, og han kaldte hans navn Perez.",
+   "ntNote": "Juda avlede Fares og Zara med Thamar. Fares’ søn, Judas søn.",
+   "confidenceNote": "Matthæus nævner Juda, Perez, Zera og Tamar i Jesu slægtstavle, og Lukas nævner Perez som Judas søn. Slægtstavlen henviser direkte til denne fødsel.",
+   "notes": [
+    "Matthæus nævner Tamar, Rahab, Ruth og Urias’ hustru i den samme slægtstavle (Matt 1:3–6). Judas synd og uretten mod Tamar er ikke forbilleder på Kristus; nåden er, at Gud fører sin Søn frem gennem dem.",
+    "ESV-noten angiver, at Perez betyder »et brud«. At læse det som et billede på Kristus, der bryder igennem, gør Det Nye Testamente ikke, og det er ikke kortlagt."
+   ],
+   "quotes": [
+    "»Hun er retfærdigere end jeg«",
+    "»Juda avlede Fares og Zara med Thamar«"
+   ]
+  },
+  "lord-with-joseph": {
+   "title": "Herren var med Josef",
+   "mapLabel": "Herren var med Josef",
+   "summary": "Omkvædet i 1 Mosebog 39 er, at »Herren var med Josef«, i Potifars hus og igen i fængslet, og at han bøjede miskundhed til ham og gav ham nåde. Stefanus fortæller den samme historie i ét åndedrag: patriarkerne solgte Josef til Ægypten, »og Gud var med ham, og han udfriede ham af alle hans Trængsler«.",
+   "otNote": "Herren var med Josef, at han blev en lykkelig mand. Herren velsignede ægypterens hus for Josefs skyld. Herren var med Josef og bøjede miskundhed til ham og gav ham nåde hos fængselshusets forstander.",
+   "ntNote": "Patriarkerne bare avind imod Josef og solgte ham til Ægypten; og Gud var med ham og udfriede ham af alle hans trængsler.",
+   "confidenceNote": "Apostlenes Gerninger 7:9–10 nævner direkte denne nærhed og redning. Stefanus fortæller Josefs historie; han kalder ikke Josef et forbillede på Kristus.",
+   "notes": [
+    "Dette fortsætter pagtens ord »jeg er med dig«, som allerede blev sagt til Isak og til Jakob.",
+    "Velsignelsen af ægypterens hus »for Josefs skyld« (1 Mos 39:5) er et fortællende forvarsel om, at folkene skal få føde gennem ham, ikke et nyt citat af løftet til Abraham."
+   ],
+   "quotes": [
+    "»Og Herren var med Josef, at han blev en lykkelig Mand«",
+    "»Men Herren var med Josef og bøjede Miskundhed til ham og gav ham Naade hos Fængselhusets Forstander«",
+    "»og Gud var med ham, og han udfriede ham af alle hans Trængsler«"
+   ]
+  },
+  "joseph-ruler-egypt": {
+   "title": "Josef gjort til hersker over Ægypten",
+   "mapLabel": "Hersker over Ægypten",
+   "summary": "Farao lader Josef hente ud af hulen, hører den visdom, Gud giver ham, og sætter ham over hele Ægyptens land: »Du skal være over mit Hus … alene ved Tronen vil jeg være større end du.« Stefanus nævner begivenheden: Gud »gav ham Naade og Visdom for Farao, Kongen i Ægypten, som satte ham til Øverste over Ægypten og over hele sit Hus«.",
+   "otNote": "De lode ham straks ud af hulen. Du skal være over mit hus; alene ved tronen vil jeg være større end du. Jeg har sat dig over alt Ægyptens land. Salme 105: han satte ham til herre over sit hus og til hersker over alt sit gods.",
+   "ntNote": "Gud gav ham nåde og visdom for Farao, kongen i Ægypten, som satte ham til øverste over Ægypten og over hele sit hus.",
+   "confidenceNote": "Apostlenes Gerninger 7:10 nævner direkte denne ophøjelse. Stefanus fortæller stadig Josefs historie og kalder ham ikke et forbillede på Kristus. Den typologiske læsning af »Bøj knæ« er kortlagt for sig.",
+   "notes": [
+    "»De lode ham straks ud af Hulen« (1 Mos 41:14) er den redning, Stefanus nævner. Den kommer efter to hele år (41:1), ikke på den tredje dag, så den er ikke kortlagt som et særskilt forbillede på opstandelsen.",
+    "Faraos »Mon vi kunne finde nogen som denne, en Mand, i hvem Guds Aand er?« (41:38) er noteret, ikke kortlagt som en Åndens salvelse af Kristus."
+   ],
+   "quotes": [
+    "»Du skal være over mit Hus, og alt mit Folk skal være dine Ord lydigt; alene ved Tronen vil jeg være større end du.«",
+    "»Se, jeg har sat dig over alt Ægyptens Land.«",
+    "»som satte ham til Øverste over Ægypten og over hele sit Hus«"
+   ]
+  },
+  "go-to-joseph": {
+   "title": "»Gaar til Josef, hvad han siger eder, skulle I gøre«",
+   "mapLabel": "Gå til Josef",
+   "summary": "Da hungersnøden kommer, og Ægypten råber om brød, siger Farao: »Gaar til Josef, hvad han siger eder, skulle I gøre.« Josef åbner forrådshusene, og »fra alle Lande kom man til Ægypten for at købe hos Josef«. I Kana siger Maria til tjenerne: »Hvad som han siger eder, det skulle I gøre.« Senere siger Jesus: »Jeg er Livets Brød. Den, som kommer til mig, skal ikke hungre«, og at han giver verden liv. Et passende billede på ham, de sultne sendes til, ikke et nytestamentligt citat af 1 Mosebog 41.",
+   "otNote": "Folket råbte til Farao om brød. Gaar til Josef, hvad han siger eder, skulle I gøre. Fra alle lande kom man til Ægypten for at købe hos Josef; thi hungeren var meget svar i alle lande.",
+   "ntNote": "Hvad som han siger eder, det skulle I gøre. Guds brød er det, som kommer ned fra himmelen og giver verden liv. Jeg er Livets brød. Den, som kommer til mig, skal ikke hungre.",
+   "confidenceNote": "Bindeleddet er den nære ordlyd i 1 Mosebog 41:55 og Johannesevangeliet 2:5 sammen med billedet af hele jorden, der kommer til én mand efter brød. Jesus citerer ikke 1 Mosebog 41, og i Johannes 6 taler han om mannaen, ikke om Josefs forrådshuse.",
+   "notes": [
+    "Jakobs hus begynder at komme efter korn i 1 Mosebog 42–45, og de bosætter sig i landet i 1 Mosebog 46–47.",
+    "Dette peger på Kristus som ham, der har brødet; det er et antydet forbillede, ikke et citat."
+   ],
+   "quotes": [
+    "»Gaar til Josef, hvad han siger eder, skulle I gøre.«",
+    "»Og fra alle Lande kom man til Ægypten for at købe hos Josef«",
+    "»Hvad som han siger eder, det skulle I gøre.«",
+    "»Jeg er Livets Brød. Den, som kommer til mig, skal ikke hungre«"
+   ]
+  },
+  "bow-the-knee": {
+   "title": "»Bøj knæ!«",
+   "mapLabel": "Bøj knæ",
+   "summary": "Da Josef sættes over hele landet, klæder Farao ham, sætter sin egen signetring på hans hånd, og de råber for ham: »Bøj knæ!« (ESV; den danske oversættelse af 1871 gengiver ordet som »Abrek«). Paulus siger, at Gud har højt ophøjet Kristus og givet ham det navn, som er over alt navn, »for at i Jesu Navn hvert Knæ skal bøje sig«. Jesus siger: »Mig er given al Magt i Himmelen og paa Jorden.« Ordlyden er et passende ekko af den ophøjede Søn, ikke et nytestamentligt citat af 1 Mosebog 41.",
+   "otNote": "Alene ved tronen vil jeg være større end du. Jeg har sat dig over alt Ægyptens land. De råbte for ham: Bøj knæ! Uden dig skal ingen løfte sin hånd eller sin fod i hele Ægyptens land.",
+   "ntNote": "Gud har højt ophøjet ham … for at i Jesu navn hvert knæ skal bøje sig. Mig er given al magt i himmelen og på jorden.",
+   "confidenceNote": "Bindeleddet er den fælles ordlyd »bøj knæ« / »hvert knæ skal bøje sig« sammen med, at Josef sættes over hele landet. Ingen forfatter i Det Nye Testamente citerer 1 Mosebog 41 om Kristi ophøjelse; Apostlenes Gerninger 7:10 fortæller historien og er allerede kortlagt som en udtrykkelig forbindelse.",
+   "notes": [
+    "Dette peger på Kristus som den ophøjede. Stefanus’ historiske udsagn om, at Josef blev gjort til hersker, er det udtrykkelige mønster, der hører med.",
+    "Faraos »Du skal være over mit Hus« (41:40) og Hebræerbrevet 3:6, »Kristus er det som en Søn over hans Hus«, er et ekko i ordlyden. Hebræerbrevet sammenligner Moses og Kristus og citerer ikke Josef, så det er ikke kortlagt som en anden linje.",
+    "Det hebraiske ord i 41:43 (abrek) er usikkert; ESV oversætter »Bøj knæ!«, mens den danske oversættelse af 1871 beholder det hebraiske ord."
+   ],
+   "quotes": [
+    "»de raabte for ham: Abrek«",
+    "»for at i Jesu Navn hvert Knæ skal bøje sig«",
+    "»Mig er given al Magt i Himmelen og paa Jorden.«"
+   ]
+  },
+  "joseph-made-known": {
+   "title": "Josef lod sig kende for sine brødre",
+   "mapLabel": "Josef giver sig til kende",
+   "summary": "Brødrene drager ned for at købe korn og bøjer sig for landets hersker. Josef kender dem, men de kender ikke ham. Ved det andet besøg kan han ikke længere holde sig, og »Josef lod sig kende for sine Brødre«. Stefanus fortæller den samme historie: der kom hungersnød, Jakob sendte fædrene ud første gang, »og anden Gang blev Josef genkendt af sine Brødre«.",
+   "otNote": "Josefs brødre kom og bøjede sig for ham. Josef kendte sine brødre; men de kendte ikke ham. Josef lod sig kende for sine brødre. Jeg er Josef!",
+   "ntNote": "Der kom hungersnød over hele Ægypten og Kanaan. Da Jakob hørte, at der var korn i Ægypten, sendte han vore fædre ud første gang. Og anden gang blev Josef genkendt af sine brødre.",
+   "confidenceNote": "Apostlenes Gerninger 7:11–13 nævner hungersnøden, det første besøg og det at give sig til kende med de samme ord som 1 Mosebog 45:1. Stefanus fortæller Josefs historie; han kalder ikke Josef et forbillede på Kristus.",
+   "notes": [
+    "Dette fortsætter de tidligere Josef-mønstre: brødrene, der solgte ham, bøjer sig nu, som drømmene havde sagt, og han, der har kornet, er den broder, de ikke kendte.",
+    "Josefs »Jeg er Josef … som I solgte« og den ophøjede Kristi »Jeg er Jesus, som du forfølger« (ApG 9:5) er et ekko i ordene, kortlagt for sig.",
+    "Bud efter Jakob (1 Mos 45:9–13) nævnes i Apostlenes Gerninger 7:14 og fuldføres, da familien drager ned i 1 Mosebog 46."
+   ],
+   "quotes": [
+    "»Og Josef kendte sine Brødre; men de kendte ikke ham.«",
+    "»der Josef lod sig kende for sine Brødre«",
+    "»Og anden Gang blev Josef genkendt af sine Brødre«"
+   ]
+  },
+  "judah-offers-himself": {
+   "title": "Juda tilbyder sig selv i stedet for drengen",
+   "mapLabel": "Juda i drengens sted",
+   "summary": "Først går Juda i borgen for Benjamin over for deres fader. Da sølvbægeret bliver fundet i den yngste broders sæk, og Josef siger, at kun manden med bægeret skal blive, træder Juda frem og tilbyder sig selv: »lad din Tjener blive min Herres Træl i Stedet for den unge Mand, men den unge Mand drage op med sine Brødre«. Det er den samme stedfortrædelse, som allerede sås, da væderen blev ofret »i stedet for« Isak. Kristus, der nedstammer fra Juda, giver sit liv som løsepenge for mange, en retfærdig for uretfærdige. Et passende billede fra Judas egen mund, ikke et nytestamentligt citat af 1 Mosebog 44.",
+   "otNote": "Jeg vil være ansvarlig for ham, du må kræve ham af min hånd. Lad din tjener blive min herres træl i stedet for den unge mand, men den unge mand drage op med sine brødre.",
+   "ntNote": "Også Kristus led én gang for synder, en retfærdig for uretfærdige, for at han kunde føre os hen til Gud. Menneskesønnen er kommen for at give sit liv til en løsesum for mange.",
+   "confidenceNote": "Bindeleddet er ordet »i stedet for«, den samme stedfortrædelse, som allerede er kortlagt i væderen ofret i stedet for Isak, sammen med Judas borgen af sig selv for den dømte broder. Ingen forfatter i Det Nye Testamente citerer 1 Mosebog 43 eller 44. Juda er selv en synder, og han bliver ikke faktisk tilbage eller dør; i stedet giver Josef sig til kende. Billedet er tilbuddet fra Judas slægt, ikke et fuldbragt offer.",
+   "notes": [
+    "Dette peger på Kristus som stedfortræderen fra Juda. Ruben havde tilbudt sine to sønner (1 Mos 42:37); Juda tilbyder sig selv.",
+    "Hebræerbrevet 7:22 siger: »Saa vist er Jesus bleven Borgen for en bedre Pagt.« Judas løfte om at stå til ansvar er en beslægtet tanke, men ESV bruger ikke det samme engelske ord, og Hebræerbrevet citerer ikke dette kapitel, så det er ikke kortlagt som en anden linje.",
+    "Han, som engang sagde: »Kommer og lader os sælge ham … thi han er vor Broder, vort Kød«, står nu i den yngre broders sted.",
+    "Den danske oversættelse af 1871 nummererer 1 Mosebog 43 ét vers forskudt, så Judas løfte citeres som 1 Mosebog 43:8 (43:9 i ESV)."
+   ],
+   "quotes": [
+    {
+     "text": "»Jeg vil være ansvarlig for ham, du maa kræve ham af min Haand«",
+     "cite": "1 Mosebog 43:8"
+    },
+    "»lad din Tjener blive min Herres Træl i Stedet for den unge Mand, men den unge Mand drage op med sine Brødre«",
+    "»ogsaa Kristus led een Gang for Synder, en retfærdig for uretfærdige, for at han kunde føre os hen til Gud«"
+   ]
+  },
+  "god-sent-to-preserve-life": {
+   "title": "»For at I skulde blive holdte ved Live, har Gud sendt mig hid«",
+   "mapLabel": "Sendt for at holde i live",
+   "summary": "Da Josef giver sig til kende, siger han til sine brødre, at de ikke skal være bekymrede over, at de solgte ham, »thi for at I skulde blive holdte ved Live, har Gud sendt mig hid foran eder«. Han siger det igen: Gud sendte ham for at bevare en rest og holde mange i live. »Og nu, ikke I have sendt mig hid, men Gud.« Det samme mønster er menighedens bekendelse om korset: Jesus blev forrådt og korsfæstet ved lovløses hånd efter Guds bestemte rådslutning, og Gud sendte sin Søn, for at verden skal frelses ved ham. Ved faderens død siger Josef det igen, i sin skarpeste form: »I tænkte ondt imod mig; Gud tænkte at vende det til det gode, for at gøre, hvad der sker paa denne Dag, at holde meget Folk ved Live.« En veletableret læsning af disse scener, ikke et nytestamentligt citat af 1 Mosebog 45 eller 50.",
+   "otNote": "Jeg er Josef, eders broder, som I solgte til Ægypten. Værer nu ikke bekymrede, og lader det ikke være mishageligt for eders øjne, at I solgte mig hid; thi for at I skulde blive holdte ved live, har Gud sendt mig hid foran eder. Ikke I have sendt mig hid, men Gud. Josef ved bogens slutning: I tænkte ondt imod mig; Gud tænkte at vende det til det gode, at holde meget folk ved live.",
+   "ntNote": "Ham, som efter Guds bestemte rådslutning og forudviden var bleven forrådt, ham have I ved lovløses hånd korsfæstet og ihjelslået. De samledes for at gøre alt det, som din hånd og dit råd forud havde bestemt skulde ske. Gud sendte sin Søn … for at verden skal frelses ved ham.",
+   "confidenceNote": "Ingen forfatter i Det Nye Testamente citerer 1 Mosebog 45 eller 50:20, men ordlyden er nær (»for at I skulde blive holdte ved Live, har Gud sendt mig« / »Gud sendte … sin Søn … for at Verden skal frelses«), og mønsteret er det samme som apostlenes beretning om korset: I overgav ham, og Gud tænkte det til frelse. En veletableret reformert læsning, derfor Stærk og ikke Udtrykkelig.",
+   "notes": [
+    "Dette peger på Kristus som ham, Gud sendte for at frelse, gennem netop den uret, hans eget folk gjorde imod ham.",
+    "1 Mosebog 50:20 er kortlagt her, ikke som en særskilt linje, fordi det er den samme teologi som 45:5–8 i sin skarpeste form og møder de samme nytestamentlige tekster (ApG 2:23; 4:27–28).",
+    "Josefs »Frygter ikke; thi monne jeg være i Guds Sted?« (50:19) er ydmyghed over for Guds dom, ikke et forbillede på Kristus, og er ikke kortlagt."
+   ],
+   "quotes": [
+    "»Men værer nu ikke bekymrede, og lader det ikke være mishageligt for eders Øjne, at I solgte mig hid; thi for at I skulde blive holdte ved Live, har Gud sendt mig hid foran eder.«",
+    "»Og nu, ikke I have sendt mig hid, men Gud«",
+    "»Og I tænkte ondt imod mig; Gud tænkte at vende det til det gode, for at gøre, hvad der sker paa denne Dag, at holde meget Folk ved Live.«",
+    "»ham, som efter Guds bestemte Raadslutning og Forudviden var bleven forraadt, ham have I ved lovløses Haand korsfæstet og ihjelslaaet«",
+    "»Gud sendte ikke sin Søn til Verden, for at han skal dømme Verden, men for at Verden skal frelses ved ham.«"
+   ]
+  },
+  "i-am-joseph-whom-you-sold": {
+   "title": "»Jeg er Josef … som I solgte«",
+   "mapLabel": "Jeg er Josef",
+   "summary": "Josef siger til de brødre, der forurettede ham: »Jeg er Josef, eders Broder, som I solgte til Ægypten.« Da den ophøjede Kristus møder Saulus, som forfølger hans folk, siger han: »Jeg er Jesus, som du forfølger.« Ordlyden er nær: den forurettede, nu i herlighed, giver sig til kende med »Jeg er [navnet], som I/du …«. Et passende ekko, ikke et nytestamentligt citat af 1 Mosebog 45.",
+   "otNote": "Jeg er Josef! Kommer dog hid til mig. Jeg er Josef, eders broder, som I solgte til Ægypten.",
+   "ntNote": "Jeg er Jesus, som du forfølger. Jeg er Jesus af Nazareth, som du forfølger.",
+   "confidenceNote": "Bindeleddet er den fælles ordlyd »Jeg er [navnet], som …«, sagt af ham, de havde forurettet, nu åbenbaret i magt. Ingen forfatter i Det Nye Testamente citerer 1 Mosebog 45 for ordet på vejen til Damaskus.",
+   "notes": [
+    "Dette forbinder det at give sig til kende i 1 Mosebog 45 med den ophøjede Kristi selvåbenbaring i Apostlenes Gerninger 9. Det behandler ikke Saulus’ omvendelse som et citat af Josef.",
+    "»Kommer dog hid til mig« (1 Mos 45:4) er noteret, ikke kortlagt som et andet ekko af »Kommer hid til mig« (Matt 11:28)."
+   ],
+   "quotes": [
+    "»Jeg er Josef, eders Broder, som I solgte til Ægypten.«",
+    "»Jeg er Jesus, som du forfølger.«"
+   ]
+  },
+  "jacob-blessed-josephs-sons": {
+   "title": "Ved tro velsignede Jakob Josefs sønner, den yngste før den ældste",
+   "mapLabel": "Jakob velsigner Josefs sønner",
+   "summary": "Døende adopterer Jakob Efraim og Manasse og velsigner dem med korslagte hænder, så han sætter den yngste, Efraim, foran den førstefødte, Manasse. Da Josef indvender, siger han: »Jeg ved det, min Søn, jeg ved det … men hans yngste Broder skal blive større end han.« Hebræerbrevet nævner det som en troshandling: »Ved Tro velsignede Jakob døende hver af Josefs Sønner.« Det er det samme mønster, den yngre over den ældre, som Gud havde talt over Jakob og Esau.",
+   "otNote": "Israel rakte sin højre hånd ud og lagde den på Efraims hoved, enddog han var den yngste; vidende gjorde han således med sine hænder. Hans yngste broder skal blive større end han.",
+   "ntNote": "Ved tro velsignede Jakob døende hver af Josefs sønner og tilbad, lænende sig over sin stav.",
+   "confidenceNote": "Hebræerbrevet 11:21 nævner direkte denne velsignelse. Det er et mønster af tro på Guds udvælgelse, ikke et billede på Kristus, og de korslagte hænder læses ikke som et kors.",
+   "notes": [
+    "Dette fortsætter mønsteret, at den ældre skal tjene den yngre (1 Mos 25:23; Rom 9:12), og velsignelsen givet ved tro (1 Mos 27; Hebr 11:20).",
+    "De korslagte hænder (48:14) læses undertiden som et kors. Intet i teksten eller i Det Nye Testamente siger det, så det er ikke kortlagt."
+   ],
+   "quotes": [
+    "»men hans yngste Broder skal blive større end han«",
+    "»Ved Tro velsignede Jakob døende hver af Josefs Sønner«"
+   ]
+  },
+  "angel-redeemer-shepherd": {
+   "title": "Hyrden og Englen, som udløste Jakob",
+   "mapLabel": "Hyrden og den udløsende Engel",
+   "summary": "Da Jakob velsigner Josefs sønner, påkalder han »den Gud, som vogtede mig, fra jeg blev til, indtil denne Dag, den Engel, som udløste mig fra alt ondt«, og beder om, at denne ene, i ental, skal »velsigne Drengene«. Han behandler Englen og Gud som én, som ved Betel og Peniel. Jesus siger: »Jeg er den gode Hyrde; den gode Hyrde sætter sit Liv til for Faarene.« Mange reformerte fortolkere læser Englen her som Sønnen før hans menneskevordelse.",
+   "otNote": "Den Gud, som vogtede mig, fra jeg blev til, indtil denne dag, den Engel, som udløste mig fra alt ondt, velsigne drengene.",
+   "ntNote": "Jeg er den gode hyrde; den gode hyrde sætter sit liv til for fårene. Jeg kender mine, og mine kende mig.",
+   "confidenceNote": "Ingen forfatter i Det Nye Testamente citerer 1 Mosebog 48:15–16, og nogle læser her en skabt engel. Hyrdetitlen (ESV: »min hyrde«; den danske oversættelse af 1871: »vogtede mig«) er bindeleddet til Johannes 10, og entalsformen »velsigne« behandler Englen som Gud, så dette er en reformert læsning på linje med Englen ved Betel og Peniel, mærket Stærk og ikke Udtrykkelig.",
+   "notes": [
+    "Dette peger på Kristus som hyrden og forløseren. Det fortsætter tråden om Herrens Engel (1 Mos 31:11–13; 32:24–30).",
+    "ESV-noten til 48:16 giver en anden læsning af den sidste sætning (»lad dem blive som fisk i mængde«), hvilket ikke berører sætningen om Englen."
+   ],
+   "quotes": [
+    "»den Gud, som vogtede mig, fra jeg blev til, indtil denne Dag, den Engel, som udløste mig fra alt ondt, velsigne Drengene«",
+    "»Jeg er den gode Hyrde; den gode Hyrde sætter sit Liv til for Faarene.«"
+   ]
+  },
+  "judah-colt-garments": {
+   "title": "Judas asenføl og klæder i blod",
+   "mapLabel": "Judas føl og klæder",
+   "summary": "I den samme velsignelse beskrives Juda: »Han binder sit unge Asen til Vintræet og sin Asenindes Føl til Vinranken; han tor sit Klædebon i Vin, og sin Kjortel i Vindrueblod.« Johannes siger, at Jesus kom »siddende paa en Asenindes Føl«, og Johannes’ Åbenbaring ser rytteren på den hvide hest »iført en Kappe, dyppet i Blod«. Ordlyden er et passende ekko, ikke et nytestamentligt citat af 1 Mosebog 49:11.",
+   "otNote": "Han binder sit unge asen til vintræet og sin asenindes føl til vinranken; han tor sit klædebon i vin og sin kjortel i vindrueblod.",
+   "ntNote": "Siddende på en asenindes føl. En aseninde bunden og et føl med hende. Han var iført en kappe, dyppet i blod.",
+   "confidenceNote": "Bindeleddet er den fælles ordlyd »asenindes føl« (Joh 12:15) og »klæder … blod« (Åb 19:13) inden for velsignelsen af Juda. Johannes og Matthæus citerer Zakarias 9:9, ikke 1 Mosebog 49:11, og vintræet og vinen i 1 Mosebog er et billede på overflod, mens blodet i Johannes’ Åbenbaring er dom. Kun et passende ekko.",
+   "notes": [
+    "Dette forbinder med indtoget og genkomsten af Kongen af Judas slægt; det er den anden linje fra velsignelsen af Juda, holdt adskilt fra kongespiret (1 Mos 49:10; Åb 5:5)."
+   ],
+   "quotes": [
+    "»Han binder sit unge Asen til Vintræet og sin Asenindes Føl til Vinranken«",
+    "»siddende paa en Asenindes Føl«",
+    "»han var iført en Kappe, dyppet i Blod«"
+   ]
+  },
+  "wait-for-your-salvation": {
+   "title": "»Herre, jeg bier efter din Frelse!«",
+   "mapLabel": "Jeg bier efter din frelse",
+   "summary": "Midt i sine velsignelser bryder Jakob af: »Herre, jeg bier efter din Frelse!« Da Josef første gang står foran ham, siger han: »Jeg vil nu gerne dø, efter at jeg har set dit Ansigt, at du endnu er levende.« Simeon, som »forventede Israels Trøst«, tager Jesusbarnet i sine arme og siger: »Herre! nu lader du din Tjener fare i Fred, efter dit Ord … Thi mine Øjne have set din Frelse.« Ordene og mønsteret ligner hinanden; ingen forfatter i Det Nye Testamente citerer 1 Mosebog 49:18. Det hebraiske ord for frelse kommer af samme rod som navnet Jesus.",
+   "otNote": "Herre, jeg bier efter din frelse! Jeg vil nu gerne dø, efter at jeg har set dit ansigt, at du endnu er levende.",
+   "ntNote": "Forventede Israels trøst. Herre! nu lader du din tjener fare i fred, efter dit ord; thi mine øjne have set din frelse.",
+   "confidenceNote": "Bindeleddet er de fælles ord »bie/forvente«, »frelse« og »nu … dø/fare … set«, i munden på en gammel mand ved slutningen af hans liv. Lukas citerer ikke 1 Mosebog 49:18, og Jakob ser sin søn, ikke Kristus.",
+   "notes": [
+    "1 Mosebog 46:30 giver det andet ekko (»Jeg vil nu gerne dø, efter at jeg har set dit Ansigt«) og holdes i denne linje, ikke kortlagt for sig.",
+    "Dette forbinder Jakobs venten med Simeons; det peger ikke på Kristus som et forbillede."
+   ],
+   "quotes": [
+    "»Herre, jeg bier efter din Frelse!«",
+    "»Thi mine Øjne have set din Frelse«"
+   ]
+  },
+  "shepherd-stone-of-israel": {
+   "title": "»Hyrden, Israels Klippe«",
+   "mapLabel": "Hyrden og Israels Klippe",
+   "summary": "Om Josef siger Jakob, at hans hænders arme blev smidige: »det kom fra Jakobs mægtiges Hænder, hist fra, fra Hyrden, fra Israels Klippe«. I Det Nye Testamente er Kristus »den levende Sten, der vel er forkastet af Menneskene, men er udvalgt og dyrebar for Gud«, den sten, som bygningsmændene forkastede, og »Overhyrden«. De to titler sammen er et passende ekko; ingen forfatter i Det Nye Testamente citerer 1 Mosebog 49:24, og ESV-noten giver en anden læsning (»ved Hyrdens navn«).",
+   "otNote": "Hans bue blev dog stærk, og hans hænders arme smidige; det kom fra Jakobs mægtiges hænder, hist fra, fra Hyrden, fra Israels Klippe.",
+   "ntNote": "Den levende sten, der vel er forkastet af menneskene, men er udvalgt og dyrebar for Gud. Denne sten, som bygningsmændene forkastede, er bleven til en hovedhjørnesten. Overhyrden.",
+   "confidenceNote": "Bindeleddet er titelparret Hyrde og Sten (ESV: »Stone«; den danske oversættelse af 1871: »Klippe«), begge brugt om Kristus i 1 Petersbrev. Stenstederne i Det Nye Testamente citerer Salme 118 og Esajas 28, ikke 1 Mosebog 49:24, og ESV-noten tilbyder en anden måde at læse sætningen på. Nogle fortolkere læser titlerne som navne på Messias; mærket Antydet.",
+   "notes": [
+    "Dette forbinder med Hyrden i 1 Mosebog 48:15 og med den forkastede og ophøjede Josef i dette kapitel, hvor teksten selv nævner den Mægtige, som holdt ham oppe.",
+    "At Josef er »en Fyrste iblandt sine Brødre« (49:26; ESV: »adskilt fra sine brødre«) er noteret, ikke kortlagt."
+   ],
+   "quotes": [
+    "»hist fra, fra Hyrden, fra Israels Klippe«",
+    "»denne Sten, som Bygningsmændene forkastede, bleven til en Hovedhjørnesten«"
+   ]
+  },
+  "joseph-bones-faith": {
+   "title": "Ved tro gav Josef befaling om sine ben",
+   "mapLabel": "Josefs ben",
+   "summary": "Josef siger til sine brødre: »Gud skal visselig besøge eder, og I skulle føre mine Ben op herfra«, og han lader Israels børn sværge på det. Hebræerbrevet nævner det som en troshandling: »Ved Tro talte Josef paa sit yderste om Israels Børns Udgang og gav Befaling om sine Ben.« Det er et mønster af tro på Guds løfte, ikke et billede på Kristus.",
+   "otNote": "Gud skal visselig besøge eder, og I skulle føre mine ben op herfra. Og Josef døde, hundrede og ti år gammel.",
+   "ntNote": "Ved tro talte Josef på sit yderste om Israels børns udgang og gav befaling om sine ben.",
+   "confidenceNote": "Hebræerbrevet 11:22 nævner dette direkte. Det er et mønster af tro på Guds løfte om landet og udfrielsen af Ægypten, ikke et forbillede på Kristus.",
+   "notes": [
+    "1 Mosebog slutter med Josef i en kiste i Ægypten (50:26), med blikket rettet mod udfrielsen og det land, der var tilsvoret Abraham, Isak og Jakob. Studiet går videre til 2 Mosebog."
+   ],
+   "quotes": [
+    "»Gud skal visselig besøge eder, og I skulle føre mine Ben op herfra.«",
+    "»Ved Tro talte Josef paa sit yderste om Israels Børns Udgang og gav Befaling om sine Ben.«"
+   ]
+  },
+  "god-will-visit-his-people": {
+   "title": "»Gud skal visselig besøge eder«",
+   "mapLabel": "Gud skal besøge eder",
+   "summary": "Josefs sidste ord er, at Gud »skal visselig besøge eder og føre eder op af dette Land, til det Land, som han har tilsvoret Abraham, Isak og Jakob«. Zakarias synger: »Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk … den Ed, som han svor vor Fader Abraham«, og mængden siger om Jesus: »Gud har besøgt sit Folk.« Ordene er et nært ekko af 1 Mosebog 50:24; ingen forfatter i Det Nye Testamente citerer det.",
+   "otNote": "Gud skal visselig besøge eder og føre eder op af dette land, til det land, som han har tilsvoret Abraham, Isak og Jakob.",
+   "ntNote": "Han har besøgt og forløst sit folk. Den ed, som han svor vor fader Abraham. Gud har besøgt sit folk.",
+   "confidenceNote": "Bindeleddet er de fælles ord »besøge« og »den Ed, som han svor vor Fader Abraham«, med forløsning fra trældom i begge. Lukas citerer ikke 1 Mosebog 50:24, og det samme sprog om at »besøge« forekommer ved udfrielsen af Ægypten (2 Mos 3:16), før det forekommer hos Lukas.",
+   "notes": [
+    "Dette forbinder Josefs løfte med Zakarias’ lovsang. Det behandler ikke Josefs ben som et forbillede på Kristus."
+   ],
+   "quotes": [
+    "»Gud skal visselig besøge eder og føre eder op af dette Land, til det Land, som han har tilsvoret Abraham, Isak og Jakob.«",
+    "»han har besøgt og forløst sit Folk«"
+   ]
   }
  },
  "_src": {
-  "about": "266b3241fb",
-  "asOfNote": "2d9302f5a7",
+  "about": "f60df72a0c",
+  "asOfNote": "7b5e146831",
   "summary": "1842baf56d",
-  "structure": "e64c5d91d9",
+  "structure": "d45feee7d6",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -2240,8 +2645,31 @@
    "peniel-face-to-face": "85fe4c6510",
    "jacobs-well": "a814a4dfdc",
    "kings-from-jacob": "e0623dca4a",
-   "rachel-bethlehem": "2f772943db",
-   "judah-scepter": "49e8e94d1f"
+   "rachel-bethlehem": "a3ccbffd0c",
+   "judah-scepter": "f4258e745a",
+   "bethel-gate-door": "8de0f3e8dd",
+   "esau-embraces-jacob": "12f1d9ded4",
+   "benjamin-right-hand": "a62ce45ea2",
+   "joseph-hated-sold": "1c447f441b",
+   "come-let-us-kill-him": "83f2dafa71",
+   "reign-over-us": "82d28d794d",
+   "sold-for-silver-by-judah": "657045e79d",
+   "judah-tamar-perez": "7a8e0e644a",
+   "lord-with-joseph": "8e359b07c2",
+   "joseph-ruler-egypt": "6f88e0efb7",
+   "go-to-joseph": "693a801e75",
+   "bow-the-knee": "efe5651723",
+   "joseph-made-known": "c35d56d63c",
+   "judah-offers-himself": "8dea25d6a6",
+   "god-sent-to-preserve-life": "275e6e46b1",
+   "i-am-joseph-whom-you-sold": "63bf709cac",
+   "jacob-blessed-josephs-sons": "054bff5443",
+   "angel-redeemer-shepherd": "ccc6410b4d",
+   "judah-colt-garments": "20a543c635",
+   "wait-for-your-salvation": "8a3e93992c",
+   "shepherd-stone-of-israel": "221cb1c0b7",
+   "joseph-bones-faith": "22ac8324a7",
+   "god-will-visit-his-people": "a1cc676dae"
   }
  }
 }

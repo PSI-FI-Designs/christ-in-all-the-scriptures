@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "December 4, 2026",
-  "asOfNote": "As of December 4, 2026, Eastern Time, the map covers Genesis 1–35, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the lamb God provides on Moriah, a bride for Isaac, Jacob and Esau, Jacob’s ladder at Bethel, the birth of Judah, Jacob wrestling at Peniel, Jacob’s well at Shechem, and Rachel’s burial on the way to Bethlehem, with Judah’s scepter already traced ahead. The study continues with Esau’s line, Joseph sold, and Judah and Tamar in Genesis 36–38.",
-  "coverage": "Genesis 1–35",
+  "asOf": "December 5, 2026",
+  "asOfNote": "As of December 5, 2026, Eastern Time, the map covers all of Genesis (chapters 1–50). Genesis is complete. It includes Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the lamb God provides on Moriah, a bride for Isaac, Jacob and Esau, Jacob’s ladder at Bethel, the birth of Judah, Jacob wrestling at Peniel, Jacob’s well at Shechem, Rachel’s burial on the way to Bethlehem, Joseph hated and sold by his brothers, Judah and Tamar in the line of Christ, the LORD with Joseph in Egypt, Joseph made ruler, with grain for all the earth, the brothers’ coming, Judah’s offer of himself, Joseph making himself known and saying that God meant it for good, Jacob’s blessing of Joseph’s sons, Judah’s scepter, lion, colt, and garments, and Joseph’s bones and the promise that God will visit. The study continues with Exodus 1–4.",
+  "coverage": "Genesis 1–50",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -40,7 +40,7 @@
     {
       "id": "seed",
       "label": "Seed / serpent conflict",
-      "traces": "The protoevangelium, the threatened seed line, Shem, the nations, Abram, the birth of Judah, Rachel’s tomb on the way to Bethlehem, and Satan’s defeat."
+      "traces": "The protoevangelium, the threatened seed line, Shem, the nations, Abram, the birth of Judah, Rachel’s tomb on the way to Bethlehem, Benjamin as son of the right hand, Joseph hated and sold by his brothers, Judah and Tamar, Joseph made ruler in Egypt and grain for all the earth, Joseph making himself known and sent to preserve life, Judah offering himself instead of the boy, Judah’s scepter, colt, and garments, Jacob’s waiting for salvation, and Joseph’s answer that God meant it for good, and Satan’s defeat."
     },
     {
       "id": "garments",
@@ -50,12 +50,12 @@
     {
       "id": "sacrifice",
       "label": "Sacrifice / blood",
-      "traces": "Implied substitution, Abel’s blood, the ark’s covering, a pleasing aroma, and the lamb God provides on Moriah."
+      "traces": "Implied substitution, Abel’s blood, the ark’s covering, a pleasing aroma, the lamb God provides on Moriah, and Judah’s offer of himself instead of the boy."
     },
     {
       "id": "eden",
       "label": "Eden / temple access",
-      "traces": "The tree of life, the cherubim, the veil, Jacob’s ladder as the gate of heaven, and the new and living way."
+      "traces": "The tree of life, the cherubim, the veil, Jacob’s ladder as the gate of heaven and the door of the sheep, and the new and living way."
     },
     {
       "id": "death-undone",
@@ -70,7 +70,7 @@
     {
       "id": "covenant",
       "label": "Covenant promise",
-      "traces": "The rainbow, the God of Shem, and the promise that in Abram, then Isaac, then Jacob at Bethel, all the families of the earth shall be blessed, with kings promised from Jacob’s own body."
+      "traces": "The rainbow, the God of Shem, and the promise that in Abram, then Isaac, then Jacob at Bethel, all the families of the earth shall be blessed, with kings promised from Jacob’s own body, and the LORD with Joseph in Egypt, who is set over the land and feeds the nations, who is sent ahead to preserve life, Jacob’s blessing of Joseph’s sons, and Joseph’s bones and the promise that God will visit."
     },
     {
       "id": "priest-king",
@@ -85,7 +85,7 @@
     {
       "id": "christophany",
       "label": "Angel of the LORD",
-      "traces": "The Angel of the LORD who speaks as God, the LORD who stood above Jacob’s ladder, the angel who says “I am the God of Bethel,” and the man who wrestles Jacob at Peniel, read by many Reformed interpreters as the Son before His incarnation (John 1:18; 1:51)."
+      "traces": "The Angel of the LORD who speaks as God, the LORD who stood above Jacob’s ladder, the angel who says “I am the God of Bethel,” and the man who wrestles Jacob at Peniel, read by many Reformed interpreters as the Son before His incarnation (John 1:18; 1:51), and the Shepherd and redeeming angel of Jacob’s last blessing, with the Shepherd, the Stone of Israel as a suggestive echo."
     },
     {
       "id": "judgment-rescue",
@@ -104,7 +104,10 @@
     "jacob-bethel": "Blessing, Bethel & Judah (Gen 27–29)",
     "jacob-peniel": "Laban, return & Peniel (Gen 30–32)",
     "jacob-shechem": "Shechem, Bethel & Benjamin (Gen 33–35)",
-    "promised-seed": "Promised seed (Gen 49)"
+    "joseph-judah": "Joseph sold, Judah & Tamar (Gen 36–38)",
+    "joseph-egypt": "Potiphar, prison & Pharaoh (Gen 39–41)",
+    "joseph-brothers": "Brothers come; Joseph made known (Gen 42–45)",
+    "goshen-blessings": "Goshen, blessings & Joseph’s bones (Gen 46–50)"
   },
   "confidence": {
     "explicit": {
@@ -3292,7 +3295,7 @@
     {
       "id": "rachel-bethlehem",
       "title": "Rachel buried on the way to Bethlehem",
-      "summary": "Rachel dies in hard labor and is buried on the way to Ephrath, that is, Bethlehem. As her soul departs she names the child Ben-oni, son of my sorrow; Jacob names him Benjamin, son of the right hand. Jeremiah hears Rachel weeping for her children, and Matthew says that word is fulfilled when Herod kills the boys of Bethlehem, as the Christ child’s life is under threat. The naming is a suggestive echo of the Man of Sorrows who is then exalted to the right hand, not a New Testament citation.",
+      "summary": "Rachel dies in hard labor and is buried on the way to Ephrath, that is, Bethlehem. As her soul departs she names the child Ben-oni, but his father calls him Benjamin. Jeremiah hears Rachel weeping for her children, and Matthew says that word is fulfilled when Herod kills the boys of Bethlehem, as the Christ child’s life is under threat.",
       "otRefs": "Gen 35:16–20; Jer 31:15",
       "otNote": "Rachel died, and she was buried on the way to Ephrath (that is, Bethlehem). She called his name Ben-oni, but his father called him Benjamin. Jeremiah: Rachel is weeping for her children.",
       "ntRefs": "Matt 2:16–18",
@@ -3319,16 +3322,16 @@
         }
       ],
       "notes": [
-        "The ESV notes that Ben-oni can mean “son of my sorrow,” and Benjamin means “son of the right hand.” Reading those names as a picture of Christ, the man of sorrows (Isa 53:3) exalted to the right hand (Ps 110:1; Acts 2:33), is suggestive only and is not mapped as a second link.",
+        "The ESV notes that Ben-oni could mean “son of my sorrow” or “son of my strength,” and that Benjamin means “son of the right hand.” The naming is mapped separately as a suggestive link (Benjamin, son of the right hand).",
         "This continues the threatened-seed thread: God guards the promised child when kings seek his life."
       ]
     },
     {
       "id": "judah-scepter",
       "title": "Judah’s scepter",
-      "summary": "The scepter belongs to Judah until tribute comes to him. Revelation names the victorious Lamb the Lion of the tribe of Judah.",
-      "otRefs": "Gen 49:10",
-      "otNote": "The scepter shall not depart from Judah.",
+      "summary": "Jacob blesses Judah: “Judah is a lion’s cub… The scepter shall not depart from Judah, nor the ruler’s staff from between his feet, until tribute comes to him; and to him shall be the obedience of the peoples.” Revelation names the victorious Lamb the Lion of the tribe of Judah, the Root of David.",
+      "otRefs": "Gen 49:8–10",
+      "otNote": "Judah is a lion’s cub. The scepter shall not depart from Judah, nor the ruler’s staff from between his feet, until tribute comes to him; and to him shall be the obedience of the peoples.",
       "ntRefs": "Rev 5:5",
       "ntNote": "The Lion of the tribe of Judah.",
       "confidence": "strong",
@@ -3336,20 +3339,862 @@
       "threads": [
         "seed"
       ],
-      "era": "promised-seed",
+      "era": "goshen-blessings",
       "canon": "Genesis 49",
-      "order": 240,
+      "order": 260,
       "mapLabel": "Judah’s scepter",
       "otShort": "Gen 49:10",
       "ntShort": "Rev 5:5",
       "quotes": [
         {
-          "text": "The scepter belongs to Judah “until tribute comes to him.”",
+          "text": "“Judah is a lion’s cub.”",
+          "cite": "Genesis 49:9"
+        },
+        {
+          "text": "The scepter belongs to Judah “until tribute comes to him; and to him shall be the obedience of the peoples.”",
           "cite": "Genesis 49:10"
+        },
+        {
+          "text": "“Behold, the Lion of the tribe of Judah, the Root of David, has conquered.”",
+          "cite": "Revelation 5:5"
         }
       ],
       "notes": [
-        "Traced ahead of the later Genesis studies still to come."
+        "The ESV footnote on Genesis 49:10 notes other readings: “until he comes to whom it belongs” (compare the Septuagint, Syriac, and Targum), and in the Hebrew, “until Shiloh comes.” The Strong label rests on Revelation 5:5, not on settling that textual question.",
+        "Judah’s praise (49:8) is the name given at his birth (Gen 29:35). The rest of the blessing, the colt and the garments (49:11), is mapped as its own Suggestive line, not doubled here."
+      ]
+    },
+    {
+      "id": "bethel-gate-door",
+      "title": "Bethel: the gate of heaven and the door",
+      "summary": "Waking from the ladder dream, Jacob calls the place “the house of God” and “the gate of heaven.” Jesus says, “I am the door of the sheep… If anyone enters by me, he will be saved.” The ladder at Bethel is already tied to Christ by John 1:51; this adds the picture of the way in. A fitting echo, not a New Testament citation of Genesis 28:17.",
+      "otRefs": "Gen 28:16–17",
+      "otNote": "Surely the Lord is in this place. This is none other than the house of God, and this is the gate of heaven.",
+      "ntRefs": "John 10:7, 9",
+      "ntNote": "I am the door of the sheep. If anyone enters by me, he will be saved and will go in and out and find pasture.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is a shared picture, the way in to God’s presence, and John 1:51 already puts Jesus at Jacob’s ladder. The words differ (gate in Genesis, door in John), and no New Testament author cites Genesis 28:17 for this.",
+      "threads": [
+        "eden"
+      ],
+      "era": "jacob-bethel",
+      "canon": "Genesis 28",
+      "order": 236.5,
+      "mapLabel": "Bethel’s gate and the door",
+      "otShort": "Gen 28:17",
+      "ntShort": "John 10:9",
+      "quotes": [
+        {
+          "text": "“This is none other than the house of God, and this is the gate of heaven.”",
+          "cite": "Genesis 28:17"
+        },
+        {
+          "text": "“I am the door. If anyone enters by me, he will be saved.”",
+          "cite": "John 10:9"
+        }
+      ],
+      "notes": [
+        "Hebrews 3:6 adds a second echo of the same words: “Christ is faithful over God’s house as a son.” It is noted, not mapped as another line.",
+        "Compare the one door of the ark (Gen 6:16; John 10:9), which uses the same saying of Jesus."
+      ]
+    },
+    {
+      "id": "esau-embraces-jacob",
+      "title": "Esau runs, embraces, and kisses",
+      "summary": "Jacob comes back expecting Esau’s anger, having wronged him. Instead Esau “ran to meet him and embraced him and fell on his neck and kissed him.” In Jesus’ parable of the lost son, the father sees his returning son “a long way off” and “ran and embraced him and kissed him.” The wording is close, and the ESV cross-references one to the other. Esau is not a type of Christ; the echo is of a welcome given to the one who wronged the giver.",
+      "otRefs": "Gen 33:3–4, 10",
+      "otNote": "Esau ran to meet him and embraced him and fell on his neck and kissed him, and they wept. I have seen your face, which is like seeing the face of God, and you have accepted me.",
+      "ntRefs": "Luke 15:20",
+      "ntNote": "His father saw him and felt compassion, and ran and embraced him and kissed him.",
+      "confidence": "suggestive",
+      "confidenceNote": "The shared words (ran, embraced, kissed) are a real hook, but Luke does not cite Genesis 33 and Esau is not a picture of the Father. A fitting echo, not a type of Christ.",
+      "threads": [
+        "seed"
+      ],
+      "era": "jacob-shechem",
+      "canon": "Genesis 33",
+      "order": 241.5,
+      "mapLabel": "Esau’s embrace",
+      "otShort": "Gen 33:4",
+      "ntShort": "Luke 15:20",
+      "quotes": [
+        {
+          "text": "“Esau ran to meet him and embraced him and fell on his neck and kissed him, and they wept.”",
+          "cite": "Genesis 33:4"
+        },
+        {
+          "text": "“Ran and embraced him and kissed him.”",
+          "cite": "Luke 15:20"
+        }
+      ],
+      "notes": [
+        "Jacob’s “like seeing the face of God” (33:10) is his own echo of Peniel (32:30), not a new appearance of the Angel.",
+        "This connects to Luke 15; it does not point to Christ as a type."
+      ]
+    },
+    {
+      "id": "benjamin-right-hand",
+      "title": "Benjamin: son of the right hand",
+      "summary": "As Rachel dies, she names her newborn Ben-oni, but his father calls him Benjamin, which the ESV notes means “son of the right hand.” The New Testament says of Christ that he was “exalted at the right hand of God” and “sat down at the right hand of the Majesty on high.” The shared words are a fitting echo, not a New Testament citation.",
+      "otRefs": "Gen 35:16–19",
+      "otNote": "She called his name Ben-oni; but his father called him Benjamin.",
+      "ntRefs": "Acts 2:33; Heb 1:3",
+      "ntNote": "Exalted at the right hand of God; he sat down at the right hand of the Majesty on high.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the name’s meaning and the shared phrase “right hand,” but no New Testament author draws it, and Benjamin is not a type of Christ. The Hebrew word for right hand can also mean the south, and the ESV notes that Ben-oni could mean either “son of my sorrow” or “son of my strength.” The “sorrow” reading, as a picture of the man of sorrows (Isa 53:3), is one possible reading only.",
+      "threads": [
+        "seed"
+      ],
+      "era": "jacob-shechem",
+      "canon": "Genesis 35",
+      "order": 244.5,
+      "mapLabel": "Son of the right hand",
+      "otShort": "Gen 35:18",
+      "ntShort": "Acts 2:33; Heb 1:3",
+      "quotes": [
+        {
+          "text": "“But his father called him Benjamin.”",
+          "cite": "Genesis 35:18"
+        },
+        {
+          "text": "“Being therefore exalted at the right hand of God.”",
+          "cite": "Acts 2:33"
+        }
+      ],
+      "notes": [
+        "The ESV notes that Benjamin means “son of the right hand.” This connects to the exalted Christ in wording only."
+      ]
+    },
+    {
+      "id": "joseph-hated-sold",
+      "title": "Joseph: the beloved son hated and sold by his brothers",
+      "summary": "Israel loved Joseph more than all his sons, sent him to his brothers, and they hated him, plotted to kill him, stripped him, and sold him into Egypt. Stephen retells it: “the patriarchs, jealous of Joseph, sold him into Egypt; but God was with him.” John says of Jesus, “He came to his own, and his own people did not receive him,” and “not even his brothers believed in him.” No New Testament author calls Joseph a type of Christ, but the shape (the father’s beloved, sent to his brothers, rejected by them) is the one Jesus’ own story follows.",
+      "otRefs": "Gen 37:3–4, 12–28",
+      "otNote": "Israel loved Joseph more than any other of his sons. His brothers hated him and could not speak peacefully to him. They conspired against him to kill him, then sold him to the Ishmaelites for twenty shekels of silver.",
+      "ntRefs": "Acts 7:9; John 1:11; John 7:5",
+      "ntNote": "The patriarchs, jealous of Joseph, sold him into Egypt; but God was with him. He came to his own, and his own people did not receive him. Not even his brothers believed in him.",
+      "confidence": "strong",
+      "confidenceNote": "Acts 7:9 names this event, and John says Jesus was rejected by his own, even by his brothers, but no New Testament author calls Joseph a type of Christ. A well-established Reformed reading, so Strong rather than Explicit.",
+      "threads": [
+        "seed"
+      ],
+      "era": "joseph-judah",
+      "canon": "Genesis 37",
+      "order": 245,
+      "mapLabel": "Joseph hated and sold",
+      "otShort": "Gen 37:4, 28",
+      "ntShort": "Acts 7:9; John 1:11",
+      "quotes": [
+        {
+          "text": "“They hated him and could not speak peacefully to him.”",
+          "cite": "Genesis 37:4"
+        },
+        {
+          "text": "“The patriarchs, jealous of Joseph, sold him into Egypt; but God was with him.”",
+          "cite": "Acts 7:9"
+        },
+        {
+          "text": "“He came to his own, and his own people did not receive him.”",
+          "cite": "John 1:11"
+        }
+      ],
+      "notes": [
+        "The sold-and-raised pattern continues in Genesis 39–45, where God is with Joseph, he is made ruler, the brothers come, and he makes himself known, saying that God sent him to preserve life. The later wording “you meant evil against me, but God meant it for good” (Gen 50:20) is left for the end of the book.",
+        "Stephen’s sermon sets Joseph beside Moses and the Righteous One as the rejected deliverers (Acts 7:9, 35, 52), but he does not call Joseph a type."
+      ]
+    },
+    {
+      "id": "come-let-us-kill-him",
+      "title": "“Come, let us kill him”: the sent son and the tenants",
+      "summary": "Israel says to Joseph, “Come, I will send you to them,” and Joseph answers, “Here I am.” When his brothers see him from afar they say, “Come now, let us kill him.” In Jesus’ parable of the tenants the owner sends his beloved son, and the tenants say, “This is the heir. Come, let us kill him.” The wording and the shape are close; no New Testament author cites Genesis 37.",
+      "otRefs": "Gen 37:13, 18–20",
+      "otNote": "Come, I will send you to them. They conspired against him to kill him. Come now, let us kill him.",
+      "ntRefs": "Matt 21:37–39; Mark 12:6–8",
+      "ntNote": "He had still one other, a beloved son. Finally he sent him to them. This is the heir. Come, let us kill him.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is shared wording (come, let us kill him) and the same story shape (a father’s beloved sent to his brothers, seen, and plotted against). Jesus does not name Joseph, so this is a fitting echo, not a citation.",
+      "threads": [
+        "seed"
+      ],
+      "era": "joseph-judah",
+      "canon": "Genesis 37",
+      "order": 246,
+      "mapLabel": "Let us kill him",
+      "otShort": "Gen 37:20",
+      "ntShort": "Mark 12:7",
+      "quotes": [
+        {
+          "text": "“Come now, let us kill him.”",
+          "cite": "Genesis 37:20"
+        },
+        {
+          "text": "“This is the heir. Come, let us kill him and have his inheritance.”",
+          "cite": "Matthew 21:38"
+        }
+      ],
+      "notes": [
+        "This connects to Jesus’ parable; Joseph is the sent son in the narrative, but the parable’s son is Christ."
+      ]
+    },
+    {
+      "id": "reign-over-us",
+      "title": "“Are you indeed to reign over us?”",
+      "summary": "After Joseph’s dreams, his brothers say, “Are you indeed to reign over us? Or are you indeed to rule over us?” In Jesus’ parable of the nobleman who goes to receive a kingdom, his citizens say, “We do not want this man to reign over us.” The shared words are a fitting echo; no New Testament author cites Genesis 37:8.",
+      "otRefs": "Gen 37:5–11",
+      "otNote": "Are you indeed to reign over us? Or are you indeed to rule over us? So they hated him even more for his dreams and for his words.",
+      "ntRefs": "Luke 19:12–14",
+      "ntNote": "A nobleman went into a far country to receive for himself a kingdom. His citizens hated him, saying, We do not want this man to reign over us.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared phrase “reign over us” together with the same hatred of the one marked to rule. Luke does not cite Genesis 37, and Joseph’s later rule is read in the chapters ahead.",
+      "threads": [
+        "seed"
+      ],
+      "era": "joseph-judah",
+      "canon": "Genesis 37",
+      "order": 247,
+      "mapLabel": "Reign over us",
+      "otShort": "Gen 37:8",
+      "ntShort": "Luke 19:14",
+      "quotes": [
+        {
+          "text": "“Are you indeed to reign over us?”",
+          "cite": "Genesis 37:8"
+        },
+        {
+          "text": "“We do not want this man to reign over us.”",
+          "cite": "Luke 19:14"
+        }
+      ],
+      "notes": [
+        "The dreams of the sheaves and the sun, moon, and eleven stars come true in Genesis 42–50, so the full reading is saved for that study."
+      ]
+    },
+    {
+      "id": "sold-for-silver-by-judah",
+      "title": "Sold for silver by Judah, “our own flesh”",
+      "summary": "It is Judah who says, “What profit is it if we kill our brother and conceal his blood? Come, let us sell him… for he is our brother, our own flesh,” and Joseph is sold for twenty shekels of silver. In the Gospels Judas (the Greek form of the name Judah) delivers Jesus for thirty pieces of silver and says, “I have sinned by betraying innocent blood.” The hook is real, but the details differ and no New Testament author cites Genesis 37.",
+      "otRefs": "Gen 37:26–28",
+      "otNote": "What profit is it if we kill our brother and conceal his blood? Come, let us sell him to the Ishmaelites, for he is our brother, our own flesh. They sold Joseph for twenty shekels of silver.",
+      "ntRefs": "Matt 26:14–16; 27:3–5",
+      "ntNote": "Judas went to the chief priests and said, What will you give me if I deliver him over to you? They paid him thirty pieces of silver. I have sinned by betraying innocent blood.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is a brother sold for silver by a man named Judah/Judas, and the shared words “blood” and “silver.” But the sums differ (twenty shekels, thirty pieces), Matthew cites Zechariah and Jeremiah rather than Genesis, and no New Testament author draws the link.",
+      "threads": [
+        "seed"
+      ],
+      "era": "joseph-judah",
+      "canon": "Genesis 37",
+      "order": 248,
+      "mapLabel": "Sold for silver",
+      "otShort": "Gen 37:26–28",
+      "ntShort": "Matt 26:15",
+      "quotes": [
+        {
+          "text": "“Come, let us sell him to the Ishmaelites… for he is our brother, our own flesh.”",
+          "cite": "Genesis 37:27"
+        },
+        {
+          "text": "“And they paid him thirty pieces of silver.”",
+          "cite": "Matthew 26:15"
+        }
+      ],
+      "notes": [
+        "Judah’s name is carried into the line of Christ (Gen 38; Matt 1:3), so the Judah who sells his brother is also the ancestor of the one who is sold. That irony is noted, not pressed.",
+        "Exodus 21:32 sets thirty shekels as the price of a slave; Genesis sets twenty. The numbers do not match, and no link is drawn from the figures."
+      ]
+    },
+    {
+      "id": "judah-tamar-perez",
+      "title": "Judah and Tamar: Perez in the line of Christ",
+      "summary": "Judah wrongs Tamar by withholding his son Shelah, and she conceives twins by Judah himself. Confronted with his own signet, cord, and staff, he says, “She is more righteous than I.” Perez is born, and Matthew puts both names in the genealogy of Jesus: “Judah the father of Perez and Zerah by Tamar.” The line of the Messiah runs through a sin Judah confessed and a woman wronged.",
+      "otRefs": "Gen 38:1–30",
+      "otNote": "She is more righteous than I, since I did not give her to my son Shelah. There were twins in her womb, and his name was called Perez.",
+      "ntRefs": "Matt 1:3; Luke 3:33",
+      "ntNote": "Judah the father of Perez and Zerah by Tamar. The son of Perez, the son of Judah.",
+      "confidence": "explicit",
+      "confidenceNote": "Matthew names Judah, Perez, Zerah, and Tamar in the genealogy of Jesus, and Luke names Perez as Judah’s son. The genealogy cites this birth directly.",
+      "threads": [
+        "seed"
+      ],
+      "era": "joseph-judah",
+      "canon": "Genesis 38",
+      "order": 249,
+      "mapLabel": "Judah, Tamar, Perez",
+      "otShort": "Gen 38:26–30",
+      "ntShort": "Matt 1:3",
+      "quotes": [
+        {
+          "text": "“She is more righteous than I.”",
+          "cite": "Genesis 38:26"
+        },
+        {
+          "text": "“Judah the father of Perez and Zerah by Tamar.”",
+          "cite": "Matthew 1:3"
+        }
+      ],
+      "notes": [
+        "Matthew names Tamar, Rahab, Ruth, and the wife of Uriah in the same genealogy (Matt 1:3–6). Judah’s sin and Tamar’s wrong are not types of Christ; the grace is that God brings his Son through them.",
+        "The ESV notes that Perez means “a breach.” Reading that as a picture of Christ breaking through is not drawn in the New Testament and is not mapped."
+      ]
+    },
+    {
+      "id": "lord-with-joseph",
+      "title": "The LORD was with Joseph",
+      "summary": "The refrain of Genesis 39 is that “the LORD was with Joseph,” in Potiphar’s house and again in the prison, and that he showed him steadfast love and gave him favor. Stephen tells the same story in one breath: the patriarchs sold Joseph into Egypt, “but God was with him and rescued him out of all his afflictions.”",
+      "otRefs": "Gen 39:2–5, 21–23",
+      "otNote": "The LORD was with Joseph, and he became a successful man. The LORD blessed the Egyptian’s house for Joseph’s sake. The LORD was with Joseph and showed him steadfast love and gave him favor in the sight of the keeper of the prison.",
+      "ntRefs": "Acts 7:9–10",
+      "ntNote": "The patriarchs, jealous of Joseph, sold him into Egypt; but God was with him and rescued him out of all his afflictions.",
+      "confidence": "explicit",
+      "confidenceNote": "Acts 7:9–10 names this presence and rescue directly. Stephen is telling Joseph’s history; he does not call Joseph a type of Christ.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "joseph-egypt",
+      "canon": "Genesis 39",
+      "order": 250,
+      "mapLabel": "The LORD was with Joseph",
+      "otShort": "Gen 39:2, 21",
+      "ntShort": "Acts 7:9–10",
+      "notes": [
+        "This continues the covenant word “I am with you,” already spoken to Isaac and to Jacob.",
+        "The blessing of the Egyptian’s house “for Joseph’s sake” (Gen 39:5) is a narrative preview of the nations being fed through him, not a new citation of the Abrahamic promise."
+      ],
+      "quotes": [
+        {
+          "text": "“The LORD was with Joseph, and he became a successful man.”",
+          "cite": "Genesis 39:2"
+        },
+        {
+          "text": "“But the LORD was with Joseph and showed him steadfast love and gave him favor in the sight of the keeper of the prison.”",
+          "cite": "Genesis 39:21"
+        },
+        {
+          "text": "“But God was with him and rescued him out of all his afflictions.”",
+          "cite": "Acts 7:9–10"
+        }
+      ]
+    },
+    {
+      "id": "joseph-ruler-egypt",
+      "title": "Joseph made ruler over Egypt",
+      "summary": "Pharaoh brings Joseph out of the pit, hears the wisdom God gives him, and sets him over all the land of Egypt: “You shall be over my house… Only as regards the throne will I be greater than you.” Stephen names the event: God “gave him favor and wisdom before Pharaoh, king of Egypt, who made him ruler over Egypt and over all his household.”",
+      "otRefs": "Gen 41:14–16, 38–44; Ps 105:20–22",
+      "otNote": "They quickly brought him out of the pit. You shall be over my house; only as regards the throne will I be greater than you. I have set you over all the land of Egypt. Psalm 105: he made him lord of his house and ruler of all his possessions.",
+      "ntRefs": "Acts 7:10",
+      "ntNote": "God gave him favor and wisdom before Pharaoh, king of Egypt, who made him ruler over Egypt and over all his household.",
+      "confidence": "explicit",
+      "confidenceNote": "Acts 7:10 names this exaltation directly. Stephen is still telling Joseph’s history and does not call him a type of Christ. The typological reading of “Bow the knee” is mapped separately.",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "era": "joseph-egypt",
+      "canon": "Genesis 41",
+      "order": 251,
+      "mapLabel": "Ruler over Egypt",
+      "otShort": "Gen 41:40–41",
+      "ntShort": "Acts 7:10",
+      "notes": [
+        "“They quickly brought him out of the pit” (Gen 41:14) is the rescue Stephen names. It comes after two whole years (41:1), not on the third day, so it is not mapped as a separate resurrection type.",
+        "Pharaoh’s “Can we find a man like this, in whom is the Spirit of God?” (41:38) is noted, not mapped as a Spirit-anointing of Christ."
+      ],
+      "quotes": [
+        {
+          "text": "“You shall be over my house, and all my people shall order themselves as you command. Only as regards the throne will I be greater than you.”",
+          "cite": "Genesis 41:40"
+        },
+        {
+          "text": "“See, I have set you over all the land of Egypt.”",
+          "cite": "Genesis 41:41"
+        },
+        {
+          "text": "“Who made him ruler over Egypt and over all his household.”",
+          "cite": "Acts 7:10"
+        }
+      ]
+    },
+    {
+      "id": "go-to-joseph",
+      "title": "“Go to Joseph. What he says to you, do”",
+      "summary": "When the famine comes and Egypt cries for bread, Pharaoh says, “Go to Joseph. What he says to you, do.” Joseph opens the storehouses, and “all the earth came to Egypt to Joseph to buy grain.” At Cana, Mary tells the servants, “Do whatever he tells you.” Jesus later says, “I am the bread of life; whoever comes to me shall not hunger,” and that he gives life to the world. A fitting picture of the one to whom the hungry are sent, not a New Testament citation of Genesis 41.",
+      "otRefs": "Gen 41:54–57",
+      "otNote": "The people cried to Pharaoh for bread. Go to Joseph. What he says to you, do. All the earth came to Egypt to Joseph to buy grain, because the famine was severe over all the earth.",
+      "ntRefs": "John 2:5; 6:33, 35",
+      "ntNote": "Do whatever he tells you. The bread of God is he who comes down from heaven and gives life to the world. I am the bread of life; whoever comes to me shall not hunger.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the close wording of Genesis 41:55 and John 2:5, together with the picture of all the earth coming to one man for bread. Jesus does not cite Genesis 41, and in John 6 he speaks of the manna, not of Joseph’s storehouses.",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "era": "joseph-egypt",
+      "canon": "Genesis 41",
+      "order": 252,
+      "mapLabel": "Go to Joseph",
+      "otShort": "Gen 41:55, 57",
+      "ntShort": "John 2:5; 6:35",
+      "notes": [
+        "The coming of Jacob’s house for grain begins in Genesis 42–45, and they settle in the land in Genesis 46–47.",
+        "This points to Christ as the one who has the bread; it is a suggestive type, not a citation."
+      ],
+      "quotes": [
+        {
+          "text": "“Go to Joseph. What he says to you, do.”",
+          "cite": "Genesis 41:55"
+        },
+        {
+          "text": "“All the earth came to Egypt to Joseph to buy grain.”",
+          "cite": "Genesis 41:57"
+        },
+        {
+          "text": "“Do whatever he tells you.”",
+          "cite": "John 2:5"
+        },
+        {
+          "text": "“I am the bread of life; whoever comes to me shall not hunger.”",
+          "cite": "John 6:35"
+        }
+      ]
+    },
+    {
+      "id": "bow-the-knee",
+      "title": "“Bow the knee!”",
+      "summary": "When Joseph is set over all the land, Pharaoh clothes him, puts his own signet on his hand, and they call out before him, “Bow the knee!” Paul says that God has highly exalted Christ and bestowed on him the name that is above every name, “so that at the name of Jesus every knee should bow.” Jesus says, “All authority in heaven and on earth has been given to me.” The wording is a fitting echo of the exalted Son, not a New Testament citation of Genesis 41.",
+      "otRefs": "Gen 41:40–44",
+      "otNote": "Only as regards the throne will I be greater than you. I have set you over all the land of Egypt. They called out before him, “Bow the knee!” Without your consent no one shall lift up hand or foot in all the land of Egypt.",
+      "ntRefs": "Phil 2:9–11; Matt 28:18",
+      "ntNote": "God has highly exalted him… so that at the name of Jesus every knee should bow. All authority in heaven and on earth has been given to me.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared wording “bow the knee” / “every knee should bow,” together with Joseph being set over all the land. No New Testament author cites Genesis 41 for the exaltation of Christ; Acts 7:10 tells the history and is already mapped as an explicit link.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "joseph-egypt",
+      "canon": "Genesis 41",
+      "order": 253,
+      "mapLabel": "Bow the knee",
+      "otShort": "Gen 41:43",
+      "ntShort": "Phil 2:10; Matt 28:18",
+      "notes": [
+        "This points to Christ as the exalted one. Stephen’s historical statement that Joseph was made ruler is the explicit companion pattern.",
+        "Pharaoh’s “You shall be over my house” (41:40) and Hebrews 3:6, “Christ is faithful over God’s house as a son,” are a wording echo. Hebrews is contrasting Moses and Christ, not citing Joseph, so that is not mapped as a second line."
+      ],
+      "quotes": [
+        {
+          "text": "“They called out before him, ‘Bow the knee!’”",
+          "cite": "Genesis 41:43"
+        },
+        {
+          "text": "“So that at the name of Jesus every knee should bow.”",
+          "cite": "Phil 2:10"
+        },
+        {
+          "text": "“All authority in heaven and on earth has been given to me.”",
+          "cite": "Matthew 28:18"
+        }
+      ]
+    },
+    {
+      "id": "joseph-made-known",
+      "title": "Joseph made himself known to his brothers",
+      "summary": "The brothers come down to buy grain and bow before the governor. Joseph recognizes them, but they do not recognize him. On the second visit he can no longer control himself, and “Joseph made himself known to his brothers.” Stephen tells the same story: there was a famine, Jacob sent the fathers on their first visit, and “on the second visit Joseph made himself known to his brothers.”",
+      "otRefs": "Gen 42:1–8; 43:15; 45:1–4",
+      "otNote": "Joseph’s brothers came and bowed themselves before him. Joseph recognized his brothers, but they did not recognize him. Joseph made himself known to his brothers. I am Joseph!",
+      "ntRefs": "Acts 7:11–13",
+      "ntNote": "There came a famine throughout all Egypt and Canaan. When Jacob heard that there was grain in Egypt, he sent out our fathers on their first visit. On the second visit Joseph made himself known to his brothers.",
+      "confidence": "explicit",
+      "confidenceNote": "Acts 7:11–13 names the famine, the first visit, and the making known, and uses the same words as Genesis 45:1. Stephen is telling Joseph’s history; he does not call Joseph a type of Christ.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "joseph-brothers",
+      "canon": "Genesis 42–45",
+      "order": 254,
+      "mapLabel": "Joseph made known",
+      "otShort": "Gen 45:1",
+      "ntShort": "Acts 7:11–13",
+      "notes": [
+        "This continues the earlier Joseph patterns: the brothers who sold him now bow, as the dreams had said, and the one who has the grain is the brother they did not know.",
+        "Joseph’s “I am Joseph, whom you sold” and the exalted Christ’s “I am Jesus, whom you are persecuting” (Acts 9:5) is a verbal echo, mapped separately.",
+        "The summons of Jacob (Gen 45:9–13) is named in Acts 7:14 and is completed when the family goes down in Genesis 46."
+      ],
+      "quotes": [
+        {
+          "text": "“Joseph recognized his brothers, but they did not recognize him.”",
+          "cite": "Genesis 42:8"
+        },
+        {
+          "text": "“Joseph made himself known to his brothers.”",
+          "cite": "Genesis 45:1"
+        },
+        {
+          "text": "“And on the second visit Joseph made himself known to his brothers.”",
+          "cite": "Acts 7:13"
+        }
+      ]
+    },
+    {
+      "id": "judah-offers-himself",
+      "title": "Judah offers himself instead of the boy",
+      "summary": "Judah first becomes a pledge of Benjamin’s safety to their father. When the silver cup is found in the youngest brother’s sack and Joseph says that only the man with the cup shall remain, Judah goes up and offers himself: “please let your servant remain instead of the boy as a servant to my lord, and let the boy go back with his brothers.” The word is the same substitution already seen when the ram was offered “instead of” Isaac. Christ, descended from Judah, gives his life as a ransom for many, the righteous for the unrighteous. A fitting picture from Judah’s own mouth, not a New Testament citation of Genesis 44.",
+      "otRefs": "Gen 43:8–9; 44:18–34",
+      "otNote": "I will be a pledge of his safety. From my hand you shall require him. Please let your servant remain instead of the boy as a servant to my lord, and let the boy go back with his brothers.",
+      "ntRefs": "1 Pet 3:18; Mark 10:45",
+      "ntNote": "Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God. The Son of Man came to give his life as a ransom for many.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the word “instead of,” the same substitution already mapped in the ram offered instead of Isaac, together with Judah’s pledge of himself for the condemned brother. No New Testament author cites Genesis 43 or 44. Judah is himself a sinner, and he does not actually remain or die; Joseph reveals himself instead. The picture is the offer from Judah’s line, not a completed sacrifice.",
+      "threads": [
+        "sacrifice",
+        "seed"
+      ],
+      "era": "joseph-brothers",
+      "canon": "Genesis 43–44",
+      "order": 255,
+      "mapLabel": "Judah instead of the boy",
+      "otShort": "Gen 44:33",
+      "ntShort": "1 Pet 3:18; Mark 10:45",
+      "notes": [
+        "This points to Christ as the substitute from Judah. Reuben had offered his two sons (Gen 42:37); Judah offers himself.",
+        "Hebrews 7:22 calls Jesus “the guarantor of a better covenant.” Judah’s “pledge” is a related idea, not the same English word in the ESV, and Hebrews does not cite this chapter, so that is not mapped as a second line.",
+        "The one who once said, “Come, let us sell him… he is our brother, our own flesh,” now stands in the younger brother’s place."
+      ],
+      "quotes": [
+        {
+          "text": "“I will be a pledge of his safety. From my hand you shall require him.”",
+          "cite": "Genesis 43:9"
+        },
+        {
+          "text": "“Please let your servant remain instead of the boy as a servant to my lord, and let the boy go back with his brothers.”",
+          "cite": "Genesis 44:33"
+        },
+        {
+          "text": "“Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God.”",
+          "cite": "1 Peter 3:18"
+        }
+      ]
+    },
+    {
+      "id": "god-sent-to-preserve-life",
+      "title": "“God sent me before you to preserve life”",
+      "summary": "When Joseph makes himself known, he tells his brothers not to be distressed that they sold him, “for God sent me before you to preserve life.” He says it again: God sent him to preserve a remnant and to keep many survivors alive. “So it was not you who sent me here, but God.” The same shape is the church’s confession of the cross: Jesus was delivered up by the hands of lawless men, according to the definite plan of God, and God sent his Son that the world might be saved through him. At their father’s death Joseph says it again, in its sharpest form: “You meant evil against me, but God meant it for good, to bring it about that many people should be kept alive.” A well-established reading of these scenes, not a New Testament citation of Genesis 45 or 50.",
+      "otRefs": "Gen 45:4–8; 50:15–21",
+      "otNote": "I am your brother, Joseph, whom you sold into Egypt. Do not be distressed or angry with yourselves because you sold me here, for God sent me before you to preserve life. It was not you who sent me here, but God. Joseph at the end of the book: As for you, you meant evil against me, but God meant it for good, to bring it about that many people should be kept alive.",
+      "ntRefs": "Acts 2:23; 4:27–28; John 3:17",
+      "ntNote": "This Jesus, delivered up according to the definite plan and foreknowledge of God, you crucified and killed by the hands of lawless men. They gathered to do whatever your hand and your plan had predestined to take place. God sent his Son… that the world might be saved through him.",
+      "confidence": "strong",
+      "confidenceNote": "No New Testament author cites Genesis 45 or 50:20, but the wording is close (“God sent me… to preserve life” / “God sent his Son… that the world might be saved”), and the shape is the same as the apostles’ account of the cross: you handed him over, and God meant it for salvation. A well-established Reformed reading, so Strong rather than Explicit.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "joseph-brothers",
+      "canon": "Genesis 45; 50",
+      "order": 256,
+      "mapLabel": "Sent to preserve life",
+      "otShort": "Gen 45:5, 8; 50:20",
+      "ntShort": "Acts 2:23; John 3:17",
+      "notes": [
+        "This points to Christ as the one God sent to save, through the very wrong his own people did to him.",
+        "Genesis 50:20 is mapped here, not as a separate line, because it is the same theology as 45:5–8 in its sharpest form and meets the same NT texts (Acts 2:23; 4:27–28).",
+        "Joseph’s “Do not fear, for am I in the place of God?” (50:19) is humility before God’s verdict, not a type of Christ, and is not mapped."
+      ],
+      "quotes": [
+        {
+          "text": "“Do not be distressed or angry with yourselves because you sold me here, for God sent me before you to preserve life.”",
+          "cite": "Genesis 45:5"
+        },
+        {
+          "text": "“So it was not you who sent me here, but God.”",
+          "cite": "Genesis 45:8"
+        },
+        {
+          "text": "“As for you, you meant evil against me, but God meant it for good, to bring it about that many people should be kept alive, as they are today.”",
+          "cite": "Genesis 50:20"
+        },
+        {
+          "text": "“This Jesus, delivered up according to the definite plan and foreknowledge of God, you crucified and killed by the hands of lawless men.”",
+          "cite": "Acts 2:23"
+        },
+        {
+          "text": "“God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.”",
+          "cite": "John 3:17"
+        }
+      ]
+    },
+    {
+      "id": "i-am-joseph-whom-you-sold",
+      "title": "“I am Joseph, whom you sold”",
+      "summary": "Joseph says to the brothers who wronged him, “I am your brother, Joseph, whom you sold into Egypt.” When the exalted Christ meets Saul, who is persecuting his people, he says, “I am Jesus, whom you are persecuting.” The wording is close: the wronged one, now in glory, makes himself known with “I am [the name], whom you…” A fitting echo, not a New Testament citation of Genesis 45.",
+      "otRefs": "Gen 45:3–4",
+      "otNote": "I am Joseph! Come near to me, please. I am your brother, Joseph, whom you sold into Egypt.",
+      "ntRefs": "Acts 9:4–5; 22:8",
+      "ntNote": "I am Jesus, whom you are persecuting. I am Jesus of Nazareth, whom you are persecuting.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared wording “I am [the name], whom you…” spoken by the one they had wronged, now revealed in power. No New Testament author cites Genesis 45 for the Damascus-road saying.",
+      "threads": [
+        "seed"
+      ],
+      "era": "joseph-brothers",
+      "canon": "Genesis 45",
+      "order": 257,
+      "mapLabel": "I am Joseph",
+      "otShort": "Gen 45:4",
+      "ntShort": "Acts 9:5",
+      "notes": [
+        "This connects the making-known in Genesis 45 to the exalted Christ’s self-disclosure in Acts 9. It does not treat Saul’s conversion as a citation of Joseph.",
+        "“Come near to me, please” (Gen 45:4) is noted, not mapped as a second echo of “Come to me” (Matt 11:28)."
+      ],
+      "quotes": [
+        {
+          "text": "“I am your brother, Joseph, whom you sold into Egypt.”",
+          "cite": "Genesis 45:4"
+        },
+        {
+          "text": "“I am Jesus, whom you are persecuting.”",
+          "cite": "Acts 9:5"
+        }
+      ]
+    },
+    {
+      "id": "jacob-blessed-josephs-sons",
+      "title": "By faith Jacob blessed Joseph’s sons, the younger before the elder",
+      "summary": "Dying, Jacob adopts Ephraim and Manasseh and blesses them with his hands crossed, putting the younger, Ephraim, before the firstborn, Manasseh. When Joseph objects, he says, “I know, my son, I know… his younger brother shall be greater than he.” Hebrews names it as an act of faith: “By faith Jacob, when dying, blessed each of the sons of Joseph.” It is the same pattern of the younger over the older that God had spoken over Jacob and Esau.",
+      "otRefs": "Gen 48:8–20",
+      "otNote": "Israel laid his right hand on the head of Ephraim, who was the younger, crossing his hands. His younger brother shall be greater than he.",
+      "ntRefs": "Heb 11:21",
+      "ntNote": "By faith Jacob, when dying, blessed each of the sons of Joseph, bowing in worship over the head of his staff.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11:21 names this blessing directly. It is a pattern of faith in God’s choice, not a picture of Christ, and the crossed hands are not read as a cross.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "goshen-blessings",
+      "canon": "Genesis 48",
+      "order": 258,
+      "mapLabel": "Jacob blesses Joseph’s sons",
+      "otShort": "Gen 48:14, 19",
+      "ntShort": "Heb 11:21",
+      "notes": [
+        "This continues the older serving the younger (Gen 25:23; Rom 9:12) and the blessing given by faith (Gen 27; Heb 11:20).",
+        "The crossed hands (48:14) are sometimes read as a cross. Nothing in the text or the NT says so, so it is not mapped."
+      ],
+      "quotes": [
+        {
+          "text": "“Nevertheless, his younger brother shall be greater than he.”",
+          "cite": "Genesis 48:19"
+        },
+        {
+          "text": "“By faith Jacob, when dying, blessed each of the sons of Joseph.”",
+          "cite": "Hebrews 11:21"
+        }
+      ]
+    },
+    {
+      "id": "angel-redeemer-shepherd",
+      "title": "The Shepherd and the angel who redeemed Jacob",
+      "summary": "Blessing Joseph’s sons, Jacob calls on “the God who has been my shepherd all my life long to this day, the angel who has redeemed me from all evil,” and asks that this one, in the singular, “bless the boys.” He treats the angel and God as one, as at Bethel and Peniel. Jesus says, “I am the good shepherd. The good shepherd lays down his life for the sheep.” Many Reformed interpreters read the angel here as the Son before his incarnation.",
+      "otRefs": "Gen 48:15–16",
+      "otNote": "The God who has been my shepherd all my life long to this day, the angel who has redeemed me from all evil, bless the boys.",
+      "ntRefs": "John 10:11, 14",
+      "ntNote": "I am the good shepherd. The good shepherd lays down his life for the sheep. I know my own and my own know me.",
+      "confidence": "strong",
+      "confidenceNote": "No New Testament author cites Genesis 48:15–16, and some read a created angel. The shepherd title is the hook with John 10, and the singular “bless” treats the angel as God, so this is a Reformed reading in line with the angel at Bethel and Peniel, labeled Strong rather than Explicit.",
+      "threads": [
+        "christophany"
+      ],
+      "era": "goshen-blessings",
+      "canon": "Genesis 48",
+      "order": 259,
+      "mapLabel": "Shepherd and redeeming angel",
+      "otShort": "Gen 48:15–16",
+      "ntShort": "John 10:11, 14",
+      "notes": [
+        "This points to Christ as the shepherd and redeemer. It continues the Angel of the LORD thread (Gen 31:11–13; 32:24–30).",
+        "The ESV footnote on 48:16 gives another reading for the last clause (“let them be like fish for multitude”), which does not affect the angel clause."
+      ],
+      "quotes": [
+        {
+          "text": "“The God who has been my shepherd all my life long to this day, the angel who has redeemed me from all evil, bless the boys.”",
+          "cite": "Genesis 48:15–16"
+        },
+        {
+          "text": "“I am the good shepherd. The good shepherd lays down his life for the sheep.”",
+          "cite": "John 10:11"
+        }
+      ]
+    },
+    {
+      "id": "judah-colt-garments",
+      "title": "Judah’s donkey’s colt and garments in blood",
+      "summary": "In the same blessing, Judah is pictured “binding his foal to the vine and his donkey’s colt to the choice vine,” washing “his garments in wine and his vesture in the blood of grapes.” John says Jesus sat “on a donkey’s colt,” and Revelation sees the one on the white horse “clothed in a robe dipped in blood.” The wording is a fitting echo, not a New Testament citation of Genesis 49:11.",
+      "otRefs": "Gen 49:11",
+      "otNote": "Binding his foal to the vine and his donkey’s colt to the choice vine, he has washed his garments in wine and his vesture in the blood of grapes.",
+      "ntRefs": "John 12:14–15; Matt 21:2–7; Rev 19:13",
+      "ntNote": "Sitting on a donkey’s colt. A donkey tied, and a colt with her. He is clothed in a robe dipped in blood.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared wording “donkey’s colt” (John 12:15) and “garments… blood” (Rev 19:13), set inside the blessing of Judah. John and Matthew cite Zechariah 9:9, not Genesis 49:11, and the vine and wine of Genesis are a picture of plenty, while Revelation’s blood is judgment. A fitting echo only.",
+      "threads": [
+        "seed"
+      ],
+      "era": "goshen-blessings",
+      "canon": "Genesis 49",
+      "order": 261,
+      "mapLabel": "Judah’s colt and garments",
+      "otShort": "Gen 49:11",
+      "ntShort": "John 12:15; Rev 19:13",
+      "notes": [
+        "This connects to the entry and the return of the King of Judah’s line; it is the second line from the blessing of Judah, kept separate from the scepter (Gen 49:10; Rev 5:5)."
+      ],
+      "quotes": [
+        {
+          "text": "“Binding his foal to the vine and his donkey’s colt to the choice vine.”",
+          "cite": "Genesis 49:11"
+        },
+        {
+          "text": "“Sitting on a donkey’s colt!”",
+          "cite": "John 12:15"
+        },
+        {
+          "text": "“He is clothed in a robe dipped in blood.”",
+          "cite": "Revelation 19:13"
+        }
+      ]
+    },
+    {
+      "id": "wait-for-your-salvation",
+      "title": "“I wait for your salvation, O LORD”",
+      "summary": "In the middle of his blessings Jacob breaks off: “I wait for your salvation, O LORD.” When Joseph first appears to him he says, “Now let me die, since I have seen your face and know that you are still alive.” Simeon, “waiting for the consolation of Israel,” takes the child Jesus in his arms and says, “Now you are letting your servant depart in peace… for my eyes have seen your salvation.” The words and the shape are close; no New Testament author cites Genesis 49:18. The Hebrew word for salvation comes from the same root as the name Jesus.",
+      "otRefs": "Gen 49:18; 46:29–30",
+      "otNote": "I wait for your salvation, O LORD. Now let me die, since I have seen your face and know that you are still alive.",
+      "ntRefs": "Luke 2:25–30",
+      "ntNote": "Waiting for the consolation of Israel. Now you are letting your servant depart in peace, according to your word; for my eyes have seen your salvation.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared words “wait,” “salvation,” and “now… depart/die… I have seen,” in the mouth of an old man at the end of his life. Luke does not cite Genesis 49:18, and Jacob sees his son, not the Christ.",
+      "threads": [
+        "seed"
+      ],
+      "era": "goshen-blessings",
+      "canon": "Genesis 49",
+      "order": 262,
+      "mapLabel": "I wait for your salvation",
+      "otShort": "Gen 49:18",
+      "ntShort": "Luke 2:25–30",
+      "notes": [
+        "Genesis 46:30 supplies the second echo (“Now let me die, since I have seen your face”) and is kept in this line, not mapped separately.",
+        "This connects Jacob’s waiting to Simeon’s; it does not point to Christ as a type."
+      ],
+      "quotes": [
+        {
+          "text": "“I wait for your salvation, O LORD.”",
+          "cite": "Genesis 49:18"
+        },
+        {
+          "text": "“For my eyes have seen your salvation.”",
+          "cite": "Luke 2:30"
+        }
+      ]
+    },
+    {
+      "id": "shepherd-stone-of-israel",
+      "title": "“The Shepherd, the Stone of Israel”",
+      "summary": "Of Joseph, Jacob says that his arms were made agile “by the hands of the Mighty One of Jacob (from there is the Shepherd, the Stone of Israel).” In the New Testament Christ is “a living stone rejected by men but in the sight of God chosen and precious,” the stone the builders rejected, and “the chief Shepherd.” The two titles together are a fitting echo; no New Testament author cites Genesis 49:24, and the ESV footnotes another reading (“by the name of the Shepherd”).",
+      "otRefs": "Gen 49:22–24",
+      "otNote": "His bow remained unmoved; his arms were made agile by the hands of the Mighty One of Jacob (from there is the Shepherd, the Stone of Israel).",
+      "ntRefs": "1 Pet 2:4–8; 5:4",
+      "ntNote": "A living stone rejected by men but in the sight of God chosen and precious. The stone that the builders rejected has become the cornerstone. The chief Shepherd.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the pair of titles, Shepherd and Stone, both used of Christ in 1 Peter. The New Testament stone passages cite Psalm 118 and Isaiah 28, not Genesis 49:24, and the ESV footnote offers another way to read the clause. Some interpreters read the titles as names of the Messiah; labeled Suggestive.",
+      "threads": [
+        "christophany"
+      ],
+      "era": "goshen-blessings",
+      "canon": "Genesis 49",
+      "order": 263,
+      "mapLabel": "Shepherd and Stone of Israel",
+      "otShort": "Gen 49:24",
+      "ntShort": "1 Pet 2:4; 5:4",
+      "notes": [
+        "This connects to the Shepherd of Gen 48:15 and to the rejected-and-exalted Joseph of this chapter, where the text itself names the Mighty One who sustained him.",
+        "Joseph being “set apart from his brothers” (49:26) is noted, not mapped."
+      ],
+      "quotes": [
+        {
+          "text": "“From there is the Shepherd, the Stone of Israel.”",
+          "cite": "Genesis 49:24"
+        },
+        {
+          "text": "“The stone that the builders rejected has become the cornerstone.”",
+          "cite": "1 Peter 2:7"
+        }
+      ]
+    },
+    {
+      "id": "joseph-bones-faith",
+      "title": "By faith Joseph gave directions about his bones",
+      "summary": "Joseph tells his brothers, “God will surely visit you, and you shall carry up my bones from here,” and he makes the sons of Israel swear it. Hebrews names it as an act of faith: “By faith Joseph, at the end of his life, made mention of the exodus of the Israelites and gave directions concerning his bones.” It is a pattern of faith in God’s promise, not a picture of Christ.",
+      "otRefs": "Gen 50:24–26",
+      "otNote": "God will surely visit you, and you shall carry up my bones from here. So Joseph died, being 110 years old.",
+      "ntRefs": "Heb 11:22",
+      "ntNote": "By faith Joseph, at the end of his life, made mention of the exodus of the Israelites and gave directions concerning his bones.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11:22 names this directly. It is a pattern of faith in God’s promise of the land and the exodus, not a type of Christ.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "goshen-blessings",
+      "canon": "Genesis 50",
+      "order": 264,
+      "mapLabel": "Joseph’s bones",
+      "otShort": "Gen 50:25",
+      "ntShort": "Heb 11:22",
+      "notes": [
+        "Genesis ends with Joseph in a coffin in Egypt (50:26), looking ahead to the exodus and the land sworn to Abraham, Isaac, and Jacob. The study moves to Exodus."
+      ],
+      "quotes": [
+        {
+          "text": "“God will surely visit you, and you shall carry up my bones from here.”",
+          "cite": "Genesis 50:25"
+        },
+        {
+          "text": "“By faith Joseph, at the end of his life, made mention of the exodus of the Israelites and gave directions concerning his bones.”",
+          "cite": "Hebrews 11:22"
+        }
+      ]
+    },
+    {
+      "id": "god-will-visit-his-people",
+      "title": "“God will visit you”",
+      "summary": "Joseph’s last word is that God “will visit you and bring you up out of this land to the land that he swore to Abraham, to Isaac, and to Jacob.” Zechariah sings, “Blessed be the Lord God of Israel, for he has visited and redeemed his people… the oath that he swore to our father Abraham,” and the crowd says of Jesus, “God has visited his people!” The words are a close echo of Genesis 50:24; no New Testament author cites it.",
+      "otRefs": "Gen 50:24–25",
+      "otNote": "God will visit you and bring you up out of this land to the land that he swore to Abraham, to Isaac, and to Jacob.",
+      "ntRefs": "Luke 1:68, 72–73; 7:16",
+      "ntNote": "He has visited and redeemed his people. The oath that he swore to our father Abraham. God has visited his people!",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared wording “visited” and “the oath that he swore to Abraham,” with redemption from bondage in both. Luke does not cite Genesis 50:24, and the same “visit” language appears at the exodus (Exod 3:16) before it appears in Luke.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "goshen-blessings",
+      "canon": "Genesis 50",
+      "order": 265,
+      "mapLabel": "God will visit you",
+      "otShort": "Gen 50:24",
+      "ntShort": "Luke 1:68; 7:16",
+      "notes": [
+        "This connects Joseph’s promise to Zechariah’s song. It does not treat Joseph’s bones as a type of Christ."
+      ],
+      "quotes": [
+        {
+          "text": "“God will visit you and bring you up out of this land to the land that he swore to Abraham, to Isaac, and to Jacob.”",
+          "cite": "Genesis 50:24"
+        },
+        {
+          "text": "“He has visited and redeemed his people.”",
+          "cite": "Luke 1:68"
+        }
       ]
     }
   ],
@@ -3864,6 +4709,156 @@
     {
       "from": "rachel-bethlehem",
       "to": "judah-scepter"
+    },
+    {
+      "from": "jacobs-ladder",
+      "to": "bethel-gate-door",
+      "dashed": true
+    },
+    {
+      "from": "one-door",
+      "to": "bethel-gate-door",
+      "dashed": true
+    },
+    {
+      "from": "esau-seeks-blessing",
+      "to": "esau-embraces-jacob",
+      "dashed": true
+    },
+    {
+      "from": "peniel-face-to-face",
+      "to": "esau-embraces-jacob",
+      "dashed": true
+    },
+    {
+      "from": "rachel-bethlehem",
+      "to": "benjamin-right-hand",
+      "dashed": true
+    },
+    {
+      "from": "rachel-bethlehem",
+      "to": "joseph-hated-sold"
+    },
+    {
+      "from": "joseph-hated-sold",
+      "to": "come-let-us-kill-him",
+      "dashed": true
+    },
+    {
+      "from": "joseph-hated-sold",
+      "to": "reign-over-us",
+      "dashed": true
+    },
+    {
+      "from": "joseph-hated-sold",
+      "to": "sold-for-silver-by-judah",
+      "dashed": true
+    },
+    {
+      "from": "judah-born",
+      "to": "judah-tamar-perez"
+    },
+    {
+      "from": "judah-tamar-perez",
+      "to": "judah-scepter"
+    },
+    {
+      "from": "joseph-hated-sold",
+      "to": "lord-with-joseph"
+    },
+    {
+      "from": "with-you",
+      "to": "lord-with-joseph"
+    },
+    {
+      "from": "lord-with-joseph",
+      "to": "joseph-ruler-egypt"
+    },
+    {
+      "from": "joseph-ruler-egypt",
+      "to": "go-to-joseph",
+      "dashed": true
+    },
+    {
+      "from": "joseph-ruler-egypt",
+      "to": "bow-the-knee",
+      "dashed": true
+    },
+    {
+      "from": "go-to-joseph",
+      "to": "joseph-made-known"
+    },
+    {
+      "from": "joseph-hated-sold",
+      "to": "joseph-made-known"
+    },
+    {
+      "from": "joseph-ruler-egypt",
+      "to": "joseph-made-known"
+    },
+    {
+      "from": "joseph-made-known",
+      "to": "god-sent-to-preserve-life"
+    },
+    {
+      "from": "joseph-made-known",
+      "to": "i-am-joseph-whom-you-sold",
+      "dashed": true
+    },
+    {
+      "from": "sold-for-silver-by-judah",
+      "to": "judah-offers-himself",
+      "dashed": true
+    },
+    {
+      "from": "judah-born",
+      "to": "judah-offers-himself"
+    },
+    {
+      "from": "ram-in-his-place",
+      "to": "judah-offers-himself",
+      "dashed": true
+    },
+    {
+      "from": "judah-offers-himself",
+      "to": "judah-scepter",
+      "dashed": true
+    },
+    {
+      "from": "older-serves-younger",
+      "to": "jacob-blessed-josephs-sons"
+    },
+    {
+      "from": "joseph-made-known",
+      "to": "jacob-blessed-josephs-sons"
+    },
+    {
+      "from": "god-of-bethel",
+      "to": "angel-redeemer-shepherd"
+    },
+    {
+      "from": "angel-redeemer-shepherd",
+      "to": "shepherd-stone-of-israel",
+      "dashed": true
+    },
+    {
+      "from": "judah-scepter",
+      "to": "judah-colt-garments",
+      "dashed": true
+    },
+    {
+      "from": "judah-scepter",
+      "to": "wait-for-your-salvation",
+      "dashed": true
+    },
+    {
+      "from": "god-sent-to-preserve-life",
+      "to": "joseph-bones-faith"
+    },
+    {
+      "from": "joseph-bones-faith",
+      "to": "god-will-visit-his-people",
+      "dashed": true
     }
   ],
   "overviewNodes": [
@@ -3950,7 +4945,7 @@
     {
       "id": "ov-bethel",
       "label": "Blessing, Bethel, and Judah",
-      "detail": "Gen 27–29; Heb 11:20; John 1:51; Matt 1:2"
+      "detail": "Gen 27–29; Heb 11:20; John 1:51; John 10:9; Matt 1:2"
     },
     {
       "id": "ov-peniel",
@@ -3960,12 +4955,27 @@
     {
       "id": "ov-shechem",
       "label": "Jacob’s well and Rachel’s tomb",
-      "detail": "Gen 33–35; John 4; Matt 2:18"
+      "detail": "Gen 33–35; John 4; Luke 15:20; Matt 2:18; Acts 2:33"
     },
     {
-      "id": "ov-abraham",
-      "label": "Judah’s scepter",
-      "detail": "Gen 49:10 — already traced ahead"
+      "id": "ov-joseph",
+      "label": "Joseph sold; Judah and Tamar",
+      "detail": "Gen 36–38; Acts 7:9; Matt 1:3; Matt 21:38"
+    },
+    {
+      "id": "ov-joseph-egypt",
+      "label": "Joseph in Egypt; bread for the earth",
+      "detail": "Gen 39–41; Acts 7:9–10; John 2:5; 6:35; Phil 2:10"
+    },
+    {
+      "id": "ov-joseph-known",
+      "label": "Joseph made known; Judah’s pledge",
+      "detail": "Gen 42–45; Acts 7:11–13; Acts 2:23; John 3:17; 1 Pet 3:18"
+    },
+    {
+      "id": "ov-goshen",
+      "label": "Jacob’s blessings; Joseph’s bones",
+      "detail": "Gen 46–50; Heb 11:21–22; Rev 5:5; Luke 2:30; Luke 1:68"
     }
   ],
   "overviewEdges": [
@@ -4071,9 +5081,24 @@
     },
     {
       "from": "ov-shechem",
-      "to": "ov-abraham",
+      "to": "ov-joseph",
+      "label": "seed line"
+    },
+    {
+      "from": "ov-joseph",
+      "to": "ov-joseph-egypt",
+      "label": "seed line"
+    },
+    {
+      "from": "ov-joseph-egypt",
+      "to": "ov-joseph-known",
+      "label": "seed line"
+    },
+    {
+      "from": "ov-joseph-known",
+      "to": "ov-goshen",
       "label": "seed line"
     }
   ],
-  "patternCount": 103
+  "patternCount": 126
 }
