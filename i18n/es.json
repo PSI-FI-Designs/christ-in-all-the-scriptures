@@ -803,9 +803,9 @@
    "summary": "La formulación es inusual, pues el linaje normalmente corre por el padre. Muchos la han visto cumplida en «nacido de mujer» y en el nacimiento virginal.",
    "otNote": "La descendencia de la mujer.",
    "ntNote": "Nacido de mujer; a menudo unido al nacimiento virginal.",
-   "confidenceNote": "Armoniosa, pero el texto no la afirma.",
+   "confidenceNote": "Una lectura reformada sólida: la Confesión de 1689 habla de la promesa de salvación “por la simiente de la mujer” (7.3), y Gálatas 4:4 dice que Dios envió a su Hijo, “hecho de mujer”.",
    "notes": [
-    "Una lectura armoniosa, que el texto no expresa."
+    "El vínculo con el nacimiento virginal es muy extendido, aunque algunos escritores reformados, como Calvino, leen la simiente de la mujer de modo más amplio y son cautos a la hora de insistir en ello."
    ],
    "quotes": []
   },
@@ -1781,7 +1781,7 @@
    "summary": "Abraham pone la leña del holocausto sobre Isaac, y los dos siguen juntos. Los cristianos han visto desde hace mucho al hijo amado cargando la leña de su propio sacrificio como imagen de Jesús llevando su cruz, aunque ningún autor del Nuevo Testamento traza el vínculo.",
    "otNote": "Abraham tomó la leña del holocausto y la puso sobre Isaac su hijo.",
    "ntNote": "Llevando su cruz, salió al lugar que se llama de la Calavera.",
-   "confidenceNote": "Una lectura muy antigua, pero no declarada en el Nuevo Testamento, por lo que se sostiene con reserva.",
+   "confidenceNote": "Una lectura reformada sólida: Matthew Henry, John Gill y John Trapp leen a Isaac llevando la leña como un tipo de Cristo que lleva su propia cruz (Jn 19:17).",
    "notes": [],
    "quotes": [
     "“Y tomó Abraham la leña del holocausto, y púsola sobre Isaac su hijo”.",
@@ -2248,7 +2248,7 @@
    "summary": "Es Judá quien dice: “¿Qué provecho el que matemos á nuestro hermano y encubramos su muerte? Venid, y vendámosle á los Ismaelitas… que nuestro hermano es nuestra carne”, y José es vendido por veinte piezas de plata. En los Evangelios, Judas (la forma griega del nombre Judá) entrega a Jesús por treinta piezas de plata y dice: “Yo he pecado entregando la sangre inocente”. El punto de contacto es real, pero los detalles difieren y ningún autor del Nuevo Testamento cita Génesis 37.",
    "otNote": "¿Qué provecho hay en que matemos a nuestro hermano y encubramos su sangre? Venid, y vendámosle a los ismaelitas, que nuestro hermano es nuestra carne. Vendieron a José por veinte piezas de plata.",
    "ntNote": "Judas fue a los príncipes de los sacerdotes y dijo: ¿Qué me queréis dar, y yo os lo entregaré? Y ellos le señalaron treinta piezas de plata. Yo he pecado entregando la sangre inocente.",
-   "confidenceNote": "El punto de contacto es un hermano vendido por plata por un hombre llamado Judá/Judas, y las palabras compartidas “sangre” y “plata”. Pero las cantidades difieren (veinte siclos, treinta piezas), Mateo cita a Zacarías y Jeremías, no Génesis, y ningún autor del Nuevo Testamento traza el vínculo.",
+   "confidenceNote": "Una lectura reformada sólida: Matthew Henry traza la semejanza de forma directa (José vendido por Judá por veinte piezas, Jesús por Judas por treinta), y John Gill también lo señala.",
    "notes": [
     "El nombre de Judá pasa a la línea de Cristo (Gén 38; Mt 1:3), así que el Judá que vende a su hermano es también antepasado del que es vendido. Esa ironía se anota, sin insistir en ella.",
     "Éxodo 21:32 fija treinta siclos como precio de un esclavo; Génesis da veinte. Las cifras no coinciden, y no se traza ningún vínculo a partir de ellas."
@@ -2541,7 +2541,7 @@
    "tree-of-life": "9802f83534",
    "proto-seed": "2b372defc9",
    "heel-head": "21c14799cc",
-   "seed-of-woman": "48d8e9f071",
+   "seed-of-woman": "46bde7cebf",
    "satan-crushed": "39c36cf143",
    "garments-christ": "50fea649a2",
    "skins-sacrifice": "2854a516f1",
@@ -2608,7 +2608,7 @@
    "well-in-wilderness": "c25e638fe2",
    "only-son-loved": "db9a5d8e40",
    "third-day-received-back": "928f9ecc3f",
-   "isaac-carries-wood": "483be5f449",
+   "isaac-carries-wood": "acbc9f46de",
    "lamb-provided": "b235c48dc2",
    "ram-in-his-place": "8c5bd11b54",
    "mount-of-the-lord": "60cdba5b16",
@@ -2641,7 +2641,7 @@
    "joseph-hated-sold": "1c447f441b",
    "come-let-us-kill-him": "83f2dafa71",
    "reign-over-us": "82d28d794d",
-   "sold-for-silver-by-judah": "657045e79d",
+   "sold-for-silver-by-judah": "f8b708d057",
    "judah-tamar-perez": "7a8e0e644a",
    "lord-with-joseph": "8e359b07c2",
    "joseph-ruler-egypt": "6f88e0efb7",

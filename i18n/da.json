@@ -803,9 +803,9 @@
    "summary": "Formuleringen er usædvanlig, da slægtskab normalt går gennem faderen. Mange har set den opfyldt i »født af en kvinde« og i jomfrufødslen.",
    "otNote": "Kvindens afkom.",
    "ntNote": "Født af en kvinde; ofte knyttet til jomfrufødslen.",
-   "confidenceNote": "Smuk, men ikke udtrykt i teksten.",
+   "confidenceNote": "En stærk reformert læsning: den baptistiske London-bekendelse af 1689 taler om løftet om frelse »ved kvindens afkom« (7.3), og Galaterbrevet 4:4 siger, at Gud udsendte sin Søn, »født af en Kvinde«.",
    "notes": [
-    "En smuk læsning, som teksten ikke selv udtaler."
+    "Forbindelsen til jomfrufødslen er udbredt, skønt nogle reformerte forfattere, som Calvin, læser kvindens afkom mere bredt og er forsigtige med at presse den."
    ],
    "quotes": []
   },
@@ -1788,7 +1788,7 @@
    "summary": "Abraham lægger brændofferets ved på Isak, og de to går videre sammen. Kristne har længe set den elskede søn, der bærer veddet til sit eget offer, som et billede på Jesus, der bærer sit kors, selv om ingen forfatter i Det Nye Testamente drager forbindelsen.",
    "otNote": "Abraham tog veddet til brændofferet og lagde det på Isak, sin søn.",
    "ntNote": "Han bar selv sit kors og gik ud til det såkaldte Hovedskalsted.",
-   "confidenceNote": "En meget gammel læsning, men ikke udtalt i Det Nye Testamente, så den holdes løst.",
+   "confidenceNote": "En stærk reformert læsning: Matthew Henry, John Gill og John Trapp læser alle Isak, der bærer veddet, som et forbillede på Kristus, der bærer sit eget kors (Joh 19:17).",
    "notes": [],
    "quotes": [
     "»Og Abraham tog Veddet til Brændofferet og lagde paa Isak, sin Søn«",
@@ -2255,7 +2255,7 @@
    "summary": "Det er Juda, der siger: »Hvad gavner det, om vi ihjelslaa vor Broder og dølge hans Blod? Kommer og lader os sælge ham til Ismaeliterne … thi han er vor Broder, vort Kød«, og Josef bliver solgt for tyve sekel sølv. I evangelierne forråder Judas (den græske form af navnet Juda) Jesus for tredive sølvpenge og siger: »Jeg har syndet, idet jeg forraadte uskyldigt Blod.« Bindeleddet er virkeligt, men detaljerne er forskellige, og ingen forfatter i Det Nye Testamente citerer 1 Mosebog 37.",
    "otNote": "Hvad gavner det, om vi ihjelslå vor broder og dølge hans blod? Kommer og lader os sælge ham til ismaeliterne, thi han er vor broder, vort kød. De solgte Josef for tyve sekel sølv.",
    "ntNote": "Judas gik til ypperstepræsterne og sagde: Hvad ville I give mig, så skal jeg forråde ham til eder? De betalte ham tredive sølvpenge. Jeg har syndet, idet jeg forrådte uskyldigt blod.",
-   "confidenceNote": "Bindeleddet er en broder solgt for sølv af en mand ved navn Juda/Judas og de fælles ord »blod« og »sølv«. Men beløbene er forskellige (tyve sekel, tredive sølvpenge), Matthæus citerer Zakarias og Jeremias og ikke 1 Mosebog, og ingen forfatter i Det Nye Testamente drager forbindelsen.",
+   "confidenceNote": "En stærk reformert læsning: Matthew Henry drager ligheden direkte (Josef solgt af Juda for tyve stykker, Jesus af Judas for tredive), og John Gill nævner den også.",
    "notes": [
     "Judas navn føres ind i Kristi slægtslinje (1 Mos 38; Matt 1:3), så den Juda, der sælger sin broder, er også stamfader til ham, der bliver solgt. Den ironi er noteret, ikke presset.",
     "2 Mosebog 21:32 fastsætter tredive sekel som prisen for en træl; 1 Mosebog nævner tyve. Tallene passer ikke sammen, og der drages ingen forbindelse ud fra dem."
@@ -2553,7 +2553,7 @@
    "tree-of-life": "9802f83534",
    "proto-seed": "2b372defc9",
    "heel-head": "21c14799cc",
-   "seed-of-woman": "48d8e9f071",
+   "seed-of-woman": "46bde7cebf",
    "satan-crushed": "39c36cf143",
    "garments-christ": "50fea649a2",
    "skins-sacrifice": "2854a516f1",
@@ -2620,7 +2620,7 @@
    "well-in-wilderness": "c25e638fe2",
    "only-son-loved": "db9a5d8e40",
    "third-day-received-back": "928f9ecc3f",
-   "isaac-carries-wood": "483be5f449",
+   "isaac-carries-wood": "acbc9f46de",
    "lamb-provided": "b235c48dc2",
    "ram-in-his-place": "8c5bd11b54",
    "mount-of-the-lord": "60cdba5b16",
@@ -2653,7 +2653,7 @@
    "joseph-hated-sold": "1c447f441b",
    "come-let-us-kill-him": "83f2dafa71",
    "reign-over-us": "82d28d794d",
-   "sold-for-silver-by-judah": "657045e79d",
+   "sold-for-silver-by-judah": "f8b708d057",
    "judah-tamar-perez": "7a8e0e644a",
    "lord-with-joseph": "8e359b07c2",
    "joseph-ruler-egypt": "6f88e0efb7",
