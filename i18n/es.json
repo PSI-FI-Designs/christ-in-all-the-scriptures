@@ -112,7 +112,7 @@
   "title": "Cristo en todas las Escrituras",
   "subtitle": "Un mapa tipológico",
   "summary": "Un mapa vivo de tipos, motivos y prefiguraciones de Cristo, desde el Génesis en adelante, con anclas en el Antiguo Testamento, cumplimientos en el Nuevo Testamento y una etiqueta honesta de confianza en cada vínculo. Un estudio bautista reformado de 1689, actualizado a medida que avanzamos.",
-  "asOfNote": "Al 3 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–23, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, el juicio de Sodoma y el rescate de Lot, el nacimiento de Isaac, el cordero que Dios provee en Moriah y el juramento de Abraham, con el cetro de Judá ya trazado de antemano. El estudio continúa con una esposa para Isaac en Génesis 24.",
+  "asOfNote": "Al 4 de diciembre de 2026, hora del Este, el mapa abarca Génesis 1–26, incluidos Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, el juicio de Sodoma y el rescate de Lot, el cordero que Dios provee en Moriah, una esposa para Isaac, Jacob y Esaú, y el juramento renovado a Isaac, con el cetro de Judá ya trazado de antemano. El estudio continúa con la bendición de Jacob y Betel en Génesis 27–28.",
   "quote": {
    "text": "en todas las Escrituras lo que de él decían."
   },
@@ -145,8 +145,9 @@
   "babel-abram": "Babel, Abram y Melquisedec (Gén 10–14)",
   "abraham-covenant": "Fe, Agar y circuncisión (Gén 15–17)",
   "mamre-sodom": "Mamre, Sodoma y Gerar (Gén 18–20)",
-  "promised-seed": "La simiente prometida (Gén 22, 49)",
-  "moriah-machpelah": "Isaac, Moriah y Macpela (Gén 21–23)"
+  "promised-seed": "La simiente prometida (Gén 49)",
+  "moriah-machpelah": "Isaac, Moriah y Macpela (Gén 21–23)",
+  "isaac-rebekah": "Rebeca, Jacob y Esaú (Gén 24–26)"
  },
  "threads": {
   "word-light": {
@@ -163,7 +164,7 @@
   },
   "bride": {
    "label": "Esposa",
-   "traces": "Eva del costado de Adán, y la iglesia como esposa de Cristo."
+   "traces": "Eva del costado de Adán, la esposa buscada para Isaac, y la iglesia como esposa de Cristo."
   },
   "seed": {
    "label": "Simiente / conflicto con la serpiente",
@@ -274,6 +275,10 @@
   "ov-moriah": {
    "label": "Isaac, Moriah y el cordero",
    "detail": "Gén 21–23; Gál 4; Heb 11; Ro 8:32"
+  },
+  "ov-rebekah": {
+   "label": "Una esposa para Isaac; Jacob y Esaú",
+   "detail": "Gén 24–26; Ro 9; Heb 11:9; Heb 12"
   }
  },
  "edgeLabels": {
@@ -281,7 +286,8 @@
   "rest": "reposo",
   "new creation": "nueva creación",
   "seed line": "línea de la simiente",
-  "days of Noah and Lot": "días de Noé y de Lot"
+  "days of Noah and Lot": "días de Noé y de Lot",
+  "bride": "esposa"
  },
  "words": {
   "Adam": "Adán",
@@ -1806,7 +1812,7 @@
    "summary": "Después de la ofrenda, el ángel de Jehová dice: “Por mí mismo he jurado”, y promete bendecir y multiplicar la descendencia de Abraham. Hebreos dice que Dios juró por sí mismo porque no tenía a nadie mayor, y así dio a los herederos de la promesa dos cosas inmutables a las que aferrarse. El cántico de Zacarías nombra el mismo juramento.",
    "otNote": "Por mí mismo he jurado, dice Jehová; de cierto te bendeciré y multiplicaré tu descendencia.",
    "ntNote": "Juró por sí mismo, diciendo: “De cierto te bendeciré y te multiplicaré”; el juramento que juró a nuestro padre Abraham.",
-   "confidenceNote": "Hebreos 6:13–14 y Lucas 1:73 apuntan ambos a este juramento.",
+   "confidenceNote": "Hebreos 6:13–14 y Lucas 1:73 conectan ambos con este juramento.",
    "notes": [
     "La promesa complementaria de Génesis 22:18 se traza aparte como la simiente de Abraham."
    ],
@@ -1829,13 +1835,131 @@
     "“Peregrino y advenedizo soy entre vosotros; dadme heredad de sepultura con vosotros”.",
     "“Empero deseaban la mejor, es á saber, la celestial”."
    ]
+  },
+  "bride-for-the-son": {
+   "title": "Una esposa buscada para el hijo amado",
+   "mapLabel": "Una esposa para el hijo",
+   "summary": "Abraham envía lejos a su siervo de confianza para traer una esposa para Isaac, y Jehová lo guía hasta Rebeca junto al pozo. Ella es llevada a casa, e Isaac la ama. Pablo habla de la iglesia desposada con Cristo como una virgen pura, y Apocalipsis canta las bodas del Cordero. Una imagen apropiada; el Nuevo Testamento no cita Génesis 24.",
+   "otNote": "Toma mujer para mi hijo Isaac; sea mujer del hijo de tu señor, como lo ha dicho Jehová; y la amó.",
+   "ntNote": "Os he desposado con un marido, para presentaros como una virgen pura a Cristo; Cristo amó a la iglesia; han venido las bodas del Cordero.",
+   "confidenceNote": "El tema de la esposa va desde Eva hasta la iglesia, y este capítulo encaja bien en él, pero ningún autor del Nuevo Testamento cita Génesis 24.",
+   "notes": [
+    "Leer al siervo sin nombre como figura del Espíritu Santo es una antigua aplicación devocional, no declarada en la Escritura, por lo que no se traza como vínculo."
+   ],
+   "quotes": [
+    "“Irás á mi tierra y á mi parentela, y tomarás mujer para mi hijo Isaac”.",
+    "“Os he desposado á un marido, para presentaros como una virgen pura á Cristo”."
+   ]
+  },
+  "i-will-go": {
+   "title": "“Sí, iré”: amar a un esposo aún no visto",
+   "mapLabel": "“Sí, iré”",
+   "summary": "Cuando le preguntan: “¿Irás tú con este varón?”, Rebeca responde: “Sí, iré”, y deja la casa de su padre por un esposo al que nunca ha visto. Pedro escribe de creyentes que aman a Cristo sin haberlo visto. Una imagen apropiada de la fe, no una cita del Nuevo Testamento.",
+   "otNote": "¿Irás tú con este varón? Sí, iré.",
+   "ntNote": "Aunque no lo habéis visto, lo amáis; aunque ahora no lo veis, creéis en él.",
+   "confidenceNote": "Una imagen apropiada de la fe, pero el Nuevo Testamento no la saca de Génesis 24.",
+   "notes": [
+    "El Salmo 45:10–11, el salmo de la boda real, llama a la esposa a olvidar la casa de su padre por el rey."
+   ],
+   "quotes": [
+    "“¿Irás tú con este varón? Y ella respondió: Sí, iré”.",
+    "“Al cual, no habiendo visto, le amáis”."
+   ]
+  },
+  "heir-of-all": {
+   "title": "Heredero de todo lo que tiene su padre",
+   "mapLabel": "Heredero de todo",
+   "summary": "El siervo cuenta a la familia de Rebeca que Abraham ha dado a Isaac todo lo que tiene, y antes de morir Abraham hace exactamente eso, despidiendo a sus otros hijos con dones. Juan dice que el Padre ama al Hijo y todas las cosas dio en su mano, y Hebreos llama al Hijo heredero de todo.",
+   "otNote": "Le ha dado todo cuanto tiene; Abraham dio todo cuanto tenía a Isaac.",
+   "ntNote": "El Padre ama al Hijo, y todas las cosas dio en su mano; heredero de todo.",
+   "confidenceNote": "La redacción es parecida, pero ningún autor del Nuevo Testamento cita Génesis 24 o 25 para ello.",
+   "notes": [
+    "Compárese Gálatas 4:30: el hijo de la sierva no será heredero con el hijo de la libre."
+   ],
+   "quotes": [
+    "“Y Abraham dió todo cuanto tenía á Isaac”.",
+    "“El Padre ama al Hijo, y todas las cosas dió en su mano”."
+   ]
+  },
+  "older-serves-younger": {
+   "title": "El mayor servirá al menor: elección por gracia",
+   "mapLabel": "El mayor sirve al menor",
+   "summary": "Jehová responde a la oración de Isaac por Rebeca, que era estéril, y antes de que nazcan los mellizos dice que el mayor servirá al menor. Pablo cita esta palabra para mostrar que el propósito de Dios conforme a la elección permanece, no por las obras sino por el que llama, en la línea de la que viene el Cristo.",
+   "otNote": "Dos naciones hay en tu seno; el mayor servirá al menor.",
+   "ntNote": "No habiendo aún nacido, ni habiendo hecho aún ni bien ni mal, no por las obras sino por el que llama; el mayor servirá al menor.",
+   "confidenceNote": "Pablo cita Génesis 25:23 en Romanos 9:12, y Malaquías 1:2–3 en Romanos 9:13.",
+   "notes": [
+    "La Confesión de 1689 (3.5) enseña la elección por la libre gracia de Dios, sin nada en la criatura como condición o causa que lo moviera a ello."
+   ],
+   "quotes": [
+    "“El mayor servirá al menor”.",
+    "“No por las obras sino por el que llama”."
+   ]
+  },
+  "birthright-despised": {
+   "title": "Esaú vende su primogenitura",
+   "mapLabel": "Primogenitura vendida",
+   "summary": "Esaú llega hambriento y vende su primogenitura a Jacob por pan y un guisado de lentejas. Hebreos lo nombra como advertencia: que nadie sea profano como Esaú, que por una sola comida vendió su primogenitura y después no pudo recuperar la bendición.",
+   "otNote": "¿Para qué me servirá la primogenitura? Así menospreció Esaú la primogenitura.",
+   "ntNote": "Profano como Esaú, que por una vianda vendió su primogenitura; después fue rechazado.",
+   "confidenceNote": "Hebreos 12:16–17 nombra directamente este suceso. Es un patrón de advertencia, más que una imagen de Cristo.",
+   "notes": [
+    "Pocos versículos después, Hebreos dice que los creyentes se han acercado a la congregación de los primogénitos inscritos en los cielos (Heb 12:23)."
+   ],
+   "quotes": [
+    "“Así menospreció Esaú la primogenitura”.",
+    "“Profano, como Esaú, que por una vianda vendió su primogenitura”."
+   ]
+  },
+  "oath-renewed-isaac": {
+   "title": "El juramento renovado a Isaac",
+   "mapLabel": "Juramento renovado a Isaac",
+   "summary": "Jehová se aparece a Isaac y promete confirmar el juramento que juró a Abraham, incluida la bendición de todas las naciones en su simiente. Hebreos nombra a Isaac como heredero de la misma promesa, y Hechos y Gálatas aplican esa promesa a Cristo.",
+   "otNote": "Confirmaré el juramento que juré a Abraham tu padre; en tu simiente serán benditas todas las naciones de la tierra.",
+   "ntNote": "Morando en tiendas con Isaac y Jacob, herederos de la misma promesa; a tu simiente, la cual es Cristo.",
+   "confidenceNote": "Hebreos 11:9 nombra a Isaac como heredero de la misma promesa. Hechos 3:25 cita la promesa de Génesis 22:18, que Génesis 26:4 repite a Isaac.",
+   "notes": [
+    "Esto continúa el juramento que Dios juró por sí mismo en Génesis 22."
+   ],
+   "quotes": [
+    "“Confirmaré el juramento que juré á Abraham tu padre”.",
+    "“Morando en cabañas con Isaac y Jacob, herederos juntamente de la misma promesa”."
+   ]
+  },
+  "with-you": {
+   "title": "“No temas, que yo soy contigo”",
+   "mapLabel": "“Yo soy contigo”",
+   "summary": "Jehová dice a Isaac: “No temas, que yo soy contigo”, y hasta Abimelec ve que Jehová está con él. La promesa de la presencia de Dios está en el corazón del pacto, y Mateo abre y cierra su Evangelio con ella: Emmanuel, Dios con nosotros, y “yo estoy con vosotros todos los días”.",
+   "otNote": "No temas, que yo soy contigo y te bendeciré; hemos visto que Jehová es contigo.",
+   "ntNote": "Emmanuel, que quiere decir Dios con nosotros; yo estoy con vosotros todos los días, hasta el fin del mundo.",
+   "confidenceNote": "Una lectura sólida del pacto: la promesa de la presencia de Dios se cumple en Emmanuel. El Nuevo Testamento no cita Génesis 26 en sí.",
+   "notes": [],
+   "quotes": [
+    "“No temas, que yo soy contigo”.",
+    "“He aquí, yo estoy con vosotros todos los días, hasta el fin del mundo”."
+   ]
+  },
+  "wells-room": {
+   "title": "Los pozos de Isaac: Jehová nos ha hecho ensanchar",
+   "mapLabel": "Jehová dio anchura",
+   "summary": "Isaac vuelve a abrir los pozos que cavó su padre y que los filisteos habían cegado. Prefiere seguir adelante antes que pelear, hasta que abre un pozo por el que nadie riñe y lo llama Rehoboth: “ahora nos ha hecho ensanchar Jehová”. Jesús promete un agua que será una fuente que salte para vida eterna. Una imagen apropiada, no una cita del Nuevo Testamento.",
+   "otNote": "Isaac volvió a abrir los pozos de su padre; ahora nos ha hecho ensanchar Jehová, y fructificaremos en la tierra.",
+   "ntNote": "El agua que yo le daré será en él una fuente de agua que salte para vida eterna.",
+   "confidenceNote": "Una imagen apropiada del agua viva, pero el Nuevo Testamento no vincula Génesis 26 con Cristo.",
+   "notes": [
+    "Compañero del pozo que Dios mostró a Agar en Génesis 21."
+   ],
+   "quotes": [
+    "“Porque ahora nos ha hecho ensanchar Jehová, y fructificaremos en la tierra”.",
+    "“El agua que yo le daré, será en él una fuente de agua que salte para vida eterna”."
+   ]
   }
  },
  "_src": {
-  "about": "6c8bab3d27",
-  "asOfNote": "ffac007ed2",
+  "about": "26457f6138",
+  "asOfNote": "4b32f919cd",
   "summary": "1842baf56d",
-  "structure": "827ca4c2bf",
+  "structure": "240cf13b5f",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -1918,9 +2042,17 @@
    "ram-in-his-place": "8c5bd11b54",
    "mount-of-the-lord": "60cdba5b16",
    "faith-shown-offering": "4303bab344",
-   "oath-by-himself": "f57393271d",
+   "oath-by-himself": "acc184a91e",
    "abrahamic-seed": "1fc9e305ae",
    "stranger-grave": "7c791f352f",
+   "bride-for-the-son": "2ccafa7bf7",
+   "i-will-go": "428aebb858",
+   "heir-of-all": "40b4b26216",
+   "older-serves-younger": "2e06e67e71",
+   "birthright-despised": "fd83ed82fc",
+   "oath-renewed-isaac": "5c1e08d5f8",
+   "with-you": "31ffc96dd5",
+   "wells-room": "18b70ae6dc",
    "judah-scepter": "49e8e94d1f"
   }
  }

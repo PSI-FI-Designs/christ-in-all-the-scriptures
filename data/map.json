@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "December 3, 2026",
-  "asOfNote": "As of December 3, 2026, Eastern Time, the map covers Genesis 1–23, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the birth of Isaac, the lamb God provides on Moriah, and Abraham’s oath, with Judah’s scepter already traced ahead. The study continues with a bride for Isaac in Genesis 24.",
-  "coverage": "Genesis 1–23",
+  "asOf": "December 4, 2026",
+  "asOfNote": "As of December 4, 2026, Eastern Time, the map covers Genesis 1–26, including Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the lamb God provides on Moriah, a bride for Isaac, Jacob and Esau, and the oath renewed to Isaac, with Judah’s scepter already traced ahead. The study continues with Jacob’s blessing and Bethel in Genesis 27–28.",
+  "coverage": "Genesis 1–26",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -35,7 +35,7 @@
     {
       "id": "bride",
       "label": "Bride",
-      "traces": "Eve from Adam’s side, and the church as the bride of Christ."
+      "traces": "Eve from Adam’s side, the bride sought for Isaac, and the church as the bride of Christ."
     },
     {
       "id": "seed",
@@ -100,6 +100,7 @@
     "abraham-covenant": "Faith, Hagar & circumcision (Gen 15–17)",
     "mamre-sodom": "Mamre, Sodom & Gerar (Gen 18–20)",
     "moriah-machpelah": "Isaac, Moriah & Machpelah (Gen 21–23)",
+    "isaac-rebekah": "Rebekah, Jacob & Esau (Gen 24–26)",
     "promised-seed": "Promised seed (Gen 49)"
   },
   "confidence": {
@@ -2628,7 +2629,7 @@
       "ntRefs": "Heb 6:13–18; Luke 1:72–73",
       "ntNote": "He swore by himself, saying, “Surely I will bless you and multiply you”; the oath that he swore to our father Abraham.",
       "confidence": "explicit",
-      "confidenceNote": "Hebrews 6:13–14 and Luke 1:73 both point back to this oath.",
+      "confidenceNote": "Hebrews 6:13–14 and Luke 1:73 both connect back to this oath.",
       "threads": [
         "seed",
         "covenant"
@@ -2713,6 +2714,270 @@
       ],
       "notes": [
         "Genesis 22:23 names Rebekah, whose story begins in Genesis 24."
+      ]
+    },
+    {
+      "id": "bride-for-the-son",
+      "title": "A bride sought for the beloved son",
+      "summary": "Abraham sends his trusted servant far away to bring a bride for Isaac, and the LORD leads him to Rebekah at the well. She is brought home, and Isaac loves her. Paul speaks of the church betrothed to Christ as a pure virgin, and Revelation sings of the marriage of the Lamb. A fitting picture; the New Testament does not cite Genesis 24.",
+      "otRefs": "Gen 24:1–4, 10–27, 51, 67",
+      "otNote": "Take a wife for my son Isaac; let her be the wife of your master’s son, as the LORD has spoken; he loved her.",
+      "ntRefs": "2 Cor 11:2; Eph 5:25–27; Rev 19:7",
+      "ntNote": "I betrothed you to one husband, to present you as a pure virgin to Christ; Christ loved the church; the marriage of the Lamb has come.",
+      "confidence": "suggestive",
+      "confidenceNote": "The bride theme runs from Eve to the church, and this chapter fits it well, but no New Testament author cites Genesis 24.",
+      "threads": [
+        "bride"
+      ],
+      "era": "isaac-rebekah",
+      "canon": "Genesis 24",
+      "order": 226,
+      "mapLabel": "A bride for the son",
+      "otShort": "Gen 24:4, 67",
+      "ntShort": "2 Cor 11:2; Rev 19:7",
+      "quotes": [
+        {
+          "text": "“Go to my country and to my kindred, and take a wife for my son Isaac.”",
+          "cite": "Genesis 24:4"
+        },
+        {
+          "text": "“I betrothed you to one husband, to present you as a pure virgin to Christ.”",
+          "cite": "2 Corinthians 11:2"
+        }
+      ],
+      "notes": [
+        "Reading the unnamed servant as a picture of the Holy Spirit is an old devotional application, not stated in Scripture, so it is not mapped as a link."
+      ]
+    },
+    {
+      "id": "i-will-go",
+      "title": "“I will go”: loving a bridegroom not yet seen",
+      "summary": "Asked, “Will you go with this man?” Rebekah answers, “I will go,” and leaves her father’s house for a bridegroom she has never seen. Peter writes of believers who love Christ though they have not seen him. A fitting picture of faith, not a New Testament citation.",
+      "otRefs": "Gen 24:54–61, 63–67",
+      "otNote": "Will you go with this man? I will go.",
+      "ntRefs": "1 Pet 1:8",
+      "ntNote": "Though you have not seen him, you love him; though you do not now see him, you believe in him.",
+      "confidence": "suggestive",
+      "confidenceNote": "A fitting picture of faith, but the New Testament does not draw it from Genesis 24.",
+      "threads": [
+        "bride"
+      ],
+      "era": "isaac-rebekah",
+      "canon": "Genesis 24",
+      "order": 227,
+      "mapLabel": "“I will go”",
+      "otShort": "Gen 24:58",
+      "ntShort": "1 Pet 1:8",
+      "quotes": [
+        {
+          "text": "“Will you go with this man?” She said, “I will go.”",
+          "cite": "Genesis 24:58"
+        },
+        {
+          "text": "“Though you have not seen him, you love him.”",
+          "cite": "1 Peter 1:8"
+        }
+      ],
+      "notes": [
+        "Psalm 45:10–11, the royal wedding psalm, calls the bride to forget her father’s house for the king."
+      ]
+    },
+    {
+      "id": "heir-of-all",
+      "title": "Heir of all that his father has",
+      "summary": "The servant tells Rebekah’s family that Abraham has given Isaac all that he has, and before he dies Abraham does exactly that, sending his other sons away with gifts. John says the Father loves the Son and has given all things into his hand, and Hebrews calls the Son the heir of all things.",
+      "otRefs": "Gen 24:36; 25:5–6",
+      "otNote": "To him he has given all that he has; Abraham gave all he had to Isaac.",
+      "ntRefs": "John 3:35; Heb 1:2",
+      "ntNote": "The Father loves the Son and has given all things into his hand; the heir of all things.",
+      "confidence": "suggestive",
+      "confidenceNote": "The wording is close, but no New Testament author cites Genesis 24 or 25 for it.",
+      "threads": [
+        "seed"
+      ],
+      "era": "isaac-rebekah",
+      "canon": "Genesis 25",
+      "order": 228,
+      "mapLabel": "Heir of all",
+      "otShort": "Gen 25:5",
+      "ntShort": "John 3:35; Heb 1:2",
+      "quotes": [
+        {
+          "text": "“Abraham gave all he had to Isaac.”",
+          "cite": "Genesis 25:5"
+        },
+        {
+          "text": "“The Father loves the Son and has given all things into his hand.”",
+          "cite": "John 3:35"
+        }
+      ],
+      "notes": [
+        "Compare Galatians 4:30: the son of the slave woman shall not inherit with the son of the free woman."
+      ]
+    },
+    {
+      "id": "older-serves-younger",
+      "title": "The older shall serve the younger: election by grace",
+      "summary": "The LORD answers Isaac’s prayer for barren Rebekah, and before the twins are born he says the older shall serve the younger. Paul quotes this word to show that God’s purpose of election stands, not because of works but because of him who calls, along the line from which the Christ comes.",
+      "otRefs": "Gen 25:21–26",
+      "otNote": "Two nations are in your womb; the older shall serve the younger.",
+      "ntRefs": "Rom 9:10–13",
+      "ntNote": "Though they were not yet born and had done nothing either good or bad, not because of works but because of him who calls; the older will serve the younger.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul quotes Genesis 25:23 in Romans 9:12, and Malachi 1:2–3 in Romans 9:13.",
+      "threads": [
+        "seed",
+        "justification"
+      ],
+      "era": "isaac-rebekah",
+      "canon": "Genesis 25",
+      "order": 229,
+      "mapLabel": "Older serves younger",
+      "otShort": "Gen 25:23",
+      "ntShort": "Rom 9:11–12",
+      "quotes": [
+        {
+          "text": "“The older shall serve the younger.”",
+          "cite": "Genesis 25:23"
+        },
+        {
+          "text": "“Not because of works but because of him who calls.”",
+          "cite": "Romans 9:11"
+        }
+      ],
+      "notes": [
+        "The 1689 Confession (3.5) teaches election out of God’s free grace, “without any other thing in the creature as a condition or cause moving him thereunto.”"
+      ]
+    },
+    {
+      "id": "birthright-despised",
+      "title": "Esau sells his birthright",
+      "summary": "Esau comes in hungry and sells his birthright to Jacob for bread and lentil stew. Hebrews names him as a warning: do not be unholy like Esau, who sold his birthright for a single meal and afterward could not regain the blessing.",
+      "otRefs": "Gen 25:29–34",
+      "otNote": "Of what use is a birthright to me? Thus Esau despised his birthright.",
+      "ntRefs": "Heb 12:16–17",
+      "ntNote": "Unholy like Esau, who sold his birthright for a single meal; afterward he was rejected.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 12:16–17 names this event directly. It is a warning pattern rather than a picture of Christ.",
+      "threads": [
+        "seed"
+      ],
+      "era": "isaac-rebekah",
+      "canon": "Genesis 25",
+      "order": 230,
+      "mapLabel": "Birthright sold",
+      "otShort": "Gen 25:34",
+      "ntShort": "Heb 12:16",
+      "quotes": [
+        {
+          "text": "“Thus Esau despised his birthright.”",
+          "cite": "Genesis 25:34"
+        },
+        {
+          "text": "“Unholy like Esau, who sold his birthright for a single meal.”",
+          "cite": "Hebrews 12:16"
+        }
+      ],
+      "notes": [
+        "A few verses later Hebrews says believers have come to the assembly of the firstborn enrolled in heaven (Heb 12:23)."
+      ]
+    },
+    {
+      "id": "oath-renewed-isaac",
+      "title": "The oath renewed to Isaac",
+      "summary": "The LORD appears to Isaac and promises to establish the oath he swore to Abraham, including the blessing of all the nations in his offspring. Hebrews names Isaac as an heir of the same promise, and Acts and Galatians apply that promise to Christ.",
+      "otRefs": "Gen 26:2–5, 24",
+      "otNote": "I will establish the oath that I swore to Abraham your father; in your offspring all the nations of the earth shall be blessed.",
+      "ntRefs": "Heb 11:9; Acts 3:25; Gal 3:16",
+      "ntNote": "Living in tents with Isaac and Jacob, heirs with him of the same promise; to your offspring, who is Christ.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11:9 names Isaac as an heir of the same promise. Acts 3:25 quotes the promise from Genesis 22:18, which Genesis 26:4 repeats to Isaac.",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "era": "isaac-rebekah",
+      "canon": "Genesis 26",
+      "order": 231,
+      "mapLabel": "Oath renewed to Isaac",
+      "otShort": "Gen 26:3–4",
+      "ntShort": "Heb 11:9; Gal 3:16",
+      "quotes": [
+        {
+          "text": "“I will establish the oath that I swore to Abraham your father.”",
+          "cite": "Genesis 26:3"
+        },
+        {
+          "text": "“Living in tents with Isaac and Jacob, heirs with him of the same promise.”",
+          "cite": "Hebrews 11:9"
+        }
+      ],
+      "notes": [
+        "This continues the oath God swore by himself in Genesis 22."
+      ]
+    },
+    {
+      "id": "with-you",
+      "title": "“Fear not, for I am with you”",
+      "summary": "The LORD tells Isaac, “Fear not, for I am with you,” and even Abimelech sees that the LORD is with him. The promise of God’s presence is at the heart of the covenant, and Matthew opens and closes his Gospel with it: Immanuel, God with us, and “I am with you always.”",
+      "otRefs": "Gen 26:3, 24, 28",
+      "otNote": "Fear not, for I am with you and will bless you; we see plainly that the LORD has been with you.",
+      "ntRefs": "Matt 1:23; 28:20",
+      "ntNote": "Immanuel, which means God with us; I am with you always, to the end of the age.",
+      "confidence": "strong",
+      "confidenceNote": "A strong covenant reading: the promise of God’s presence is fulfilled in Immanuel. The New Testament does not cite Genesis 26 itself.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "isaac-rebekah",
+      "canon": "Genesis 26",
+      "order": 232,
+      "mapLabel": "“I am with you”",
+      "otShort": "Gen 26:24",
+      "ntShort": "Matt 1:23; 28:20",
+      "quotes": [
+        {
+          "text": "“Fear not, for I am with you.”",
+          "cite": "Genesis 26:24"
+        },
+        {
+          "text": "“Behold, I am with you always, to the end of the age.”",
+          "cite": "Matthew 28:20"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "wells-room",
+      "title": "Isaac’s wells: the LORD has made room",
+      "summary": "Isaac reopens the wells his father dug, which the Philistines had stopped. He moves on rather than fight until he digs a well no one quarrels over and names it Rehoboth: “the LORD has made room for us.” Jesus promises water that becomes a spring welling up to eternal life. A fitting picture, not a New Testament citation.",
+      "otRefs": "Gen 26:15–22, 32–33",
+      "otNote": "Isaac dug again the wells of his father; now the LORD has made room for us, and we shall be fruitful in the land.",
+      "ntRefs": "John 4:14; 7:37–38",
+      "ntNote": "The water that I will give him will become in him a spring of water welling up to eternal life.",
+      "confidence": "suggestive",
+      "confidenceNote": "A fitting picture of living water, but the New Testament does not link Genesis 26 to Christ.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "isaac-rebekah",
+      "canon": "Genesis 26",
+      "order": 233,
+      "mapLabel": "The LORD made room",
+      "otShort": "Gen 26:22",
+      "ntShort": "John 4:14",
+      "quotes": [
+        {
+          "text": "“For now the LORD has made room for us, and we shall be fruitful in the land.”",
+          "cite": "Genesis 26:22"
+        },
+        {
+          "text": "“The water that I will give him will become in him a spring of water welling up to eternal life.”",
+          "cite": "John 4:14"
+        }
+      ],
+      "notes": [
+        "A companion to the well God showed Hagar in Genesis 21."
       ]
     },
     {
@@ -3136,6 +3401,42 @@
     {
       "from": "oath-by-himself",
       "to": "stranger-grave"
+    },
+    {
+      "from": "stranger-grave",
+      "to": "bride-for-the-son"
+    },
+    {
+      "from": "bride-side",
+      "to": "bride-for-the-son"
+    },
+    {
+      "from": "bride-for-the-son",
+      "to": "i-will-go"
+    },
+    {
+      "from": "born-by-promise",
+      "to": "heir-of-all"
+    },
+    {
+      "from": "heir-of-all",
+      "to": "older-serves-younger"
+    },
+    {
+      "from": "older-serves-younger",
+      "to": "birthright-despised"
+    },
+    {
+      "from": "oath-by-himself",
+      "to": "oath-renewed-isaac"
+    },
+    {
+      "from": "oath-renewed-isaac",
+      "to": "with-you"
+    },
+    {
+      "from": "well-in-wilderness",
+      "to": "wells-room"
     }
   ],
   "overviewNodes": [
@@ -3213,6 +3514,11 @@
       "id": "ov-moriah",
       "label": "Isaac, Moriah, and the lamb",
       "detail": "Gen 21–23; Gal 4; Heb 11; Rom 8:32"
+    },
+    {
+      "id": "ov-rebekah",
+      "label": "A bride for Isaac; Jacob and Esau",
+      "detail": "Gen 24–26; Rom 9; Heb 11:9; Heb 12"
     },
     {
       "id": "ov-abraham",
@@ -3299,9 +3605,18 @@
     },
     {
       "from": "ov-moriah",
+      "to": "ov-rebekah"
+    },
+    {
+      "from": "ov-adam",
+      "to": "ov-rebekah",
+      "label": "bride"
+    },
+    {
+      "from": "ov-rebekah",
       "to": "ov-abraham",
       "label": "seed line"
     }
   ],
-  "patternCount": 85
+  "patternCount": 93
 }

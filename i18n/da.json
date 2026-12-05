@@ -112,7 +112,7 @@
   "title": "Kristus i alle Skrifterne",
   "subtitle": "Et typologikort",
   "summary": "Et levende kort over forbilleder, motiver og forudskygninger af Kristus, fra Første Mosebog og fremad, med forankringer i Det Gamle Testamente, opfyldelser i Det Nye Testamente og en ærlig sikkerhedsmærkning på hver forbindelse. Et reformert baptistisk studium efter bekendelsen af 1689, opdateret undervejs.",
-  "asOfNote": "Pr. 3. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–23, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, Isaks fødsel, det lam, Gud sørger for på Moria, og Abrahams ed, med Judas scepter allerede fulgt forud. Studiet fortsætter med en brud til Isak i 1 Mosebog 24.",
+  "asOfNote": "Pr. 4. december 2026, østamerikansk tid, dækker kortet 1 Mosebog 1–26, herunder Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, det lam, Gud sørger for på Moria, en brud til Isak, Jakob og Esau og eden fornyet for Isak, med Judas scepter allerede fulgt forud. Studiet fortsætter med Jakobs velsignelse og Betel i 1 Mosebog 27–28.",
   "quote": {
    "text": "i alle Skrifterne det, som handlede om ham."
   },
@@ -145,8 +145,9 @@
   "babel-abram": "Babel, Abram og Melkisedek (1 Mos 10–14)",
   "abraham-covenant": "Tro, Hagar og omskærelse (1 Mos 15–17)",
   "mamre-sodom": "Mamre, Sodoma og Gerar (1 Mos 18–20)",
-  "promised-seed": "Det lovede afkom (1 Mos 22, 49)",
-  "moriah-machpelah": "Isak, Moria og Makpela (1 Mos 21–23)"
+  "promised-seed": "Det lovede afkom (1 Mos 49)",
+  "moriah-machpelah": "Isak, Moria og Makpela (1 Mos 21–23)",
+  "isaac-rebekah": "Rebekka, Jakob og Esau (1 Mos 24–26)"
  },
  "threads": {
   "word-light": {
@@ -163,7 +164,7 @@
   },
   "bride": {
    "label": "Brud",
-   "traces": "Eva af Adams side og menigheden som Kristi brud."
+   "traces": "Eva af Adams side, bruden søgt til Isak, og menigheden som Kristi brud."
   },
   "seed": {
    "label": "Afkom / konflikten med slangen",
@@ -274,6 +275,10 @@
   "ov-moriah": {
    "label": "Isak, Moria og lammet",
    "detail": "1 Mos 21–23; Gal 4; Hebr 11; Rom 8:32"
+  },
+  "ov-rebekah": {
+   "label": "En brud til Isak; Jakob og Esau",
+   "detail": "1 Mos 24–26; Rom 9; Hebr 11:9; Hebr 12"
   }
  },
  "edgeLabels": {
@@ -281,7 +286,8 @@
   "rest": "hvile",
   "new creation": "ny skabelse",
   "seed line": "afkomslinje",
-  "days of Noah and Lot": "Noas og Lots dage"
+  "days of Noah and Lot": "Noas og Lots dage",
+  "bride": "brud"
  },
  "words": {
   "Adam": "Adam",
@@ -1813,7 +1819,7 @@
    "summary": "Efter offeret siger Herrens engel: »Jeg har svoret ved mig selv« og lover at velsigne og mangfoldiggøre Abrahams afkom. Hebræerbrevet siger, at Gud svor ved sig selv, fordi han ingen større havde, så løftets arvinger fik to uforanderlige ting at holde fast ved. Zakarias’ lovsang nævner den samme ed.",
    "otNote": "Jeg har svoret ved mig selv, siger Herren; jeg vil sandelig velsigne dig og mangfoldiggøre dit afkom.",
    "ntNote": "Han svor ved sig selv og sagde: »Sandelig, jeg vil velsigne dig og mangfoldiggøre dig«; den ed, han svor vor fader Abraham.",
-   "confidenceNote": "Hebræerbrevet 6:13–14 og Lukas 1:73 peger begge tilbage på denne ed.",
+   "confidenceNote": "Hebræerbrevet 6:13–14 og Lukas 1:73 forbinder begge tilbage til denne ed.",
    "notes": [
     "Det ledsagende løfte i 1 Mosebog 22:18 er kortlagt for sig som Abrahams afkom."
    ],
@@ -1836,13 +1842,131 @@
     "»Jeg er en fremmed og Gæst hos eder, giver mig en Ejendom til en Begravelse hos eder«",
     "»Men nu hige de efter et bedre, det er et himmelsk«"
    ]
+  },
+  "bride-for-the-son": {
+   "title": "En brud søgt til den elskede søn",
+   "mapLabel": "En brud til sønnen",
+   "summary": "Abraham sender sin betroede tjener langt bort for at hente en brud til Isak, og Herren leder ham til Rebekka ved brønden. Hun føres hjem, og Isak elsker hende. Paulus taler om menigheden, der er trolovet med Kristus som en ren jomfru, og Johannes’ Åbenbaring synger om Lammets bryllup. Et passende billede; Det Nye Testamente citerer ikke 1 Mosebog 24.",
+   "otNote": "Tag min søn Isak en hustru; lad hende blive din herres søns hustru, som Herren har sagt; og han elskede hende.",
+   "ntNote": "Jeg har trolovet eder med én mand for at fremstille en ren jomfru for Kristus; Kristus elskede menigheden; Lammets bryllup er kommet.",
+   "confidenceNote": "Brudetemaet går fra Eva til menigheden, og dette kapitel passer godt ind i det, men ingen forfatter i Det Nye Testamente citerer 1 Mosebog 24.",
+   "notes": [
+    "At læse den unavngivne tjener som et billede på Helligånden er en gammel opbyggelig anvendelse, som Skriften ikke siger, så den er ikke kortlagt som en forbindelse."
+   ],
+   "quotes": [
+    "»du skal gaa til mit Land og til min Slægt og tage min Søn Isak en Hustru«",
+    "»jeg har jo trolovet eder med een Mand for at fremstille en ren Jomfru for Kristus«"
+   ]
+  },
+  "i-will-go": {
+   "title": "»Jeg vil fare«: at elske en brudgom, man endnu ikke har set",
+   "mapLabel": "»Jeg vil fare«",
+   "summary": "Da hun bliver spurgt: »Vil du fare med denne Mand?«, svarer Rebekka: »Jeg vil fare«, og forlader sin faders hus for en brudgom, hun aldrig har set. Peter skriver om troende, der elsker Kristus, skønt de ikke har set ham. Et passende billede på tro, ikke et citat fra Det Nye Testamente.",
+   "otNote": "Vil du fare med denne mand? Jeg vil fare.",
+   "ntNote": "Ham, som I ikke har set og dog elsker; skønt I nu ikke ser ham, tror I på ham.",
+   "confidenceNote": "Et passende billede på tro, men Det Nye Testamente henter det ikke fra 1 Mosebog 24.",
+   "notes": [
+    "Salme 45:10–11, salmen om kongens bryllup, kalder bruden til at glemme sin faders hus for kongens skyld."
+   ],
+   "quotes": [
+    "»Vil du fare med denne Mand? og hun sagde: Jeg vil fare«",
+    "»ham, som I ikke have set og dog elske«"
+   ]
+  },
+  "heir-of-all": {
+   "title": "Arving til alt, hvad hans fader ejer",
+   "mapLabel": "Arving til alt",
+   "summary": "Tjeneren fortæller Rebekkas familie, at Abraham har givet Isak alt, hvad han ejer, og før han dør, gør Abraham netop det og sender sine andre sønner bort med gaver. Johannes siger, at Faderen elsker Sønnen og har givet alle ting i hans hånd, og Hebræerbrevet kalder Sønnen arving til alle ting.",
+   "otNote": "Ham har han givet alt, hvad han ejer; Abraham gav Isak alt det, han ejede.",
+   "ntNote": "Faderen elsker Sønnen og har givet alle ting i hans hånd; arving til alle ting.",
+   "confidenceNote": "Ordlyden ligner, men ingen forfatter i Det Nye Testamente citerer 1 Mosebog 24 eller 25 for det.",
+   "notes": [
+    "Sammenlign Galaterbrevet 4:30: trælkvindens søn skal ikke arve med den frie kvindes søn."
+   ],
+   "quotes": [
+    "»Og Abraham gav Isak alt det, han ejede«",
+    "»Faderen elsker Sønnen og har givet alle Ting i hans Haand«"
+   ]
+  },
+  "older-serves-younger": {
+   "title": "Den ældste skal tjene den yngste: udvælgelse af nåde",
+   "mapLabel": "Den ældste tjener den yngste",
+   "summary": "Herren hører Isaks bøn for den ufrugtbare Rebekka, og før tvillingerne bliver født, siger han, at den ældste skal tjene den yngste. Paulus citerer dette ord for at vise, at Guds udvælgelses beslutning står fast, ikke i kraft af gerninger, men i kraft af ham, der kalder, i den slægtslinje, som Kristus kommer fra.",
+   "otNote": "To folk er i dit liv; den ældste skal tjene den yngste.",
+   "ntNote": "Da de endnu ikke var født og ikke havde gjort noget godt eller ondt, ikke i kraft af gerninger, men i kraft af ham, der kalder; den ældste skal tjene den yngste.",
+   "confidenceNote": "Paulus citerer 1 Mosebog 25:23 i Romerbrevet 9:12 og Malakias 1:2–3 i Romerbrevet 9:13.",
+   "notes": [
+    "Bekendelsen af 1689 (3.5) lærer udvælgelse af Guds frie nåde, uden at noget i skabningen var en betingelse eller årsag, der bevægede ham dertil."
+   ],
+   "quotes": [
+    "»det større skal tjene det mindre«",
+    "»ikke i Kraft af Gerninger, men i Kraft af ham, der kalder«"
+   ]
+  },
+  "birthright-despised": {
+   "title": "Esau sælger sin førstefødselsret",
+   "mapLabel": "Førstefødselsret solgt",
+   "summary": "Esau kommer sulten hjem og sælger sin førstefødselsret til Jakob for brød og en ret linser. Hebræerbrevet nævner ham som en advarsel: ingen må være vanhellig som Esau, der for én ret mad solgte sin førstefødselsret og bagefter ikke kunne genvinde velsignelsen.",
+   "otNote": "Hvad skal jeg med førstefødselsretten? Og Esau foragtede førstefødselen.",
+   "ntNote": "En vanhellig som Esau, der for én ret mad solgte sin førstefødselsret; siden blev han forkastet.",
+   "confidenceNote": "Hebræerbrevet 12:16–17 nævner denne begivenhed direkte. Det er et advarende mønster snarere end et billede på Kristus.",
+   "notes": [
+    "Få vers senere siger Hebræerbrevet, at de troende er kommet til de førstefødtes forsamling, som er indskrevne i himlene (Hebr 12:23)."
+   ],
+   "quotes": [
+    "»og Esau foragtede Førstefødselen«",
+    "»en vanhellig som Esau, der for een Ret Mad solgte sin Førstefødselsret«"
+   ]
+  },
+  "oath-renewed-isaac": {
+   "title": "Eden fornyet for Isak",
+   "mapLabel": "Eden fornyet for Isak",
+   "summary": "Herren åbenbarer sig for Isak og lover at stadfæste den ed, han svor Abraham, også velsignelsen af alle jordens folk i hans afkom. Hebræerbrevet nævner Isak som medarving til samme forjættelse, og Apostlenes Gerninger og Galaterbrevet anvender den forjættelse på Kristus.",
+   "otNote": "Jeg vil stadfæste den ed, som jeg har svoret Abraham, din fader; i din sæd skal alle jordens folk velsignes.",
+   "ntNote": "Han boede i telte med Isak og Jakob, medarvinger til samme forjættelse; og din sæd, som er Kristus.",
+   "confidenceNote": "Hebræerbrevet 11:9 nævner Isak som medarving til samme forjættelse. Apostlenes Gerninger 3:25 citerer forjættelsen fra 1 Mosebog 22:18, som 1 Mosebog 26:4 gentager for Isak.",
+   "notes": [
+    "Dette fortsætter den ed, Gud svor ved sig selv i 1 Mosebog 22."
+   ],
+   "quotes": [
+    "»stadfæste den Ed, som jeg har svoret Abraham, din Fader«",
+    "»boede i Telte med Isak og Jakob, som vare Medarvinger til samme Forjættelse«"
+   ]
+  },
+  "with-you": {
+   "title": "»Frygt ikke, thi jeg er med dig«",
+   "mapLabel": "»Jeg er med dig«",
+   "summary": "Herren siger til Isak: »Frygt ikke, thi jeg er med dig«, og selv Abimelek ser, at Herren er med ham. Løftet om Guds nærvær er pagtens hjerte, og Matthæus åbner og slutter sit evangelium med det: Immanuel, Gud med os, og »jeg er med eder alle Dage«.",
+   "otNote": "Frygt ikke, thi jeg er med dig og vil velsigne dig; vi ser tydeligt, at Herren har været med dig.",
+   "ntNote": "Immanuel, det betyder Gud med os; jeg er med eder alle dage indtil verdens ende.",
+   "confidenceNote": "En stærk pagtslæsning: løftet om Guds nærvær opfyldes i Immanuel. Det Nye Testamente citerer ikke selve 1 Mosebog 26.",
+   "notes": [],
+   "quotes": [
+    "»frygt ikke, thi jeg er med dig«",
+    "»Og se, jeg er med eder alle Dage indtil Verdens Ende«"
+   ]
+  },
+  "wells-room": {
+   "title": "Isaks brønde: Herren har gjort rum for os",
+   "mapLabel": "Herren gjorde rum",
+   "summary": "Isak graver igen de brønde, hans fader havde gravet, og som filistrene havde stoppet til. Han flytter hellere videre end at strides, indtil han graver en brønd, som ingen kives om, og kalder den Rekoboth: »nu har Herren gjort Rum for os«. Jesus lover et vand, der bliver en kilde, som fremvælder til et evigt liv. Et passende billede, ikke et citat fra Det Nye Testamente.",
+   "otNote": "Isak gravede sin faders brønde igen; nu har Herren gjort rum for os, og vi skal vokse i landet.",
+   "ntNote": "Det vand, som jeg giver ham, skal blive i ham en kilde af vand, som fremvælder til et evigt liv.",
+   "confidenceNote": "Et passende billede på det levende vand, men Det Nye Testamente forbinder ikke 1 Mosebog 26 med Kristus.",
+   "notes": [
+    "En pendant til den brønd, Gud viste Hagar i 1 Mosebog 21."
+   ],
+   "quotes": [
+    "»thi nu har Herren gjort Rum for os, og vi ere voksede i Landet«",
+    "»det Vand, som jeg giver ham, skal blive i ham en Kilde af Vand, som fremvælder til et evigt Liv«"
+   ]
   }
  },
  "_src": {
-  "about": "6c8bab3d27",
-  "asOfNote": "ffac007ed2",
+  "about": "26457f6138",
+  "asOfNote": "4b32f919cd",
   "summary": "1842baf56d",
-  "structure": "827ca4c2bf",
+  "structure": "240cf13b5f",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -1925,9 +2049,17 @@
    "ram-in-his-place": "8c5bd11b54",
    "mount-of-the-lord": "60cdba5b16",
    "faith-shown-offering": "4303bab344",
-   "oath-by-himself": "f57393271d",
+   "oath-by-himself": "acc184a91e",
    "abrahamic-seed": "1fc9e305ae",
    "stranger-grave": "7c791f352f",
+   "bride-for-the-son": "2ccafa7bf7",
+   "i-will-go": "428aebb858",
+   "heir-of-all": "40b4b26216",
+   "older-serves-younger": "2e06e67e71",
+   "birthright-despised": "fd83ed82fc",
+   "oath-renewed-isaac": "5c1e08d5f8",
+   "with-you": "31ffc96dd5",
+   "wells-room": "18b70ae6dc",
    "judah-scepter": "49e8e94d1f"
   }
  }

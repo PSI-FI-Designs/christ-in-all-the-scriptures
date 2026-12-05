@@ -2,6 +2,7 @@
 
 A short public record of the map and this repository. Study findings themselves are on the live map.
 
+- **2026-12-04** — About coverage sentence updated to Genesis 1–26 as the map grew through Day 6 of the study. The live map has 93 patterns, including the older serving the younger (Genesis 25:23; Romans 9:12), Esau’s birthright (Hebrews 12:16–17), and the oath renewed to Isaac (Genesis 26; Hebrews 11:9).
 - **2026-12-04** — Typewheel: when the wheel is set to "Match the map", connections outside the current filter now disappear from the wheel instead of fading, so a filled-in book shows only what you filtered for (with a short note when nothing matches). Lines are drawn thin and crisp; only the line you hover or tap glows.
 - **2026-12-01** — About coverage sentence updated to Genesis 1–17 as the map grew through Day 3 of the study. The live map has 61 patterns, including righteousness counted by faith (Genesis 15:6; Romans 4), Hagar and Sarah (Galatians 4), and circumcision of the heart (Genesis 17; Colossians 2:11). Two new threads: Righteousness by faith, and Angel of the LORD.
 - **2026-12-01** — The whole site is now available in English, Español, and Dansk. A language switch sits at the top of every page; the choice is remembered, and `?lang=es` / `?lang=da` links open the site in that language directly. Scripture quotations are in Reina-Valera 1909 (Spanish) and the Danish Bible (Old Testament 1871, New Testament 1907). See [Languages](languages.md).
