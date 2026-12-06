@@ -6,6 +6,6 @@ I'm building it one day at a time as I read through Scripture. Each day's study 
 
 Every link carries an honest label. It's either stated explicitly in the New Testament, a strong and historic Reformed reading, or suggestive and speculative. That way you can always tell what Scripture itself says from what is interpretation. Scripture is the final authority, so check everything against the Word (Acts 17:11).
 
-Daily posts and updates are on X at @InterDweller.
+New connections are published to the map for every Sunday morning and Wednesday night. Daily posts and updates are on X at @InterDweller.
 
 "And beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself." (Luke 24:27, ESV)
