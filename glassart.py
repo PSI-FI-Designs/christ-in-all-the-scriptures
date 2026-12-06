@@ -33,10 +33,14 @@ def section(i: int) -> str:
 
 
 def ring_image(radial: dict, sel: int = 0, size: int = 720, ss: int = 3,
-               only: set[str] | None = None, line_w: float = 1.4) -> Image.Image:
+               only: set[str] | None = None, line_w: float = 1.4,
+               chapters: tuple[int, int] | None = None) -> Image.Image:
     """Return an RGBA image (size x size) of the ring with `sel` at the bottom.
 
     `only`: if given, just these pattern ids are drawn bright; the rest are ghosted.
+    `chapters`: if given, (lo, hi) inclusive on the selected book; links whose
+    selected-book endpoint falls outside that range are omitted, and ticks
+    in the range are highlighted. None keeps the full-book wheel.
     """
     S = size * ss
     books, edges = radial["books"], radial["edges"]
@@ -65,6 +69,9 @@ def ring_image(radial: dict, sel: int = 0, size: int = 720, ss: int = 3,
             lines.append((e["p"], e["c"], e["a"], e["z"]))
         elif e["z"]["b"] == sel:
             lines.append((e["p"], e["c"], e["z"], e["a"]))
+    if chapters is not None:
+        lo_c, hi_c = chapters
+        lines = [l for l in lines if not (l[2]["t"] < lo_c or l[2]["f"] > hi_c)]
     live = [l for l in lines if only is None or l[0] in only]
     connected = {l[3]["b"] for l in live}
     slot = {(sel + 1 + k) % N: REST_START + k * REST_EACH for k in range(N - 1)}
@@ -85,6 +92,20 @@ def ring_image(radial: dict, sel: int = 0, size: int = 720, ss: int = 3,
         x0, y0 = pt(a, rIn)
         x1, y1 = pt(a, rIn + band * 0.36)
         d.line((x0, y0, x1, y1), fill=LEAD + (255,), width=max(1, ss // 2))
+    if chapters is not None:
+        lo_c, hi_c = max(1, chapters[0]), min(n, chapters[1])
+        if lo_c <= hi_c:
+            cream = (255, 236, 180, 255)
+            a0 = SEL_START + ((lo_c - 1) / n) * SEL_SPAN
+            a1 = SEL_START + (hi_c / n) * SEL_SPAN
+            npts = max(8, int(abs(a1 - a0)) + 2)
+            arc = [pt(a0 + (a1 - a0) * i / (npts - 1), rIn + 1.2 * ss) for i in range(npts)]
+            d.line(arc, fill=cream, width=max(2, ss), joint="curve")
+            for c in range(lo_c, hi_c + 1):
+                a = SEL_START + ((c - 0.5) / n) * SEL_SPAN
+                x0, y0 = pt(a, rIn)
+                x1, y1 = pt(a, rIn + band * 0.62)
+                d.line((x0, y0, x1, y1), fill=cream, width=max(2, ss // 2 + 1))
     d.ellipse((cx - rOut, cy - rOut, cx + rOut, cy + rOut), outline=LEAD + (255,), width=2 * ss)
     d.ellipse((cx - rIn, cy - rIn, cx + rIn, cy + rIn), outline=LEAD + (255,), width=ss)
 
