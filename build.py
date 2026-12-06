@@ -126,7 +126,7 @@ def collect_charset(blobs: list[str]) -> str:
 
 def subset_font(src: Path, dest: Path, axes: dict, charset: str) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
-    font = TTFont(src)
+    font = TTFont(src, recalcTimestamp=False)  # keep output byte-identical between builds
     inst = instantiateVariableFont(font, axes, overlap=True)
     options = Options()
     options.desubroutinize = True
