@@ -284,6 +284,14 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
         notes = ""
         if p["notes"]:
             notes = f'            <p class="notes">{esc(" ".join(p["notes"]))}</p>'
+        leads = ""
+        if p.get("leadsToChrist"):  # only entries that are not true types carry this section
+            leads = (
+                '              <div class="leads">\n'
+                f'                <h4 class="leads-h">{u["p_leads"]}</h4>\n'
+                f'                <p>{esc(p["leadsToChrist"])}</p>\n'
+                '              </div>'
+            )
         nt_refs = p["ntRefs"] or ui["p_no_nt"]
         thread_names = "; ".join(
             next((t["label"] for t in threads if t["id"] == tid), tid) for tid in p["threads"]
@@ -297,6 +305,7 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
             </summary>
             <div class="pattern-body">
               <p class="summary">{esc(p["summary"])}</p>
+{leads}
               <div class="props">
                 <div class="prop-label">{u["p_confidence"]}</div>
                 <div class="prop-val">{badge(p["confidence"], label)}</div>

@@ -10,6 +10,14 @@ The map grows one day at a time as Scripture is read. Each day's study can add c
 
 AI tools help organize notes and keep the map current. Scripture is the final authority, so readers should check everything against the Word (Acts 17:11).
 
+## "How it leads to Christ"
+
+Not every connection is a type. Some link passages by a New Testament quotation or allusion, some are faith or warning examples, and some are genealogy or line links. These carry an optional field, `leadsToChrist` (one or two sentences), shown on the entry as **How it leads to Christ** below the summary. It states honestly that the entry is not a picture of Christ and names a real verse that carries the line from the entry to him. The confidence label is never changed by it.
+
+- True types, and entries where Christ himself (or a promise of him) is the subject, do not have the field.
+- The field is optional in `data/map.json`. Spanish and Danish text lives in `i18n/es.json` and `i18n/da.json` like the other pattern text, and `python3 i18n.py --check` reports it as missing or stale only when the English entry has it.
+- Entries from Exodus onward include it for every non-type entry as they are added. The Genesis entries were reviewed in December 2026.
+
 ## The Book ring
 
 The Book ring is a second view of the same data. At build time, `radial.py` reads the Old and New Testament references in each pattern in `data/map.json` and turns them into lines between books and chapters; nothing is maintained by hand. The wheel always shows all 66 books in canonical order, with chapter ticks for the selected book only. A book with no lines yet is simply empty. It is drawn in the browser as SVG (`src/radial.js`); there is no server.
