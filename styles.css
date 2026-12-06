@@ -74,8 +74,10 @@ h1, h2, h3, .section-h, .pattern-title, .quote, .hero blockquote, .about-quote, 
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 40;
-  backdrop-filter: blur(14px);
-  background: rgba(10, 7, 18, 0.9);
+  /* Solid, not translucent+blurred: a backdrop-filter on a sticky header over this very long
+     page, repainted by every wheel tap, can make Chrome on Android stop painting the page body
+     (header and Back-to-top survive, everything else goes blank). */
+  background: rgba(10, 7, 18, 0.98);
   border-bottom: 1px solid var(--line);
 }
 .site-header .inner {
@@ -315,8 +317,15 @@ section > h2, .section-h {
 
 .ring-wrap {
   background: transparent; border: 0; padding: 0.25rem 0 0.5rem; outline: none; touch-action: manipulation;
-  filter: drop-shadow(0 0 40px rgba(142, 70, 210, 0.2));
+  /* No CSS filter here: the soft purple halo is drawn inside the SVG with plain strokes (.halo),
+     so the wheel never needs an offscreen filter surface that is rebuilt on every tap. */
 }
+.ring-wrap .halo { fill: none; stroke: rgb(142, 70, 210); pointer-events: none; }
+.ring-wrap .sel-glow { fill: none; stroke: rgb(255, 184, 28); stroke-opacity: 0.32; stroke-width: 7; stroke-linejoin: round; pointer-events: none; }
+.ring-wrap .ln-glow { fill: none; stroke-width: 6.5; stroke-linecap: round; opacity: 0; pointer-events: none; }
+.ring-wrap .ln.explicit .ln-glow { stroke: var(--explicit); }
+.ring-wrap .ln.strong .ln-glow { stroke: var(--strong); }
+.ring-wrap .ln.suggestive .ln-glow { stroke: var(--suggestive); }
 .ring-wrap:focus-visible { box-shadow: 0 0 0 2px var(--gold); border-radius: 8px; }
 .ring-wrap svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
 
@@ -382,7 +391,7 @@ section > h2, .section-h {
 .ring-wrap.compact .slice-label.hot.sec-poet, .ring-wrap.compact .slice-label.hot.sec-gosp { fill: #1a1208; }
 .ring-wrap.compact .slice-g.dim .slice-label.hot { fill: #b3a6cb; }
 
-.ring-wrap .slice.sel { fill: var(--g-gosp); stroke-width: 1.4; filter: drop-shadow(0 0 5px rgba(255, 184, 28, 0.5)); }
+.ring-wrap .slice.sel { fill: var(--g-gosp); stroke-width: 1.4; }
 .ring-wrap .tick { stroke: var(--lead); stroke-width: 1; pointer-events: none; }
 .ring-wrap .tick-num { fill: #1a1208; font-family: var(--font-body); font-weight: 600; font-variant-numeric: tabular-nums; pointer-events: none; }
 .ring-wrap .came { fill: none; stroke: var(--lead); stroke-width: 2; pointer-events: none; }
@@ -416,8 +425,10 @@ section > h2, .section-h {
 .ring-wrap.has-active .ln:not(.on) .ln-vis { opacity: 0.1; }
 .ring-wrap.has-active .ln:not(.on) .ln-case { opacity: 0; }
 .ring-wrap.has-active .ln:not(.on) .dot, .ring-wrap.has-active .ln:not(.on) .band { opacity: 0.1; }
-.ring-wrap.has-active .ln.on .ln-vis { opacity: 1; stroke-width: 2.4; filter: url(#ring-glow); }
-.ring-wrap.has-active .ln.on .dot, .ring-wrap.has-active .ln.on .band { opacity: 1; filter: url(#ring-glow); }
+.ring-wrap.has-active .ln.on .ln-vis { opacity: 1; stroke-width: 2.4; }
+.ring-wrap.has-active .ln.on .ln-glow { opacity: 0.28; }
+.ring-wrap.has-active .ln.on .dot, .ring-wrap.has-active .ln.on .band { opacity: 1; }
+.ring-wrap.has-active .ln.on .dot { r: 3.2px; }
 
 .ring-legend { justify-content: center; }
 .ring-legend i.line { width: 1.6rem; height: 0; border-radius: 0; border-top: 2px solid; background: none; vertical-align: middle; }

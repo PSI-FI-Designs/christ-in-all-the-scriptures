@@ -133,6 +133,7 @@
     }
 
     // Selected book: bottom third, a tick for every chapter.
+    parts.push(`<path class="sel-glow" d="${arcPath(SEL_START, SEL_START + SEL_SPAN, rIn, rOut)}"/>`);
     parts.push(`<path class="slice sel" d="${arcPath(SEL_START, SEL_START + SEL_SPAN, rIn, rOut)}"><title>${esc(book.name)}</title></path>`);
     const n = book.ch;
     const chAngle = (c) => SEL_START + ((c - 0.5) / n) * SEL_SPAN;
@@ -190,7 +191,7 @@
       });
       lineSvg.push(
         `<g class="ln ${l.c}" data-p="${esc(l.p)}" data-o="${l.other.b}">` +
-        `<path class="ln-hit" d="${path}"/><path class="ln-case" d="${path}"/><path class="ln-vis" d="${path}"/>` +
+        `<path class="ln-hit" d="${path}"/><path class="ln-glow" d="${path}"/><path class="ln-case" d="${path}"/><path class="ln-vis" d="${path}"/>` +
         bands +
         `<circle class="dot" cx="${f(P1[0])}" cy="${f(P1[1])}" r="2"/><circle class="dot" cx="${f(P2[0])}" cy="${f(P2[1])}" r="2"/></g>`
       );
@@ -199,8 +200,10 @@
     const summary = fmt(plural(lines.length, UI.sum_one, UI.sum_other), { book: book.name, chapters: plural(n, UI.chapters_one, UI.chapters_other) });
     host.innerHTML =
       `<svg viewBox="0 0 ${f(size)} ${f(size)}" width="${f(size)}" height="${f(size)}" role="img" aria-label="${esc(summary)}">` +
-      `<defs><filter id="ring-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="${f(size)}" height="${f(size)}"><feGaussianBlur stdDeviation="1.7" result="b"/>` +
-      `<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>` +
+      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 12)}" stroke-width="22" stroke-opacity="0.025"/>` +
+      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 4)}" stroke-width="8" stroke-opacity="0.05"/>` +
+      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 3)}" stroke-width="5" stroke-opacity="0.08"/>` +
+      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 1.5)}" stroke-width="3" stroke-opacity="0.12"/>` +
       `<circle class="guide" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn)}"/>` +
       `<g class="lines">${lineSvg.join("")}</g>` +
       parts.join("") +
@@ -357,15 +360,26 @@
     renderDetail();
   }
 
+  // Taps come faster than frames. Record the choice at once, but rebuild the wheel at most once
+  // per frame (and keep the URL update off the tap path), so a burst of taps cannot pile up
+  // full SVG rebuilds and repaints on a phone.
+  let frame = 0, urlTimer = 0;
+  function scheduleRender() {
+    if (frame) return;
+    frame = requestAnimationFrame(() => { frame = 0; render(); });
+  }
   function select(i, keepPin) {
     state.sel = ((i % N) + N) % N;
     if (!keepPin) { state.pin = null; state.hover = null; }
-    render();
-    try {
-      const u = new URL(location.href);
-      u.searchParams.set("ring", BOOKS[state.sel].key || BOOKS[state.sel].abbr);
-      history.replaceState(null, "", u);
-    } catch (e) { /* non-critical */ }
+    scheduleRender();
+    clearTimeout(urlTimer);
+    urlTimer = setTimeout(() => {
+      try {
+        const u = new URL(location.href);
+        u.searchParams.set("ring", BOOKS[state.sel].key || BOOKS[state.sel].abbr);
+        history.replaceState(null, "", u);
+      } catch (e) { /* non-critical */ }
+    }, 250);
   }
 
   function bind() {
@@ -419,6 +433,14 @@
       }
     });
     window.addEventListener("map:filter", (e) => { FILTER = e.detail; applyFilter(); });
+    // Coming back to the installed app (or a restored tab) is a good moment to make sure the
+    // wheel is really there and drawn at the current width.
+    const heal = () => {
+      if (document.visibilityState === "hidden") return;
+      if (!host.querySelector("svg") || host.clientWidth !== lastW) { lastW = host.clientWidth; render(); }
+    };
+    document.addEventListener("visibilitychange", heal);
+    window.addEventListener("pageshow", heal);
     let t, lastW = host.clientWidth;
     window.addEventListener("resize", () => {
       clearTimeout(t);
