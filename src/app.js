@@ -591,6 +591,24 @@
     }
   }
 
+  // Privacy-friendly counts (GoatCounter). No-ops if the script is blocked, still loading, or offline.
+  function trackEvent(path, title) {
+    const send = () => {
+      try {
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          window.goatcounter.count({ path: path, title: title, event: true });
+          return true;
+        }
+      } catch (_) {}
+      return false;
+    };
+    if (send()) return;
+    let n = 0;
+    const t = setInterval(() => {
+      if (send() || ++n >= 25) clearInterval(t);
+    }, 200);
+  }
+
   // ---- Installable app (PWA): service worker + "Get the app" button ----------------------
   function setupApp() {
     const base = MAP.lang === "en" ? "" : "../";
@@ -601,13 +619,14 @@
           .catch(() => {});
       });
     }
+    const isStandalone = () =>
+      (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+    if (isStandalone()) trackEvent("app-launch", "App opened (installed)");
     const box = document.getElementById("install");
     const btn = document.getElementById("install-btn");
     const panel = document.getElementById("install-panel");
     if (!box || !btn || !panel) return;
-    const standalone = () =>
-      (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
-    if (standalone()) return; // already running as the installed app
+    if (isStandalone()) return; // already running as the installed app
     const ua = navigator.userAgent || "";
     const isIOS = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
     const isAndroid = /Android/.test(ua);
@@ -620,8 +639,9 @@
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     };
     window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferred = e; });
-    window.addEventListener("appinstalled", () => { deferred = null; box.hidden = true; });
+    window.addEventListener("appinstalled", () => { deferred = null; box.hidden = true; trackEvent("app-installed", "App installed"); });
     btn.addEventListener("click", () => {
+      trackEvent("install-button-click", "Get the app clicked");
       if (deferred) {
         const ev = deferred; deferred = null;
         ev.prompt();

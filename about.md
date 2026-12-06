@@ -8,4 +8,6 @@ Every link carries an honest label. It's either stated explicitly in the New Tes
 
 New connections are published to the map for every Sunday morning and Wednesday night. Daily posts and updates are on X at @InterDweller. You can also install the map as an app on your phone or computer.
 
+This site counts visits anonymously with GoatCounter (no cookies, no personal data).
+
 "And beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself." (Luke 24:27, ESV)

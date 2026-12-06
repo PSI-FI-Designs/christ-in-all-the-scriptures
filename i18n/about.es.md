@@ -8,4 +8,6 @@ Cada vínculo lleva una etiqueta honesta. O está declarado explícitamente en e
 
 Las nuevas conexiones se publican en el mapa para cada domingo por la mañana y cada miércoles por la noche. Las publicaciones diarias y las novedades están en X, en @InterDweller. También puedes instalar el mapa como una aplicación en tu teléfono o computadora.
 
+Este sitio cuenta las visitas de forma anónima con GoatCounter (sin cookies ni datos personales).
+
 «Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.» (Lucas 24:27, Reina-Valera 1909)

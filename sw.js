@@ -3,7 +3,7 @@
  * the old one is deleted on activate. Pages and data are fetched network-first (revalidated),
  * so installed copies pick up Sunday/Wednesday publishes as soon as they are online;
  * the cache is only the offline fallback. */
-const CACHE = "typewheel-e012db789d53";
+const CACHE = "typewheel-42bc3e920bd9";
 const PRECACHE = ["./", "es/", "da/", "styles.css", "app.js", "radial.js", "favicon.svg", "manifest.webmanifest", "es/manifest.webmanifest", "da/manifest.webmanifest", "fonts/fraunces-600.woff", "fonts/fraunces-italic-400.woff", "fonts/geist-400.woff", "fonts/geist-500.woff", "fonts/geist-600.woff", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png"];
 
 self.addEventListener("install", (event) => {
@@ -26,7 +26,7 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin) return; // leave GoatCounter (gc.zgo.at, goatcounter.com) uncached
   event.respondWith(networkFirst(req));
 });
 

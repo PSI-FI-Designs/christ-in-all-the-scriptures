@@ -44,6 +44,10 @@ DATA_PATH = ROOT / "data" / "map.json"
 ABOUT_PATH = ROOT / "about.md"
 FONTS_DIR = ROOT / "fonts"
 
+# GoatCounter site code (the subdomain in https://<code>.goatcounter.com).
+# This is the only line that needs to change if the account code ever changes.
+GOATCOUNTER_CODE = "christinallscriptures"
+
 GF = Path("/usr/share/fonts/truetype/sand-box/google")
 FONT_FRAUNCES = GF / "Fraunces" / "Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf"
 FONT_FRAUNCES_IT = GF / "Fraunces" / "Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf"
@@ -620,6 +624,7 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
   <script>window.MAP = {map_json};</script>
   <script src="{pfx}app.js" defer></script>
   <script src="{pfx}radial.js" defer></script>
+  <script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
@@ -693,7 +698,7 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin) return; // leave GoatCounter (gc.zgo.at, goatcounter.com) uncached
   event.respondWith(networkFirst(req));
 });
 
