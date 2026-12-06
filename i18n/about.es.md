@@ -6,6 +6,6 @@ Lo estoy construyendo día a día mientras leo las Escrituras. El estudio de cad
 
 Cada vínculo lleva una etiqueta honesta. O está declarado explícitamente en el Nuevo Testamento, o es una lectura reformada sólida e histórica, o es sugerente y especulativo. Así siempre se puede distinguir lo que dice la Escritura misma de lo que es interpretación. La Escritura es la autoridad final, así que compruébalo todo con la Palabra (Hechos 17:11).
 
-Las nuevas conexiones se publican en el mapa para cada domingo por la mañana y cada miércoles por la noche. Las publicaciones diarias y las novedades están en X, en @InterDweller.
+Las nuevas conexiones se publican en el mapa para cada domingo por la mañana y cada miércoles por la noche. Las publicaciones diarias y las novedades están en X, en @InterDweller. También puedes instalar el mapa como una aplicación en tu teléfono o computadora.
 
 «Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.» (Lucas 24:27, Reina-Valera 1909)

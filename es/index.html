@@ -37,6 +37,12 @@ location.href=a.getAttribute("href")+strip(location.search);});})();</script>
   <meta name="twitter:description" content="Este es un mapa interactivo en crecimiento que traza cómo toda la Biblia apunta a Jesucristo, desde la promesa de Génesis 3:15 hasta el Cordero en Apocalipsis.">
   <meta name="twitter:image" content="https://psi-fi-designs.github.io/christ-in-all-the-scriptures/og-es-v2.png">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Typewheel">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -73,6 +79,19 @@ location.href=a.getAttribute("href")+strip(location.search);});})();</script>
           <cite>Lucas 24:27</cite>
         </blockquote>
         <p class="credit-line">Un estudio de <a href="https://x.com/InterDweller">@InterDweller</a></p>
+        <div class="install" id="install" hidden>
+          <button type="button" class="btn install-btn" id="install-btn" aria-expanded="false" aria-controls="install-panel">Obtener la app</button>
+          <div class="install-panel" id="install-panel" role="region" aria-labelledby="install-h" hidden>
+            <h2 id="install-h">Instalar la app</h2>
+            <p>Añade el mapa a tu teléfono o computadora para abrirlo como una aplicación. Funciona sin conexión una vez cargado y se actualiza solo cuando se publican nuevas conexiones.</p>
+            <dl>
+              <dt data-for="android">Android (Chrome)</dt><dd data-for="android">Toca Obtener la app y luego Instalar. O abre el menú de Chrome (⋮) y elige Instalar aplicación (o Añadir a la pantalla de inicio).</dd>
+              <dt data-for="ios">iPhone o iPad (Safari)</dt><dd data-for="ios">Toca el botón Compartir (el cuadrado con una flecha), desplázate hacia abajo, toca Añadir a pantalla de inicio y luego Añadir.</dd>
+              <dt data-for="desktop">Computadora (Chrome o Edge)</dt><dd data-for="desktop">Haz clic en Obtener la app, o en el icono de instalación al final de la barra de direcciones.</dd>
+            </dl>
+            <button type="button" class="btn" id="install-close">Cerrar</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -82,7 +101,7 @@ location.href=a.getAttribute("href")+strip(location.search);});})();</script>
         <p>Este es un mapa interactivo en crecimiento que traza cómo toda la Biblia apunta a Jesucristo, desde la promesa de Génesis 3:15 hasta el Cordero en Apocalipsis. Vincula cada tipo o sombra del Antiguo Testamento (personas, acontecimientos, instituciones y patrones) con su cumplimiento en Cristo en el Nuevo Testamento.</p>
         <p>Lo estoy construyendo día a día mientras leo las Escrituras. El estudio de cada día añade nuevas conexiones, y el mapa se actualiza a medida que crece, así que ahora abarca todo Génesis (capítulos 1–50) y seguirá ampliándose. El estudio se hace desde una perspectiva bautista reformada (la Confesión Bautista de Londres de 1689). Uso herramientas de IA para ayudar a organizar mis notas y mantener el mapa al día, y reviso personalmente cada conexión.</p>
         <p>Cada vínculo lleva una etiqueta honesta. O está declarado explícitamente en el Nuevo Testamento, o es una lectura reformada sólida e histórica, o es sugerente y especulativo. Así siempre se puede distinguir lo que dice la Escritura misma de lo que es interpretación. La Escritura es la autoridad final, así que compruébalo todo con la Palabra (Hechos 17:11).</p>
-        <p>Las nuevas conexiones se publican en el mapa para cada domingo por la mañana y cada miércoles por la noche. Las publicaciones diarias y las novedades están en X, en <a href="https://x.com/InterDweller">@InterDweller</a>.</p>
+        <p>Las nuevas conexiones se publican en el mapa para cada domingo por la mañana y cada miércoles por la noche. Las publicaciones diarias y las novedades están en X, en <a href="https://x.com/InterDweller">@InterDweller</a>. También puedes instalar el mapa como una aplicación en tu teléfono o computadora.</p>
         <blockquote class="about-quote"><p>«Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.» (Lucas 24:27, Reina-Valera 1909)</p></blockquote>
       </div>
     </section>

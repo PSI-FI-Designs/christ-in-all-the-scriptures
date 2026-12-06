@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Christ in All the Scriptures",
+  "short_name": "Typewheel",
+  "description": "This is a growing, interactive map that traces how the whole Bible points to Jesus Christ, from the promise in Genesis 3:15 to the Lamb in Revelation.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0a0712",
+  "background_color": "#0a0712",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -23,3 +23,12 @@ Not every connection is a type. Some link passages by a New Testament quotation 
 The Book ring is a second view of the same data. At build time, `radial.py` reads the Old and New Testament references in each pattern in `data/map.json` and turns them into lines between books and chapters; nothing is maintained by hand. The wheel always shows all 66 books in canonical order, with chapter ticks for the selected book only. A book with no lines yet is simply empty. It is drawn in the browser as SVG (`src/radial.js`); there is no server.
 
 Daily posts and updates are on X at [@InterDweller](https://x.com/InterDweller).
+
+## Installable app (PWA)
+
+The site can be installed as an app on phones and computers.
+
+- `manifest.webmanifest` (plus `es/` and `da/` copies) is written by `build.py`. All URLs are relative, so it works under the GitHub Pages subpath. Display is `standalone`, with the site's dark theme color.
+- `sw.js` is written by `build.py` on every build. Its cache name (`typewheel-<hash>`) is a hash of everything shipped, so each publish creates a new cache and the old one is deleted. Pages, data and assets are fetched network-first, so installed copies pick up new publishes as soon as they are online; the cache is only the offline fallback.
+- `icons/` holds the 192, 512, maskable and Apple touch icons, made from the Typewheel emblem (`favicon.svg`). They are static; they only change if the emblem changes.
+- The "Get the app" button (in `src/app.js`, translated through `i18n/*.json` keys starting `install_`) uses the browser's install prompt on Android and Chrome and shows Add to Home Screen steps on iPhone Safari.

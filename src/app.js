@@ -591,6 +591,51 @@
     }
   }
 
+  // ---- Installable app (PWA): service worker + "Get the app" button ----------------------
+  function setupApp() {
+    const base = MAP.lang === "en" ? "" : "../";
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register(base + "sw.js", { scope: base || "./", updateViaCache: "none" })
+          .then((reg) => { try { reg.update(); } catch (_) {} })
+          .catch(() => {});
+      });
+    }
+    const box = document.getElementById("install");
+    const btn = document.getElementById("install-btn");
+    const panel = document.getElementById("install-panel");
+    if (!box || !btn || !panel) return;
+    const standalone = () =>
+      (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+    if (standalone()) return; // already running as the installed app
+    const ua = navigator.userAgent || "";
+    const isIOS = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const isAndroid = /Android/.test(ua);
+    // Show only the steps that fit this device (all three if we can't tell).
+    const device = isIOS ? "ios" : isAndroid ? "android" : "desktop";
+    panel.querySelectorAll("[data-for]").forEach((el) => { el.hidden = el.getAttribute("data-for") !== device; });
+    let deferred = null;
+    const setOpen = (open) => {
+      panel.hidden = !open;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferred = e; });
+    window.addEventListener("appinstalled", () => { deferred = null; box.hidden = true; });
+    btn.addEventListener("click", () => {
+      if (deferred) {
+        const ev = deferred; deferred = null;
+        ev.prompt();
+        ev.userChoice.then(() => setOpen(false)).catch(() => {});
+      } else {
+        setOpen(panel.hidden); // iPhone Safari, or a browser with no install prompt: show the steps
+      }
+    });
+    const closeBtn = document.getElementById("install-close");
+    if (closeBtn) closeBtn.addEventListener("click", () => { setOpen(false); btn.focus(); });
+    box.hidden = false;
+  }
+  setupApp();
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else {
