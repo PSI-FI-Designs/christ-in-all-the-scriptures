@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Kristus i alle Skrifterne",
+  "short_name": "Typewheel",
+  "description": "Dette er et voksende, interaktivt kort, der følger, hvordan hele Bibelen peger på Jesus Kristus, fra løftet i 1 Mosebog 3:15 til Lammet i Johannes’ Åbenbaring.",
+  "lang": "da",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0a0712",
+  "background_color": "#0a0712",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "../icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

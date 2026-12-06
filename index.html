@@ -37,6 +37,12 @@ location.href=a.getAttribute("href")+strip(location.search);});})();</script>
   <meta name="twitter:description" content="This is a growing, interactive map that traces how the whole Bible points to Jesus Christ, from the promise in Genesis 3:15 to the Lamb in Revelation.">
   <meta name="twitter:image" content="https://psi-fi-designs.github.io/christ-in-all-the-scriptures/og-v2.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Typewheel">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -73,6 +79,19 @@ location.href=a.getAttribute("href")+strip(location.search);});})();</script>
           <cite>Luke 24:27</cite>
         </blockquote>
         <p class="credit-line">A study by <a href="https://x.com/InterDweller">@InterDweller</a></p>
+        <div class="install" id="install" hidden>
+          <button type="button" class="btn install-btn" id="install-btn" aria-expanded="false" aria-controls="install-panel">Get the app</button>
+          <div class="install-panel" id="install-panel" role="region" aria-labelledby="install-h" hidden>
+            <h2 id="install-h">Install the app</h2>
+            <p>Add the map to your phone or computer to open it like an app. It works offline once it has loaded, and it updates itself when new connections are published.</p>
+            <dl>
+              <dt data-for="android">Android (Chrome)</dt><dd data-for="android">Tap Get the app, then Install. Or open the Chrome menu (⋮) and choose Install app (or Add to Home screen).</dd>
+              <dt data-for="ios">iPhone or iPad (Safari)</dt><dd data-for="ios">Tap the Share button (the square with an arrow), scroll down, tap Add to Home Screen, then tap Add.</dd>
+              <dt data-for="desktop">Computer (Chrome or Edge)</dt><dd data-for="desktop">Click Get the app, or click the install icon at the right end of the address bar.</dd>
+            </dl>
+            <button type="button" class="btn" id="install-close">Close</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -82,7 +101,7 @@ location.href=a.getAttribute("href")+strip(location.search);});})();</script>
         <p>This is a growing, interactive map that traces how the whole Bible points to Jesus Christ, from the promise in Genesis 3:15 to the Lamb in Revelation. It links each Old Testament type or shadow (people, events, institutions and patterns) to its fulfillment in Christ in the New Testament.</p>
         <p>I&#x27;m building it one day at a time as I read through Scripture. Each day&#x27;s study adds new connections, and the map updates as it grows, so it now covers all of Genesis (chapters 1–50) and will keep expanding. The study is done from a Reformed Baptist perspective (the 1689 London Baptist Confession). I use AI tools to help organize my notes and keep the map current, and I review every connection myself.</p>
         <p>Every link carries an honest label. It&#x27;s either stated explicitly in the New Testament, a strong and historic Reformed reading, or suggestive and speculative. That way you can always tell what Scripture itself says from what is interpretation. Scripture is the final authority, so check everything against the Word (Acts 17:11).</p>
-        <p>New connections are published to the map for every Sunday morning and Wednesday night. Daily posts and updates are on X at <a href="https://x.com/InterDweller">@InterDweller</a>.</p>
+        <p>New connections are published to the map for every Sunday morning and Wednesday night. Daily posts and updates are on X at <a href="https://x.com/InterDweller">@InterDweller</a>. You can also install the map as an app on your phone or computer.</p>
         <blockquote class="about-quote"><p>&quot;And beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself.&quot; (Luke 24:27, ESV)</p></blockquote>
       </div>
     </section>

@@ -6,6 +6,6 @@ Jeg bygger det én dag ad gangen, mens jeg læser gennem Skriften. Hver dags stu
 
 Hver forbindelse har en ærlig mærkat. Den er enten udtrykkeligt anført i Det Nye Testamente, en stærk og historisk reformert læsning, eller antydet og spekulativ. På den måde kan man altid skelne, hvad Skriften selv siger, fra hvad der er fortolkning. Skriften er den endelige autoritet, så prøv alt med Ordet (Apostlenes Gerninger 17:11).
 
-Nye forbindelser udgives på kortet til hver søndag morgen og onsdag aften. Daglige opslag og opdateringer findes på X hos @InterDweller.
+Nye forbindelser udgives på kortet til hver søndag morgen og onsdag aften. Daglige opslag og opdateringer findes på X hos @InterDweller. Du kan også installere kortet som en app på din telefon eller computer.
 
 »Og han begyndte fra Moses og fra alle Profeterne og udlagde dem i alle Skrifterne det, som handlede om ham.« (Lukasevangeliet 24:27, Bibelen 1907)

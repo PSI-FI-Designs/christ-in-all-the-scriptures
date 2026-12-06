@@ -75,7 +75,17 @@
    "ring_mode_match": "Match the map",
    "ring_mode_all": "Whole catalog",
    "ring_credit_name": "Typewheel",
-   "ring_credit_mark": "© PSI-FI Designs"
+   "ring_credit_mark": "© PSI-FI Designs",
+   "install_btn": "Get the app",
+   "install_h": "Install the app",
+   "install_lead": "Add the map to your phone or computer to open it like an app. It works offline once it has loaded, and it updates itself when new connections are published.",
+   "install_android_h": "Android (Chrome)",
+   "install_android": "Tap Get the app, then Install. Or open the Chrome menu (⋮) and choose Install app (or Add to Home screen).",
+   "install_ios_h": "iPhone or iPad (Safari)",
+   "install_ios": "Tap the Share button (the square with an arrow), scroll down, tap Add to Home Screen, then tap Add.",
+   "install_desktop_h": "Computer (Chrome or Edge)",
+   "install_desktop": "Click Get the app, or click the install icon at the right end of the address bar.",
+   "install_close": "Close"
   },
   "js": {
    "map_aria": "Typology map",

@@ -483,3 +483,15 @@ section > h2, .section-h {
   a { color: black; }
   .pattern { break-inside: avoid; }
 }
+
+/* Install the app */
+.install { margin: 1.1rem 0 0; }
+.install[hidden], .install-panel[hidden], .install-panel [hidden] { display: none; }
+.install-btn { min-height: 2.75rem; padding: 0.55rem 1.2rem; border-radius: 999px; }
+.install-panel { margin: 0.9rem 0 0; max-width: 34rem; padding: 1rem 1.15rem 1.1rem; background: var(--bg-elev); border: 1px solid var(--line-strong); border-radius: 8px; }
+.install-panel h2 { font-size: 1.15rem; margin: 0 0 0.4rem; color: var(--gold-text); }
+.install-panel p { margin: 0 0 0.7rem; color: var(--muted); font-size: 0.98rem; }
+.install-panel dt { font-weight: 600; color: var(--cream); margin-top: 0.5rem; }
+.install-panel dd { margin: 0.15rem 0 0; color: var(--cream-soft); font-size: 0.98rem; }
+.install-panel .btn { margin-top: 0.9rem; }
+@media print { .install { display: none !important; } }
