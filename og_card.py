@@ -148,7 +148,7 @@ def make_og(
         y += 40
 
     credit_f = font(GEIST, 12, [400])
-    d.text((W - 40, H - 48), "© PSI-FI Designs", font=credit_f, fill=FAINT, anchor="rs")
+    d.text((W - 40, H - 48), "PSI-FI Designs", font=credit_f, fill=FAINT, anchor="rs")
 
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)

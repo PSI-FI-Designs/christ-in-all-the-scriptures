@@ -15,7 +15,7 @@ Without --chapters the card is unchanged.
 
 The Typewheel is drawn from public-map/data/map.json (same payload as the site).
 Typography is Fraunces + Geist, never raster-generated lettering.
-Footer is "Christ in All the Scriptures" plus a tiny "© PSI-FI Designs".
+Footer is "Christ in All the Scriptures" plus a tiny "PSI-FI Designs".
 Do not put personal names or accounts on the card.
 """
 from __future__ import annotations
@@ -224,7 +224,7 @@ def make_card(
     mark_f = font(GEIST, 10, [400])
     # Right-aligned under the wheel, inside the glass band, matching the Typewheel credit.
     credit_y = 598
-    mark = "© PSI-FI Designs"
+    mark = "PSI-FI Designs"
     name = "Typewheel"
     mark_w = d.textlength(mark, font=mark_f)
     name_x = W - 40 - mark_w - 8
