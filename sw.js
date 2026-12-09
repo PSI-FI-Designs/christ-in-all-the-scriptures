@@ -3,7 +3,7 @@
  * the old one is deleted on activate. Pages and data are fetched network-first (revalidated),
  * so installed copies pick up Sunday/Wednesday publishes as soon as they are online;
  * the cache is only the offline fallback. */
-const CACHE = "typewheel-8041cb5572c8";
+const CACHE = "typewheel-2676a811ac7b";
 const PRECACHE = ["./", "es/", "da/", "styles.css", "app.js", "radial.js", "favicon.svg", "manifest.webmanifest", "es/manifest.webmanifest", "da/manifest.webmanifest", "fonts/fraunces-600.woff", "fonts/fraunces-italic-400.woff", "fonts/geist-400.woff", "fonts/geist-500.woff", "fonts/geist-600.woff", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png"];
 
 self.addEventListener("install", (event) => {

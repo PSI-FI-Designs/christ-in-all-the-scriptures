@@ -123,7 +123,7 @@
   "title": "Cristo en todas las Escrituras",
   "subtitle": "Un mapa tipológico",
   "summary": "Un mapa vivo de tipos, motivos y prefiguraciones de Cristo, desde el Génesis en adelante, con anclas en el Antiguo Testamento, cumplimientos en el Nuevo Testamento y una etiqueta honesta de confianza en cada vínculo. Un estudio bautista reformado de 1689, actualizado a medida que avanzamos.",
-  "asOfNote": "Al 5 de diciembre de 2026, hora del Este, el mapa abarca todo Génesis (capítulos 1–50). Génesis está completo. Incluye Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, el juicio de Sodoma y el rescate de Lot, el cordero que Dios provee en Moriah, una esposa para Isaac, Jacob y Esaú, la escala de Jacob en Betel, el nacimiento de Judá, la lucha de Jacob en Peniel, el pozo de Jacob en Siquem, la sepultura de Raquel en el camino de Belén, José aborrecido y vendido por sus hermanos, Judá y Tamar en la línea de Cristo, Jehová con José en Egipto, José hecho gobernador, con grano para toda la tierra, la llegada de los hermanos, el ofrecimiento de Judá de sí mismo, José que se da a conocer y dice que Dios lo encaminó a bien, la bendición de Jacob a los hijos de José, el cetro, el león, el pollino y las vestiduras de Judá, y los huesos de José y la promesa de que Dios visitará a su pueblo. El estudio continúa con Éxodo 1–4.",
+  "asOfNote": "Al 9 de diciembre de 2026, hora del Este, el mapa abarca todo Génesis (capítulos 1–50) y Éxodo 1–13. Incluye Babel, el llamamiento de Abram, Melquisedec, la justicia contada por la fe, la visita de Jehová en Mamre, el juicio de Sodoma y el rescate de Lot, el cordero que Dios provee en Moriah, una esposa para Isaac, Jacob y Esaú, la escala de Jacob en Betel, el nacimiento de Judá, la lucha de Jacob en Peniel, el pozo de Jacob en Siquem, la sepultura de Raquel en el camino de Belén, José aborrecido y vendido por sus hermanos, Judá y Tamar en la línea de Cristo, Jehová con José en Egipto, José hecho gobernador, con grano para toda la tierra, la llegada de los hermanos, el ofrecimiento de Judá de sí mismo, José que se da a conocer y dice que Dios lo encaminó a bien, la bendición de Jacob a los hijos de José, el cetro, el león, el pollino y las vestiduras de Judá, y los huesos de José y la promesa de que Dios visitará a su pueblo. En Éxodo incluye el decreto de Faraón y el libertador salvado, la fe de Moisés y su rechazo por sus hermanos, la zarza ardiente y el nombre YO SOY, Moisés enviado como siervo donde Cristo es el Hijo, e Israel como hijo primogénito de Dios llamado de Egipto; la promesa de Dios “yo os redimiré” y “seré vuestro Dios”, Moisés hecho como dios para Faraón con Aarón como su profeta, los magos que se opusieron a Moisés y el Nilo convertido en sangre; la confesión de los magos “Dedo de Dios es este”, Faraón levantado para mostrar el poder de Dios, y las tinieblas sobre Egipto con luz donde habitaba Israel. Éxodo 11–13 añade a Moisés dejando Egipto sin temer al rey, la diferencia que Jehová hace entre Egipto e Israel, Cristo nuestra pascua, ni un hueso suyo quebrado, y el primogénito presentado como santo al Señor. El estudio continúa con Éxodo 14.",
   "quote": {
    "text": "en todas las Escrituras lo que de él decían."
   },
@@ -165,12 +165,16 @@
   "joseph-judah": "José vendido, Judá y Tamar (Gén 36–38)",
   "joseph-egypt": "Potifar, la cárcel y Faraón (Gén 39–41)",
   "joseph-brothers": "Llegan los hermanos; José se da a conocer (Gén 42–45)",
-  "goshen-blessings": "Gosén, bendiciones y los huesos de José (Gén 46–50)"
+  "goshen-blessings": "Gosén, bendiciones y los huesos de José (Gén 46–50)",
+  "exodus-moses-bush": "Servidumbre, Moisés y la zarza (Éx 1–4)",
+  "exodus-redemption": "Redención prometida y la primera plaga (Éx 5–7)",
+  "exodus-plagues": "El dedo de Dios, Faraón levantado y las tinieblas (Éx 8–10)",
+  "exodus-passover": "La Pascua y el primogénito (Éx 11–13)"
  },
  "threads": {
   "word-light": {
    "label": "Verbo y luz / nueva creación",
-   "traces": "El Verbo y la luz de la creación, cumplidos en Cristo, y el diluvio como nueva creación."
+   "traces": "El Verbo y la luz de la creación, cumplidos en Cristo, y el diluvio como nueva creación. En la plaga de las tinieblas, Israel tenía luz en sus habitaciones (Éxodo 10:23)."
   },
   "sabbath": {
    "label": "Reposo del sábado",
@@ -186,7 +190,7 @@
   },
   "seed": {
    "label": "Simiente / conflicto con la serpiente",
-   "traces": "El protoevangelio, la línea amenazada de la simiente, Sem, las naciones, Abram, el nacimiento de Judá, la tumba de Raquel en el camino de Belén, Benjamín como hijo de la mano derecha, José aborrecido y vendido por sus hermanos, Judá y Tamar, José hecho gobernador en Egipto y el grano para toda la tierra, José que se da a conocer y es enviado para preservar la vida, Judá que se ofrece en lugar del mozo, el cetro, el pollino y las vestiduras de Judá, la espera de Jacob por la salvación, la respuesta de José de que Dios lo encaminó a bien, y la derrota de Satanás."
+   "traces": "El protoevangelio, la línea amenazada de la simiente, Sem, las naciones, Abram, el nacimiento de Judá, la tumba de Raquel en el camino de Belén, Benjamín como hijo de la mano derecha, José aborrecido y vendido por sus hermanos, Judá y Tamar, José hecho gobernador en Egipto y el grano para toda la tierra, José que se da a conocer y es enviado para preservar la vida, Judá que se ofrece en lugar del mozo, el cetro, el pollino y las vestiduras de Judá, la espera de Jacob por la salvación, la respuesta de José de que Dios lo encaminó a bien, el decreto de Faraón contra los niños hebreos y el libertador salvado, Israel hijo primogénito de Dios llamado de Egipto (Mt 2:15), la confesión de los magos “Dedo de Dios es este” (Éx 8:19; Lc 11:20), y la derrota de Satanás."
   },
   "garments": {
    "label": "Vestiduras / cobertura",
@@ -194,7 +198,7 @@
   },
   "sacrifice": {
    "label": "Sacrificio / sangre",
-   "traces": "Sustitución implícita, la sangre de Abel, la cobertura del arca, un aroma agradable, el cordero que Dios provee en Moriah y el ofrecimiento de Judá de sí mismo en lugar del mozo."
+   "traces": "Sustitución implícita, la sangre de Abel, la cobertura del arca, un aroma agradable, el cordero que Dios provee en Moriah, el ofrecimiento de Judá de sí mismo en lugar del mozo, Cristo nuestra pascua, y el hueso del cordero que no fue quebrado."
   },
   "eden": {
    "label": "Edén / acceso al templo",
@@ -210,7 +214,7 @@
   },
   "covenant": {
    "label": "Promesa del pacto",
-   "traces": "El arco iris, el Dios de Sem y la promesa de que en Abram, luego en Isaac, luego en Jacob en Betel, serán benditas todas las familias de la tierra, con reyes prometidos del propio cuerpo de Jacob; Jehová con José en Egipto, puesto sobre la tierra para alimentar a las naciones y enviado delante para preservar la vida; la bendición de Jacob a los hijos de José, y los huesos de José y la promesa de que Dios visitará a su pueblo."
+   "traces": "El arco iris, el Dios de Sem y la promesa de que en Abram, luego en Isaac, luego en Jacob en Betel, serán benditas todas las familias de la tierra, con reyes prometidos del propio cuerpo de Jacob; Jehová con José en Egipto, puesto sobre la tierra para alimentar a las naciones y enviado delante para preservar la vida; la bendición de Jacob a los hijos de José, y los huesos de José y la promesa de que Dios visitará a su pueblo; y en Éxodo, Dios acordándose de su pacto, el envío de Moisés, fiel como siervo donde Cristo es fiel como Hijo (Heb 3:5–6), la promesa de Dios “yo os redimiré con brazo extendido” y “os tomaré por mi pueblo y seré vuestro Dios” (Éx 6:6–7; Lc 1:68; 2 Co 6:16), y Moisés hecho como dios para Faraón con Aarón como su profeta."
   },
   "priest-king": {
    "label": "Rey-sacerdote / Melquisedec",
@@ -222,11 +226,11 @@
   },
   "christophany": {
    "label": "El ángel de Jehová",
-   "traces": "El ángel de Jehová que habla como Dios, Jehová que estaba en lo alto de la escala de Jacob, el ángel que dice “Yo soy el Dios de Beth-el”, y el varón que lucha con Jacob en Peniel, leídos por muchos intérpretes reformados como el Hijo antes de su encarnación (Jn 1:18; 1:51), y el Pastor y el ángel redentor de la última bendición de Jacob, con el Pastor y la Piedra de Israel como eco sugerente."
+   "traces": "El ángel de Jehová que habla como Dios, Jehová que estaba en lo alto de la escala de Jacob, el ángel que dice “Yo soy el Dios de Beth-el”, y el varón que lucha con Jacob en Peniel, leídos por muchos intérpretes reformados como el Hijo antes de su encarnación (Jn 1:18; 1:51), y el Pastor y el ángel redentor de la última bendición de Jacob, con el Pastor y la Piedra de Israel como eco sugerente, y el ángel de Jehová en la zarza ardiente que se nombra a sí mismo YO SOY, el nombre que Jesús toma en “antes que Abraham fuese, yo soy” (Jn 8:58)."
   },
   "judgment-rescue": {
    "label": "Juicio y rescate",
-   "traces": "El Juez de toda la tierra, los días de Noé y de Lot como patrones del día en que el Hijo del hombre se manifestará, y el Señor que libra a los piadosos (Lc 17:26–32; 2 Pe 2:5–9)."
+   "traces": "El Juez de toda la tierra, los días de Noé y de Lot como patrones del día en que el Hijo del hombre se manifestará, y el Señor que libra a los piadosos (Lc 17:26–32; 2 Pe 2:5–9), y el Nilo convertido en sangre, con eco en las copas de Apocalipsis (Éx 7:20; Ap 16:4), y las tinieblas sobre Egipto, con luz donde habitaba Israel (Éx 10:22–23; Ap 16:10)."
   }
  },
  "overviewNodes": {
@@ -325,6 +329,22 @@
   "ov-goshen": {
    "label": "Las bendiciones de Jacob; los huesos de José",
    "detail": "Gén 46–50; Heb 11:21–22; Ap 5:5; Lc 2:30; Lc 1:68"
+  },
+  "ov-exodus": {
+   "label": "Moisés, la zarza y YO SOY",
+   "detail": "Éx 1–4; Heb 3:5–6; Heb 11:26; Jn 8:58; Mt 2:15"
+  },
+  "ov-exodus-redemption": {
+   "label": "Redención prometida; la primera plaga",
+   "detail": "Éx 5–7; Lc 1:68; 2 Co 6:16; Hch 3:22; 2 Ti 3:8; Ap 16:4"
+  },
+  "ov-exodus-plagues": {
+   "label": "El dedo de Dios; Faraón levantado; las tinieblas",
+   "detail": "Éx 8–10; Lc 11:20; Ro 9:17; Ap 16:10; Jn 8:12"
+  },
+  "ov-exodus-passover": {
+   "label": "La pascua; el primogénito",
+   "detail": "Éx 11–13; 1 Co 5:7; Jn 19:36; Lc 2:23; Heb 11:28"
   }
  },
  "edgeLabels": {
@@ -333,7 +353,8 @@
   "new creation": "nueva creación",
   "seed line": "línea de la simiente",
   "days of Noah and Lot": "días de Noé y de Lot",
-  "bride": "esposa"
+  "bride": "esposa",
+  "exodus": "éxodo"
  },
  "words": {
   "Adam": "Adán",
@@ -2579,25 +2600,403 @@
   "god-will-visit-his-people": {
    "title": "“Dios ciertamente os visitará”",
    "mapLabel": "Dios os visitará",
-   "summary": "La última palabra de José es que Dios “ciertamente os visitará, y os hará subir de aquesta tierra á la tierra que juró á Abraham, á Isaac, y á Jacob”. Zacarías canta: “Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo… del juramento que juró á Abraham nuestro padre”, y la multitud dice de Jesús: “Dios ha visitado á su pueblo”. Las palabras son un eco cercano de Génesis 50:24; ningún autor del Nuevo Testamento lo cita.",
-   "leadsToChrist": "La palabra de José es una promesa de la visita de Dios, no una imagen de Cristo. Zacarías canta su cumplimiento (Lucas 1:68): “Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo”.",
-   "otNote": "Dios ciertamente os visitará, y os hará subir de esta tierra a la tierra que juró a Abraham, a Isaac, y a Jacob.",
-   "ntNote": "Ha visitado y hecho redención a su pueblo. Del juramento que juró a Abraham nuestro padre. Dios ha visitado a su pueblo.",
-   "confidenceNote": "El punto de contacto son las palabras compartidas “visitar” y “el juramento que juró á Abraham”, con la redención de la servidumbre en ambos. Lucas no cita Génesis 50:24, y el mismo lenguaje de “visitar” aparece en el éxodo (Éx 3:16) antes de aparecer en Lucas.",
+   "summary": "La última palabra de José es que Dios “os visitará, y os hará subir de aquesta tierra á la tierra que juró á Abraham, á Isaac, y á Jacob”. Zacarías canta: “Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo… del juramento que juró á Abraham nuestro padre”, y la gente dice de Jesús: “Dios ha visitado á su pueblo”. Las palabras son un eco cercano de Génesis 50:24; ningún autor del Nuevo Testamento lo cita.",
+   "leadsToChrist": "La palabra de José es una promesa de la visitación de Dios, no una imagen de Cristo. Zacarías canta su cumplimiento: “Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo” (Lucas 1:68).",
+   "otNote": "Dios ciertamente os visitará, y os hará subir de aquesta tierra á la tierra que juró á Abraham, á Isaac, y á Jacob.",
+   "ntNote": "Ha visitado y hecho redención á su pueblo. Del juramento que juró á Abraham nuestro padre. Dios ha visitado á su pueblo.",
+   "confidenceNote": "El anclaje es la redacción compartida “visitado” y “el juramento que juró á Abraham”, con redención de la servidumbre en ambos. Lucas no cita Génesis 50:24, y el mismo lenguaje de “visita” aparece en el éxodo (Éxodo 3:16) antes de aparecer en Lucas.",
    "notes": [
-    "Esto conecta la promesa de José con el cántico de Zacarías. No trata los huesos de José como tipo de Cristo."
+    "Esto conecta la promesa de José con el cántico de Zacarías. No trata los huesos de José como un tipo de Cristo.",
+    "La visita comienza en Éxodo, sin que se trace de nuevo: Jehová dice a Moisés: “De cierto os he visitado, y visto lo que se os hace en Egipto” (Éxodo 3:16; la referencia cruzada de la ESV lo enlaza con Génesis 50:24 y Lucas 1:68), y “el pueblo creyó: y oyendo que Jehová había visitado los hijos de Israel, y que había visto su aflicción, inclináronse y adoraron” (Éxodo 4:31)."
    ],
    "quotes": [
-    "“Dios ciertamente os visitará, y os hará subir de aquesta tierra á la tierra que juró á Abraham, á Isaac, y á Jacob”.",
-    "“Que ha visitado y hecho redención á su pueblo”."
+    "“Dios ciertamente os visitará, y os hará subir de aquesta tierra á la tierra que juró á Abraham, á Isaac, y á Jacob.”",
+    "“Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo.”"
+   ]
+  },
+  "pharaoh-decree-child-spared": {
+   "title": "Un rey mata a los niños; el libertador se salva",
+   "mapLabel": "El niño salvado",
+   "summary": "Un nuevo rey que no conocía a José manda echar en el río a todo hijo hebreo, pero Moisés es escondido, sacado de las aguas y criado en la propia casa de Faraón. Años después Jehová le dice: “Ve, y vuélvete á Egipto, porque han muerto todos los que procuraban tu muerte”. Cuando Herodes mata a los niños de Belén, el niño Jesús es llevado a Egipto, y el ángel dice: “muertos son los que procuraban la muerte del niño”. Mateo usa casi las mismas palabras; no nombra a Moisés.",
+   "otNote": "Echad en el río todo hijo que naciere. Y púsole por nombre Moisés, diciendo: Porque de las aguas lo saqué. Ve, y vuélvete á Egipto, porque han muerto todos los que procuraban tu muerte.",
+   "ntNote": "Herodes ha de buscar al niño para matarlo. Mató á todos los niños que había en Belén. Vete á tierra de Israel; que muertos son los que procuraban la muerte del niño.",
+   "confidenceNote": "La redacción de Mateo 2:20 sigue de cerca la de Éxodo 4:19 (la ESV remite de una a otra), y la forma es la misma: un rey mata a los niños y el libertador prometido se salva. Mateo no cita Éxodo ni nombra a Moisés, así que es una lectura fuerte, no una cita explícita.",
+   "notes": [
+    "Esto continúa el hilo de la simiente amenazada desde Génesis 3:15: Dios guarda al libertador cuando un rey busca su vida (compárese la tumba de Raquel y Mateo 2:18).",
+    "Aquí Moisés es el libertador, así que esto apunta a Cristo por medio de Moisés, el profeta de quien el propio Moisés dijo que Dios levantaría uno “como yo” (Deuteronomio 18:15; Hechos 3:22; 7:37).",
+    "Las parteras “temieron á Dios” y dejaron vivir a los niños (Éxodo 1:17, 21). Eso es fidelidad, no un tipo de Cristo, y no se traza."
+   ],
+   "quotes": [
+    "“Echad en el río todo hijo que naciere.”",
+    "“Ve, y vuélvete á Egipto, porque han muerto todos los que procuraban tu muerte.”",
+    "“Vete á tierra de Israel; que muertos son los que procuraban la muerte del niño.”"
+   ]
+  },
+  "moses-hidden-by-faith": {
+   "title": "Por fe Moisés: el vituperio de Cristo",
+   "mapLabel": "Por fe Moisés",
+   "summary": "La madre de Moisés ve que era “hermoso” y lo tiene escondido tres meses. Ya crecido, sale a sus hermanos y ve sus cargas. Hebreos nombra ambas cosas como fe: sus padres lo escondieron y “no temieron el mandamiento del rey”, y Moisés “rehusó ser llamado hijo de la hija de Faraón” y tuvo “por mayores riquezas el vituperio de Cristo que los tesoros de los Egipcios”.",
+   "leadsToChrist": "Aquí Moisés es un ejemplo de fe, no una imagen de Cristo, y Hebreos mismo nombra a aquel a quien miraba: tuvo “por mayores riquezas el vituperio de Cristo que los tesoros de los Egipcios” (Hebreos 11:26).",
+   "otNote": "Viéndolo que era hermoso, túvole escondido tres meses. Crecido ya Moisés, salió á sus hermanos, y vió sus cargas.",
+   "ntNote": "Por fe Moisés, nacido, fué escondido de sus padres por tres meses. Rehusó ser llamado hijo de la hija de Faraón. Teniendo por mayores riquezas el vituperio de Cristo que los tesoros de los Egipcios.",
+   "confidenceNote": "Hebreos 11:23–26 nombra directamente estos actos como fe. Es un patrón de fe, no un tipo de Cristo.",
+   "notes": [
+    "Esteban añade que Moisés “fué agradable á Dios” y “enseñado … en toda la sabiduría de los egipcios” (Hechos 7:20, 22)."
+   ],
+   "quotes": [
+    "“Viéndolo que era hermoso, túvole escondido tres meses.”",
+    "“Teniendo por mayores riquezas el vituperio de Cristo que los tesoros de los Egipcios; porque miraba á la remuneración.”"
+   ]
+  },
+  "moses-rejected-ruler-redeemer": {
+   "title": "“¿Quién te ha puesto á ti por príncipe y juez sobre nosotros?”",
+   "mapLabel": "Rechazado, luego enviado",
+   "summary": "Moisés sale a sus hermanos, mata a un egipcio que golpea a un hebreo, y al día siguiente uno de los suyos lo rechaza: “¿Quién te ha puesto á ti por príncipe y juez sobre nosotros?”. Huye a Madián. Esteban saca la lección: “él pensaba que sus hermanos entendían que Dios les había de dar salud por su mano; mas ellos no lo habían entendido”. Y: “A este Moisés, al cual habían rehusado … á éste envió Dios por príncipe y redentor”. Luego Esteban acusa a sus oyentes de hacer lo mismo con “el Justo”.",
+   "otNote": "Salió á sus hermanos, y vió sus cargas. ¿Quién te ha puesto á ti por príncipe y juez sobre nosotros? ¿Piensas matarme como mataste al Egipcio? Ven, y enviarte he á Faraón.",
+   "ntNote": "No lo habían entendido que Dios les había de dar salud por su mano. A este Moisés, al cual habían rehusado, envió Dios por príncipe y redentor. El Justo, del cual vosotros ahora habéis sido entregadores y matadores.",
+   "confidenceNote": "Esteban cuenta esta historia para poner al libertador rechazado junto a “el Justo” (Hechos 7:35, 52), pero no dice en tantas palabras que Moisés sea un tipo de Cristo. Es una lectura reformada bien establecida, así que Fuerte y no Explícita, como con José.",
+   "notes": [
+    "Esto apunta a Cristo como el libertador rechazado primero por su propio pueblo y enviado luego por Dios para salvarlos. La muerte del egipcio a manos de Moisés no forma parte del tipo; se cuenta con sencillez y él huye con miedo.",
+    "Esteban pone a José y a Moisés lado a lado como libertadores rechazados (Hechos 7:9, 35). El “¿quién me puso por juez ó partidor sobre vosotros?” de Jesús (Lucas 12:14) comparte las palabras pero es otro escenario, así que no se traza."
+   ],
+   "quotes": [
+    "“¿Quién te ha puesto á ti por príncipe y juez sobre nosotros?”",
+    "“A este Moisés, al cual habían rehusado, diciendo: ¿Quién te ha puesto por príncipe y juez? á éste envió Dios por príncipe y redentor.”",
+    "“A lo suyo vino, y los suyos no le recibieron.”"
+   ]
+  },
+  "god-of-the-living": {
+   "title": "El Dios de Abraham, de Isaac y de Jacob: Dios de vivos",
+   "mapLabel": "Dios de vivos",
+   "summary": "Desde la zarza Dios dice: “Yo soy el Dios de tu padre, Dios de Abraham, Dios de Isaac, Dios de Jacob”. Jesús cita estas palabras, “en el libro de Moisés” en el pasaje de la zarza, para probar la resurrección: “No es Dios de muertos, mas Dios de vivos”. Pedro predica que este mismo Dios “ha glorificado á su Hijo Jesús” y lo resucitó de los muertos.",
+   "leadsToChrist": "Las palabras son acerca de Dios, no una imagen de Cristo; Jesús mismo las usa para mostrar que los muertos resucitan. Él es aquel en quien esa esperanza descansa: “Yo soy la resurrección y la vida” (Juan 11:25).",
+   "otNote": "Yo soy el Dios de tu padre, Dios de Abraham, Dios de Isaac, Dios de Jacob. Este es mi nombre para siempre.",
+   "ntNote": "¿No habéis leído en el libro de Moisés cómo le habló Dios en la zarza? No es Dios de muertos, mas Dios de vivos. El Dios de Abraham, y de Isaac, y de Jacob ha glorificado á su Hijo Jesús.",
+   "confidenceNote": "Jesús cita Éxodo 3:6 directamente, nombrando “el pasaje de la zarza” (Marcos 12:26; Lucas 20:37). Es una conexión de pasaje a pasaje sobre la resurrección, no un tipo de Cristo.",
+   "notes": [
+    "Dios “acordóse de su pacto con Abraham, Isaac y Jacob” (Éxodo 2:24) antes de hablar desde la zarza. El nombre une el éxodo con las promesas de Génesis."
+   ],
+   "quotes": [
+    "“Yo soy el Dios de tu padre, Dios de Abraham, Dios de Isaac, Dios de Jacob.”",
+    "“No es Dios de muertos, mas Dios de vivos; así que vosotros mucho erráis.”"
+   ]
+  },
+  "angel-in-the-bush": {
+   "title": "El Ángel de Jehová en la zarza ardiente",
+   "mapLabel": "La zarza ardiente",
+   "summary": "“Apareciósele el Angel de Jehová en una llama de fuego en medio de una zarza”, y luego “llamólo Dios de en medio de la zarza” y dice: “Yo soy el Dios de tu padre”. La zarza arde y no se consume, y el lugar es santo. Esteban lo cuenta igual: un ángel le apareció en la zarza, y “fué hecha á él voz del Señor”. El ángel es Dios. Muchos intérpretes reformados ven aquí, como en Peniel, al Hijo antes de su encarnación, el que da a conocer al Dios invisible.",
+   "otNote": "Apareciósele el Angel de Jehová en una llama de fuego en medio de una zarza. La zarza ardía en fuego, y la zarza no se consumía. Llamólo Dios de en medio de la zarza. El lugar en que tú estás, tierra santa es.",
+   "ntNote": "Un ángel le apareció en fuego de llama de una zarza, y fué hecha á él voz del Señor. Con la mano del ángel que le apareció en la zarza. El unigénito Hijo, que está en el seno del Padre, él le declaró.",
+   "confidenceNote": "El propio Éxodo 3 llama al que está en la zarza tanto el ángel de Jehová como Dios, y Esteban sigue el texto (Hechos 7:30–35). Ningún autor del Nuevo Testamento dice que el ángel fuera el Hijo, y algunos leen un ángel creado que habla por Dios, así que es una lectura reformada fuerte, en línea con las otras apariciones del ángel de Jehová.",
+   "notes": [
+    "El Príncipe del ejército de Jehová dice a Josué las mismas palabras, “Quita tus zapatos de tus pies; porque el lugar donde estás es santo”, y recibe adoración (Josué 5:14–15). Es un eco del Antiguo Testamento, anotado aquí.",
+    "La zarza que arde y no se consume suele leerse como una imagen de Dios que habita con su pueblo afligido, o de la encarnación. El Nuevo Testamento no traza ninguna de las dos, así que se anotan, no se trazan."
+   ],
+   "quotes": [
+    "“Y apareciósele el Angel de Jehová en una llama de fuego en medio de una zarza.”",
+    "“No te llegues acá: quita tus zapatos de tus pies, porque el lugar en que tú estás, tierra santa es.”",
+    "“A Dios nadie le vió jamás: el unigénito Hijo, que está en el seno del Padre, él le declaró.”"
+   ]
+  },
+  "i-am-who-i-am": {
+   "title": "“YO SOY EL QUE SOY”",
+   "mapLabel": "YO SOY",
+   "summary": "Moisés pregunta el nombre de Dios, y Dios dice: “YO SOY EL QUE SOY … Así dirás á los hijos de Israel: YO SOY me ha enviado á vosotros”. El nombre Jehová (YHWH) está unido a este verbo “ser”. Jesús dice: “De cierto, de cierto os digo: Antes que Abraham fuese, yo soy”, y sus oyentes toman piedras para tirarle. También dice: “si no creyereis que yo soy, en vuestros pecados moriréis”.",
+   "otNote": "Respondió Dios á Moisés: YO SOY EL QUE SOY. Así dirás á los hijos de Israel: YO SOY me ha enviado á vosotros. Este es mi nombre para siempre.",
+   "ntNote": "Antes que Abraham fuese, yo soy. Si no creyereis que yo soy, en vuestros pecados moriréis. El que es y que era y que ha de venir. Jesucristo es el mismo ayer, y hoy, y por los siglos.",
+   "confidenceNote": "Jesús no cita Éxodo 3:14 palabra por palabra, pero “antes que Abraham fuese, yo soy”, y el intento de apedrearlo por ello, se leen ampliamente como Jesús tomando para sí el nombre divino (la ESV remite Juan 8:58 a Éxodo 3:14). El “yo soy” absoluto también hace eco de Isaías (Isaías 43:10). Una lectura reformada fuerte, no una cita explícita.",
+   "notes": [
+    "La nota al pie de la ESV da otras traducciones: “I am what I am” o “I will be what I will be”. La nota de 3:15 explica que SEÑOR en mayúsculas representa YHWH, conectado con el verbo hayah, “ser”.",
+    "Esto apunta a Cristo no como un tipo sino como el propio que habla: el Hijo comparte el único nombre divino (LBCF 2.3; 8.2)."
+   ],
+   "quotes": [
+    "“Y respondió Dios á Moisés: YO SOY EL QUE SOY. Y dijo: Así dirás á los hijos de Israel: YO SOY me ha enviado á vosotros.”",
+    "“De cierto, de cierto os digo: Antes que Abraham fuese, yo soy.”"
+   ]
+  },
+  "moses-servant-christ-son": {
+   "title": "Moisés enviado: fiel como siervo, Cristo como Hijo",
+   "mapLabel": "Moisés enviado; Cristo el Hijo",
+   "summary": "Dios dice: “Ven por tanto ahora, y enviarte he á Faraón, para que saques á mi pueblo … de Egipto”, y promete: “yo seré contigo”. Moisés protesta que no es hombre de palabras, y Jehová dice: “yo seré en tu boca, y te enseñaré lo que hayas de hablar”. Hebreos dice a los creyentes que consideren “al Apóstol y Pontífice de nuestra profesión, Cristo Jesús”, fiel “como también lo fué Moisés sobre toda su casa”, pero estimado digno de mayor gloria: Moisés fue fiel “como siervo”, y “Cristo como hijo, sobre su casa”.",
+   "otNote": "Ven por tanto ahora, y enviarte he á Faraón, para que saques á mi pueblo de Egipto. Yo seré contigo. Yo seré en tu boca, y te enseñaré lo que hayas de hablar.",
+   "ntNote": "Considerad al Apóstol y Pontífice de nuestra profesión, Cristo Jesús, el cual es fiel, como también lo fué Moisés. Moisés fué fiel como siervo; Cristo como hijo, sobre su casa.",
+   "confidenceNote": "Hebreos 3:1–6 compara directamente a Jesús con Moisés, y Pedro y Esteban aplican a Jesús la palabra de Moisés sobre “un profeta como yo” (Hechos 3:22; 7:37). La comparación es explícita; Éxodo 3–4 es donde Moisés es enviado por primera vez.",
+   "notes": [
+    "La promesa de un profeta como Moisés, con las palabras de Dios en su boca, viene después (Deuteronomio 18:15–18), pero el patrón comienza aquí: “yo seré en tu boca, y te enseñaré lo que hayas de hablar” (Éxodo 4:12).",
+    "Moisés es el menor en la comparación: dice “envía por mano del que has de enviar” (Éxodo 4:13). Cristo dice: “he descendido del cielo, no para hacer mi voluntad, mas la voluntad del que me envió” (Juan 6:38). Ese contraste se anota, no se traza aparte."
+   ],
+   "quotes": [
+    "“Ven por tanto ahora, y enviarte he á Faraón, para que saques á mi pueblo, los hijos de Israel, de Egipto.”",
+    "“Y Moisés á la verdad fué fiel sobre toda su casa, como siervo … Mas Cristo como hijo, sobre su casa.”"
+   ]
+  },
+  "israel-my-firstborn-son": {
+   "title": "“Israel es mi hijo, mi primogénito … Deja ir á mi hijo”",
+   "mapLabel": "Mi hijo primogénito",
+   "summary": "Dios dice a Moisés lo que ha de decir a Faraón: “Jehová ha dicho así: Israel es mi hijo, mi primogénito”, y “que dejes ir á mi hijo, para que me sirva”. Oseas mira atrás: “Cuando Israel era muchacho, yo lo amé, y de Egipto llamé á mi hijo”. Mateo dice que esa palabra se cumple cuando el niño Jesús es traído de vuelta de Egipto: “De Egipto llamé á mi Hijo”. El Hijo de Dios revive la historia de Israel, hijo de Dios, y es el Hijo fiel que Israel no fue.",
+   "otNote": "Jehová ha dicho así: Israel es mi hijo, mi primogénito. Deja ir á mi hijo, para que me sirva. Oseas: De Egipto llamé á mi hijo.",
+   "ntNote": "Estuvo allá hasta la muerte de Herodes: para que se cumpliese lo que fué dicho por el Señor, por el profeta que dijo: De Egipto llamé á mi Hijo.",
+   "confidenceNote": "Mateo 2:15 cita explícitamente Oseas 11:1, y Oseas 11:1 mira atrás al éxodo de Israel, hijo de Dios (la ESV remite Éxodo 4:22 a Oseas 11:1). Mateo no cita el propio Éxodo 4, así que el vínculo con este versículo es una lectura fuerte a través de Oseas, no una cita explícita.",
+   "notes": [
+    "Esto recoge lo que quedó abierto en Génesis 46:3–4 (“yo también te haré volver”) y en Peniel (Cristo como el verdadero Israel): el hijo llamado de Egipto.",
+    "La amenaza al primogénito de Faraón (Éxodo 4:23) mira hacia la Pascua (Éxodo 11–12), que pertenece a una ronda posterior."
+   ],
+   "quotes": [
+    "“Y dirás á Faraón: Jehová ha dicho así: Israel es mi hijo, mi primogénito. Ya te he dicho que dejes ir á mi hijo, para que me sirva.”",
+    "“Para que se cumpliese lo que fué dicho por el Señor, por el profeta que dijo: De Egipto llamé á mi Hijo.”"
+   ]
+  },
+  "signs-that-they-may-believe": {
+   "title": "Señales “para que crean”",
+   "mapLabel": "Señales para creer",
+   "summary": "Moisés teme que el pueblo no le crea, y Dios le da señales, y por ellas “creerán que se te ha aparecido Jehová, el Dios de tus padres”. Aarón hace las señales, y “el pueblo creyó”. Juan cierra su Evangelio: “Y también hizo Jesús muchas otras señales … Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios”. Las palabras compartidas son señales dadas para que la gente crea; Juan no cita Éxodo 4.",
+   "leadsToChrist": "Las señales de Moisés no son una imagen de Cristo; fueron dadas para que el pueblo creyera que Dios lo había enviado. Juan dice que las señales de Jesús fueron escritas para el mismo fin, y mayor: “para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre” (Juan 20:31).",
+   "otNote": "Por esto creerán que se te ha aparecido Jehová, el Dios de tus padres. Aarón hizo las señales delante de los ojos del pueblo. Y el pueblo creyó.",
+   "ntNote": "Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios. Este principio de señales hizo Jesús. Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales.",
+   "confidenceNote": "El anclaje es la redacción compartida: señales dadas “para que crean” (Éxodo 4:5) y “para que creáis” (Juan 20:31). Juan no cita Éxodo 4, y las señales que confirman a un mensajero recorren toda la Escritura, así que es Sugestivo.",
+   "notes": [
+    "La vara que se vuelve serpiente (Éxodo 4:2–4) no es la serpiente de bronce de Juan 3:14 (Números 21) y no se vincula con ella."
+   ],
+   "quotes": [
+    "“Por esto creerán que se te ha aparecido Jehová, el Dios de tus padres, el Dios de Abraham, Dios de Isaac y Dios de Jacob.”",
+    "“Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.”"
+   ]
+  },
+  "i-will-redeem-you": {
+   "title": "“Yo os redimiré con brazo extendido”",
+   "mapLabel": "Yo os redimiré",
+   "summary": "Las cargas de Israel se hacen más pesadas, y Moisés pregunta: “Señor, ¿por qué afliges á este pueblo? … y tú tampoco has librado á tu pueblo”. Jehová responde con una cadena de promesas: “yo os sacaré de debajo de las cargas de Egipto, y os libraré de su servidumbre, y os redimiré con brazo extendido, y con juicios grandes”. Siglos después Zacarías canta: “Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo, y nos alzó un cuerno de salvación”, porque el Redentor prometido ha venido. El Nuevo Testamento nombra el precio de esa redención: “En el cual tenemos redención por su sangre, la remisión de pecados”.",
+   "otNote": "Tú tampoco has librado á tu pueblo. Ahora verás lo que yo haré á Faraón. Yo os sacaré de debajo de las cargas de Egipto, y os libraré de su servidumbre, y os redimiré con brazo extendido, y con juicios grandes.",
+   "ntNote": "Ha visitado y hecho redención á su pueblo, y nos alzó un cuerno de salvación. En el cual tenemos redención por su sangre. Esperábamos que él era el que había de redimir á Israel.",
+   "confidenceNote": "Ningún autor del Nuevo Testamento cita Éxodo 6:6. El cántico de Zacarías usa el lenguaje del éxodo (“ha visitado y hecho redención á su pueblo”, Lucas 1:68) para la venida de Jesús, y vincula esa redención con el juramento hecho a Abraham. Una lectura reformada fuerte de la redención mayor, no una cita explícita.",
+   "notes": [
+    "Esto apunta a Cristo como el Redentor. El “cuerno de salvación” está “en la casa de David su siervo” (Lucas 1:69), así que el cántico de Zacarías nombra la redención con el Hijo prometido de David.",
+    "La ESV remite “el juramento que juró á Abraham nuestro padre” (Lucas 1:73) a Génesis 22:16–18, el pacto del que Dios dice que se acordó en Éxodo 6:5.",
+    "Éxodo 6:1 responde a la queja de Moisés: “con mano fuerte los ha de dejar ir; y con mano fuerte los ha de echar de su tierra”."
+   ],
+   "quotes": [
+    "“Yo JEHOVÁ; y yo os sacaré de debajo de las cargas de Egipto, y os libraré de su servidumbre, y os redimiré con brazo extendido, y con juicios grandes.”",
+    "“Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo, y nos alzó un cuerno de salvación”",
+    "“En el cual tenemos redención por su sangre, la remisión de pecados”"
+   ]
+  },
+  "my-people-your-god": {
+   "title": "“Y os tomaré por mi pueblo y seré vuestro Dios”",
+   "mapLabel": "Mi pueblo, vuestro Dios",
+   "summary": "En la misma promesa Dios dice: “Y os tomaré por mi pueblo y seré vuestro Dios: y vosotros sabréis que yo soy Jehová vuestro Dios”. Pablo aplica esa promesa del pacto a la iglesia: “vosotros sois el templo del Dios viviente, como Dios dijo: Habitaré y andaré en ellos; y seré el Dios de ellos, y ellos serán mi pueblo”. Hebreos cita el nuevo pacto con las mismas palabras: “seré á ellos por Dios, y ellos me serán á mí por pueblo”. En la nueva Jerusalén, “ellos serán su pueblo, y el mismo Dios será su Dios con ellos”.",
+   "leadsToChrist": "Esta es la promesa de pacto de Dios a un pueblo, no una imagen de Cristo. El Nuevo Testamento muestra cómo se reúne ese pueblo: Cristo “se dió á sí mismo por nosotros para redimirnos de toda iniquidad, y limpiar para sí un pueblo propio” (Tito 2:14), y Hebreos lo llama mediador de un mejor pacto, formado sobre esta promesa (Hebreos 8:6, 10).",
+   "otNote": "Os redimiré con brazo extendido. Y os tomaré por mi pueblo y seré vuestro Dios.",
+   "ntNote": "Vosotros sois el templo del Dios viviente, como Dios dijo: seré el Dios de ellos, y ellos serán mi pueblo. Seré á ellos por Dios, y ellos me serán á mí por pueblo. Ellos serán su pueblo, y el mismo Dios será su Dios con ellos.",
+   "confidenceNote": "Pablo cita la fórmula del pacto con “como Dios dijo” (2 Corintios 6:16). La ESV dice que Pablo cita Levítico 26:12 y remite a Éxodo 6:7; Hebreos cita la misma fórmula de Jeremías 31:33 (Hebreos 8:10). Como el Nuevo Testamento no cita el propio Éxodo 6:7, es una lectura fuerte, no una cita explícita.",
+   "notes": [
+    "Este es el corazón del pacto en la Confesión de 1689: Dios toma un pueblo para sí, y en el nuevo pacto escribe su ley en sus corazones (LBCF 7.2–3; Jeremías 31:33).",
+    "La ESV también remite Éxodo 6:7 a 1 Pedro 2:9 (“un pueblo propio”), que Pedro toma de Éxodo 19:5–6. Ese texto viene más adelante en Éxodo y no se duplica aquí."
+   ],
+   "quotes": [
+    "“Y os tomaré por mi pueblo y seré vuestro Dios: y vosotros sabréis que yo soy Jehová vuestro Dios, que os saco de debajo de las cargas de Egipto.”",
+    "“Porque vosotros sois el templo del Dios viviente, como Dios dijo: Habitaré y andaré en ellos; y seré el Dios de ellos, y ellos serán mi pueblo.”",
+    "“Y seré á ellos por Dios, y ellos me serán á mí por pueblo.”"
+   ]
+  },
+  "moses-like-god-aaron-prophet": {
+   "title": "“Yo te he constituído dios para Faraón, y tu hermano Aarón será tu profeta”",
+   "mapLabel": "Moisés como dios; Aarón profeta",
+   "summary": "Moisés protesta otra vez que es “incircunciso de labios”, y Jehová responde: “Mira, yo te he constituído dios para Faraón, y tu hermano Aarón será tu profeta. Tú dirás todas las cosas que yo te mandaré, y Aarón tu hermano hablará á Faraón, para que deje ir de su tierra á los hijos de Israel”. Más tarde Moisés promete: “Profeta … como yo, te levantará Jehová tu Dios … y pondré mis palabras en su boca”, y Pedro y Esteban aplican esa promesa a Jesús. Hebreos traza la línea de lo mayor: “Dios, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas, … nos ha hablado por el Hijo”.",
+   "otNote": "Mira, yo te he constituído dios para Faraón, y tu hermano Aarón será tu profeta. Tú dirás todas las cosas que yo te mandaré, y Aarón tu hermano hablará á Faraón. Pondré mis palabras en su boca.",
+   "ntNote": "El Señor vuestro Dios os levantará profeta de vuestros hermanos, como yo. Nos ha hablado por el Hijo. A Dios nadie le vió jamás: el unigénito Hijo, que está en el seno del Padre, él le declaró.",
+   "confidenceNote": "La promesa de Moisés de un profeta como él (Deuteronomio 18:15) la aplican a Jesús Pedro y Esteban (Hechos 3:22; 7:37), lo cual es explícito. Pero ninguno cita Éxodo 7:1, y ningún autor del Nuevo Testamento llama al papel de Aarón junto a Moisés una imagen de Cristo. El oficio de profeta es una lectura reformada bien establecida (LBCF 8.10), así que Fuerte.",
+   "notes": [
+    "Aarón no es el tipo aquí. El patrón es el profeta que habla las palabras de Dios: Moisés habla a Aarón, y Aarón habla por Moisés; el profeta como Moisés habla todo lo que Dios le manda (Deuteronomio 18:18). Jesús es ese profeta, y más: es el Hijo, “la misma imagen de su sustancia” (Hebreos 1:3).",
+    "Esto continúa “Moisés enviado: fiel como siervo, Cristo como Hijo” (Hebreos 3:1–6), donde Moisés es el siervo y Cristo el Hijo. Las notas de la ronda 8r1 dejaron a Aarón como la boca de Moisés (Éxodo 4:14–16) para este pasaje.",
+    "El sacerdocio de Aarón es una línea aparte que comienza en Éxodo 28 y se retoma en Hebreos 5–7."
+   ],
+   "quotes": [
+    "“Mira, yo te he constituído dios para Faraón, y tu hermano Aarón será tu profeta. Tú dirás todas las cosas que yo te mandaré, y Aarón tu hermano hablará á Faraón, para que deje ir de su tierra á los hijos de Israel.”",
+    "‘El Señor vuestro Dios os levantará profeta de vuestros hermanos, como yo; á él oiréis en todas las cosas que os hablare.’",
+    "“En estos postreros días nos ha hablado por el Hijo”"
+   ]
+  },
+  "jannes-jambres-opposed-moses": {
+   "title": "“Y de la manera que Jannes y Jambres resistieron á Moisés”",
+   "mapLabel": "Resistieron a Moisés",
+   "summary": "Faraón pide un milagro, y Aarón echa su vara, que se vuelve culebra. Los encantadores de Faraón hacen lo mismo con sus encantamientos, “mas la vara de Aarón devoró las varas de ellos”. Aun así el corazón de Faraón se endureció. Pablo advierte a Timoteo de falsos maestros y nombra a aquellos encantadores según la tradición judía: “Y de la manera que Jannes y Jambres resistieron á Moisés, así también éstos resisten á la verdad … Mas no prevalecerán; porque su insensatez será manifiesta á todos, como también lo fué la de aquéllos”.",
+   "leadsToChrist": "Este es un ejemplo de advertencia, no un tipo de Cristo: los que se oponen a la verdad de Dios son al fin puestos al descubierto. La misma Escritura dice por qué su oposición no puede ganar al final: “Para esto apareció el Hijo de Dios, para deshacer las obras del diablo” (1 Juan 3:8).",
+   "otNote": "Echó Aarón su vara delante de Faraón y de sus siervos, y tornóse culebra. Los encantadores de Egipto hicieron lo mismo con sus encantamientos. Mas la vara de Aarón devoró las varas de ellos. El corazón de Faraón se endureció.",
+   "ntNote": "De la manera que Jannes y Jambres resistieron á Moisés, así también éstos resisten á la verdad. Mas no prevalecerán. Les resistía Elimas el encantador.",
+   "confidenceNote": "Pablo nombra la oposición de los magos de Faraón a Moisés (2 Timoteo 3:8; la ESV remite Éxodo 7:11, y 3:9 a Éxodo 7:12). Los nombres Jannes y Jambres vienen de la tradición judía, no de Éxodo. Es un ejemplo de advertencia, no un tipo de Cristo.",
+   "notes": [
+    "La ESV también remite 2 Timoteo 3:8 a Hechos 13:8, donde Elimas el encantador “les resistía … procurando apartar de la fe al procónsul”.",
+    "Los magos copian la señal pero no pueden prevalecer. Que imiten el poder de Dios con “sus encantamientos” (Éxodo 7:11) se anota; ningún texto del Nuevo Testamento lo desarrolla más aquí."
+   ],
+   "quotes": [
+    "“Y echó Aarón su vara delante de Faraón y de sus siervos, y tornóse culebra … mas la vara de Aarón devoró las varas de ellos.”",
+    "“Y de la manera que Jannes y Jambres resistieron á Moisés, así también éstos resisten á la verdad; hombres corruptos de entendimiento, réprobos acerca de la fe. Mas no prevalecerán; porque su insensatez será manifiesta á todos, como también lo fué la de aquéllos.”"
+   ]
+  },
+  "nile-turned-to-blood": {
+   "title": "El Nilo convertido en sangre",
+   "mapLabel": "El Nilo en sangre",
+   "summary": "Jehová dice a Faraón: “En esto conocerás que yo soy Jehová: he aquí, yo heriré con la vara que tengo en mi mano el agua que está en el río, y se convertirá en sangre”. Aarón hiere el Nilo, y “todas las aguas que había en el río se convirtieron en sangre”. En Apocalipsis el tercer ángel derrama su copa “sobre los ríos, y sobre las fuentes de las aguas, y se convirtieron en sangre”, y el ángel dice: “Justo eres tú … porque has juzgado estas cosas”. El Cordero que abre los sellos y es adorado por los redimidos es aquel cuyos juicios son estos.",
+   "leadsToChrist": "La primera plaga es un juicio, no una imagen de Cristo. Apocalipsis pone estos juicios junto al Cordero que fue inmolado: los redimidos cantan “el cántico de Moisés siervo de Dios, y el cántico del Cordero” (Apocalipsis 15:3), y el ángel llama “Justo” al Dios que los trae (Apocalipsis 16:5).",
+   "otNote": "En esto conocerás que yo soy Jehová. Se convertirá en sangre. Todas las aguas que había en el río se convirtieron en sangre. Los encantadores de Egipto hicieron lo mismo con sus encantamientos.",
+   "ntNote": "El tercer ángel derramó su copa sobre los ríos, y sobre las fuentes de las aguas, y se convirtieron en sangre. Justo eres tú, que eres y que eras, el Santo, porque has juzgado estas cosas. Cantan el cántico de Moisés siervo de Dios, y el cántico del Cordero.",
+   "confidenceNote": "El anclaje es la imagen compartida: los ríos convertidos en sangre (la ESV remite Apocalipsis 16:4 a Éxodo 7:17–20). Juan no dice que cita Éxodo, y las copas reúnen varias de las plagas (llagas, Apocalipsis 16:2, remitida a Éxodo 9:9–11), así que es Sugestivo y se dibuja con línea discontinua.",
+   "notes": [
+    "El estribillo “vosotros sabréis que yo soy Jehová” (Éxodo 7:5, 17) recorre las plagas y es el propósito de los juicios: Dios se da a conocer.",
+    "Los magos copian también esta plaga (Éxodo 7:22). Su copia queda cubierta por la advertencia sobre Jannes y Jambres, y no se traza de nuevo."
+   ],
+   "quotes": [
+    "“Así ha dicho Jehová: En esto conocerás que yo soy Jehová: he aquí, yo heriré con la vara que tengo en mi mano el agua que está en el río, y se convertirá en sangre.”",
+    "“Y el tercer ángel derramó su copa sobre los ríos, y sobre las fuentes de las aguas, y se convirtieron en sangre.”",
+    "“Justo eres tú, oh Señor, que eres y que eras, el Santo, porque has juzgado estas cosas.”"
+   ]
+  },
+  "finger-of-god": {
+   "title": "“Dedo de Dios es este”",
+   "mapLabel": "Dedo de Dios",
+   "summary": "En la tercera plaga Aarón hiere el polvo de la tierra, y los piojos vienen sobre hombres y bestias. “Los encantadores hicieron así también, para sacar piojos con sus encantamientos; mas no pudieron.” Entonces los propios magos de Faraón confiesan: “Dedo de Dios es este”. Pero el corazón de Faraón se endureció. Jesús usa la misma frase cuando echa fuera un demonio y algunos le acusan de obrar por Beelzebú: “Mas si por el dedo de Dios echo yo fuera los demonios, cierto el reino de Dios ha llegado á vosotros”. El relato de Mateo dice “por espíritu de Dios”. Donde los magos de Egipto fallaron y tuvieron que confesar el dedo de Dios, Jesús obra por el dedo de Dios y el reino de Dios ha llegado.",
+   "otNote": "Los encantadores hicieron así también, para sacar piojos con sus encantamientos; mas no pudieron. Entonces los magos dijeron á Faraón: Dedo de Dios es este. Mas el corazón de Faraón se endureció.",
+   "ntNote": "Mas si por el dedo de Dios echo yo fuera los demonios, cierto el reino de Dios ha llegado á vosotros. Y si por espíritu de Dios yo echo fuera los demonios. Si sobreviniendo otro más fuerte que él, le venciere.",
+   "confidenceNote": "El anclaje es la frase compartida “el dedo de Dios” (la ESV remite Lucas 11:20 a Éxodo 8:19). Jesús no dice que cita Éxodo, y el paralelo de Mateo dice “el Espíritu de Dios” (Mateo 12:28), así que es una lectura fuerte, no una cita explícita.",
+   "notes": [
+    "Esto apunta a Cristo, que trae el reino de Dios y vence al fuerte: “si sobreviniendo otro más fuerte que él, le venciere, le toma todas sus armas en que confiaba, y reparte sus despojos” (Lucas 11:22).",
+    "El fracaso de los magos continúa la advertencia sobre Jannes y Jambres (2 Timoteo 3:8–9), que no se traza de nuevo. Su confesión la fuerza la evidencia, y Faraón sigue sin escuchar."
+   ],
+   "quotes": [
+    "“Entonces los magos dijeron á Faraón: Dedo de Dios es este. Mas el corazón de Faraón se endureció, y no los escuchó; como Jehová lo había dicho.”",
+    "“Mas si por el dedo de Dios echo yo fuera los demonios, cierto el reino de Dios ha llegado á vosotros.”",
+    "“Y si por espíritu de Dios yo echo fuera los demonios, ciertamente ha llegado á vosotros el reino de Dios.”"
+   ]
+  },
+  "pharaoh-raised-up": {
+   "title": "“Para esto mismo te he levantado”",
+   "mapLabel": "Levantado para mostrar mi poder",
+   "summary": "Antes del granizo, Jehová dice a Faraón por qué no ha sido cortado ya: “Y á la verdad yo te he puesto para declarar en ti mi potencia, y que mi Nombre sea contado en toda la tierra”. Pablo toma este mismo versículo en su enseñanza sobre la misericordia y el endurecimiento de Dios: “Porque la Escritura dice de Faraón: Que para esto mismo te he levantado, para mostrar en ti mi potencia, y que mi nombre sea anunciado por toda la tierra. De manera que del que quiere tiene misericordia; y al que quiere, endurece”. El endurecimiento de Faraón, anunciado desde el principio (Éxodo 4:21; 7:3), sirve al propósito de Dios de que su nombre sea conocido.",
+   "leadsToChrist": "Este es el propósito soberano de Dios al levantar y endurecer a Faraón, no una imagen de Cristo. En el mismo capítulo Pablo muestra adónde lleva el propósito de Dios: los que seguían la justicia por las obras “tropezaron en la piedra de tropiezo”, y la Escritura dice de esa piedra: “aquel que creyere en ella, no será avergonzado” (Romanos 9:32–33). El nombre que Dios proclama en toda la tierra se da a conocer en su Hijo.",
+   "otNote": "Porque ahora yo extenderé mi mano para herirte á ti y á tu pueblo de pestilencia, y serás quitado de la tierra. Y á la verdad yo te he puesto para declarar en ti mi potencia, y que mi Nombre sea contado en toda la tierra.",
+   "ntNote": "Porque la Escritura dice de Faraón: Que para esto mismo te he levantado, para mostrar en ti mi potencia, y que mi nombre sea anunciado por toda la tierra. De manera que del que quiere tiene misericordia; y al que quiere, endurece.",
+   "confidenceNote": "Pablo introduce Éxodo 9:16 con “la Escritura dice de Faraón” (Romanos 9:17; la ESV dice “Cited from Ex. 9:16”). Es una cita explícita, usada para la libertad soberana de Dios en la misericordia y el endurecimiento, no un tipo de Cristo.",
+   "notes": [
+    "La soberanía de Dios y la culpa de Faraón permanecen juntas: Faraón endurece su propio corazón (Éxodo 8:15, 32; 9:34), y Jehová lo endurece (Éxodo 9:12; 10:1, 20, 27). La Confesión de 1689 enseña que Dios ordena todas las cosas, y sin embargo no es el autor del pecado (LBCF 3.1).",
+    "Las notas de la ronda 8r1 dejaron el endurecimiento de Faraón (Éxodo 4:21) para tratarlo en Éxodo 9:16 y Romanos 9:17; esta entrada lo cubre."
+   ],
+   "quotes": [
+    "“Y á la verdad yo te he puesto para declarar en ti mi potencia, y que mi Nombre sea contado en toda la tierra.”",
+    "“Porque la Escritura dice de Faraón: Que para esto mismo te he levantado, para mostrar en ti mi potencia, y que mi nombre sea anunciado por toda la tierra.”",
+    "“De manera que del que quiere tiene misericordia; y al que quiere, endurece.”"
+   ]
+  },
+  "darkness-light-for-israel": {
+   "title": "Tinieblas sobre Egipto, luz donde habitaba Israel",
+   "mapLabel": "Tinieblas; luz para Israel",
+   "summary": "En la novena plaga Moisés extiende su mano hacia el cielo, “y hubo densas tinieblas tres días por toda la tierra de Egipto. Ninguno vió á su prójimo, ni nadie se levantó de su lugar en tres días; mas todos los hijos de Israel tenían luz en sus habitaciones”. En Apocalipsis la quinta copa hace tenebroso el reino de la bestia. La luz que el pueblo de Dios tuvo en medio de las tinieblas sugiere la luz mayor: Jesús dice: “Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida”.",
+   "leadsToChrist": "Las tinieblas sobre Egipto son un juicio, no una imagen de Cristo, pero el pueblo de Dios tuvo luz mientras Egipto estaba a oscuras. El Padre “nos ha librado de la potestad de las tinieblas, y trasladado al reino de su amado Hijo” (Colosenses 1:13), y Jesús dice: “Yo la luz he venido al mundo, para que todo aquel que cree en mí no permanezca en tinieblas” (Juan 12:46).",
+   "otNote": "Hubo densas tinieblas tres días por toda la tierra de Egipto. Ninguno vió á su prójimo, ni nadie se levantó de su lugar en tres días; mas todos los hijos de Israel tenían luz en sus habitaciones.",
+   "ntNote": "El quinto ángel derramó su copa sobre la silla de la bestia; y su reino se hizo tenebroso. Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.",
+   "confidenceNote": "El anclaje es la imagen compartida de una plaga de tinieblas (la ESV remite Apocalipsis 16:10 a Éxodo 10:21). Juan no dice que cita Éxodo, y ningún autor del Nuevo Testamento vincula la luz en las casas de Israel con Cristo, así que es Sugestivo y se dibuja con línea discontinua.",
+   "notes": [
+    "Esto continúa “El Nilo convertido en sangre”, la primera de las plagas que resuenan en las copas de Apocalipsis (Éxodo 7:20; Apocalipsis 16:4).",
+    "Los tres días de tinieblas no se leen como una imagen de los tres días en la tumba; ningún texto del Nuevo Testamento lo traza.",
+    "La distinción entre Egipto e Israel (Éxodo 8:22; 9:4; 10:23) llega a su punto en la Pascua (Éxodo 11:7; 12:13), dejada para la próxima ronda."
+   ],
+   "quotes": [
+    "“Y extendió Moisés su mano hacia el cielo, y hubo densas tinieblas tres días por toda la tierra de Egipto. Ninguno vió á su prójimo, ni nadie se levantó de su lugar en tres días; mas todos los hijos de Israel tenían luz en sus habitaciones.”",
+    "“Y el quinto ángel derramó su copa sobre la silla de la bestia; y su reino se hizo tenebroso.”",
+    "“Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.”"
+   ]
+  },
+  "moses-left-egypt-unafraid": {
+   "title": "“Por fe dejó á Egipto, no temiendo la ira del rey”",
+   "mapLabel": "Dejó Egipto sin temor",
+   "summary": "Faraón dice a Moisés: “Retírate de mí: guárdate que no veas más mi rostro, porque en cualquier día que vieres mi rostro, morirás”. Moisés responde: “Bien has dicho; no veré más tu rostro”. Hebreos dice de Moisés: “Por fe dejó á Egipto, no temiendo la ira del rey; porque se sostuvo como viendo al Invisible”. Hebreos no nombra el versículo, y los lectores difieren sobre qué salida significa, así que la correspondencia con Éxodo 10:28–29 es una lectura, no una cita.",
+   "leadsToChrist": "Este es un ejemplo de fe, no un tipo de Cristo. Justo antes Hebreos dice de Moisés: “Teniendo por mayores riquezas el vituperio de Cristo que los tesoros de los Egipcios; porque miraba á la remuneración” (Hebreos 11:26), y Pablo llama a Cristo “la imagen del Dios invisible” (Colosenses 1:15).",
+   "otNote": "Retírate de mí: guárdate que no veas más mi rostro, porque en cualquier día que vieres mi rostro, morirás. Y Moisés respondió: Bien has dicho; no veré más tu rostro.",
+   "ntNote": "Por fe dejó á Egipto, no temiendo la ira del rey; porque se sostuvo como viendo al Invisible.",
+   "confidenceNote": "La ESV remite Hebreos 11:27 a Éxodo 10:29, y Hebreos dice que Moisés dejó Egipto por fe sin temer al rey. Hebreos no cita un versículo, y algunos lectores toman la salida como la huida de Moisés a Madián (Éxodo 2:14–15), así que es una lectura fuerte, no una cita explícita.",
+   "notes": [
+    "Hebreos pasa enseguida a la Pascua: “Por fe celebró la pascua y el derramamiento de la sangre” (Hebreos 11:28). Eso se traza en “Nuestra pascua, que es Cristo”.",
+    "El mapa sigue la referencia cruzada de la ESV a Éxodo 10:29 y no resuelve qué salida significa Hebreos."
+   ],
+   "quotes": [
+    "“Y díjole Faraón: Retírate de mí: guárdate que no veas más mi rostro, porque en cualquier día que vieres mi rostro, morirás. Y Moisés respondió: Bien has dicho; no veré más tu rostro.”",
+    "“Por fe dejó á Egipto, no temiendo la ira del rey; porque se sostuvo como viendo al Invisible.”",
+    "“Teniendo por mayores riquezas el vituperio de Cristo que los tesoros de los Egipcios; porque miraba á la remuneración.”"
+   ]
+  },
+  "egypt-israel-distinction": {
+   "title": "“Hará diferencia Jehová entre los Egipcios y los Israelitas”",
+   "mapLabel": "Egipto e Israel separados",
+   "summary": "Desde la plaga de las moscas en adelante, Jehová aparta la tierra de Gosén: “Y yo pondré redención entre mi pueblo y el tuyo” (Éxodo 8:23; la nota al pie de la ESV dice que el hebreo dice literalmente “poner redención”). Antes de la décima plaga lo dice otra vez: “para que sepáis que hará diferencia Jehová entre los Egipcios y los Israelitas”. En la Pascua la sangre es la señal: “veré la sangre, y pasaré de vosotros”. Hebreos dice de Moisés: “Por fe celebró la pascua y el derramamiento de la sangre, para que el que mataba los primogénitos no los tocase”. Ningún autor del Nuevo Testamento dice que la distinción misma trate de Cristo.",
+   "leadsToChrist": "La distinción es obra del propio Dios, no una imagen de Cristo. La sangre que marcó las casas de Israel halla su respuesta en la sangre de Cristo: los creyentes fueron “rescatados … con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación” (1 Pedro 1:18–19).",
+   "otNote": "Ni un perro moverá su lengua: para que sepáis que hará diferencia Jehová entre los Egipcios y los Israelitas. La sangre os será por señal en las casas donde vosotros estéis; y veré la sangre, y pasaré de vosotros.",
+   "ntNote": "Por fe celebró la pascua y el derramamiento de la sangre, para que el que mataba los primogénitos no los tocase. Habéis sido rescatados con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación.",
+   "confidenceNote": "El anclaje es la sangre como la señal que separa a Israel de Egipto (la ESV remite Hebreos 11:28 a Éxodo 12:13). Ningún autor del Nuevo Testamento dice que Éxodo 8:23 u 11:7 trate de Cristo, así que es Sugestivo y se dibuja con línea discontinua.",
+   "notes": [
+    "La distinción comienza con las moscas (Éxodo 8:22–23) y se mantiene en el ganado, el granizo y las tinieblas (Éxodo 9:4, 26; 10:23). En Éxodo 12 la diferencia la hace la sangre en los postes de las puertas.",
+    "El cordero de la Pascua se traza aparte, en “Nuestra pascua, que es Cristo”."
+   ],
+   "quotes": [
+    "“Mas entre todos los hijos de Israel, desde el hombre hasta la bestia, ni un perro moverá su lengua: para que sepáis que hará diferencia Jehová entre los Egipcios y los Israelitas.”",
+    "“Y la sangre os será por señal en las casas donde vosotros estéis; y veré la sangre, y pasaré de vosotros, y no habrá en vosotros plaga de mortandad, cuando heriré la tierra de Egipto.”",
+    "“Por fe celebró la pascua y el derramamiento de la sangre, para que el que mataba los primogénitos no los tocase.”"
+   ]
+  },
+  "christ-our-passover-lamb": {
+   "title": "“Nuestra pascua, que es Cristo, fué sacrificada por nosotros”",
+   "mapLabel": "Nuestra pascua",
+   "summary": "Cada casa ha de tomar un cordero “sin defecto, macho de un año”, guardarlo hasta el día catorce y matarlo “entre las dos tardes”. Parte de la sangre se pone “en los dos postes y en el dintel de las casas”, y Jehová dice: “veré la sangre, y pasaré de vosotros, y no habrá en vosotros plaga de mortandad”. Pablo escribe a la iglesia: “Limpiad pues la vieja levadura, para que seáis nueva masa, como sois sin levadura: porque nuestra pascua, que es Cristo, fué sacrificada por nosotros. Así que hagamos fiesta, no en la vieja levadura … sino en ázimos de sinceridad y de verdad”. Juan el Bautista dice de Jesús: “He aquí el Cordero de Dios, que quita el pecado del mundo”, y Pedro dice que los creyentes fueron rescatados “con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación”.",
+   "otNote": "El cordero será sin defecto, macho de un año. La sangre os será por señal en las casas donde vosotros estéis; y veré la sangre, y pasaré de vosotros, y no habrá en vosotros plaga de mortandad, cuando heriré la tierra de Egipto.",
+   "ntNote": "Nuestra pascua, que es Cristo, fué sacrificada por nosotros. He aquí el Cordero de Dios, que quita el pecado del mundo. Habéis sido rescatados con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación.",
+   "confidenceNote": "Pablo lo dice con claridad: “nuestra pascua, que es Cristo, fué sacrificada por nosotros” (1 Corintios 5:7). La ESV remite Éxodo 12:11 y 12:15 a 1 Corintios 5:7, y Éxodo 12:8 a 1 Corintios 5:8; el “sin mancha y sin contaminación” de Pedro hace eco de Éxodo 12:5.",
+   "notes": [
+    "Este es un cordero distinto del que Dios provee en Moriah (Génesis 22:8): allí el cordero ocupa el lugar de Isaac, y aquí la sangre del cordero se pone en los postes de las puertas de cada casa. Ambos se trazan.",
+    "La cena de la Pascua se come con pan sin levadura, y Pablo también lo desarrolla: la iglesia ha de guardar la fiesta “en ázimos de sinceridad y de verdad” (1 Corintios 5:8)."
+   ],
+   "quotes": [
+    "“Y la sangre os será por señal en las casas donde vosotros estéis; y veré la sangre, y pasaré de vosotros, y no habrá en vosotros plaga de mortandad, cuando heriré la tierra de Egipto.”",
+    "“Porque nuestra pascua, que es Cristo, fué sacrificada por nosotros.”",
+    "“Sino con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación.”"
+   ]
+  },
+  "not-a-bone-broken": {
+   "title": "“Hueso no quebrantaréis de él”",
+   "mapLabel": "Ningún hueso quebrado",
+   "summary": "El cordero de la Pascua se ha de comer en una casa: “ni quebraréis hueso suyo”. En la cruz los soldados quebraron las piernas de los otros dos crucificados, “mas cuando vinieron á Jesús, como le vieron ya muerto, no le quebraron las piernas”. Juan dice: “Porque estas cosas fueron hechas para que se cumpliese la Escritura: Hueso no quebrantaréis de él”. La ESV marca Juan 19:36 como citado de Éxodo 12:46 y Números 9:12, y también remite al Salmo 34:20.",
+   "otNote": "En una casa se comerá, y no llevarás de aquella carne fuera de casa, ni quebraréis hueso suyo.",
+   "ntNote": "Cuando vinieron á Jesús, como le vieron ya muerto, no le quebraron las piernas. Estas cosas fueron hechas para que se cumpliese la Escritura: Hueso no quebrantaréis de él.",
+   "confidenceNote": "Juan dice que la Escritura se cumplió: “Hueso no quebrantaréis de él” (Juan 19:36). La ESV da las fuentes como Éxodo 12:46 y Números 9:12, ambas sobre el cordero de la Pascua, con el Salmo 34:20 como referencia adicional, así que la redacción de Juan se apoya en más de un pasaje.",
+   "notes": [
+    "Juan 19:14 dice que “era la víspera de la Pascua”. Esta entrada trata solo de los huesos; el cordero mismo se traza en “Nuestra pascua, que es Cristo”."
+   ],
+   "quotes": [
+    "“En una casa se comerá, y no llevarás de aquella carne fuera de casa, ni quebraréis hueso suyo.”",
+    "“Mas cuando vinieron á Jesús, como le vieron ya muerto, no le quebraron las piernas.”",
+    "“Porque estas cosas fueron hechas para que se cumpliese la Escritura: Hueso no quebrantaréis de él.”"
+   ]
+  },
+  "firstborn-holy-to-the-lord": {
+   "title": "El primogénito es santo al Señor",
+   "mapLabel": "Primogénito santo al Señor",
+   "summary": "Después de la Pascua Jehová dice: “Santifícame todo primogénito, cualquiera que abre matriz entre los hijos de Israel, así de los hombres como de los animales: mío es”. Todo primogénito humano de los hijos ha de ser redimido (Éxodo 13:13, 15). Lucas cuenta que María y José llevaron a Jesús á Jerusalem “para presentarle al Señor (como está escrito en la ley del Señor: Todo varón que abriere la matriz, será llamado santo al Señor)”. La ESV marca Éxodo 13:2 como citado en Lucas 2:23.",
+   "leadsToChrist": "Jesús es presentado como primogénito bajo la Ley, pero aquí no es un tipo: es el Hijo que redime. “Mas venido el cumplimiento del tiempo, Dios envió su Hijo, hecho de mujer, hecho súbdito á la ley, para que redimiese á los que estaban debajo de la ley, á fin de que recibiésemos la adopción de hijos” (Gálatas 4:4–5).",
+   "otNote": "Santifícame todo primogénito, cualquiera que abre matriz entre los hijos de Israel, así de los hombres como de los animales: mío es.",
+   "ntNote": "Le trajeron á Jerusalem para presentarle al Señor (como está escrito en la ley del Señor: Todo varón que abriere la matriz, será llamado santo al Señor).",
+   "confidenceNote": "Lucas mismo lo dice: Jesús fue presentado “como está escrito en la ley del Señor” (Lucas 2:23), y la ESV marca Éxodo 13:2 como citado allí. Es una cita explícita de la ley del primogénito, no una afirmación de que los primogénitos fueran un tipo de Cristo.",
+   "notes": [
+    "Los primogénitos pertenecen a Jehová porque él hirió a los primogénitos de Egipto y perdonó a los de Israel (Éxodo 13:15), así que la ley del primogénito mira atrás a la Pascua.",
+    "Este es un patrón distinto de “Israel, mi hijo, mi primogénito” (Éxodo 4:22; Mateo 2:15), que se traza antes."
+   ],
+   "quotes": [
+    "“Santifícame todo primogénito, cualquiera que abre matriz entre los hijos de Israel, así de los hombres como de los animales: mío es.”",
+    "“Como está escrito en la ley del Señor: Todo varón que abriere la matriz, será llamado santo al Señor”"
    ]
   }
  },
  "_src": {
-  "about": "7a68f94842",
-  "asOfNote": "7b5e146831",
+  "about": "f1b11e1e58",
+  "asOfNote": "25d005f431",
   "summary": "1842baf56d",
-  "structure": "d45feee7d6",
+  "structure": "be7dfe949b",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -2724,7 +3123,29 @@
    "wait-for-your-salvation": "c77567ce5f",
    "shepherd-stone-of-israel": "221cb1c0b7",
    "joseph-bones-faith": "e018838ccd",
-   "god-will-visit-his-people": "4773011b07"
+   "god-will-visit-his-people": "37ff6ed1de",
+   "pharaoh-decree-child-spared": "1ec631a8e1",
+   "moses-hidden-by-faith": "236468caee",
+   "moses-rejected-ruler-redeemer": "e6a0745eff",
+   "god-of-the-living": "2552cc42d9",
+   "angel-in-the-bush": "74dd2a17f1",
+   "i-am-who-i-am": "718a5b2ee3",
+   "moses-servant-christ-son": "bc44679a8a",
+   "israel-my-firstborn-son": "899efa8a88",
+   "signs-that-they-may-believe": "ac38406289",
+   "i-will-redeem-you": "a2a31d8fc6",
+   "my-people-your-god": "9d6865d699",
+   "moses-like-god-aaron-prophet": "83c133db84",
+   "jannes-jambres-opposed-moses": "457f45a29b",
+   "nile-turned-to-blood": "1961d2c046",
+   "finger-of-god": "705bcd18d2",
+   "pharaoh-raised-up": "2db7b3037e",
+   "darkness-light-for-israel": "263b6deecb",
+   "moses-left-egypt-unafraid": "26527b0931",
+   "egypt-israel-distinction": "29467e2953",
+   "christ-our-passover-lamb": "73f781fc57",
+   "not-a-bone-broken": "6ed7761514",
+   "firstborn-holy-to-the-lord": "1cbdfeaa9d"
   }
  }
 }

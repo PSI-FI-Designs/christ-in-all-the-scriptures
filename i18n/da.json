@@ -123,7 +123,7 @@
   "title": "Kristus i alle Skrifterne",
   "subtitle": "Et typologikort",
   "summary": "Et levende kort over forbilleder, motiver og forudskygninger af Kristus, fra Første Mosebog og fremad, med forankringer i Det Gamle Testamente, opfyldelser i Det Nye Testamente og en ærlig sikkerhedsmærkning på hver forbindelse. Et reformert baptistisk studium efter bekendelsen af 1689, opdateret undervejs.",
-  "asOfNote": "Pr. 5. december 2026, østamerikansk tid, dækker kortet hele 1 Mosebog (kapitel 1–50). 1 Mosebog er færdig. Det omfatter Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, det lam, Gud sørger for på Moria, en brud til Isak, Jakob og Esau, Jakobs stige i Betel, Judas fødsel, Jakobs kamp ved Peniel, Jakobs brønd i Sikem, Rakels begravelse på vejen til Bethlehem, Josef hadet og solgt af sine brødre, Juda og Tamar i Kristi slægtslinje, Herren med Josef i Ægypten, Josef gjort til hersker, med korn til hele jorden, brødrenes komme, Judas tilbud om sig selv, Josef, der giver sig til kende og siger, at Gud tænkte at vende det til det gode, Jakobs velsignelse af Josefs sønner, Judas kongespir, løve, føl og klæder, og Josefs ben og løftet om, at Gud skal besøge sit folk. Studiet fortsætter med 2 Mosebog 1–4.",
+  "asOfNote": "Pr. 9. december 2026, østamerikansk tid, dækker kortet hele 1 Mosebog (kapitel 1–50) og 2 Mosebog 1–13. Det omfatter Babel, Abrams kaldelse, Melkisedek, retfærdighed tilregnet ved tro, Herrens besøg ved Mamre, dommen over Sodoma og Lots redning, det lam, Gud sørger for på Moria, en brud til Isak, Jakob og Esau, Jakobs stige i Betel, Judas fødsel, Jakobs kamp ved Peniel, Jakobs brønd i Sikem, Rakels begravelse på vejen til Bethlehem, Josef hadet og solgt af sine brødre, Juda og Tamar i Kristi slægtslinje, Herren med Josef i Ægypten, Josef gjort til hersker, med korn til hele jorden, brødrenes komme, Judas tilbud om sig selv, Josef, der giver sig til kende og siger, at Gud tænkte at vende det til det gode, Jakobs velsignelse af Josefs sønner, Judas kongespir, løve, føl og klæder, og Josefs ben og løftet om, at Gud skal besøge sit folk. I 2 Mosebog omfatter det Faraos påbud og den udfrier, der blev skånet, Moses’ tro og hans forkastelse af sine brødre, den brændende tornebusk og navnet Jeg er, Moses udsendt som en tjener, hvor Kristus er Sønnen, og Israel som Guds førstefødte søn kaldt ud af Ægypten; Guds løfte »jeg vil udløse eder« og »jeg vil være eder en Gud«, Moses gjort som en gud for Farao med Aron som sin profet, de troldmænd, der stod Moses imod, og Nilen forvandlet til blod; troldmændenes bekendelse »Det er Guds Finger«, Farao fremstillet for at vise Guds magt, og mørke over Ægypten med lys, hvor Israel boede. 2 Mosebog 11–13 tilføjer Moses, der forlader Ægypten uden frygt for kongen, Herrens skel mellem Ægypten og Israel, Kristus vort påskelam, intet ben af ham brudt, og de førstefødte, der fremstilles som hellige for Herren. Studiet fortsætter med 2 Mosebog 14.",
   "quote": {
    "text": "i alle Skrifterne det, som handlede om ham."
   },
@@ -165,12 +165,16 @@
   "joseph-judah": "Josef solgt, Juda og Tamar (1 Mos 36–38)",
   "joseph-egypt": "Potifar, fængslet og Farao (1 Mos 39–41)",
   "joseph-brothers": "Brødrene kommer; Josef giver sig til kende (1 Mos 42–45)",
-  "goshen-blessings": "Gosen, velsignelser og Josefs ben (1 Mos 46–50)"
+  "goshen-blessings": "Gosen, velsignelser og Josefs ben (1 Mos 46–50)",
+  "exodus-moses-bush": "Trældom, Moses og tornebusken (2 Mos 1–4)",
+  "exodus-redemption": "Forløsning lovet og den første plage (2 Mos 5–7)",
+  "exodus-plagues": "Guds Finger, Farao fremstillet og mørket (2 Mos 8–10)",
+  "exodus-passover": "Påsken og de førstefødte (2 Mos 11–13)"
  },
  "threads": {
   "word-light": {
    "label": "Ord og lys / ny skabelse",
-   "traces": "Skabelsens Ord og lys, opfyldt i Kristus, og syndfloden som ny skabelse."
+   "traces": "Skabelsens Ord og lys, opfyldt i Kristus, og syndfloden som ny skabelse. I mørkets plage havde Israel lys, hvor de boede (2 Mos 10:23)."
   },
   "sabbath": {
    "label": "Sabbatshvile",
@@ -186,7 +190,7 @@
   },
   "seed": {
    "label": "Afkom / konflikten med slangen",
-   "traces": "Protoevangeliet, den truede afkomslinje, Sem, folkene, Abram, Judas fødsel, Rakels grav på vejen til Bethlehem, Benjamin som højre hånds søn, Josef hadet og solgt af sine brødre, Juda og Tamar, Josef gjort til hersker i Ægypten og korn til hele jorden, Josef, der giver sig til kende og er sendt for at holde folk i live, Juda, der tilbyder sig selv i stedet for drengen, Judas kongespir, føl og klæder, Jakobs venten på frelsen, Josefs svar om, at Gud tænkte at vende det til det gode, og Satans nederlag."
+   "traces": "Protoevangeliet, den truede afkomslinje, Sem, folkene, Abram, Judas fødsel, Rakels grav på vejen til Bethlehem, Benjamin som højre hånds søn, Josef hadet og solgt af sine brødre, Juda og Tamar, Josef gjort til hersker i Ægypten og korn til hele jorden, Josef, der giver sig til kende og er sendt for at holde folk i live, Juda, der tilbyder sig selv i stedet for drengen, Judas kongespir, føl og klæder, Jakobs venten på frelsen, Josefs svar om, at Gud tænkte at vende det til det gode, Faraos påbud mod de hebraiske drenge og udfrieren, der blev skånet, Israel, Guds førstefødte søn, kaldt ud af Ægypten (Matt 2:15), troldmændenes bekendelse »Det er Guds Finger« (2 Mos 8:19; Luk 11:20), og Satans nederlag."
   },
   "garments": {
    "label": "Klæder / dækning",
@@ -194,7 +198,7 @@
   },
   "sacrifice": {
    "label": "Offer / blod",
-   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning, en behagelig duft, det lam, Gud sørger for på Moria, og Judas tilbud om sig selv i stedet for drengen."
+   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning, en behagelig duft, det lam, Gud sørger for på Moria, Judas tilbud om sig selv i stedet for drengen, Kristus vort påskelam og lammets ben, der ikke blev brudt."
   },
   "eden": {
    "label": "Eden / adgang til templet",
@@ -210,7 +214,7 @@
   },
   "covenant": {
    "label": "Pagtsløfte",
-   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram, dernæst Isak, dernæst Jakob i Betel, skal alle jordens slægter velsignes, med konger lovet fra Jakobs eget legeme; Herren med Josef i Ægypten, som sættes over landet og giver folkene føde, og som er sendt forud for at holde folk i live; Jakobs velsignelse af Josefs sønner, og Josefs ben og løftet om, at Gud skal besøge sit folk."
+   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram, dernæst Isak, dernæst Jakob i Betel, skal alle jordens slægter velsignes, med konger lovet fra Jakobs eget legeme; Herren med Josef i Ægypten, som sættes over landet og giver folkene føde, og som er sendt forud for at holde folk i live; Jakobs velsignelse af Josefs sønner, og Josefs ben og løftet om, at Gud skal besøge sit folk; og i 2 Mosebog Gud, der husker sin pagt, Moses’ udsendelse, tro som en tjener, hvor Kristus er tro som en Søn (Hebr 3:5–6), Guds løfte »jeg vil udløse eder med en udrakt Arm« og »jeg vil tage mig eder til et Folk, og jeg vil være eder en Gud« (2 Mos 6:6–7; Luk 1:68; 2 Kor 6:16), og Moses gjort som en gud for Farao med Aron som sin profet."
   },
   "priest-king": {
    "label": "Præst-konge / Melkisedek",
@@ -222,11 +226,11 @@
   },
   "christophany": {
    "label": "Herrens Engel",
-   "traces": "Herrens Engel, som taler som Gud, Herren, som stod oven over Jakobs stige, englen, som siger »Jeg er den Gud fra Bethel«, og manden, som kæmper med Jakob ved Peniel, læst af mange reformerte fortolkere som Sønnen før hans menneskevordelse (Joh 1:18; 1:51), og Hyrden og den udløsende Engel i Jakobs sidste velsignelse, med Hyrden, Israels Klippe, som et antydet ekko."
+   "traces": "Herrens Engel, som taler som Gud, Herren, som stod oven over Jakobs stige, englen, som siger »Jeg er den Gud fra Bethel«, og manden, som kæmper med Jakob ved Peniel, læst af mange reformerte fortolkere som Sønnen før hans menneskevordelse (Joh 1:18; 1:51), og Hyrden og den udløsende Engel i Jakobs sidste velsignelse, med Hyrden, Israels Klippe, som et antydet ekko, og Herrens engel i den brændende tornebusk, som kalder sig selv Jeg er, det navn Jesus tager til sig i »førend Abraham blev til, har jeg været« (Joh 8:58)."
   },
   "judgment-rescue": {
    "label": "Dom og redning",
-   "traces": "Dommeren over den ganske jord, Noas og Lots dage som mønstre for den dag, Menneskesønnen åbenbares, og Herren, som udfrier de gudfrygtige (Luk 17:26–32; 2 Pet 2:5–9)."
+   "traces": "Dommeren over den ganske jord, Noas og Lots dage som mønstre for den dag, Menneskesønnen åbenbares, og Herren, som udfrier de gudfrygtige (Luk 17:26–32; 2 Pet 2:5–9), og Nilen forvandlet til blod, med ekko i skålene i Johannes’ Åbenbaring (2 Mos 7:20; Åb 16:4), og mørket over Ægypten, med lys, hvor Israel boede (2 Mos 10:22–23; Åb 16:10)."
   }
  },
  "overviewNodes": {
@@ -325,6 +329,22 @@
   "ov-goshen": {
    "label": "Jakobs velsignelser; Josefs ben",
    "detail": "1 Mos 46–50; Hebr 11:21–22; Åb 5:5; Luk 2:30; Luk 1:68"
+  },
+  "ov-exodus": {
+   "label": "Moses, tornebusken og Jeg er",
+   "detail": "2 Mos 1–4; Hebr 3:5–6; Hebr 11:26; Joh 8:58; Matt 2:15"
+  },
+  "ov-exodus-redemption": {
+   "label": "Forløsning lovet; den første plage",
+   "detail": "2 Mos 5–7; Luk 1:68; 2 Kor 6:16; ApG 3:22; 2 Tim 3:8; Åb 16:4"
+  },
+  "ov-exodus-plagues": {
+   "label": "Guds Finger; Farao fremstillet; mørket",
+   "detail": "2 Mos 8–10; Luk 11:20; Rom 9:17; Åb 16:10; Joh 8:12"
+  },
+  "ov-exodus-passover": {
+   "label": "Påskelammet; de førstefødte",
+   "detail": "2 Mos 11–13; 1 Kor 5:7; Joh 19:36; Luk 2:23; Hebr 11:28"
   }
  },
  "edgeLabels": {
@@ -333,7 +353,8 @@
   "new creation": "ny skabelse",
   "seed line": "afkomslinje",
   "days of Noah and Lot": "Noas og Lots dage",
-  "bride": "brud"
+  "bride": "brud",
+  "exodus": "udvandring"
  },
  "words": {
   "Adam": "Adam",
@@ -2591,25 +2612,403 @@
   "god-will-visit-his-people": {
    "title": "»Gud skal visselig besøge eder«",
    "mapLabel": "Gud skal besøge eder",
-   "summary": "Josefs sidste ord er, at Gud »skal visselig besøge eder og føre eder op af dette Land, til det Land, som han har tilsvoret Abraham, Isak og Jakob«. Zakarias synger: »Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk … den Ed, som han svor vor Fader Abraham«, og mængden siger om Jesus: »Gud har besøgt sit Folk.« Ordene er et nært ekko af 1 Mosebog 50:24; ingen forfatter i Det Nye Testamente citerer det.",
-   "leadsToChrist": "Josefs ord er et løfte om Guds besøg, ikke et billede på Kristus. Zakarias synger om dets opfyldelse (Lukasevangeliet 1:68): »Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk«.",
+   "summary": "Josefs sidste ord er, at Gud »skal visselig besøge eder og føre eder op af dette Land, til det Land, som han har tilsvoret Abraham, Isak og Jakob«. Zakarias synger: »Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk … den Ed, som han svor vor Fader Abraham«, og folket siger om Jesus: »Gud har besøgt sit Folk«. Ordene er et tæt ekko af 1 Mosebog 50:24; ingen forfatter i Det Nye Testamente citerer det.",
+   "leadsToChrist": "Josefs ord er et løfte om Guds besøgelse, ikke et billede på Kristus. Zakarias synger om dets opfyldelse: »Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk« (Lukasevangeliet 1:68).",
    "otNote": "Gud skal visselig besøge eder og føre eder op af dette land, til det land, som han har tilsvoret Abraham, Isak og Jakob.",
    "ntNote": "Han har besøgt og forløst sit folk. Den ed, som han svor vor fader Abraham. Gud har besøgt sit folk.",
-   "confidenceNote": "Bindeleddet er de fælles ord »besøge« og »den Ed, som han svor vor Fader Abraham«, med forløsning fra trældom i begge. Lukas citerer ikke 1 Mosebog 50:24, og det samme sprog om at »besøge« forekommer ved udfrielsen af Ægypten (2 Mos 3:16), før det forekommer hos Lukas.",
+   "confidenceNote": "Ankeret er den fælles ordlyd »besøgt« og »den Ed, som han svor vor Fader Abraham«, med forløsning fra trældom i begge. Lukas citerer ikke 1 Mosebog 50:24, og det samme »besøge«-sprog findes ved udgangen af Ægypten (2 Mosebog 3:16), før det findes hos Lukas.",
    "notes": [
-    "Dette forbinder Josefs løfte med Zakarias’ lovsang. Det behandler ikke Josefs ben som et forbillede på Kristus."
+    "Dette forbinder Josefs løfte med Zakarias’ lovsang. Det behandler ikke Josefs ben som et forbillede på Kristus.",
+    "Besøgelsen begynder i 2 Mosebog uden at blive kortlagt igen: Herren siger til Mose: »Jeg har visselig besøgt eder og set, hvad eder er vederfaret i Ægypten« (2 Mosebog 3:16; ESV’s krydshenvisning forbinder det med 1 Mosebog 50:24 og Lukasevangeliet 1:68), og »Folket troede, og der de hørte, at Herren havde besøgt Israels Børn, og at han havde set deres Elendighed, da bøjede de sig og tilbade« (2 Mosebog 4:31)."
    ],
    "quotes": [
     "»Gud skal visselig besøge eder og føre eder op af dette Land, til det Land, som han har tilsvoret Abraham, Isak og Jakob.«",
-    "»han har besøgt og forløst sit Folk«"
+    "»Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk.«"
+   ]
+  },
+  "pharaoh-decree-child-spared": {
+   "title": "En konge dræber drengene; udfrieren skånes",
+   "mapLabel": "Barnet skånes",
+   "summary": "En ny konge, som ikke kendte Josef, befaler, at hver hebraisk søn skal kastes i Nilen, men Mose bliver skjult, draget op af vandet og opfostret i Faraos eget hus. År senere siger Herren til ham: »Gak, vend tilbage til Ægypten; thi alle de Mænd ere døde, som søgte efter dit Liv.« Da Herodes lader drengene i Bethlehem dræbe, bliver barnet Jesus ført til Ægypten, og engelen siger: »de ere døde, som efterstræbte Barnets Liv«. Matthæus bruger næsten de samme ord; han nævner ikke Mose.",
+   "otNote": "Hver en Søn, som fødes, kaster ham i Floden. Hun kaldte hans Navn Mose, og sagde: Thi jeg drog ham af Vandet. Gak, vend tilbage til Ægypten; thi alle de Mænd ere døde, som søgte efter dit Liv.",
+   "ntNote": "Herodes vil søge efter Barnet for at dræbe det. Lod alle Drengebørn ihjelslaa, som vare i Bethlehem. Drag til Israels Land; thi de ere døde, som efterstræbte Barnets Liv.",
+   "confidenceNote": "Ordlyden i Matthæusevangeliet 2:20 følger 2 Mosebog 4:19 tæt (ESV henviser fra det ene til det andet), og formen er den samme: en konge dræber drengene, den lovede udfrier skånes. Matthæus citerer ikke 2 Mosebog og nævner ikke Mose, så det er en stærk læsning, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Dette fortsætter tråden om det truede afkom fra 1 Mosebog 3:15: Gud vogter udfrieren, når en konge står ham efter livet (jævnfør Rakels grav og Matthæusevangeliet 2:18).",
+    "Her er Mose udfrieren, så dette peger på Kristus gennem Mose, den profet, som Mose selv sagde, at Gud ville oprejse »ligesom mig« (5 Mosebog 18:15; Apostlenes Gerninger 3:22; 7:37).",
+    "Jordemødrene »frygtede Gud« og lod drengene leve (2 Mosebog 1:17, 21). Det er trofasthed, ikke et forbillede på Kristus, og det er ikke kortlagt."
+   ],
+   "quotes": [
+    "»Hver en Søn, som fødes, kaster ham i Floden.«",
+    "»Gak, vend tilbage til Ægypten; thi alle de Mænd ere døde, som søgte efter dit Liv.«",
+    "»drag til Israels Land; thi de ere døde, som efterstræbte Barnets Liv.«"
+   ]
+  },
+  "moses-hidden-by-faith": {
+   "title": "Ved tro Moses: Kristi forsmædelse",
+   "mapLabel": "Ved tro Moses",
+   "summary": "Moses’ moder ser, at han er »dejlig«, og skjuler ham tre måneder. Som voksen går han ud til sit folk og ser på deres byrder. Hebræerbrevet nævner begge dele som tro: hans forældre skjulte ham og »frygtede ikke for Kongens Befaling«, og Moses »nægtede … at kaldes Søn af Faraos Datter« og »agtede Kristi Forsmædelse for større Rigdom end Ægyptens Skatte«.",
+   "leadsToChrist": "Moses er her et eksempel på tro, ikke et billede på Kristus, og Hebræerbrevet selv nævner den, han så hen til: han »agtede Kristi Forsmædelse for større Rigdom end Ægyptens Skatte« (Hebræerbrevet 11:26).",
+   "otNote": "Der hun saa ham, at han var dejlig, da skjulte hun ham tre Maaneder. Der Mose var bleven stor, da gik han ud til sine Brødre og saa paa deres Byrder.",
+   "ntNote": "Ved Tro blev Moses, da han var født, skjult i tre Maaneder af sine Forældre. Nægtede at kaldes Søn af Faraos Datter. Agtede Kristi Forsmædelse for større Rigdom end Ægyptens Skatte.",
+   "confidenceNote": "Hebræerbrevet 11:23–26 nævner direkte disse handlinger som tro. Det er et mønster af tro, ikke et forbillede på Kristus.",
+   "notes": [
+    "Stefanus tilføjer, at Moses »var dejlig for Gud« og »blev oplært i al Ægypternes Visdom« (Apostlenes Gerninger 7:20, 22)."
+   ],
+   "quotes": [
+    "»der hun saa ham, at han var dejlig, da skjulte hun ham tre Maaneder.«",
+    "»idet han agtede Kristi Forsmædelse for større Rigdom end Ægyptens Skatte; thi han saa hen til Belønningen.«"
+   ]
+  },
+  "moses-rejected-ruler-redeemer": {
+   "title": "»Hvo har sat dig til Fyrste og Dommer over os?«",
+   "mapLabel": "Forkastet, så udsendt",
+   "summary": "Mose går ud til sine brødre, slår en ægypter ihjel, der slår en hebræer, og næste dag støder en af hans egne ham fra sig: »Hvo har sat dig til Fyrste og Dommer over os?« Han flygter til Midian. Stefanus drager lærdommen: »han mente, at hans Brødre forstode, at Gud gav dem Frelse ved hans Haand; men de forstode det ikke.« Og: »Denne Moses, hvem de fornægtede … ham har Gud sendt til at være baade Hersker og Befrier.« Derefter anklager Stefanus sine tilhørere for at gøre det samme mod »den retfærdige«.",
+   "otNote": "Gik han ud til sine Brødre og saa paa deres Byrder. Hvo har sat dig til Fyrste og Dommer over os? Tænker du at slaa mig ihjel, saasom du slog den Ægypter ihjel? Saa gak nu og jeg vil sende dig til Farao.",
+   "ntNote": "De forstode det ikke, at Gud gav dem Frelse ved hans Haand. Denne Moses, hvem de fornægtede, ham har Gud sendt til at være baade Hersker og Befrier. Den retfærdige, hvis Forrædere og Mordere I nu ere blevne.",
+   "confidenceNote": "Stefanus fortæller denne historie for at stille den forkastede udfrier ved siden af »den retfærdige« (Apostlenes Gerninger 7:35, 52), men han siger ikke med ret mange ord, at Moses er et forbillede på Kristus. En veletableret reformert læsning, så Stærk og ikke Udtrykkelig, som med Josef.",
+   "notes": [
+    "Dette peger på Kristus som den udfrier, der først forkastes af sit eget folk og så udsendes af Gud for at frelse dem. Moses’ drab på ægypteren er ikke en del af forbilledet; det fortælles ligefremt, og han flygter i frygt.",
+    "Stefanus stiller Josef og Moses side om side som forkastede udfriere (Apostlenes Gerninger 7:9, 35). Jesu »hvem har sat mig til Dommer eller Deler over eder?« (Lukasevangeliet 12:14) har de samme ord, men er en anden sammenhæng, så det er ikke kortlagt."
+   ],
+   "quotes": [
+    "»Hvo har sat dig til Fyrste og Dommer over os?«",
+    "»Denne Moses, hvem de fornægtede, idet de sagde: ‚Hvem har sat dig til Hersker og Dommer,‘ ham har Gud sendt til at være baade Hersker og Befrier.«",
+    "»Han kom til sit eget, og hans egne toge ikke imod ham.«"
+   ]
+  },
+  "god-of-the-living": {
+   "title": "Abrahams, Isaks og Jakobs Gud: de levendes Gud",
+   "mapLabel": "De levendes Gud",
+   "summary": "Fra tornebusken siger Gud: »Jeg er din Faders Gud, Abrahams Gud, Isaks Gud og Jakobs Gud.« Jesus citerer disse ord »i Mose Bog i Stedet om Tornebusken« for at bevise opstandelsen: »Han er ikke dødes, men levendes Gud.« Peter forkynder, at den samme Gud »har herliggjort sin Tjener Jesus« og oprejste ham fra de døde.",
+   "leadsToChrist": "Ordene handler om Gud, ikke om et billede på Kristus; Jesus selv bruger dem til at vise, at de døde oprejses. Han er den, som dette håb hviler på: »Jeg er Opstandelsen og Livet« (Johannesevangeliet 11:25).",
+   "otNote": "Jeg er din Faders Gud, Abrahams Gud, Isaks Gud og Jakobs Gud. Dette er mit Navn evindeligen.",
+   "ntNote": "Have I da ikke læst i Mose Bog i Stedet om Tornebusken? Han er ikke dødes, men levendes Gud. Abrahams og Isaks og Jakobs Gud har herliggjort sin Tjener Jesus.",
+   "confidenceNote": "Jesus citerer 2 Mosebog 3:6 direkte og nævner »Stedet om Tornebusken« (Markusevangeliet 12:26; Lukasevangeliet 20:37). Det er en forbindelse fra tekststed til tekststed om opstandelsen, ikke et forbillede på Kristus.",
+   "notes": [
+    "Gud »tænkte paa sin Pagt med Abraham, med Isak og med Jakob« (2 Mosebog 2:24), før han talte fra tornebusken. Navnet knytter udgangen til løfterne i 1 Mosebog."
+   ],
+   "quotes": [
+    "»Jeg er din Faders Gud, Abrahams Gud, Isaks Gud og Jakobs Gud.«",
+    "»Han er ikke dødes, men levendes Gud; I fare meget vild.«"
+   ]
+  },
+  "angel-in-the-bush": {
+   "title": "Herrens Engel i den brændende tornebusk",
+   "mapLabel": "Den brændende tornebusk",
+   "summary": "»Herrens Engel aabenbaredes for ham i en Ildslue, midt af Tornebusken«, og så »raabte Gud til ham midt af Tornebusken« og siger: »Jeg er din Faders Gud.« Tornebusken brænder og fortæres ikke, og stedet er hellig jord. Stefanus fortæller det på samme måde: en engel viste sig i tornebusken, og »lød Herrens Røst til ham«. Engelen er Gud. Mange reformerte fortolkere ser her, som ved Peniel, Sønnen før sin menneskevorden, ham, der gør den usynlige Gud kendt.",
+   "otNote": "Herrens Engel aabenbaredes for ham i en Ildslue, midt af Tornebusken. Tornebusken brændte i Ilden, dog blev Tornebusken ikke fortæret. Gud raabte til ham midt af Tornebusken. Det Sted, som du staar paa, det er hellig Jord.",
+   "ntNote": "En Engel viste sig for ham i en Tornebusk, der stod i lys Lue, og Herrens Røst lød til ham. Ved den Engels Haand, som viste sig for ham i Tornebusken. Den enbaarne Søn, som er i Faderens Skød, han har kundgjort ham.",
+   "confidenceNote": "2 Mosebog 3 kalder selv ham i tornebusken både Herrens engel og Gud, og Stefanus følger teksten (Apostlenes Gerninger 7:30–35). Ingen forfatter i Det Nye Testamente siger, at engelen var Sønnen, og nogle læser en skabt engel, der taler for Gud, så dette er en stærk reformert læsning, i tråd med de andre optrædener af Herrens engel.",
+   "notes": [
+    "Fyrsten over Herrens Hær siger de samme ord til Josva, »Drag din Sko af din Fod, thi det Sted, som du staar paa, det er helligt«, og modtager tilbedelse (Josva 5:14–15). Det er et ekko i Det Gamle Testamente, noteret her.",
+    "Tornebusken, der brænder og ikke fortæres, læses ofte som et billede på, at Gud bor hos sit trængte folk, eller på menneskevordenen. Det Nye Testamente trækker ingen af delene frem, så de er noteret, ikke kortlagt."
+   ],
+   "quotes": [
+    "»Og Herrens Engel aabenbaredes for ham i en Ildslue, midt af Tornebusken.«",
+    "»Kom ikke nær her hid, drag dine Sko af dine Fødder; thi det Sted, som du staar paa, det er hellig Jord.«",
+    "»Ingen har nogen Sinde set Gud; den enbaarne Søn, som er i Faderens Skød, han har kundgjort ham.«"
+   ]
+  },
+  "i-am-who-i-am": {
+   "title": "»Jeg er den, som jeg er«",
+   "mapLabel": "Jeg er",
+   "summary": "Mose spørger om Guds navn, og Gud siger: »Jeg er den, som jeg er … Saa skal du sige til Israels Børn: ‚Jeg er‘ har sendt mig til eder.« Navnet Herren (JHVH) er knyttet til dette verbum »at være«. Jesus siger: »Sandelig, sandelig, siger jeg eder, førend Abraham blev til, har jeg været«, og hans tilhørere tager sten for at kaste på ham. Han siger også: »dersom I ikke tro, at det er mig, skulle I dø i eders Synder.«",
+   "otNote": "Gud sagde til Mose: Jeg er den, som jeg er. Saa skal du sige til Israels Børn: Jeg er har sendt mig til eder. Dette er mit Navn evindeligen.",
+   "ntNote": "Førend Abraham blev til, har jeg været. Dersom I ikke tro, at det er mig, skulle I dø i eders Synder. Han, som er, og som var, og som kommer. Jesus Kristus er i Gaar og i Dag den samme, ja, til evig Tid.",
+   "confidenceNote": "Jesus citerer ikke 2 Mosebog 3:14 ord for ord, men »førend Abraham blev til, har jeg været«, og forsøget på at stene ham for det, læses vidt og bredt som, at Jesus tager det guddommelige navn til sig (ESV henviser fra Johannesevangeliet 8:58 til 2 Mosebog 3:14). Det absolutte »jeg er« ekkoer også Esajas (Esajas 43:10). En stærk reformert læsning, ikke et udtrykkeligt citat.",
+   "notes": [
+    "ESV’s fodnote giver andre gengivelser: »I am what I am« eller »I will be what I will be«. Fodnoten til 3:15 forklarer, at HERREN med versaler står for JHVH, knyttet til verbet hajah, »at være«.",
+    "Dette peger på Kristus ikke som et forbillede, men som ham, der selv taler: Sønnen deler det ene guddommelige navn (LBCF 2.3; 8.2)."
+   ],
+   "quotes": [
+    "»Og Gud sagde til Mose: Jeg er den, som jeg er; og han sagde: Saa skal du sige til Israels Børn: ‚Jeg er‘ har sendt mig til eder.«",
+    "»Sandelig, sandelig, siger jeg eder, førend Abraham blev til, har jeg været.«"
+   ]
+  },
+  "moses-servant-christ-son": {
+   "title": "Moses udsendt: tro som en Tjener, Kristus som en Søn",
+   "mapLabel": "Moses udsendt; Kristus Sønnen",
+   "summary": "Gud siger: »Saa gak nu og jeg vil sende dig til Farao, og udfør mit Folk … af Ægypten«, og lover: »jeg vil være med dig.« Moses indvender, at han ikke er veltalende, og Herren siger: »jeg skal være med din Mund, og lære dig, hvad du skal tale.« Hebræerbrevet siger til de troende, at de skal »ser hen til vor Bekendelses Udsending og Ypperstepræst, Jesus«, der var tro, »ligesom ogsaa Moses var det i hele hans Hus«, men er kendt værdig til større herlighed: Moses var tro »som en Tjener«, og »Kristus er det som en Søn over hans Hus«.",
+   "otNote": "Saa gak nu og jeg vil sende dig til Farao, og udfør mit Folk af Ægypten. Jeg vil være med dig. Jeg skal være med din Mund, og lære dig, hvad du skal tale.",
+   "ntNote": "Se hen til vor Bekendelses Udsending og Ypperstepræst, Jesus, der var tro, ligesom ogsaa Moses var det. Moses var tro som en Tjener; Kristus er det som en Søn over hans Hus.",
+   "confidenceNote": "Hebræerbrevet 3:1–6 sammenligner Jesus direkte med Moses, og Peter og Stefanus anvender Moses’ ord om »en Profet … ligesom mig« på Jesus (Apostlenes Gerninger 3:22; 7:37). Sammenligningen er udtrykkelig; 2 Mosebog 3–4 er der, hvor Moses første gang udsendes.",
+   "notes": [
+    "Løftet om en profet som Moses, med Guds ord i sin mund, kommer senere (5 Mosebog 18:15–18), men mønstret begynder her: »jeg skal være med din Mund, og lære dig, hvad du skal tale« (2 Mosebog 4:12).",
+    "Moses er den ringere i sammenligningen: han siger »send nu, hvem du vil sende« (2 Mosebog 4:13). Kristus siger: »jeg er kommen ned fra Himmelen, ikke for at gøre min Villie, men hans Villie, som sendte mig« (Johannesevangeliet 6:38). Den modsætning er noteret, ikke kortlagt for sig."
+   ],
+   "quotes": [
+    "»Saa gak nu og jeg vil sende dig til Farao, og udfør mit Folk, Israels Børn, af Ægypten.«",
+    "»Og Moses var vel tro i hele hans Hus, som en Tjener … men Kristus er det som en Søn over hans Hus.«"
+   ]
+  },
+  "israel-my-firstborn-son": {
+   "title": "»Israel er min Søn, min førstefødte … Lad min Søn fare«",
+   "mapLabel": "Min førstefødte søn",
+   "summary": "Gud siger til Mose, hvad han skal sige til Farao: »Saa siger Herren: Israel er min Søn, min førstefødte«, og »Lad min Søn fare, at han kan tjene mig«. Hoseas ser tilbage: »Der Israel var ung, da havde jeg ham kær, og fra Ægypten kaldte jeg min Søn.« Matthæus siger, at det ord opfyldes, da barnet Jesus bringes tilbage fra Ægypten: »Fra Ægypten kaldte jeg min Søn.« Guds Søn genlever historien om Guds søn Israel og er den trofaste Søn, som Israel ikke var.",
+   "otNote": "Saa siger Herren: Israel er min Søn, min førstefødte. Lad min Søn fare, at han kan tjene mig. Hoseas: Fra Ægypten kaldte jeg min Søn.",
+   "ntNote": "Han var der indtil Herodes’s Død, for at det skulde opfyldes, som er talt af Herren ved Profeten, der siger: Fra Ægypten kaldte jeg min Søn.",
+   "confidenceNote": "Matthæusevangeliet 2:15 citerer udtrykkeligt Hoseas 11:1, og Hoseas 11:1 ser tilbage på udgangen for Guds søn Israel (ESV henviser fra 2 Mosebog 4:22 til Hoseas 11:1). Matthæus citerer ikke selve 2 Mosebog 4, så forbindelsen til dette vers er en stærk læsning gennem Hoseas, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Dette tager op, hvad der blev stående åbent ved 1 Mosebog 46:3–4 (»jeg vil ogsaa visselig føre dig op igen«) og ved Peniel (Kristus som den sande Israel): sønnen kaldt ud af Ægypten.",
+    "Truslen mod Faraos førstefødte (2 Mosebog 4:23) ser frem mod påsken (2 Mosebog 11–12), som hører til en senere runde."
+   ],
+   "quotes": [
+    "»Og du skal sige til Farao: Saa siger Herren: Israel er min Søn, min førstefødte. Og jeg har sagt til dig: Lad min Søn fare, at han kan tjene mig.«",
+    "»For at det skulde opfyldes, som er talt af Herren ved Profeten, der siger: ‚Fra Ægypten kaldte jeg min Søn.‘«"
+   ]
+  },
+  "signs-that-they-may-believe": {
+   "title": "Tegn, »at de skulle tro«",
+   "mapLabel": "Tegn til at tro",
+   "summary": "Mose frygter, at folket ikke vil tro ham, og Gud giver ham tegn, »at de skulle tro, at Herren, deres Fædres Gud … har aabenbaret sig for dig«. Aron gør tegnene, og »Folket troede«. Johannes slutter sit evangelium: »Desuden gjorde Jesus mange andre Tegn … Men dette er skrevet, for at I skulle tro, at Jesus er Kristus, Guds Søn.« De fælles ord er tegn givet, for at mennesker skal tro; Johannes citerer ikke 2 Mosebog 4.",
+   "leadsToChrist": "Moses’ tegn er ikke et billede på Kristus; de blev givet, for at folket skulle tro, at Gud havde sendt ham. Johannes siger, at Jesu tegn blev skrevet ned til det samme mål, og et større: »for at I skulle tro, at Jesus er Kristus, Guds Søn, og for at I, naar I tro, skulle have Livet i hans Navn« (Johannesevangeliet 20:31).",
+   "otNote": "At de skulle tro, at Herren, deres Fædres Gud, har aabenbaret sig for dig. Aron gjorde Tegnene for Folkets Øjne. Og Folket troede.",
+   "ntNote": "Men dette er skrevet, for at I skulle tro, at Jesus er Kristus, Guds Søn. Denne Begyndelse paa sine Tegn gjorde Jesus. Jesus af Nazareth, en Mand, som fra Gud var godtgjort for eder ved kraftige Gerninger og Undere og Tegn.",
+   "confidenceNote": "Ankeret er den fælles ordlyd: tegn givet, »at de skulle tro« (2 Mosebog 4:5) og »for at I skulle tro« (Johannesevangeliet 20:31). Johannes citerer ikke 2 Mosebog 4, og tegn, der bekræfter en budbringer, går gennem hele Skriften, så dette er Antydende.",
+   "notes": [
+    "Staven, der bliver til en slange (2 Mosebog 4:2–4), er ikke kobberslangen i Johannesevangeliet 3:14 (4 Mosebog 21) og er ikke forbundet med den."
+   ],
+   "quotes": [
+    "»At de skulle tro, at Herren, deres Fædres Gud, Abrahams Gud, Isaks Gud og Jakobs Gud, har aabenbaret sig for dig.«",
+    "»Men dette er skrevet, for at I skulle tro, at Jesus er Kristus, Guds Søn, og for at I, naar I tro, skulle have Livet i hans Navn.«"
+   ]
+  },
+  "i-will-redeem-you": {
+   "title": "»Jeg vil udløse eder med en udrakt Arm«",
+   "mapLabel": "Jeg vil udløse eder",
+   "summary": "Israels byrder bliver tungere, og Mose spørger: »Herre, hvi gør du ilde imod dette Folk? … du har ingenlunde friet dit Folk.« Herren svarer med en kæde af løfter: »jeg … vil udføre eder fra Ægypternes Byrder og fri eder af deres Trældom; og jeg vil udløse eder med en udrakt Arm og ved store Domme.« Århundreder senere synger Zakarias: »Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk og har oprejst os et Frelsens Horn«, fordi den lovede Forløser er kommet. Det Nye Testamente nævner prisen for den forløsning: »i hvem vi have Forløsningen ved hans Blod, Syndernes Forladelse«.",
+   "otNote": "Du har ingenlunde friet dit Folk. Nu skal du se, hvad jeg vil gøre Farao. Jeg vil udføre eder fra Ægypternes Byrder og fri eder af deres Trældom; og jeg vil udløse eder med en udrakt Arm og ved store Domme.",
+   "ntNote": "Han har besøgt og forløst sit Folk og har oprejst os et Frelsens Horn. I hvem vi have Forløsningen ved hans Blod. Vi haabede, at han var den, som skulde forløse Israel.",
+   "confidenceNote": "Ingen forfatter i Det Nye Testamente citerer 2 Mosebog 6:6. Zakarias’ lovsang bruger udgangens sprog (»besøgt og forløst sit Folk«, Lukasevangeliet 1:68) om Jesu komme og knytter forløsningen til den ed, der blev svoret Abraham. En stærk reformert læsning af den større forløsning, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Dette peger på Kristus som Forløseren. »Frelsens Horn« er »i sin Tjener Davids Hus« (Lukasevangeliet 1:69), så Zakarias’ lovsang nævner forløsningen sammen med Davids lovede søn.",
+    "ESV henviser »den Ed, som han svor vor Fader Abraham« (Lukasevangeliet 1:73) til 1 Mosebog 22:16–18, den pagt, som Gud siger, at han huskede i 2 Mosebog 6:5.",
+    "2 Mosebog 6:1 svarer på Moses’ klage: »ved en stærk Haand skal han lade dem fare, og ved en stærk Haand skal han uddrive dem af sit Land.«"
+   ],
+   "quotes": [
+    "»Jeg er Herren og vil udføre eder fra Ægypternes Byrder og fri eder af deres Trældom; og jeg vil udløse eder med en udrakt Arm og ved store Domme.«",
+    "»Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk og har oprejst os et Frelsens Horn«",
+    "»i hvem vi have Forløsningen ved hans Blod, Syndernes Forladelse«"
+   ]
+  },
+  "my-people-your-god": {
+   "title": "»Og jeg vil tage mig eder til et Folk, og jeg vil være eder en Gud«",
+   "mapLabel": "Mit folk, eders Gud",
+   "summary": "I det samme løfte siger Gud: »Og jeg vil tage mig eder til et Folk, og jeg vil være eder en Gud, og I skulle fornemme, at jeg er Herren eders Gud.« Paulus anvender dette pagtsløfte på menigheden: »vi ere den levende Guds Tempel, ligesom Gud har sagt: ‚Jeg vil bo og vandre iblandt dem, og jeg vil være deres Gud, og de skulle være mit Folk.‘« Hebræerbrevet citerer den nye pagt med de samme ord: »jeg vil være deres Gud, og de skulle være mit Folk.« I det nye Jerusalem »de skulle være hans Folk, og Gud selv skal være hos dem og være deres Gud«.",
+   "leadsToChrist": "Dette er Guds pagtsløfte til et folk, ikke et billede på Kristus. Det Nye Testamente viser, hvordan det folk samles: Kristus »gav sig selv for os, for at han maatte forløse os fra al Lovløshed og rense sig selv et Ejendomsfolk« (Titusbrevet 2:14), og Hebræerbrevet kalder ham Mellemmand for en bedre pagt, grundet på dette løfte (Hebræerbrevet 8:6, 10).",
+   "otNote": "Jeg vil udløse eder med en udrakt Arm. Og jeg vil tage mig eder til et Folk, og jeg vil være eder en Gud.",
+   "ntNote": "Vi ere den levende Guds Tempel, ligesom Gud har sagt: jeg vil være deres Gud, og de skulle være mit Folk. Jeg vil være deres Gud, og de skulle være mit Folk. De skulle være hans Folk, og Gud selv skal være hos dem og være deres Gud.",
+   "confidenceNote": "Paulus citerer pagtsformularen med »ligesom Gud har sagt« (2 Korinterbrev 6:16). ESV siger, at Paulus citerer 3 Mosebog 26:12 og henviser til 2 Mosebog 6:7; Hebræerbrevet citerer den samme formular fra Jeremias 31:33 (Hebræerbrevet 8:10). Fordi Det Nye Testamente ikke citerer selve 2 Mosebog 6:7, er det en stærk læsning, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Dette er pagtens hjerte i Bekendelsen af 1689: Gud tager sig et folk til sit eget, og i den nye pagt skriver han sin lov i deres hjerter (LBCF 7.2–3; Jeremias 31:33).",
+    "ESV henviser også fra 2 Mosebog 6:7 til 1 Petersbrev 2:9 (»et Ejendomsfolk«), som Peter henter fra 2 Mosebog 19:5–6. Den tekst kommer senere i 2 Mosebog og dobbeltføres ikke her."
+   ],
+   "quotes": [
+    "»Og jeg vil tage mig eder til et Folk, og jeg vil være eder en Gud, og I skulle fornemme, at jeg er Herren eders Gud, den som udfører eder fra Ægypternes Byrder.«",
+    "»Thi vi ere den levende Guds Tempel, ligesom Gud har sagt: ‚Jeg vil bo og vandre iblandt dem, og jeg vil være deres Gud, og de skulle være mit Folk.‘«",
+    "»og jeg vil være deres Gud, og de skulle være mit Folk.«"
+   ]
+  },
+  "moses-like-god-aaron-prophet": {
+   "title": "»Jeg har sat dig til en Gud for Farao, og Aron, din Broder, skal være din Profet«",
+   "mapLabel": "Moses som gud; Aron profet",
+   "summary": "Mose indvender igen, at han er »uomskaaren paa Læberne«, og Herren svarer: »Se, jeg har sat dig til en Gud for Farao og Aron, din Broder, skal være din Profet. Du skal tale alt det, som jeg vil befale dig; men Aron, din Broder, skal tale til Farao, at han skal lade Israels Børn drage ud af sit Land.« Senere lover Mose: »En Profet … ligesom mig, skal Herren din Gud oprejse dig«, og »jeg vil lægge mine Ord i hans Mund«, og Peter og Stefanus anvender det løfte på Jesus. Hebræerbrevet drager linjen til det større: »Efter at Gud fordum havde talt mange Gange og paa mange Maader til Fædrene ved Profeterne, har han ved Slutningen af disse Dage talt til os ved sin Søn.«",
+   "otNote": "Se, jeg har sat dig til en Gud for Farao og Aron, din Broder, skal være din Profet. Du skal tale alt det, som jeg vil befale dig; men Aron, din Broder, skal tale til Farao. Jeg vil lægge mine Ord i hans Mund.",
+   "ntNote": "En Profet skal Herren eders Gud oprejse eder af eders Brødre ligesom mig. Han har talt til os ved sin Søn. Ingen har nogen Sinde set Gud; den enbaarne Søn, som er i Faderens Skød, han har kundgjort ham.",
+   "confidenceNote": "Moses’ løfte om en profet som ham (5 Mosebog 18:15) anvendes på Jesus af Peter og Stefanus (Apostlenes Gerninger 3:22; 7:37), og det er udtrykkeligt. Men ingen af dem citerer 2 Mosebog 7:1, og ingen forfatter i Det Nye Testamente kalder Arons rolle ved siden af Moses et billede på Kristus. Profetembedet er en veletableret reformert læsning (LBCF 8.10), så Stærk.",
+   "notes": [
+    "Aron er ikke forbilledet her. Mønstret er profeten, der taler Guds ord: Mose taler til Aron, og Aron taler for Mose; profeten som Moses taler alt, hvad Gud befaler ham (5 Mosebog 18:18). Jesus er den profet, og mere: han er Sønnen, »hans Væsens udtrykte Billede« (Hebræerbrevet 1:3).",
+    "Dette fortsætter »Moses udsendt: tro som en Tjener, Kristus som en Søn« (Hebræerbrevet 3:1–6), hvor Moses er tjeneren og Kristus Sønnen. Noterne fra runde 8r1 lod Aron som Moses’ mund (2 Mosebog 4:14–16) vente til dette tekststed.",
+    "Arons præstedømme er en særskilt linje, der begynder i 2 Mosebog 28 og tages op i Hebræerbrevet 5–7."
+   ],
+   "quotes": [
+    "»Se, jeg har sat dig til en Gud for Farao og Aron, din Broder, skal være din Profet. Du skal tale alt det, som jeg vil befale dig; men Aron, din Broder, skal tale til Farao, at han skal lade Israels Børn drage ud af sit Land.«",
+    "‚En Profet skal Herren eders Gud oprejse eder af eders Brødre ligesom mig; ham skulle I høre i alt, hvad han end vil tale til eder.‘",
+    "»har han ved Slutningen af disse Dage talt til os ved sin Søn«"
+   ]
+  },
+  "jannes-jambres-opposed-moses": {
+   "title": "»Men ligesom Jannes og Jambres stode Moses imod«",
+   "mapLabel": "Stod Moses imod",
+   "summary": "Farao beder om et under, og Aron kaster sin stav, som bliver til en slange. Faraos koglere gør det samme med deres besværgelser, »men Arons Stav opslugte deres Stave«. Alligevel forhærdedes Faraos hjerte. Paulus advarer Timotheus mod falske lærere og nævner disse koglere efter jødisk tradition: »Men ligesom Jannes og Jambres stode Moses imod, saaledes modstaa ogsaa disse Sandheden … Dog, de skulle ikke faa Fremgang ydermere; thi deres Afsind skal blive aabenbart for alle, ligesom ogsaa hines blev.«",
+   "leadsToChrist": "Dette er et advarende eksempel, ikke et forbillede på Kristus: de, der modstår Guds sandhed, afsløres til sidst. Den samme Skrift siger, hvorfor deres modstand ikke kan sejre til sidst: »Dertil blev Guds Søn aabenbaret, for at han skulde nedbryde Djævelens Gerninger« (1 Johannesbrev 3:8).",
+   "otNote": "Aron kastede sin Stav for Farao og for hans Tjenere, og den blev til en Slange. De ægyptiske Koglere gjorde ligesaa med deres Besværgelser. Men Arons Stav opslugte deres Stave. Faraos Hjerte forhærdedes.",
+   "ntNote": "Ligesom Jannes og Jambres stode Moses imod, saaledes modstaa ogsaa disse Sandheden. Dog, de skulle ikke faa Fremgang ydermere. Elimas, Troldkarlen, stod dem imod.",
+   "confidenceNote": "Paulus nævner de faraoniske troldmænds modstand mod Moses (2 Timotheusbrev 3:8; ESV henviser til 2 Mosebog 7:11, og 3:9 til 2 Mosebog 7:12). Navnene Jannes og Jambres stammer fra jødisk tradition, ikke fra 2 Mosebog. Det er et advarende eksempel, ikke et forbillede på Kristus.",
+   "notes": [
+    "ESV henviser også fra 2 Timotheusbrev 3:8 til Apostlenes Gerninger 13:8, hvor Elimas, Troldkarlen, »stod dem imod og søgte at vende Statholderen bort fra Troen«.",
+    "Troldmændene kopierer tegnet, men kan ikke sejre. At de efterligner Guds kraft med »deres Besværgelser« (2 Mosebog 7:11) er noteret; ingen tekst i Det Nye Testamente trækker det videre frem her."
+   ],
+   "quotes": [
+    "»Og Aron kastede sin Stav for Farao og for hans Tjenere, og den blev til en Slange … men Arons Stav opslugte deres Stave.«",
+    "»Men ligesom Jannes og Jambres stode Moses imod, saaledes modstaa ogsaa disse Sandheden: Mennesker, fordærvede i Sindet, forkastelige i Troen. Dog, de skulle ikke faa Fremgang ydermere; thi deres Afsind skal blive aabenbart for alle, ligesom ogsaa hines blev.«"
+   ]
+  },
+  "nile-turned-to-blood": {
+   "title": "Nilen forvandlet til blod",
+   "mapLabel": "Nilen til blod",
+   "summary": "Herren siger til Farao: »Af dette skal du fornemme, at jeg er Herren; se, jeg slaar med Staven, som jeg har i min Haand, paa Vandet, som er i Floden, og det skal omvendes til Blod.« Aron slår på Nilen, og »alt Vandet, som var i Floden, omvendtes til Blod«. I Johannes’ Åbenbaring udgyder den tredje engel sin skål »i Floderne og Vandkilderne, og de bleve til Blod«, og engelen siger: »Retfærdig er du … fordi du har fældet denne Dom«. Lammet, der åbner seglene og tilbedes af de forløste, er ham, hvis domme disse er.",
+   "leadsToChrist": "Den første plage er en dom, ikke et billede på Kristus. Johannes’ Åbenbaring stiller disse domme ved siden af Lammet, der blev slagtet: de forløste synger »Mose, Guds Tjeners, Sang, og Lammets Sang« (Johannes’ Åbenbaring 15:3), og engelen kalder den Gud, som bringer dem, »retfærdig« (Johannes’ Åbenbaring 16:5).",
+   "otNote": "Af dette skal du fornemme, at jeg er Herren. Det skal omvendes til Blod. Alt Vandet, som var i Floden, omvendtes til Blod. De ægyptiske Koglere gjorde ligesaa med deres Besværgelser.",
+   "ntNote": "Den tredje Engel udgød sin Skaal i Floderne og Vandkilderne, og de bleve til Blod. Retfærdig er du, som er, og som var, du hellige, fordi du har fældet denne Dom. De sang Mose, Guds Tjeners, Sang, og Lammets Sang.",
+   "confidenceNote": "Ankeret er det fælles billede: floder, der bliver til blod (ESV henviser fra Johannes’ Åbenbaring 16:4 til 2 Mosebog 7:17–20). Johannes siger ikke, at han citerer 2 Mosebog, og skålene samler flere af plagerne (bylder, Johannes’ Åbenbaring 16:2, henvist til 2 Mosebog 9:9–11), så dette er Antydende og tegnet stiplet.",
+   "notes": [
+    "Omkvædet »I skulle fornemme, at jeg er Herren« (2 Mosebog 7:5, 17) løber gennem plagerne og er dommenes formål: Gud gør sig kendt.",
+    "Troldmændene kopierer også denne plage (2 Mosebog 7:22). Deres efterligning er dækket af advarslen om Jannes og Jambres og kortlægges ikke igen."
+   ],
+   "quotes": [
+    "»Saa siger Herren: Af dette skal du fornemme, at jeg er Herren; se, jeg slaar med Staven, som jeg har i min Haand, paa Vandet, som er i Floden, og det skal omvendes til Blod.«",
+    "»Og den tredje Engel udgød sin Skaal i Floderne og Vandkilderne, og de bleve til Blod.«",
+    "»Retfærdig er du, som er, og som var, du hellige, fordi du har fældet denne Dom.«"
+   ]
+  },
+  "finger-of-god": {
+   "title": "»Det er Guds Finger«",
+   "mapLabel": "Guds Finger",
+   "summary": "I den tredje plage slår Aron på jordens støv, og lus kommer over mennesker og kvæg. »Koglerne gjorde ligesaa med deres Besværgelser for at lade Lus komme frem, men de kunde ikke.« Så bekender Faraos egne troldmænd: »Det er Guds Finger.« Men Faraos hjerte forhærdedes. Jesus bruger de samme ord, da han uddriver en dæmon, og nogle anklager ham for at gøre det ved Beelzebub: »Men dersom jeg uddriver de onde Aander ved Guds Finger, da er jo Guds Rige kommet til eder.« Matthæus’ beretning siger »ved Guds Aand«. Hvor Ægyptens troldmænd svigtede og måtte bekende Guds finger, virker Jesus ved Guds finger, og Guds rige er kommet.",
+   "otNote": "Koglerne gjorde ligesaa med deres Besværgelser for at lade Lus komme frem, men de kunde ikke. Da sagde Koglerne til Farao: Det er Guds Finger. Men Faraos Hjerte forhærdedes.",
+   "ntNote": "Men dersom jeg uddriver de onde Aander ved Guds Finger, da er jo Guds Rige kommet til eder. Men dersom jeg uddriver de onde Aander ved Guds Aand. Men naar en stærkere end han er kommen over ham og har overvundet ham.",
+   "confidenceNote": "Ankeret er den fælles vending »Guds finger« (ESV henviser fra Lukasevangeliet 11:20 til 2 Mosebog 8:19). Jesus siger ikke, at han citerer 2 Mosebog, og Matthæus’ parallel har »Guds Aand« (Matthæusevangeliet 12:28), så dette er en stærk læsning, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Dette peger på Kristus, som bringer Guds rige og overvinder den stærke: »naar en stærkere end han er kommen over ham og har overvundet ham, da tager han hans fulde Rustning, som han forlod sig paa, og uddeler hans Bytte« (Lukasevangeliet 11:22).",
+    "Troldmændenes nederlag fortsætter advarslen om Jannes og Jambres (2 Timotheusbrev 3:8–9), som ikke kortlægges igen. Deres bekendelse er fremtvunget af beviserne, og Farao hører stadig ikke efter."
+   ],
+   "quotes": [
+    "»Da sagde Koglerne til Farao: Det er Guds Finger; men Faraos Hjerte forhærdedes, saa at han ikke hørte dem, som Herren havde sagt.«",
+    "»Men dersom jeg uddriver de onde Aander ved Guds Finger, da er jo Guds Rige kommet til eder.«",
+    "»Men dersom jeg uddriver de onde Aander ved Guds Aand, da er jo Guds Rige kommet til eder.«"
+   ]
+  },
+  "pharaoh-raised-up": {
+   "title": "»Netop derfor lod jeg dig fremstaa«",
+   "mapLabel": "Fremstillet for at vise min magt",
+   "summary": "Før haglen siger Herren til Farao, hvorfor han ikke allerede er udryddet: »men sandelig derfor har jeg ladet dig blive staaende, for at lade dig se min Magt, og for at mit Navn skal kundgøres i alle Lande.« Paulus tager netop dette vers op i sin undervisning om Guds barmhjertighed og forhærdelse: »Thi Skriften siger til Farao: ‚Netop derfor lod jeg dig fremstaa, for at jeg kunde vise min Magt paa dig, og for at mit Navn skulde forkyndes paa hele Jorden.‘ Saa forbarmer han sig da over den, som han vil, men forhærder den, som han vil.« Faraos forhærdelse, varslet fra begyndelsen (2 Mosebog 4:21; 7:3), tjener Guds formål, at hans navn skal kendes.",
+   "leadsToChrist": "Dette er Guds suveræne formål med at lade Farao stå frem og forhærde ham, ikke et billede på Kristus. I samme kapitel viser Paulus, hvor Guds formål fører hen: de, der søgte retfærdighed af gerninger, »stødte an paa Anstødsstenen«, og Skriften siger om den sten: »den, som tror paa ham, skal ikke blive til Skamme« (Romerbrevet 9:32–33). Navnet, som Gud forkynder i hele jorden, gøres kendt i hans Søn.",
+   "otNote": "Thi havde jeg allerede udrakt min Haand og slaget dig og dit Folk med Pest, da havde du været udslettet af Jorden; Men sandelig derfor har jeg ladet dig blive staaende, for at lade dig se min Magt, og for at mit Navn skal kundgøres i alle Lande.",
+   "ntNote": "Thi Skriften siger til Farao: Netop derfor lod jeg dig fremstaa, for at jeg kunde vise min Magt paa dig, og for at mit Navn skulde forkyndes paa hele Jorden. Saa forbarmer han sig da over den, som han vil, men forhærder den, som han vil.",
+   "confidenceNote": "Paulus indleder 2 Mosebog 9:16 med »Skriften siger til Farao« (Romerbrevet 9:17; ESV siger »Cited from Ex. 9:16«). Det er et udtrykkeligt citat, brugt om Guds suveræne frihed i barmhjertighed og forhærdelse, ikke et forbillede på Kristus.",
+   "notes": [
+    "Guds suverænitet og Faraos skyld står sammen: Farao forhærder selv sit hjerte (2 Mosebog 8:15, 32; 9:34), og Herren forhærder det (2 Mosebog 9:12; 10:1, 20, 27). Bekendelsen af 1689 lærer, at Gud forordner alle ting, og dog ikke er syndens ophavsmand (LBCF 3.1).",
+    "Noterne fra runde 8r1 lod Faraos forhærdelse (2 Mosebog 4:21) vente til 2 Mosebog 9:16 og Romerbrevet 9:17; denne post dækker det."
+   ],
+   "quotes": [
+    "»men sandelig derfor har jeg ladet dig blive staaende, for at lade dig se min Magt, og for at mit Navn skal kundgøres i alle Lande.«",
+    "»Thi Skriften siger til Farao: „Netop derfor lod jeg dig fremstaa, for at jeg kunde vise min Magt paa dig, og for at mit Navn skulde forkyndes paa hele Jorden.‟«",
+    "»Saa forbarmer han sig da over den, som han vil, men forhærder den, som han vil.«"
+   ]
+  },
+  "darkness-light-for-israel": {
+   "title": "Mørke over Ægypten, lys hvor Israel boede",
+   "mapLabel": "Mørke; lys for Israel",
+   "summary": "I den niende plage rækker Mose sin hånd op mod himlen, »da blev der tykt Mørke i hele Ægyptens Land i tre Dage. Ikke een saa den anden, og ingen stod op fra sit Sted i tre Dage; men hos alle Israels Børn var det lyst i deres Boliger.« I Johannes’ Åbenbaring bliver dyrets rige formørket, da den femte skål udgydes. Det lys, Guds folk havde i mørket, antyder det større lys: Jesus siger: »Jeg er Verdens Lys; den, som følger mig, skal ikke vandre i Mørket, men have Livets Lys.«",
+   "leadsToChrist": "Mørket over Ægypten er en dom, ikke et billede på Kristus, men Guds folk havde lys, mens Ægypten var mørkt. Faderen »friede os ud af Mørkets Magt og satte os over i sin elskede Søns Rige« (Kolossenserbrevet 1:13), og Jesus siger: »Jeg er kommen som et Lys til Verden, for at hver den, som tror paa mig, ikke skal blive i Mørket« (Johannesevangeliet 12:46).",
+   "otNote": "Der blev tykt Mørke i hele Ægyptens Land i tre Dage. Ikke een saa den anden, og ingen stod op fra sit Sted i tre Dage; men hos alle Israels Børn var det lyst i deres Boliger.",
+   "ntNote": "Den femte Engel udgød sin Skaal over Dyrets Trone; og dets Rige blev formørket. Jeg er Verdens Lys; den, som følger mig, skal ikke vandre i Mørket, men have Livets Lys.",
+   "confidenceNote": "Ankeret er det fælles billede af en mørkets plage (ESV henviser fra Johannes’ Åbenbaring 16:10 til 2 Mosebog 10:21). Johannes siger ikke, at han citerer 2 Mosebog, og ingen forfatter i Det Nye Testamente knytter lyset i Israels hjem til Kristus, så dette er Antydende og tegnet stiplet.",
+   "notes": [
+    "Dette fortsætter »Nilen forvandlet til blod«, den første af de plager, der ekkoer i skålene i Johannes’ Åbenbaring (2 Mosebog 7:20; Johannes’ Åbenbaring 16:4).",
+    "De tre dages mørke læses ikke som et billede på de tre dage i graven; ingen tekst i Det Nye Testamente trækker det frem.",
+    "Forskellen mellem Ægypten og Israel (2 Mosebog 8:22; 9:4; 10:23) når sit højdepunkt i påsken (2 Mosebog 11:7; 12:13), som er overladt til næste runde."
+   ],
+   "quotes": [
+    "»Og Mose rakte sin Haand op mod Himmelen; da blev der tykt Mørke i hele Ægyptens Land i tre Dage. Ikke een saa den anden, og ingen stod op fra sit Sted i tre Dage; men hos alle Israels Børn var det lyst i deres Boliger.«",
+    "»Og den femte Engel udgød sin Skaal over Dyrets Trone; og dets Rige blev formørket.«",
+    "»Jeg er Verdens Lys; den, som følger mig, skal ikke vandre i Mørket, men have Livets Lys.«"
+   ]
+  },
+  "moses-left-egypt-unafraid": {
+   "title": "»Ved Tro forlod han Ægypten uden at frygte for Kongens Vrede«",
+   "mapLabel": "Forlod Ægypten uden frygt",
+   "summary": "Farao siger til Mose: »Gak fra mig, vogt dig, at du ikke mere ser mit Ansigt; thi paa hvilken Dag du ser mit Ansigt, skal du dø.« Mose svarer: »Du talede ret; jeg vil herefter ikke mere se dit Ansigt.« Hebræerbrevet siger om Moses: »Ved Tro forlod han Ægypten uden at frygte for Kongens Vrede; thi som om han saa den usynlige, holdt han ud.« Hebræerbrevet nævner ikke verset, og læserne er uenige om, hvilken udvandring der menes, så forbindelsen til 2 Mosebog 10:28–29 er en læsning, ikke et citat.",
+   "leadsToChrist": "Dette er et eksempel på tro, ikke et forbillede på Kristus. Lige før siger Hebræerbrevet om Moses: »idet han agtede Kristi Forsmædelse for større Rigdom end Ægyptens Skatte; thi han saa hen til Belønningen« (Hebræerbrevet 11:26), og Paulus kalder Kristus »den usynlige Guds Billede« (Kolossenserbrevet 1:15).",
+   "otNote": "Gak fra mig, vogt dig, at du ikke mere ser mit Ansigt; thi paa hvilken Dag du ser mit Ansigt, skal du dø. Og Mose sagde: Du talede ret; jeg vil herefter ikke mere se dit Ansigt.",
+   "ntNote": "Ved Tro forlod han Ægypten uden at frygte for Kongens Vrede; thi som om han saa den usynlige, holdt han ud.",
+   "confidenceNote": "ESV henviser fra Hebræerbrevet 11:27 til 2 Mosebog 10:29, og Hebræerbrevet siger, at Moses forlod Ægypten ved tro uden at frygte kongen. Hebræerbrevet citerer ikke et vers, og nogle læsere tager udvandringen for at være Moses’ flugt til Midian (2 Mosebog 2:14–15), så dette er en stærk læsning, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Hebræerbrevet går straks videre til påsken: »Ved Tro har han indstiftet Paasken og Paastrygelsen af Blodet« (Hebræerbrevet 11:28). Det er kortlagt ved »Vort Paaskelam er slagtet, nemlig Kristus«.",
+    "Kortet følger ESV’s krydshenvisning til 2 Mosebog 10:29 og afgør ikke, hvilken udvandring Hebræerbrevet mener."
+   ],
+   "quotes": [
+    "»Og Farao sagde til ham: Gak fra mig, vogt dig, at du ikke mere ser mit Ansigt; thi paa hvilken Dag du ser mit Ansigt, skal du dø. Og Mose sagde: Du talede ret; jeg vil herefter ikke mere se dit Ansigt.«",
+    "»Ved Tro forlod han Ægypten uden at frygte for Kongens Vrede; thi som om han saa den usynlige, holdt han ud.«",
+    "»idet han agtede Kristi Forsmædelse for større Rigdom end Ægyptens Skatte; thi han saa hen til Belønningen.«"
+   ]
+  },
+  "egypt-israel-distinction": {
+   "title": "»Herren gør Skilsmisse imellem Ægypterne og imellem Israel«",
+   "mapLabel": "Ægypten og Israel adskilt",
+   "summary": "Fra plagen med fluerne af sætter Herren Gosen til side: »jeg vil sætte en Frelse til at skille imellem mit Folk og imellem dit Folk« (2 Mosebog 8:23; ESV’s fodnote siger, at hebraisk lyder »sætte forløsning«). Før den tiende plage siger han det igen: »for at I skulle vide, at Herren gør Skilsmisse imellem Ægypterne og imellem Israel.« Ved påsken er blodet tegnet: »jeg vil se Blodet og gaa eder forbi.« Hebræerbrevet siger om Moses: »Ved Tro har han indstiftet Paasken og Paastrygelsen af Blodet, for at den, som ødelagde de førstefødte, ikke skulde røre dem.« Ingen forfatter i Det Nye Testamente siger, at selve forskellen handler om Kristus.",
+   "leadsToChrist": "Forskellen er Guds eget værk, ikke et billede på Kristus. Blodet, der mærkede Israels huse, finder sit svar i Kristi blod: de troende blev »løskøbte … med Kristi dyrebare Blod som et lydeløst og uplettet Lams« (1 Petersbrev 1:18–19).",
+   "otNote": "Men hos alle Israels Børn skal ikke en Hund bjæffe med sin Tunge, for at I skulle vide, at Herren gør Skilsmisse imellem Ægypterne og imellem Israel. Blodet skal være eder til et Tegn paa Husene, i hvilke I ere, og jeg vil se Blodet og gaa eder forbi.",
+   "ntNote": "Ved Tro har han indstiftet Paasken og Paastrygelsen af Blodet, for at den, som ødelagde de førstefødte, ikke skulde røre dem. I bleve løskøbte med Kristi dyrebare Blod som et lydeløst og uplettet Lams.",
+   "confidenceNote": "Ankeret er blodet som tegnet, der skiller Israel fra Ægypten (ESV henviser fra Hebræerbrevet 11:28 til 2 Mosebog 12:13). Ingen forfatter i Det Nye Testamente siger, at 2 Mosebog 8:23 eller 11:7 handler om Kristus, så dette er Antydende og tegnet stiplet.",
+   "notes": [
+    "Forskellen begynder med fluerne (2 Mosebog 8:22–23) og holder gennem kvæget, haglen og mørket (2 Mosebog 9:4, 26; 10:23). I 2 Mosebog 12 er det blodet på dørstolperne, der gør forskellen.",
+    "Påskelammet selv er kortlagt for sig, ved »Vort Paaskelam er slagtet, nemlig Kristus«."
+   ],
+   "quotes": [
+    "»Men hos alle Israels Børn skal ikke en Hund bjæffe med sin Tunge, enten mod Mennesker eller Kvæg, for at I skulle vide, at Herren gør Skilsmisse imellem Ægypterne og imellem Israel.«",
+    "»Og Blodet skal være eder til et Tegn paa Husene, i hvilke I ere, og jeg vil se Blodet og gaa eder forbi; og der skal ingen Plage være iblandt eder til Fordærvelse, naar jeg slaar Ægyptens Land.«",
+    "»Ved Tro har han indstiftet Paasken og Paastrygelsen af Blodet, for at den, som ødelagde de førstefødte, ikke skulde røre dem.«"
+   ]
+  },
+  "christ-our-passover-lamb": {
+   "title": "»Vort Paaskelam er slagtet, nemlig Kristus«",
+   "mapLabel": "Vort Paaskelam",
+   "summary": "Hvert hus skal tage et lam, »et lydeløst, eet Aar gammelt Vædderlam«, have det i forvaring til den fjortende dag og slagte det »imellem de tvende Aftener«. Noget af blodet skal stryges »paa begge Dørstolperne og paa det øverste Dørtræ af Husene«, og Herren siger: »jeg vil se Blodet og gaa eder forbi; og der skal ingen Plage være iblandt eder til Fordærvelse.« Paulus skriver til menigheden: »Udrenser den gamle Surdejg, for at I kunne være en ny Dejg, ligesom I jo ere usyrede; thi ogsaa vort Paaskelam er slagtet, nemlig Kristus. Derfor, lader os holde Højtid, ikke med gammel Surdejg … men med Renheds og Sandheds usyrede Brød.« Johannes Døberen siger om Jesus: »Se det Guds Lam, som bærer Verdens Synd!«, og Peter siger, at de troende blev løskøbt »med Kristi dyrebare Blod som et lydeløst og uplettet Lams«.",
+   "otNote": "Det skal være eder et lydeløst, eet Aar gammelt Vædderlam. Og Blodet skal være eder til et Tegn paa Husene, i hvilke I ere, og jeg vil se Blodet og gaa eder forbi; og der skal ingen Plage være iblandt eder til Fordærvelse, naar jeg slaar Ægyptens Land.",
+   "ntNote": "Thi ogsaa vort Paaskelam er slagtet, nemlig Kristus. Se det Guds Lam, som bærer Verdens Synd! Med Kristi dyrebare Blod som et lydeløst og uplettet Lams.",
+   "confidenceNote": "Paulus siger det lige ud: »vort Paaskelam er slagtet, nemlig Kristus« (1 Korinterbrev 5:7). ESV henviser fra 2 Mosebog 12:11 og 12:15 til 1 Korinterbrev 5:7 og fra 2 Mosebog 12:8 til 1 Korinterbrev 5:8; Peters »lydeløst og uplettet« ekkoer 2 Mosebog 12:5.",
+   "notes": [
+    "Dette er et andet lam end det, Gud sørger for på Moria (1 Mosebog 22:8): dér træder lammet i Isaks sted, og her stryges lammets blod på dørstolperne i hvert hus. Begge er kortlagt.",
+    "Påskemåltidet spises med usyret brød, og det trækker Paulus også frem: menigheden skal holde højtid »med Renheds og Sandheds usyrede Brød« (1 Korinterbrev 5:8)."
+   ],
+   "quotes": [
+    "»Og Blodet skal være eder til et Tegn paa Husene, i hvilke I ere, og jeg vil se Blodet og gaa eder forbi; og der skal ingen Plage være iblandt eder til Fordærvelse, naar jeg slaar Ægyptens Land.«",
+    "»thi ogsaa vort Paaskelam er slagtet, nemlig Kristus.«",
+    "»men med Kristi dyrebare Blod som et lydeløst og uplettet Lams«"
+   ]
+  },
+  "not-a-bone-broken": {
+   "title": "»Intet Ben skal sønderbrydes derpaa«",
+   "mapLabel": "Intet ben brudt",
+   "summary": "Påskelammet skal ædes i ét hus: »I skulle ikke bryde Ben derpaa.« På korset knuste soldaterne benene på de to andre, der blev korsfæstet, »men da de kom til Jesus og saa, at han allerede var død, knuste de ikke hans Ben.« Johannes siger: »Thi disse Ting skete, for at Skriften skulde opfyldes: ‚Intet Ben skal sønderbrydes derpaa.‘« ESV markerer Johannesevangeliet 19:36 som citeret fra 2 Mosebog 12:46 og 4 Mosebog 9:12 og henviser også til Salme 34:20.",
+   "otNote": "Det skal ædes i eet Hus, du skal ikke udbære af Kødet udenfor Huset; og I skulle ikke bryde Ben derpaa.",
+   "ntNote": "Da de kom til Jesus og saa, at han allerede var død, knuste de ikke hans Ben. Disse Ting skete, for at Skriften skulde opfyldes: Intet Ben skal sønderbrydes derpaa.",
+   "confidenceNote": "Johannes siger, at Skriften blev opfyldt: »Intet Ben skal sønderbrydes derpaa« (Johannesevangeliet 19:36). ESV angiver kilderne som 2 Mosebog 12:46 og 4 Mosebog 9:12, begge om påskelammet, med Salme 34:20 som yderligere henvisning, så Johannes’ ordlyd bygger på mere end ét tekststed.",
+   "notes": [
+    "Johannesevangeliet 19:14 siger, at det var »Beredelsens Dag i Paasken«. Denne post handler kun om benene; selve lammet er kortlagt ved »Vort Paaskelam er slagtet, nemlig Kristus«."
+   ],
+   "quotes": [
+    "»Det skal ædes i eet Hus, du skal ikke udbære af Kødet udenfor Huset; og I skulle ikke bryde Ben derpaa.«",
+    "»Men da de kom til Jesus og saa, at han allerede var død, knuste de ikke hans Ben.«",
+    "»Thi disse Ting skete, for at Skriften skulde opfyldes: „Intet Ben skal sønderbrydes derpaa.‟«"
+   ]
+  },
+  "firstborn-holy-to-the-lord": {
+   "title": "De førstefødte er hellige for Herren",
+   "mapLabel": "Førstefødt, helliget Herren",
+   "summary": "Efter påsken siger Herren: »Du skal hellige mig alle førstefødte; det som aabner hver Moders Liv iblandt Israels Børn, iblandt Folk og iblandt Kvæg, det hører mig til.« Enhver førstefødt søn skal løses (2 Mosebog 13:13, 15). Lukas fortæller, at Maria og Josef førte Jesus op til Jerusalem »for at fremstille ham for Herren, som der er skrevet i Herrens Lov, at alt Mandkøn, som aabner Moders Liv, skal kaldes helligt for Herren«. ESV markerer 2 Mosebog 13:2 som citeret i Lukasevangeliet 2:23.",
+   "leadsToChrist": "Jesus fremstilles som den førstefødte under Loven, men han er ikke et forbillede her: han er Sønnen, som forløser. »Men da Tidens Fylde kom, udsendte Gud sin Søn, født af en Kvinde, født under Loven, for at han skulde løskøbe dem, som vare under Loven, for at vi skulde faa Sønneudkaarelsen« (Galaterbrevet 4:4–5).",
+   "otNote": "Du skal hellige mig alle førstefødte; det som aabner hver Moders Liv iblandt Israels Børn, iblandt Folk og iblandt Kvæg, det hører mig til.",
+   "ntNote": "Bragte de ham op til Jerusalem for at fremstille ham for Herren, som der er skrevet i Herrens Lov, at alt Mandkøn, som aabner Moders Liv, skal kaldes helligt for Herren.",
+   "confidenceNote": "Lukas siger det selv: Jesus blev fremstillet, »som der er skrevet i Herrens Lov« (Lukasevangeliet 2:23), og ESV markerer 2 Mosebog 13:2 som citeret der. Det er et udtrykkeligt citat af lovens bud om de førstefødte, ikke en påstand om, at de førstefødte var et forbillede på Kristus.",
+   "notes": [
+    "De førstefødte tilhører Herren, fordi han slog Ægyptens førstefødte og skånede Israels (2 Mosebog 13:15), så loven om de førstefødte ser tilbage på påsken.",
+    "Dette er et andet mønster end »Israel er min Søn, min førstefødte« (2 Mosebog 4:22; Matthæusevangeliet 2:15), som er kortlagt tidligere."
+   ],
+   "quotes": [
+    "»Du skal hellige mig alle førstefødte; det som aabner hver Moders Liv iblandt Israels Børn, iblandt Folk og iblandt Kvæg, det hører mig til.«",
+    "»som der er skrevet i Herrens Lov, at alt Mandkøn, som aabner Moders Liv, skal kaldes helligt for Herren«"
    ]
   }
  },
  "_src": {
-  "about": "7a68f94842",
-  "asOfNote": "7b5e146831",
+  "about": "f1b11e1e58",
+  "asOfNote": "25d005f431",
   "summary": "1842baf56d",
-  "structure": "d45feee7d6",
+  "structure": "be7dfe949b",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -2736,7 +3135,29 @@
    "wait-for-your-salvation": "c77567ce5f",
    "shepherd-stone-of-israel": "221cb1c0b7",
    "joseph-bones-faith": "e018838ccd",
-   "god-will-visit-his-people": "4773011b07"
+   "god-will-visit-his-people": "37ff6ed1de",
+   "pharaoh-decree-child-spared": "1ec631a8e1",
+   "moses-hidden-by-faith": "236468caee",
+   "moses-rejected-ruler-redeemer": "e6a0745eff",
+   "god-of-the-living": "2552cc42d9",
+   "angel-in-the-bush": "74dd2a17f1",
+   "i-am-who-i-am": "718a5b2ee3",
+   "moses-servant-christ-son": "bc44679a8a",
+   "israel-my-firstborn-son": "899efa8a88",
+   "signs-that-they-may-believe": "ac38406289",
+   "i-will-redeem-you": "a2a31d8fc6",
+   "my-people-your-god": "9d6865d699",
+   "moses-like-god-aaron-prophet": "83c133db84",
+   "jannes-jambres-opposed-moses": "457f45a29b",
+   "nile-turned-to-blood": "1961d2c046",
+   "finger-of-god": "705bcd18d2",
+   "pharaoh-raised-up": "2db7b3037e",
+   "darkness-light-for-israel": "263b6deecb",
+   "moses-left-egypt-unafraid": "26527b0931",
+   "egypt-israel-distinction": "29467e2953",
+   "christ-our-passover-lamb": "73f781fc57",
+   "not-a-bone-broken": "6ed7761514",
+   "firstborn-holy-to-the-lord": "1cbdfeaa9d"
   }
  }
 }

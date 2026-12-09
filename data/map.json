@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "December 5, 2026",
-  "asOfNote": "As of December 5, 2026, Eastern Time, the map covers all of Genesis (chapters 1–50). Genesis is complete. It includes Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the lamb God provides on Moriah, a bride for Isaac, Jacob and Esau, Jacob’s ladder at Bethel, the birth of Judah, Jacob wrestling at Peniel, Jacob’s well at Shechem, Rachel’s burial on the way to Bethlehem, Joseph hated and sold by his brothers, Judah and Tamar in the line of Christ, the LORD with Joseph in Egypt, Joseph made ruler, with grain for all the earth, the brothers’ coming, Judah’s offer of himself, Joseph making himself known and saying that God meant it for good, Jacob’s blessing of Joseph’s sons, Judah’s scepter, lion, colt, and garments, and Joseph’s bones and the promise that God will visit. The study continues with Exodus 1–4.",
-  "coverage": "Genesis 1–50",
+  "asOf": "December 9, 2026",
+  "asOfNote": "As of December 9, 2026, Eastern Time, the map covers all of Genesis (chapters 1–50) and Exodus 1–13. It includes Babel, the call of Abram, Melchizedek, righteousness counted by faith, the LORD’s visit at Mamre, the judgment of Sodom and rescue of Lot, the lamb God provides on Moriah, a bride for Isaac, Jacob and Esau, Jacob’s ladder at Bethel, the birth of Judah, Jacob wrestling at Peniel, Jacob’s well at Shechem, Rachel’s burial on the way to Bethlehem, Joseph hated and sold by his brothers, Judah and Tamar in the line of Christ, the LORD with Joseph in Egypt, Joseph made ruler, with grain for all the earth, the brothers’ coming, Judah’s offer of himself, Joseph making himself known and saying that God meant it for good, Jacob’s blessing of Joseph’s sons, Judah’s scepter, lion, colt, and garments, and Joseph’s bones and the promise that God will visit. In Exodus it includes Pharaoh’s decree and the deliverer spared, Moses’ faith and his rejection by his brothers, the burning bush and the name I AM, Moses sent as a servant where Christ is the Son, and Israel as God’s firstborn son called out of Egypt; God’s promise “I will redeem you” and “I will be your God,” Moses made like God to Pharaoh with Aaron as his prophet, the magicians who opposed Moses, and the Nile turned to blood; the magicians’ confession “This is the finger of God,” Pharaoh raised up to show God’s power, and darkness over Egypt with light where Israel lived. Exodus 11–13 adds Moses leaving Egypt unafraid of the king, the Lord’s distinction between Egypt and Israel, Christ our Passover lamb, not a bone of him broken, and the firstborn presented as holy to the Lord. The study continues with Exodus 14.",
+  "coverage": "Genesis 1–50; Exodus 1–13",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -20,7 +20,7 @@
     {
       "id": "word-light",
       "label": "Word & light / new creation",
-      "traces": "Creation’s Word and light, fulfilled in Christ, and the flood as a new creation."
+      "traces": "Creation’s Word and light, fulfilled in Christ, and the flood as a new creation. In the plague of darkness, Israel had light where they lived (Exod 10:23)."
     },
     {
       "id": "sabbath",
@@ -40,7 +40,7 @@
     {
       "id": "seed",
       "label": "Seed / serpent conflict",
-      "traces": "The protoevangelium, the threatened seed line, Shem, the nations, Abram, the birth of Judah, Rachel’s tomb on the way to Bethlehem, Benjamin as son of the right hand, Joseph hated and sold by his brothers, Judah and Tamar, Joseph made ruler in Egypt and grain for all the earth, Joseph making himself known and sent to preserve life, Judah offering himself instead of the boy, Judah’s scepter, colt, and garments, Jacob’s waiting for salvation, and Joseph’s answer that God meant it for good, and Satan’s defeat."
+      "traces": "The protoevangelium, the threatened seed line, Shem, the nations, Abram, the birth of Judah, Rachel’s tomb on the way to Bethlehem, Benjamin as son of the right hand, Joseph hated and sold by his brothers, Judah and Tamar, Joseph made ruler in Egypt and grain for all the earth, Joseph making himself known and sent to preserve life, Judah offering himself instead of the boy, Judah’s scepter, colt, and garments, Jacob’s waiting for salvation, and Joseph’s answer that God meant it for good, Pharaoh’s decree against the Hebrew boys and the deliverer spared, Israel God’s firstborn son called out of Egypt (Matt 2:15), the magicians’ confession “This is the finger of God” (Exod 8:19; Luke 11:20), and Satan’s defeat."
     },
     {
       "id": "garments",
@@ -50,7 +50,7 @@
     {
       "id": "sacrifice",
       "label": "Sacrifice / blood",
-      "traces": "Implied substitution, Abel’s blood, the ark’s covering, a pleasing aroma, the lamb God provides on Moriah, and Judah’s offer of himself instead of the boy."
+      "traces": "Implied substitution, Abel’s blood, the ark’s covering, a pleasing aroma, the lamb God provides on Moriah, Judah’s offer of himself instead of the boy, Christ our Passover lamb, and the bone of the lamb that was not broken."
     },
     {
       "id": "eden",
@@ -70,7 +70,7 @@
     {
       "id": "covenant",
       "label": "Covenant promise",
-      "traces": "The rainbow, the God of Shem, and the promise that in Abram, then Isaac, then Jacob at Bethel, all the families of the earth shall be blessed, with kings promised from Jacob’s own body, and the LORD with Joseph in Egypt, who is set over the land and feeds the nations, who is sent ahead to preserve life, Jacob’s blessing of Joseph’s sons, and Joseph’s bones and the promise that God will visit."
+      "traces": "The rainbow, the God of Shem, and the promise that in Abram, then Isaac, then Jacob at Bethel, all the families of the earth shall be blessed, with kings promised from Jacob’s own body, and the LORD with Joseph in Egypt, who is set over the land and feeds the nations, who is sent ahead to preserve life, Jacob’s blessing of Joseph’s sons, and Joseph’s bones and the promise that God will visit, and in Exodus God remembering his covenant, sending Moses, faithful as a servant where Christ is faithful as a Son (Heb 3:5–6), God’s promise “I will redeem you with an outstretched arm” and “I will take you to be my people, and I will be your God” (Exod 6:6–7; Luke 1:68; 2 Cor 6:16), and Moses made like God to Pharaoh with Aaron as his prophet."
     },
     {
       "id": "priest-king",
@@ -85,12 +85,12 @@
     {
       "id": "christophany",
       "label": "Angel of the LORD",
-      "traces": "The Angel of the LORD who speaks as God, the LORD who stood above Jacob’s ladder, the angel who says “I am the God of Bethel,” and the man who wrestles Jacob at Peniel, read by many Reformed interpreters as the Son before His incarnation (John 1:18; 1:51), and the Shepherd and redeeming angel of Jacob’s last blessing, with the Shepherd, the Stone of Israel as a suggestive echo."
+      "traces": "The Angel of the LORD who speaks as God, the LORD who stood above Jacob’s ladder, the angel who says “I am the God of Bethel,” and the man who wrestles Jacob at Peniel, read by many Reformed interpreters as the Son before His incarnation (John 1:18; 1:51), and the Shepherd and redeeming angel of Jacob’s last blessing, with the Shepherd, the Stone of Israel as a suggestive echo, and the angel of the LORD in the burning bush who names himself I AM, the name Jesus takes in “before Abraham was, I am” (John 8:58)."
     },
     {
       "id": "judgment-rescue",
       "label": "Judgment and rescue",
-      "traces": "The Judge of all the earth, the days of Noah and of Lot as patterns of the day the Son of Man is revealed, and the Lord who rescues the godly (Luke 17:26–32; 2 Pet 2:5–9)."
+      "traces": "The Judge of all the earth, the days of Noah and of Lot as patterns of the day the Son of Man is revealed, and the Lord who rescues the godly (Luke 17:26–32; 2 Pet 2:5–9), and the Nile turned to blood, echoed in the bowls of Revelation (Exod 7:20; Rev 16:4), and the darkness over Egypt, with light where Israel lived (Exod 10:22–23; Rev 16:10)."
     }
   ],
   "eras": {
@@ -107,7 +107,11 @@
     "joseph-judah": "Joseph sold, Judah & Tamar (Gen 36–38)",
     "joseph-egypt": "Potiphar, prison & Pharaoh (Gen 39–41)",
     "joseph-brothers": "Brothers come; Joseph made known (Gen 42–45)",
-    "goshen-blessings": "Goshen, blessings & Joseph’s bones (Gen 46–50)"
+    "goshen-blessings": "Goshen, blessings & Joseph’s bones (Gen 46–50)",
+    "exodus-moses-bush": "Bondage, Moses & the bush (Exod 1–4)",
+    "exodus-redemption": "Redemption promised & the first plague (Exod 5–7)",
+    "exodus-plagues": "The finger of God, Pharaoh raised up & the darkness (Exod 8–10)",
+    "exodus-passover": "The Passover & the firstborn (Exod 11–13)"
   },
   "confidence": {
     "explicit": {
@@ -4240,7 +4244,8 @@
       "otShort": "Gen 50:24",
       "ntShort": "Luke 1:68; 7:16",
       "notes": [
-        "This connects Joseph’s promise to Zechariah’s song. It does not treat Joseph’s bones as a type of Christ."
+        "This connects Joseph’s promise to Zechariah’s song. It does not treat Joseph’s bones as a type of Christ.",
+        "The visit begins in Exodus, without being mapped again: the LORD tells Moses, “I have observed you and what has been done to you in Egypt” (Exod 3:16; the ESV cross-reference links it to Gen 50:24 and Luke 1:68), and “the people believed; and when they heard that the LORD had visited the people of Israel and that he had seen their affliction, they bowed their heads and worshiped” (Exod 4:31)."
       ],
       "quotes": [
         {
@@ -4250,6 +4255,826 @@
         {
           "text": "“He has visited and redeemed his people.”",
           "cite": "Luke 1:68"
+        }
+      ]
+    },
+    {
+      "id": "pharaoh-decree-child-spared",
+      "title": "A king kills the boys; the deliverer is spared",
+      "summary": "A new king who did not know Joseph orders every Hebrew son cast into the Nile, but Moses is hidden, drawn out of the water, and raised in Pharaoh’s own house. Years later the LORD tells him, “Go back to Egypt, for all the men who were seeking your life are dead.” When Herod kills the boys of Bethlehem, the child Jesus is carried to Egypt, and the angel says, “those who sought the child’s life are dead.” Matthew uses nearly the same words; he does not name Moses.",
+      "otRefs": "Exod 1:15–22; 2:1–10; 4:19",
+      "otNote": "Every son that is born to the Hebrews you shall cast into the Nile. She named him Moses, because I drew him out of the water. Go back to Egypt, for all the men who were seeking your life are dead.",
+      "ntRefs": "Matt 2:13–16, 19–20; Acts 7:19–21",
+      "ntNote": "Herod is about to search for the child, to destroy him. He killed all the male children in Bethlehem. Go to the land of Israel, for those who sought the child’s life are dead.",
+      "confidence": "strong",
+      "confidenceNote": "The wording of Matthew 2:20 follows Exodus 4:19 closely (the ESV cross-references the two), and the shape is the same: a king kills the boys, the promised deliverer is spared. Matthew does not cite Exodus or name Moses, so this is a strong reading, not an explicit citation.",
+      "threads": [
+        "seed"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 1–2; 4",
+      "order": 266,
+      "mapLabel": "The child spared",
+      "otShort": "Exod 1:22; 4:19",
+      "ntShort": "Matt 2:16, 20",
+      "notes": [
+        "This continues the threatened-seed thread from Genesis 3:15: God guards the deliverer when a king seeks his life (compare Rachel’s tomb and Matthew 2:18).",
+        "Moses is the deliverer here, so this points to Christ through Moses, the prophet whom Moses himself said God would raise up “like me” (Deut 18:15; Acts 3:22; 7:37).",
+        "The midwives “feared God” and let the boys live (Exod 1:17, 21). That is faithfulness, not a type of Christ, and is not mapped."
+      ],
+      "quotes": [
+        {
+          "text": "“Every son that is born to the Hebrews you shall cast into the Nile.”",
+          "cite": "Exodus 1:22"
+        },
+        {
+          "text": "“Go back to Egypt, for all the men who were seeking your life are dead.”",
+          "cite": "Exodus 4:19"
+        },
+        {
+          "text": "“Go to the land of Israel, for those who sought the child’s life are dead.”",
+          "cite": "Matthew 2:20"
+        }
+      ]
+    },
+    {
+      "id": "moses-hidden-by-faith",
+      "title": "By faith Moses: the reproach of Christ",
+      "summary": "Moses’ mother sees that he is “a fine child” and hides him three months. Grown, he goes out to his people and looks on their burdens. Hebrews names both as faith: his parents hid him and “were not afraid of the king’s edict,” and Moses “refused to be called the son of Pharaoh’s daughter,” and “considered the reproach of Christ greater wealth than the treasures of Egypt.”",
+      "leadsToChrist": "Moses here is an example of faith, not a picture of Christ, and Hebrews itself names the one he looked to: he “considered the reproach of Christ greater wealth than the treasures of Egypt” (Hebrews 11:26).",
+      "otRefs": "Exod 2:1–11",
+      "otNote": "When she saw that he was a fine child, she hid him three months. When Moses had grown up, he went out to his people and looked on their burdens.",
+      "ntRefs": "Heb 11:23–26; Acts 7:20–22",
+      "ntNote": "By faith Moses, when he was born, was hidden for three months by his parents. He refused to be called the son of Pharaoh’s daughter. He considered the reproach of Christ greater wealth than the treasures of Egypt.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 11:23–26 names these acts directly as faith. It is a pattern of faith, not a type of Christ.",
+      "threads": [
+        "justification"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 2",
+      "order": 267,
+      "mapLabel": "By faith Moses",
+      "otShort": "Exod 2:2, 11",
+      "ntShort": "Heb 11:23–26",
+      "notes": [
+        "Stephen adds that Moses “was beautiful in God’s sight” and “instructed in all the wisdom of the Egyptians” (Acts 7:20, 22)."
+      ],
+      "quotes": [
+        {
+          "text": "“When she saw that he was a fine child, she hid him three months.”",
+          "cite": "Exodus 2:2"
+        },
+        {
+          "text": "“He considered the reproach of Christ greater wealth than the treasures of Egypt, for he was looking to the reward.”",
+          "cite": "Hebrews 11:26"
+        }
+      ]
+    },
+    {
+      "id": "moses-rejected-ruler-redeemer",
+      "title": "“Who made you a prince and a judge over us?”",
+      "summary": "Moses goes out to his brothers, strikes down an Egyptian who is beating a Hebrew, and the next day one of his own people pushes him away: “Who made you a prince and a judge over us?” He flees to Midian. Stephen draws the lesson: “He supposed that his brothers would understand that God was giving them salvation by his hand, but they did not understand.” And: “This Moses, whom they rejected… this man God sent as both ruler and redeemer.” Stephen then charges his hearers with doing the same to “the Righteous One.”",
+      "otRefs": "Exod 2:11–15; 3:10",
+      "otNote": "He went out to his people and looked on their burdens. Who made you a prince and a judge over us? Do you mean to kill me as you killed the Egyptian? Come, I will send you to Pharaoh.",
+      "ntRefs": "Acts 7:23–29, 35, 51–52; John 1:11",
+      "ntNote": "They did not understand that God was giving them salvation by his hand. This Moses, whom they rejected, God sent as both ruler and redeemer. The Righteous One, whom you have now betrayed and murdered.",
+      "confidence": "strong",
+      "confidenceNote": "Stephen tells this story to set the rejected deliverer beside “the Righteous One” (Acts 7:35, 52), but he does not say in so many words that Moses is a type of Christ. A well-established Reformed reading, so Strong rather than Explicit, as with Joseph.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 2–3",
+      "order": 268,
+      "mapLabel": "Rejected, then sent",
+      "otShort": "Exod 2:14",
+      "ntShort": "Acts 7:25, 35",
+      "notes": [
+        "This points to Christ as the deliverer first rejected by his own people and then sent by God to save them. Moses’ killing of the Egyptian is not part of the type; it is told plainly and he flees in fear.",
+        "Stephen sets Joseph and Moses side by side as rejected deliverers (Acts 7:9, 35). Jesus’ “who made me a judge or arbitrator over you?” (Luke 12:14) shares the words but is a different setting, so it is not drawn."
+      ],
+      "quotes": [
+        {
+          "text": "“Who made you a prince and a judge over us?”",
+          "cite": "Exodus 2:14"
+        },
+        {
+          "text": "“This Moses, whom they rejected, saying, ‘Who made you a ruler and a judge?’—this man God sent as both ruler and redeemer.”",
+          "cite": "Acts 7:35"
+        },
+        {
+          "text": "“He came to his own, and his own people did not receive him.”",
+          "cite": "John 1:11"
+        }
+      ]
+    },
+    {
+      "id": "god-of-the-living",
+      "title": "The God of Abraham, Isaac, and Jacob: God of the living",
+      "summary": "From the bush God says, “I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.” Jesus quotes these words “in the passage about the bush” to prove the resurrection: “He is not God of the dead, but of the living.” Peter preaches that this same God “glorified his servant Jesus” and raised him from the dead.",
+      "leadsToChrist": "The words are about God, not a picture of Christ; Jesus himself uses them to show that the dead are raised. He is the one in whom that hope stands: “I am the resurrection and the life” (John 11:25).",
+      "otRefs": "Exod 3:6, 15–16",
+      "otNote": "I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob. This is my name forever.",
+      "ntRefs": "Mark 12:26–27; Matt 22:31–32; Luke 20:37–38; Acts 3:13–15",
+      "ntNote": "Have you not read in the book of Moses, in the passage about the bush? He is not God of the dead, but of the living. The God of Abraham, Isaac, and Jacob glorified his servant Jesus, whom God raised from the dead.",
+      "confidence": "explicit",
+      "confidenceNote": "Jesus cites Exodus 3:6 directly, naming “the passage about the bush” (Mark 12:26; Luke 20:37). It is a passage-to-passage connection about the resurrection, not a type of Christ.",
+      "threads": [
+        "death-undone",
+        "covenant"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 3",
+      "order": 269,
+      "mapLabel": "God of the living",
+      "otShort": "Exod 3:6",
+      "ntShort": "Mark 12:26–27",
+      "notes": [
+        "God “remembered his covenant with Abraham, with Isaac, and with Jacob” (Exod 2:24) before he spoke from the bush. The name ties the exodus to the promises of Genesis."
+      ],
+      "quotes": [
+        {
+          "text": "“I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.”",
+          "cite": "Exodus 3:6"
+        },
+        {
+          "text": "“He is not God of the dead, but of the living. You are quite wrong.”",
+          "cite": "Mark 12:27"
+        }
+      ]
+    },
+    {
+      "id": "angel-in-the-bush",
+      "title": "The angel of the LORD in the burning bush",
+      "summary": "“The angel of the LORD appeared to him in a flame of fire out of the midst of a bush,” and then “God called to him out of the bush” and says, “I am the God of your father.” The bush burns and is not consumed, and the ground is holy. Stephen tells it the same way: an angel appeared in the bush, and “there came the voice of the Lord.” The angel is God. Many Reformed interpreters see here, as at Peniel, the Son before His incarnation, the One who makes the unseen God known.",
+      "otRefs": "Exod 3:1–6; Deut 33:16",
+      "otNote": "The angel of the LORD appeared to him in a flame of fire out of the midst of a bush. The bush was burning, yet it was not consumed. God called to him out of the bush. The place on which you are standing is holy ground.",
+      "ntRefs": "Acts 7:30–35; John 1:18",
+      "ntNote": "An angel appeared to him in a flame of fire in a bush, and there came the voice of the Lord. God sent him by the hand of the angel who appeared to him in the bush. God the only Son has made him known.",
+      "confidence": "strong",
+      "confidenceNote": "Exodus 3 itself calls the one in the bush both the angel of the LORD and God, and Stephen follows the text (Acts 7:30–35). No New Testament author says the angel was the Son, and some read a created angel speaking for God, so this is a strong Reformed reading, in line with the other appearances of the angel of the LORD.",
+      "threads": [
+        "christophany"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 3",
+      "order": 270,
+      "mapLabel": "The burning bush",
+      "otShort": "Exod 3:2–6",
+      "ntShort": "Acts 7:30–35; Jn 1:18",
+      "notes": [
+        "The commander of the LORD’s army says the same words to Joshua, “Take off your sandals from your feet, for the place where you are standing is holy,” and receives worship (Josh 5:14–15). That is an OT echo, noted here.",
+        "The bush that burns and is not consumed is often read as a picture of God dwelling with his afflicted people, or of the incarnation. The New Testament does not draw either, so they are noted, not mapped."
+      ],
+      "quotes": [
+        {
+          "text": "“The angel of the LORD appeared to him in a flame of fire out of the midst of a bush.”",
+          "cite": "Exodus 3:2"
+        },
+        {
+          "text": "“Take your sandals off your feet, for the place on which you are standing is holy ground.”",
+          "cite": "Exodus 3:5"
+        },
+        {
+          "text": "“No one has ever seen God; God the only Son, who is at the Father’s side, he has made him known.”",
+          "cite": "John 1:18"
+        }
+      ]
+    },
+    {
+      "id": "i-am-who-i-am",
+      "title": "“I AM WHO I AM”",
+      "summary": "Moses asks God’s name, and God says, “I am who I am… Say this to the people of Israel: ‘I am has sent me to you.’” The name LORD (YHWH) is tied to this verb “to be.” Jesus says, “Truly, truly, I say to you, before Abraham was, I am,” and his hearers pick up stones to throw at him. He also says, “unless you believe that I am he you will die in your sins.”",
+      "otRefs": "Exod 3:13–15",
+      "otNote": "God said to Moses, I am who I am. Say this to the people of Israel: I am has sent me to you. This is my name forever.",
+      "ntRefs": "John 8:24, 28, 58; Rev 1:8; Heb 13:8",
+      "ntNote": "Before Abraham was, I am. Unless you believe that I am he you will die in your sins. Him who is and who was and who is to come. Jesus Christ is the same yesterday and today and forever.",
+      "confidence": "strong",
+      "confidenceNote": "Jesus does not quote Exodus 3:14 word for word, but “before Abraham was, I am,” and the attempt to stone him for it, are widely read as Jesus taking the divine name to himself (the ESV cross-references John 8:58 to Exodus 3:14). The absolute “I am” also echoes Isaiah (Isa 43:10). A strong Reformed reading, not an explicit citation.",
+      "threads": [
+        "christophany"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 3",
+      "order": 271,
+      "mapLabel": "I AM",
+      "otShort": "Exod 3:14",
+      "ntShort": "Jn 8:58",
+      "notes": [
+        "The ESV footnote gives other renderings: “I am what I am,” or “I will be what I will be.” The footnote on 3:15 explains that LORD in capitals stands for YHWH, connected with the verb hayah, “to be.”",
+        "This points to Christ not as a type but as the speaker himself: the Son shares the one divine name (LBCF 2.3; 8.2)."
+      ],
+      "quotes": [
+        {
+          "text": "“I am who I am.” And he said, “Say this to the people of Israel: ‘I am has sent me to you.’”",
+          "cite": "Exodus 3:14"
+        },
+        {
+          "text": "“Truly, truly, I say to you, before Abraham was, I am.”",
+          "cite": "John 8:58"
+        }
+      ]
+    },
+    {
+      "id": "moses-servant-christ-son",
+      "title": "Moses sent: faithful as a servant, Christ as a Son",
+      "summary": "God says, “Come, I will send you to Pharaoh that you may bring my people… out of Egypt,” and promises, “I will be with you.” Moses protests that he is no speaker, and the LORD says, “I will be with your mouth and teach you what you shall speak.” Hebrews tells believers to “consider Jesus, the apostle and high priest of our confession,” faithful “just as Moses also was faithful in all God’s house,” but counted worthy of more glory: Moses was faithful “as a servant,” “Christ is faithful over God’s house as a son.”",
+      "otRefs": "Exod 3:10–12; 4:10–17",
+      "otNote": "Come, I will send you to Pharaoh that you may bring my people out of Egypt. But I will be with you. I will be with your mouth and teach you what you shall speak.",
+      "ntRefs": "Heb 3:1–6; Acts 3:22; 7:35–37",
+      "ntNote": "Consider Jesus, the apostle and high priest of our confession, who was faithful just as Moses also was faithful. Moses was faithful as a servant; Christ is faithful over God’s house as a son.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 3:1–6 compares Jesus with Moses directly, and Peter and Stephen apply Moses’ word about “a prophet like me” to Jesus (Acts 3:22; 7:37). The comparison is explicit; Exodus 3–4 is where Moses is first sent.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 3–4",
+      "order": 272,
+      "mapLabel": "Moses sent; Christ the Son",
+      "otShort": "Exod 3:10–12",
+      "ntShort": "Heb 3:1–6",
+      "notes": [
+        "The promise of a prophet like Moses, with God’s words in his mouth, comes later (Deut 18:15–18), but the pattern begins here: “I will be with your mouth and teach you what you shall speak” (Exod 4:12).",
+        "Moses is the lesser in the comparison: he says “please send someone else” (Exod 4:13). Christ says, “I have come down from heaven, not to do my own will but the will of him who sent me” (John 6:38). That contrast is noted, not mapped separately."
+      ],
+      "quotes": [
+        {
+          "text": "“Come, I will send you to Pharaoh that you may bring my people, the children of Israel, out of Egypt.”",
+          "cite": "Exodus 3:10"
+        },
+        {
+          "text": "“Now Moses was faithful in all God’s house as a servant… but Christ is faithful over God’s house as a son.”",
+          "cite": "Hebrews 3:5–6"
+        }
+      ]
+    },
+    {
+      "id": "israel-my-firstborn-son",
+      "title": "“Israel is my firstborn son… Let my son go”",
+      "summary": "God tells Moses what to say to Pharaoh: “Thus says the LORD, Israel is my firstborn son, and I say to you, ‘Let my son go that he may serve me.’” Hosea looks back: “When Israel was a child, I loved him, and out of Egypt I called my son.” Matthew says that word is fulfilled when the child Jesus is brought back from Egypt: “Out of Egypt I called my son.” The Son of God relives the story of God’s son Israel and is the faithful Son that Israel was not.",
+      "otRefs": "Exod 4:22–23; Hos 11:1",
+      "otNote": "Thus says the LORD, Israel is my firstborn son. Let my son go that he may serve me. Hosea: Out of Egypt I called my son.",
+      "ntRefs": "Matt 2:13–15",
+      "ntNote": "He remained there until the death of Herod. This was to fulfill what the Lord had spoken by the prophet, Out of Egypt I called my son.",
+      "confidence": "strong",
+      "confidenceNote": "Matthew 2:15 explicitly cites Hosea 11:1, and Hosea 11:1 looks back to the exodus of God’s son Israel (the ESV cross-references Exodus 4:22 to Hosea 11:1). Matthew does not cite Exodus 4 itself, so the link to this verse is a strong reading through Hosea, not an explicit citation.",
+      "threads": [
+        "seed",
+        "covenant"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 4",
+      "order": 273,
+      "mapLabel": "My firstborn son",
+      "otShort": "Exod 4:22; Hos 11:1",
+      "ntShort": "Matt 2:15",
+      "notes": [
+        "This picks up what was left open at Genesis 46:3–4 (“I will also bring you up again”) and at Peniel (Christ as the true Israel): the son called out of Egypt.",
+        "The threat to Pharaoh’s firstborn (Exod 4:23) looks ahead to the Passover (Exod 11–12), which belongs to a later round."
+      ],
+      "quotes": [
+        {
+          "text": "“Thus says the LORD, Israel is my firstborn son, and I say to you, ‘Let my son go that he may serve me.’”",
+          "cite": "Exodus 4:22–23"
+        },
+        {
+          "text": "“This was to fulfill what the Lord had spoken by the prophet, ‘Out of Egypt I called my son.’”",
+          "cite": "Matthew 2:15"
+        }
+      ]
+    },
+    {
+      "id": "signs-that-they-may-believe",
+      "title": "Signs “that they may believe”",
+      "summary": "Moses fears the people will not believe him, and God gives him signs “that they may believe that the LORD… has appeared to you.” Aaron does the signs, and “the people believed.” John closes his Gospel: “Jesus did many other signs… but these are written so that you may believe that Jesus is the Christ, the Son of God.” The shared words are signs given so that people may believe; John does not cite Exodus 4.",
+      "leadsToChrist": "Moses’ signs are not a picture of Christ; they were given so the people would believe God had sent him. John says Jesus’ signs were written for the same end, and greater: “so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name” (John 20:31).",
+      "otRefs": "Exod 4:1–9, 28–31",
+      "otNote": "That they may believe that the LORD, the God of their fathers, has appeared to you. Aaron did the signs in the sight of the people. And the people believed.",
+      "ntRefs": "John 20:30–31; 2:11; Acts 2:22",
+      "ntNote": "These are written so that you may believe that Jesus is the Christ, the Son of God. The first of his signs. A man attested to you by God with mighty works and wonders and signs.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared wording: signs given “that they may believe” (Exod 4:5) and “so that you may believe” (John 20:31). John does not cite Exodus 4, and signs that confirm a messenger run all through Scripture, so this is Suggestive.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "exodus-moses-bush",
+      "canon": "Exodus 4",
+      "order": 274,
+      "mapLabel": "Signs to believe",
+      "otShort": "Exod 4:5, 31",
+      "ntShort": "Jn 20:31",
+      "notes": [
+        "The staff that becomes a serpent (Exod 4:2–4) is not the bronze serpent of John 3:14 (Numbers 21) and is not linked to it."
+      ],
+      "quotes": [
+        {
+          "text": "“That they may believe that the LORD, the God of their fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has appeared to you.”",
+          "cite": "Exodus 4:5"
+        },
+        {
+          "text": "“But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name.”",
+          "cite": "John 20:31"
+        }
+      ]
+    },
+    {
+      "id": "i-will-redeem-you",
+      "title": "“I will redeem you with an outstretched arm”",
+      "summary": "Israel’s burdens grow heavier, and Moses asks, “O Lord, why have you done evil to this people?… you have not delivered your people at all?” The LORD answers with a chain of promises: “I will bring you out from under the burdens of the Egyptians, and I will deliver you from slavery to them, and I will redeem you with an outstretched arm and with great acts of judgment.” Centuries later Zechariah sings, “Blessed be the Lord God of Israel, for he has visited and redeemed his people and has raised up a horn of salvation for us,” because the promised Redeemer has come. The New Testament names the price of that redemption: “In him we have redemption through his blood, the forgiveness of our trespasses.”",
+      "otRefs": "Exod 5:22–23; 6:1–8",
+      "otNote": "Why have you not delivered your people at all? Now you shall see what I will do to Pharaoh. I will bring you out from under the burdens of the Egyptians, and I will deliver you from slavery to them, and I will redeem you with an outstretched arm and with great acts of judgment.",
+      "ntRefs": "Luke 1:68–69; Eph 1:7; Luke 24:21; Col 1:13–14",
+      "ntNote": "He has visited and redeemed his people and has raised up a horn of salvation for us. In him we have redemption through his blood. We had hoped that he was the one to redeem Israel.",
+      "confidence": "strong",
+      "confidenceNote": "No New Testament author cites Exodus 6:6. Zechariah’s song uses the language of the exodus (“visited and redeemed his people,” Luke 1:68) for the coming of Jesus, and it ties that redemption to the oath sworn to Abraham. A strong Reformed reading of the greater redemption, not an explicit citation.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "exodus-redemption",
+      "canon": "Exodus 5–6",
+      "order": 275,
+      "mapLabel": "I will redeem you",
+      "otShort": "Exod 6:6",
+      "ntShort": "Luke 1:68–69; Eph 1:7",
+      "notes": [
+        "This points to Christ as the Redeemer. The “horn of salvation” is “in the house of his servant David” (Luke 1:69), so Zechariah’s song names the redemption with the promised Son of David.",
+        "The ESV cross-references “the oath that he swore to our father Abraham” (Luke 1:73) to Genesis 22:16–18, the covenant God says he remembered in Exodus 6:5.",
+        "Exodus 6:1 answers Moses’ complaint: “with a strong hand he will send them out… he will drive them out of his land.”"
+      ],
+      "quotes": [
+        {
+          "text": "“I will bring you out from under the burdens of the Egyptians, and I will deliver you from slavery to them, and I will redeem you with an outstretched arm and with great acts of judgment.”",
+          "cite": "Exodus 6:6"
+        },
+        {
+          "text": "“Blessed be the Lord God of Israel, for he has visited and redeemed his people and has raised up a horn of salvation for us”",
+          "cite": "Luke 1:68–69"
+        },
+        {
+          "text": "“In him we have redemption through his blood, the forgiveness of our trespasses”",
+          "cite": "Ephesians 1:7"
+        }
+      ]
+    },
+    {
+      "id": "my-people-your-god",
+      "title": "“I will take you to be my people, and I will be your God”",
+      "summary": "In the same promise God says, “I will take you to be my people, and I will be your God, and you shall know that I am the LORD your God.” Paul applies that covenant promise to the church: “we are the temple of the living God; as God said, ‘I will make my dwelling among them and walk among them, and I will be their God, and they shall be my people.’” Hebrews quotes the new covenant in the same words: “I will be their God, and they shall be my people.” In the new Jerusalem, “they will be his people, and God himself will be with them as their God.”",
+      "leadsToChrist": "This is God’s covenant promise to a people, not a picture of Christ. The New Testament shows how that people is gathered: Christ “gave himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession” (Titus 2:14), and Hebrews calls him the mediator of the better covenant built on this promise (Hebrews 8:6, 10).",
+      "otRefs": "Exod 6:6–7",
+      "otNote": "I will redeem you with an outstretched arm. I will take you to be my people, and I will be your God.",
+      "ntRefs": "2 Cor 6:16; Heb 8:6–10; Rev 21:3; 1 Pet 2:9–10",
+      "ntNote": "We are the temple of the living God; as God said, I will be their God, and they shall be my people. I will be their God, and they shall be my people. They will be his people, and God himself will be with them as their God.",
+      "confidence": "strong",
+      "confidenceNote": "Paul quotes the covenant formula with “as God said” (2 Corinthians 6:16). The ESV says Paul cites Leviticus 26:12 and cross-references Exodus 6:7; Hebrews quotes the same formula from Jeremiah 31:33 (Hebrews 8:10). Because the New Testament does not cite Exodus 6:7 itself, this is a strong reading, not an explicit citation.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "exodus-redemption",
+      "canon": "Exodus 6",
+      "order": 276,
+      "mapLabel": "My people, your God",
+      "otShort": "Exod 6:7",
+      "ntShort": "2 Cor 6:16; Heb 8:10",
+      "notes": [
+        "This is the heart of the covenant in the 1689 Confession: God takes a people to be his own, and in the new covenant he writes his law on their hearts (LBCF 7.2–3; Jer 31:33).",
+        "The ESV also cross-references Exodus 6:7 to 1 Peter 2:9 (“a people for his own possession”), which Peter draws from Exodus 19:5–6. That text comes later in Exodus and is not doubled here."
+      ],
+      "quotes": [
+        {
+          "text": "“I will take you to be my people, and I will be your God, and you shall know that I am the LORD your God, who has brought you out from under the burdens of the Egyptians.”",
+          "cite": "Exodus 6:7"
+        },
+        {
+          "text": "“For we are the temple of the living God; as God said, ‘I will make my dwelling among them and walk among them, and I will be their God, and they shall be my people.’”",
+          "cite": "2 Corinthians 6:16"
+        },
+        {
+          "text": "“and I will be their God, and they shall be my people.”",
+          "cite": "Hebrews 8:10"
+        }
+      ]
+    },
+    {
+      "id": "moses-like-god-aaron-prophet",
+      "title": "“I have made you like God to Pharaoh, and your brother Aaron shall be your prophet”",
+      "summary": "Moses protests again that he is “of uncircumcised lips,” and the LORD answers, “See, I have made you like God to Pharaoh, and your brother Aaron shall be your prophet. You shall speak all that I command you, and your brother Aaron shall tell Pharaoh to let the people of Israel go.” Later Moses promises, “The LORD your God will raise up for you a prophet like me… And I will put my words in his mouth,” and Peter and Stephen apply that promise to Jesus. Hebrews draws the greater-than line: “God spoke to our fathers by the prophets, but in these last days he has spoken to us by his Son.”",
+      "otRefs": "Exod 7:1–2; 4:15–16; Deut 18:15–18",
+      "otNote": "See, I have made you like God to Pharaoh, and your brother Aaron shall be your prophet. You shall speak all that I command you, and your brother Aaron shall tell Pharaoh. I will put my words in his mouth.",
+      "ntRefs": "Acts 3:22–23; 7:37; Heb 1:1–2; John 1:18",
+      "ntNote": "The Lord God will raise up for you a prophet like me from your brothers. God has spoken to us by his Son. No one has ever seen God; God the only Son, who is at the Father’s side, he has made him known.",
+      "confidence": "strong",
+      "confidenceNote": "Moses’ promise of a prophet like him (Deuteronomy 18:15) is applied to Jesus by Peter and Stephen (Acts 3:22; 7:37), which is explicit. But neither cites Exodus 7:1, and no New Testament author calls Aaron’s role beside Moses a picture of Christ. The prophet office is a well-established Reformed reading (LBCF 8.10), so Strong.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "exodus-redemption",
+      "canon": "Exodus 7; Deuteronomy 18",
+      "order": 277,
+      "mapLabel": "Moses like God; Aaron prophet",
+      "otShort": "Exod 7:1",
+      "ntShort": "Acts 3:22; Heb 1:2",
+      "notes": [
+        "Aaron is not the type here. The pattern is the prophet who speaks God’s words: Moses speaks to Aaron, and Aaron speaks for Moses; the prophet like Moses speaks all that God commands him (Deut 18:18). Jesus is that prophet, and more: he is the Son, “the exact imprint of his nature” (Heb 1:3).",
+        "This continues “Moses sent: faithful as a servant, Christ as a Son” (Hebrews 3:1–6), where Moses is the servant and Christ the Son. The round 8r1 notes left Aaron as Moses’ mouth (Exod 4:14–16) for this passage.",
+        "Aaron’s priesthood is a separate line that begins in Exodus 28 and is taken up in Hebrews 5–7."
+      ],
+      "quotes": [
+        {
+          "text": "“See, I have made you like God to Pharaoh, and your brother Aaron shall be your prophet. You shall speak all that I command you, and your brother Aaron shall tell Pharaoh to let the people of Israel go out of his land.”",
+          "cite": "Exodus 7:1–2"
+        },
+        {
+          "text": "‘The Lord God will raise up for you a prophet like me from your brothers. You shall listen to him in whatever he tells you.’",
+          "cite": "Acts 3:22"
+        },
+        {
+          "text": "“but in these last days he has spoken to us by his Son”",
+          "cite": "Hebrews 1:2"
+        }
+      ]
+    },
+    {
+      "id": "jannes-jambres-opposed-moses",
+      "title": "“Just as Jannes and Jambres opposed Moses”",
+      "summary": "Pharaoh asks for a miracle, and Aaron casts down his staff, which becomes a serpent. Pharaoh’s magicians do the same by their secret arts, “but Aaron’s staff swallowed up their staffs. Still Pharaoh’s heart was hardened.” Paul warns Timothy about false teachers and names those magicians from Jewish tradition: “Just as Jannes and Jambres opposed Moses, so these men also oppose the truth… But they will not get very far, for their folly will be plain to all, as was that of those two men.”",
+      "leadsToChrist": "This is a warning example, not a type of Christ: those who oppose God’s truth are exposed in the end. The same Scripture says why their opposition cannot finally win: “The reason the Son of God appeared was to destroy the works of the devil” (1 John 3:8).",
+      "otRefs": "Exod 7:8–13",
+      "otNote": "Aaron cast down his staff before Pharaoh, and it became a serpent. The magicians of Egypt also did the same by their secret arts. But Aaron’s staff swallowed up their staffs. Still Pharaoh’s heart was hardened.",
+      "ntRefs": "2 Tim 3:8–9; Acts 13:8–11",
+      "ntNote": "Just as Jannes and Jambres opposed Moses, so these men also oppose the truth. But they will not get very far. Elymas the magician opposed them.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul names the opposition of Pharaoh’s magicians to Moses (2 Timothy 3:8; the ESV cross-references Exodus 7:11, and 3:9 to Exodus 7:12). The names Jannes and Jambres come from Jewish tradition, not from Exodus. It is a warning example, not a type of Christ.",
+      "threads": [
+        "seed"
+      ],
+      "era": "exodus-redemption",
+      "canon": "Exodus 7",
+      "order": 278,
+      "mapLabel": "Opposed Moses",
+      "otShort": "Exod 7:11–12",
+      "ntShort": "2 Tim 3:8–9",
+      "notes": [
+        "The ESV also cross-references 2 Timothy 3:8 to Acts 13:8, where Elymas the magician “opposed them, seeking to turn the proconsul away from the faith.”",
+        "The magicians copy the sign but cannot prevail. That they imitate God’s power by “their secret arts” (Exod 7:11) is noted; no New Testament text draws it further here."
+      ],
+      "quotes": [
+        {
+          "text": "Aaron cast down his staff before Pharaoh and his servants, and it became a serpent… But Aaron’s staff swallowed up their staffs.",
+          "cite": "Exodus 7:10, 12"
+        },
+        {
+          "text": "“Just as Jannes and Jambres opposed Moses, so these men also oppose the truth, men corrupted in mind and disqualified regarding the faith. But they will not get very far, for their folly will be plain to all, as was that of those two men.”",
+          "cite": "2 Timothy 3:8–9"
+        }
+      ]
+    },
+    {
+      "id": "nile-turned-to-blood",
+      "title": "The Nile turned to blood",
+      "summary": "The LORD tells Pharaoh, “By this you shall know that I am the LORD: behold, with the staff that is in my hand I will strike the water that is in the Nile, and it shall turn into blood.” Aaron strikes the Nile, “and all the water in the Nile turned into blood.” In Revelation the third angel pours out his bowl, “into the rivers and the springs of water, and they became blood,” and the angel says, “Just are you… for you brought these judgments.” The Lamb who opens the seals and is worshiped by the redeemed is the one whose judgments these are.",
+      "leadsToChrist": "The first plague is a judgment, not a picture of Christ. Revelation sets these judgments beside the Lamb who was slain: the redeemed “sing the song of Moses, the servant of God, and the song of the Lamb” (Revelation 15:3), and the angel calls the God who brings them “Just” (Revelation 16:5).",
+      "otRefs": "Exod 7:14–25",
+      "otNote": "By this you shall know that I am the LORD. It shall turn into blood. All the water in the Nile turned into blood. The magicians of Egypt did the same by their secret arts.",
+      "ntRefs": "Rev 16:4–7; 15:3",
+      "ntNote": "The third angel poured out his bowl into the rivers and the springs of water, and they became blood. Just are you, O Holy One, who is and who was, for you brought these judgments. They sing the song of Moses, the servant of God, and the song of the Lamb.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared image: the rivers turned to blood (the ESV cross-references Revelation 16:4 to Exodus 7:17–20). John does not say he is quoting Exodus, and the bowls gather several of the plagues (sores, Revelation 16:2, cross-referenced to Exodus 9:9–11), so this is Suggestive and drawn dashed.",
+      "threads": [
+        "judgment-rescue"
+      ],
+      "era": "exodus-redemption",
+      "canon": "Exodus 7",
+      "order": 279,
+      "mapLabel": "Nile turned to blood",
+      "otShort": "Exod 7:17, 20",
+      "ntShort": "Rev 16:4",
+      "notes": [
+        "The refrain “you shall know that I am the LORD” (Exod 7:5, 17) runs through the plagues and is the purpose of the judgments: God makes himself known.",
+        "The magicians copy this plague too (Exod 7:22). Their copying is covered by the warning about Jannes and Jambres, not mapped again."
+      ],
+      "quotes": [
+        {
+          "text": "“By this you shall know that I am the LORD: behold, with the staff that is in my hand I will strike the water that is in the Nile, and it shall turn into blood.”",
+          "cite": "Exodus 7:17"
+        },
+        {
+          "text": "“The third angel poured out his bowl into the rivers and the springs of water, and they became blood.”",
+          "cite": "Revelation 16:4"
+        },
+        {
+          "text": "“Just are you, O Holy One, who is and who was, for you brought these judgments.”",
+          "cite": "Revelation 16:5"
+        }
+      ]
+    },
+    {
+      "id": "finger-of-god",
+      "title": "“This is the finger of God”",
+      "summary": "In the third plague Aaron strikes the dust of the earth, and gnats come on man and beast. “The magicians tried by their secret arts to produce gnats, but they could not.” Then Pharaoh’s own magicians confess, “This is the finger of God.” But Pharaoh’s heart was hardened. Jesus uses the same phrase when he casts out a demon and some accuse him of working by Beelzebul: “But if it is by the finger of God that I cast out demons, then the kingdom of God has come upon you.” Matthew’s account says “by the Spirit of God.” Where Egypt’s magicians failed and had to confess the finger of God, Jesus works by the finger of God and the kingdom of God has come.",
+      "otRefs": "Exod 8:16–19",
+      "otNote": "The magicians tried by their secret arts to produce gnats, but they could not. Then the magicians said to Pharaoh, “This is the finger of God.” But Pharaoh’s heart was hardened.",
+      "ntRefs": "Luke 11:20; Matt 12:28; Luke 11:21–22",
+      "ntNote": "But if it is by the finger of God that I cast out demons, then the kingdom of God has come upon you. But if it is by the Spirit of God that I cast out demons. When one stronger than he attacks him and overcomes him.",
+      "confidence": "strong",
+      "confidenceNote": "The hook is the shared phrase “the finger of God” (the ESV cross-references Luke 11:20 to Exodus 8:19). Jesus does not say he is quoting Exodus, and Matthew’s parallel has “the Spirit of God” (Matthew 12:28), so this is a strong reading, not an explicit citation.",
+      "threads": [
+        "seed"
+      ],
+      "era": "exodus-plagues",
+      "canon": "Exodus 8",
+      "order": 280,
+      "mapLabel": "Finger of God",
+      "otShort": "Exod 8:19",
+      "ntShort": "Luke 11:20",
+      "notes": [
+        "This points to Christ, who brings the kingdom of God and overpowers the strong man: “when one stronger than he attacks him and overcomes him, he takes away his armor in which he trusted and divides his spoil” (Luke 11:22).",
+        "The magicians’ failure continues the warning about Jannes and Jambres (2 Timothy 3:8–9), not mapped again. Their confession is forced by the evidence, and Pharaoh still does not listen."
+      ],
+      "quotes": [
+        {
+          "text": "Then the magicians said to Pharaoh, “This is the finger of God.” But Pharaoh’s heart was hardened, and he would not listen to them, as the Lord had said.",
+          "cite": "Exodus 8:19"
+        },
+        {
+          "text": "“But if it is by the finger of God that I cast out demons, then the kingdom of God has come upon you.”",
+          "cite": "Luke 11:20"
+        },
+        {
+          "text": "“But if it is by the Spirit of God that I cast out demons, then the kingdom of God has come upon you.”",
+          "cite": "Matthew 12:28"
+        }
+      ]
+    },
+    {
+      "id": "pharaoh-raised-up",
+      "title": "“For this purpose I have raised you up”",
+      "summary": "Before the hail, the LORD tells Pharaoh why he has not already been cut off: “But for this purpose I have raised you up, to show you my power, so that my name may be proclaimed in all the earth.” Paul takes up this very verse in his teaching on God’s mercy and hardening: “For the Scripture says to Pharaoh, ‘For this very purpose I have raised you up, that I might show my power in you, and that my name might be proclaimed in all the earth.’ So then he has mercy on whomever he wills, and he hardens whomever he wills.” The hardening of Pharaoh, announced from the start (Exodus 4:21; 7:3), serves God’s purpose that his name be known.",
+      "leadsToChrist": "This is God’s sovereign purpose in raising and hardening Pharaoh, not a picture of Christ. In the same chapter Paul shows where God’s purpose leads: those who pursued righteousness by works “have stumbled over the stumbling stone,” and Scripture says of that stone, “whoever believes in him will not be put to shame” (Romans 9:32–33). The name God proclaims in all the earth is made known in his Son.",
+      "otRefs": "Exod 9:13–17; 4:21; 7:3",
+      "otNote": "For by now I could have put out my hand and struck you and your people with pestilence, and you would have been cut off from the earth. But for this purpose I have raised you up, to show you my power, so that my name may be proclaimed in all the earth.",
+      "ntRefs": "Rom 9:17–18; 9:22–24; 9:32–33",
+      "ntNote": "For the Scripture says to Pharaoh, “For this very purpose I have raised you up, that I might show my power in you, and that my name might be proclaimed in all the earth.” So then he has mercy on whomever he wills, and he hardens whomever he wills.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul introduces Exodus 9:16 with “For the Scripture says to Pharaoh” (Romans 9:17; the ESV says “Cited from Ex. 9:16”). It is an explicit citation, used for God’s sovereign freedom in mercy and hardening, not a type of Christ.",
+      "threads": [
+        "covenant"
+      ],
+      "era": "exodus-plagues",
+      "canon": "Exodus 9",
+      "order": 281,
+      "mapLabel": "Raised up to show my power",
+      "otShort": "Exod 9:16",
+      "ntShort": "Rom 9:17",
+      "notes": [
+        "God’s sovereignty and Pharaoh’s guilt stand together: Pharaoh hardens his own heart (Exodus 8:15, 32; 9:34), and the LORD hardens it (Exodus 9:12; 10:1, 20, 27). The 1689 Confession teaches that God ordains all things, yet is not the author of sin (LBCF 3.1).",
+        "The round 8r1 notes left Pharaoh’s hardening (Exodus 4:21) to be handled at Exodus 9:16 and Romans 9:17; this entry covers it."
+      ],
+      "quotes": [
+        {
+          "text": "“But for this purpose I have raised you up, to show you my power, so that my name may be proclaimed in all the earth.”",
+          "cite": "Exodus 9:16"
+        },
+        {
+          "text": "“For the Scripture says to Pharaoh, ‘For this very purpose I have raised you up, that I might show my power in you, and that my name might be proclaimed in all the earth.’”",
+          "cite": "Romans 9:17"
+        },
+        {
+          "text": "“So then he has mercy on whomever he wills, and he hardens whomever he wills.”",
+          "cite": "Romans 9:18"
+        }
+      ]
+    },
+    {
+      "id": "darkness-light-for-israel",
+      "title": "Darkness over Egypt, light where Israel lived",
+      "summary": "In the ninth plague Moses stretches out his hand toward heaven, “and there was pitch darkness in all the land of Egypt three days. They did not see one another, nor did anyone rise from his place for three days, but all the people of Israel had light where they lived.” In Revelation the fifth bowl plunges the kingdom of the beast into darkness. The light God’s people had in the darkness suggests the greater light: Jesus says, “I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.”",
+      "leadsToChrist": "The darkness over Egypt is a judgment, not a picture of Christ, but God’s people had light while Egypt was dark. The Father “has delivered us from the domain of darkness and transferred us to the kingdom of his beloved Son” (Colossians 1:13), and Jesus says, “I have come into the world as light, so that whoever believes in me may not remain in darkness” (John 12:46).",
+      "otRefs": "Exod 10:21–23",
+      "otNote": "There was pitch darkness in all the land of Egypt three days. They did not see one another, nor did anyone rise from his place for three days, but all the people of Israel had light where they lived.",
+      "ntRefs": "Rev 16:10–11; John 8:12; 12:46; Col 1:13",
+      "ntNote": "The fifth angel poured out his bowl on the throne of the beast, and its kingdom was plunged into darkness. I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the shared image of a plague of darkness (the ESV cross-references Revelation 16:10 to Exodus 10:21). John does not say he is quoting Exodus, and no New Testament author ties the light in Israel’s homes to Christ, so this is Suggestive and drawn dashed.",
+      "threads": [
+        "judgment-rescue",
+        "word-light"
+      ],
+      "era": "exodus-plagues",
+      "canon": "Exodus 10",
+      "order": 282,
+      "mapLabel": "Darkness; light for Israel",
+      "otShort": "Exod 10:22–23",
+      "ntShort": "Rev 16:10; John 8:12",
+      "notes": [
+        "This continues “The Nile turned to blood,” the first of the plague echoes in the bowls of Revelation (Exodus 7:20; Revelation 16:4).",
+        "The three days of darkness are not read as a picture of the three days in the tomb; no New Testament text draws that.",
+        "The distinction between Egypt and Israel (Exodus 8:22; 9:4; 10:23) comes to its point in the Passover (Exodus 11:7; 12:13), left for the next round."
+      ],
+      "quotes": [
+        {
+          "text": "So Moses stretched out his hand toward heaven, and there was pitch darkness in all the land of Egypt three days. They did not see one another, nor did anyone rise from his place for three days, but all the people of Israel had light where they lived.",
+          "cite": "Exodus 10:22–23"
+        },
+        {
+          "text": "The fifth angel poured out his bowl on the throne of the beast, and its kingdom was plunged into darkness.",
+          "cite": "Revelation 16:10"
+        },
+        {
+          "text": "“I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.”",
+          "cite": "John 8:12"
+        }
+      ]
+    },
+    {
+      "id": "moses-left-egypt-unafraid",
+      "title": "“By faith he left Egypt, not being afraid of the anger of the king”",
+      "summary": "Pharaoh tells Moses, “Get away from me; take care never to see my face again, for on the day you see my face you shall die.” Moses answers, “As you say! I will not see your face again.” Hebrews says of Moses, “By faith he left Egypt, not being afraid of the anger of the king, for he endured as seeing him who is invisible.” Hebrews does not name the verse, and readers differ on which departure it means, so the match to Exodus 10:28–29 is a reading, not a citation.",
+      "leadsToChrist": "This is an example of faith, not a type of Christ. Just before it Hebrews says of Moses, “He considered the reproach of Christ greater wealth than the treasures of Egypt, for he was looking to the reward” (Hebrews 11:26), and Paul calls Christ “the image of the invisible God” (Colossians 1:15).",
+      "otRefs": "Exod 10:28–29",
+      "otNote": "Get away from me; take care never to see my face again, for on the day you see my face you shall die. Moses said, “As you say! I will not see your face again.”",
+      "ntRefs": "Heb 11:27; 11:26",
+      "ntNote": "By faith he left Egypt, not being afraid of the anger of the king, for he endured as seeing him who is invisible.",
+      "confidence": "strong",
+      "confidenceNote": "The ESV cross-references Hebrews 11:27 to Exodus 10:29, and Hebrews says Moses left Egypt by faith without fearing the king. Hebrews does not cite a verse, and some readers take the departure to be Moses’ flight to Midian (Exodus 2:14–15), so this is a strong reading, not an explicit citation.",
+      "threads": [
+        "justification"
+      ],
+      "era": "exodus-plagues",
+      "canon": "Exodus 10",
+      "order": 283,
+      "mapLabel": "Left Egypt unafraid",
+      "otShort": "Exod 10:28–29",
+      "ntShort": "Heb 11:27",
+      "notes": [
+        "Hebrews goes straight on to the Passover: “By faith he kept the Passover and sprinkled the blood” (Hebrews 11:28). That is mapped at “Christ, our Passover lamb.”",
+        "The map follows the ESV cross-reference to Exodus 10:29 and does not settle which departure Hebrews means."
+      ],
+      "quotes": [
+        {
+          "text": "Then Pharaoh said to him, “Get away from me; take care never to see my face again, for on the day you see my face you shall die.” Moses said, “As you say! I will not see your face again.”",
+          "cite": "Exodus 10:28–29"
+        },
+        {
+          "text": "By faith he left Egypt, not being afraid of the anger of the king, for he endured as seeing him who is invisible.",
+          "cite": "Hebrews 11:27"
+        },
+        {
+          "text": "He considered the reproach of Christ greater wealth than the treasures of Egypt, for he was looking to the reward.",
+          "cite": "Hebrews 11:26"
+        }
+      ]
+    },
+    {
+      "id": "egypt-israel-distinction",
+      "title": "“The Lord makes a distinction between Egypt and Israel”",
+      "summary": "From the swarms of flies on, the LORD sets Goshen apart: “I will put a division between my people and your people” (Exodus 8:23; the ESV footnote says the Hebrew reads “set redemption”). Before the tenth plague he says again, “that you may know that the Lord makes a distinction between Egypt and Israel.” At the Passover the blood is the sign: “when I see the blood, I will pass over you.” Hebrews says of Moses, “By faith he kept the Passover and sprinkled the blood, so that the Destroyer of the firstborn might not touch them.” No New Testament author says that the distinction itself is about Christ.",
+      "leadsToChrist": "The distinction is God’s own work, not a picture of Christ. The blood that marked Israel’s houses finds its answer in the blood of Christ: believers “were ransomed… with the precious blood of Christ, like that of a lamb without blemish or spot” (1 Peter 1:18–19).",
+      "otRefs": "Exod 11:7; 8:22–23; 12:13",
+      "otNote": "But not a dog shall growl against any of the people of Israel, either man or beast, that you may know that the Lord makes a distinction between Egypt and Israel. The blood shall be a sign for you, on the houses where you are. And when I see the blood, I will pass over you.",
+      "ntRefs": "Heb 11:28; 1 Pet 1:18–19",
+      "ntNote": "By faith he kept the Passover and sprinkled the blood, so that the Destroyer of the firstborn might not touch them. You were ransomed with the precious blood of Christ, like that of a lamb without blemish or spot.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the blood as the sign that sets Israel apart from Egypt (the ESV cross-references Hebrews 11:28 to Exodus 12:13). No New Testament author says that Exodus 8:23 or 11:7 is about Christ, so this is Suggestive and drawn dashed.",
+      "threads": [
+        "judgment-rescue"
+      ],
+      "era": "exodus-passover",
+      "canon": "Exodus 11",
+      "order": 284,
+      "mapLabel": "Egypt and Israel set apart",
+      "otShort": "Exod 11:7",
+      "ntShort": "Heb 11:28",
+      "notes": [
+        "The distinction begins with the flies (Exodus 8:22–23) and holds through the livestock, the hail, and the darkness (Exodus 9:4, 26; 10:23). In Exodus 12 the difference is made by the blood on the doorposts.",
+        "The Passover lamb itself is mapped separately, at “Christ, our Passover lamb.”"
+      ],
+      "quotes": [
+        {
+          "text": "But not a dog shall growl against any of the people of Israel, either man or beast, that you may know that the Lord makes a distinction between Egypt and Israel.",
+          "cite": "Exodus 11:7"
+        },
+        {
+          "text": "The blood shall be a sign for you, on the houses where you are. And when I see the blood, I will pass over you, and no plague will befall you to destroy you, when I strike the land of Egypt.",
+          "cite": "Exodus 12:13"
+        },
+        {
+          "text": "By faith he kept the Passover and sprinkled the blood, so that the Destroyer of the firstborn might not touch them.",
+          "cite": "Hebrews 11:28"
+        }
+      ]
+    },
+    {
+      "id": "christ-our-passover-lamb",
+      "title": "“Christ, our Passover lamb, has been sacrificed”",
+      "summary": "Each household is to take a lamb “without blemish, a male a year old,” keep it to the fourteenth day, and kill it at twilight. Some of the blood goes on the two doorposts and the lintel, and the LORD says, “when I see the blood, I will pass over you, and no plague will befall you to destroy you.” Paul writes to the church, “For Christ, our Passover lamb, has been sacrificed. Let us therefore celebrate the festival, not with the old leaven… but with the unleavened bread of sincerity and truth.” John the Baptist says of Jesus, “Behold, the Lamb of God, who takes away the sin of the world!” and Peter says believers were ransomed “with the precious blood of Christ, like that of a lamb without blemish or spot.”",
+      "otRefs": "Exod 12:1–13, 21–23",
+      "otNote": "Your lamb shall be without blemish, a male a year old. The blood shall be a sign for you, on the houses where you are. And when I see the blood, I will pass over you, and no plague will befall you to destroy you, when I strike the land of Egypt.",
+      "ntRefs": "1 Cor 5:7–8; John 1:29; 1 Pet 1:18–19",
+      "ntNote": "For Christ, our Passover lamb, has been sacrificed. Behold, the Lamb of God, who takes away the sin of the world! You were ransomed with the precious blood of Christ, like that of a lamb without blemish or spot.",
+      "confidence": "explicit",
+      "confidenceNote": "Paul says it outright: “Christ, our Passover lamb, has been sacrificed” (1 Corinthians 5:7). The ESV cross-references Exodus 12:11 and 12:15 to 1 Corinthians 5:7, and Exodus 12:8 to 1 Corinthians 5:8; Peter’s “without blemish or spot” echoes Exodus 12:5.",
+      "threads": [
+        "sacrifice",
+        "judgment-rescue"
+      ],
+      "era": "exodus-passover",
+      "canon": "Exodus 12",
+      "order": 285,
+      "mapLabel": "Our Passover lamb",
+      "otShort": "Exod 12:13",
+      "ntShort": "1 Cor 5:7",
+      "notes": [
+        "This is a different lamb from the one God provides on Moriah (Genesis 22:8): there the lamb stands in place of Isaac, and here the lamb’s blood is put on the doorposts of each house. Both are mapped.",
+        "The Passover meal is eaten with unleavened bread, and Paul draws that out as well: the church is to keep the feast “with the unleavened bread of sincerity and truth” (1 Corinthians 5:8)."
+      ],
+      "quotes": [
+        {
+          "text": "The blood shall be a sign for you, on the houses where you are. And when I see the blood, I will pass over you, and no plague will befall you to destroy you, when I strike the land of Egypt.",
+          "cite": "Exodus 12:13"
+        },
+        {
+          "text": "For Christ, our Passover lamb, has been sacrificed.",
+          "cite": "1 Corinthians 5:7"
+        },
+        {
+          "text": "but with the precious blood of Christ, like that of a lamb without blemish or spot.",
+          "cite": "1 Peter 1:19"
+        }
+      ]
+    },
+    {
+      "id": "not-a-bone-broken",
+      "title": "“Not one of his bones will be broken”",
+      "summary": "The Passover lamb is to be eaten in one house: “you shall not break any of its bones.” At the cross the soldiers broke the legs of the two others who were crucified, “but when they came to Jesus and saw that he was already dead, they did not break his legs.” John says, “For these things took place that the Scripture might be fulfilled: ‘Not one of his bones will be broken.’” The ESV marks John 19:36 as cited from Exodus 12:46 and Numbers 9:12, and also points to Psalm 34:20.",
+      "otRefs": "Exod 12:46",
+      "otNote": "It shall be eaten in one house; you shall not take any of the flesh outside the house, and you shall not break any of its bones.",
+      "ntRefs": "John 19:33–36",
+      "ntNote": "But when they came to Jesus and saw that he was already dead, they did not break his legs. For these things took place that the Scripture might be fulfilled: “Not one of his bones will be broken.”",
+      "confidence": "explicit",
+      "confidenceNote": "John says the Scripture was fulfilled: “Not one of his bones will be broken” (John 19:36). The ESV gives the sources as Exodus 12:46 and Numbers 9:12, both about the Passover lamb, with Psalm 34:20 as a further reference, so John’s wording draws on more than one passage.",
+      "threads": [
+        "sacrifice"
+      ],
+      "era": "exodus-passover",
+      "canon": "Exodus 12",
+      "order": 286,
+      "mapLabel": "No bone broken",
+      "otShort": "Exod 12:46",
+      "ntShort": "John 19:36",
+      "notes": [
+        "John 19:14 says it was “the day of Preparation of the Passover.” This entry is only about the bones; the lamb itself is mapped at “Christ, our Passover lamb.”"
+      ],
+      "quotes": [
+        {
+          "text": "It shall be eaten in one house; you shall not take any of the flesh outside the house, and you shall not break any of its bones.",
+          "cite": "Exodus 12:46"
+        },
+        {
+          "text": "But when they came to Jesus and saw that he was already dead, they did not break his legs.",
+          "cite": "John 19:33"
+        },
+        {
+          "text": "For these things took place that the Scripture might be fulfilled: “Not one of his bones will be broken.”",
+          "cite": "John 19:36"
+        }
+      ]
+    },
+    {
+      "id": "firstborn-holy-to-the-lord",
+      "title": "The firstborn are holy to the Lord",
+      "summary": "After the Passover the LORD says, “Consecrate to me all the firstborn. Whatever is the first to open the womb among the people of Israel, both of man and of beast, is mine.” Every firstborn son is to be redeemed (Exodus 13:13, 15). Luke tells that Mary and Joseph brought Jesus up to Jerusalem “to present him to the Lord (as it is written in the Law of the Lord, ‘Every male who first opens the womb shall be called holy to the Lord’).” The ESV marks Exodus 13:2 as cited in Luke 2:23.",
+      "leadsToChrist": "Jesus is presented as the firstborn under the Law, but he is not a type here: he is the Son who redeems. “When the fullness of time had come, God sent forth his Son, born of woman, born under the law, to redeem those who were under the law, so that we might receive adoption as sons” (Galatians 4:4–5).",
+      "otRefs": "Exod 13:2, 11–15",
+      "otNote": "Consecrate to me all the firstborn. Whatever is the first to open the womb among the people of Israel, both of man and of beast, is mine.",
+      "ntRefs": "Luke 2:22–23; Gal 4:4–5",
+      "ntNote": "They brought him up to Jerusalem to present him to the Lord (as it is written in the Law of the Lord, “Every male who first opens the womb shall be called holy to the Lord”).",
+      "confidence": "explicit",
+      "confidenceNote": "Luke says it himself: Jesus was presented “as it is written in the Law of the Lord” (Luke 2:23), and the ESV marks Exodus 13:2 as cited there. It is an explicit citation of the law of the firstborn, not a claim that the firstborn were a type of Christ.",
+      "threads": [
+        "seed"
+      ],
+      "era": "exodus-passover",
+      "canon": "Exodus 13",
+      "order": 287,
+      "mapLabel": "Firstborn holy to the Lord",
+      "otShort": "Exod 13:2",
+      "ntShort": "Luke 2:23",
+      "notes": [
+        "The firstborn belong to the LORD because he struck the firstborn of Egypt and spared Israel’s (Exodus 13:15), so the law of the firstborn looks back to the Passover.",
+        "This is a different pattern from “Israel, my firstborn son” (Exodus 4:22; Matthew 2:15), which is mapped earlier."
+      ],
+      "quotes": [
+        {
+          "text": "Consecrate to me all the firstborn. Whatever is the first to open the womb among the people of Israel, both of man and of beast, is mine.",
+          "cite": "Exodus 13:2"
+        },
+        {
+          "text": "as it is written in the Law of the Lord, “Every male who first opens the womb shall be called holy to the Lord”",
+          "cite": "Luke 2:23"
         }
       ]
     }
@@ -4915,6 +5740,128 @@
       "from": "joseph-bones-faith",
       "to": "god-will-visit-his-people",
       "dashed": true
+    },
+    {
+      "from": "god-will-visit-his-people",
+      "to": "pharaoh-decree-child-spared",
+      "dashed": true
+    },
+    {
+      "from": "rachel-bethlehem",
+      "to": "pharaoh-decree-child-spared"
+    },
+    {
+      "from": "pharaoh-decree-child-spared",
+      "to": "moses-hidden-by-faith"
+    },
+    {
+      "from": "moses-hidden-by-faith",
+      "to": "moses-rejected-ruler-redeemer"
+    },
+    {
+      "from": "joseph-hated-sold",
+      "to": "moses-rejected-ruler-redeemer"
+    },
+    {
+      "from": "angel-redeemer-shepherd",
+      "to": "angel-in-the-bush"
+    },
+    {
+      "from": "peniel-face-to-face",
+      "to": "angel-in-the-bush"
+    },
+    {
+      "from": "angel-in-the-bush",
+      "to": "god-of-the-living"
+    },
+    {
+      "from": "angel-in-the-bush",
+      "to": "i-am-who-i-am"
+    },
+    {
+      "from": "moses-rejected-ruler-redeemer",
+      "to": "moses-servant-christ-son"
+    },
+    {
+      "from": "exodus-foretold",
+      "to": "israel-my-firstborn-son"
+    },
+    {
+      "from": "pharaoh-decree-child-spared",
+      "to": "israel-my-firstborn-son"
+    },
+    {
+      "from": "moses-servant-christ-son",
+      "to": "signs-that-they-may-believe",
+      "dashed": true
+    },
+    {
+      "from": "israel-my-firstborn-son",
+      "to": "i-will-redeem-you"
+    },
+    {
+      "from": "signs-that-they-may-believe",
+      "to": "i-will-redeem-you",
+      "dashed": true
+    },
+    {
+      "from": "i-will-redeem-you",
+      "to": "my-people-your-god"
+    },
+    {
+      "from": "moses-servant-christ-son",
+      "to": "moses-like-god-aaron-prophet"
+    },
+    {
+      "from": "signs-that-they-may-believe",
+      "to": "jannes-jambres-opposed-moses",
+      "dashed": true
+    },
+    {
+      "from": "jannes-jambres-opposed-moses",
+      "to": "nile-turned-to-blood",
+      "dashed": true
+    },
+    {
+      "from": "jannes-jambres-opposed-moses",
+      "to": "finger-of-god"
+    },
+    {
+      "from": "nile-turned-to-blood",
+      "to": "darkness-light-for-israel",
+      "dashed": true
+    },
+    {
+      "from": "finger-of-god",
+      "to": "pharaoh-raised-up"
+    },
+    {
+      "from": "pharaoh-raised-up",
+      "to": "darkness-light-for-israel",
+      "dashed": true
+    },
+    {
+      "from": "darkness-light-for-israel",
+      "to": "moses-left-egypt-unafraid",
+      "dashed": true
+    },
+    {
+      "from": "moses-left-egypt-unafraid",
+      "to": "egypt-israel-distinction",
+      "dashed": true
+    },
+    {
+      "from": "egypt-israel-distinction",
+      "to": "christ-our-passover-lamb",
+      "dashed": true
+    },
+    {
+      "from": "christ-our-passover-lamb",
+      "to": "not-a-bone-broken"
+    },
+    {
+      "from": "christ-our-passover-lamb",
+      "to": "firstborn-holy-to-the-lord"
     }
   ],
   "overviewNodes": [
@@ -5032,6 +5979,26 @@
       "id": "ov-goshen",
       "label": "Jacob’s blessings; Joseph’s bones",
       "detail": "Gen 46–50; Heb 11:21–22; Rev 5:5; Luke 2:30; Luke 1:68"
+    },
+    {
+      "id": "ov-exodus",
+      "label": "Moses, the bush, and I AM",
+      "detail": "Exod 1–4; Heb 3:5–6; Heb 11:26; John 8:58; Matt 2:15"
+    },
+    {
+      "id": "ov-exodus-redemption",
+      "label": "Redemption promised; the first plague",
+      "detail": "Exod 5–7; Luke 1:68; 2 Cor 6:16; Acts 3:22; 2 Tim 3:8; Rev 16:4"
+    },
+    {
+      "id": "ov-exodus-plagues",
+      "label": "The finger of God; Pharaoh raised up; darkness",
+      "detail": "Exod 8–10; Luke 11:20; Rom 9:17; Rev 16:10; John 8:12"
+    },
+    {
+      "id": "ov-exodus-passover",
+      "label": "The Passover lamb; the firstborn",
+      "detail": "Exod 11–13; 1 Cor 5:7; John 19:36; Luke 2:23; Heb 11:28"
     }
   ],
   "overviewEdges": [
@@ -5154,7 +6121,27 @@
       "from": "ov-joseph-known",
       "to": "ov-goshen",
       "label": "seed line"
+    },
+    {
+      "from": "ov-goshen",
+      "to": "ov-exodus",
+      "label": "exodus"
+    },
+    {
+      "from": "ov-exodus",
+      "to": "ov-exodus-redemption",
+      "label": "exodus"
+    },
+    {
+      "from": "ov-exodus-redemption",
+      "to": "ov-exodus-plagues",
+      "label": "exodus"
+    },
+    {
+      "from": "ov-exodus-plagues",
+      "to": "ov-exodus-passover",
+      "label": "exodus"
     }
   ],
-  "patternCount": 126
+  "patternCount": 148
 }

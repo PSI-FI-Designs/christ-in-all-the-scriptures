@@ -50,6 +50,10 @@
     "ov-joseph-egypt": ["lord-with-joseph", "joseph-ruler-egypt", "go-to-joseph", "bow-the-knee"],
     "ov-joseph-known": ["joseph-made-known", "judah-offers-himself", "god-sent-to-preserve-life", "i-am-joseph-whom-you-sold"],
     "ov-goshen": ["jacob-blessed-josephs-sons", "angel-redeemer-shepherd", "judah-scepter", "judah-colt-garments", "wait-for-your-salvation", "shepherd-stone-of-israel", "joseph-bones-faith", "god-will-visit-his-people"],
+    "ov-exodus": ["pharaoh-decree-child-spared", "moses-hidden-by-faith", "moses-rejected-ruler-redeemer", "god-of-the-living", "angel-in-the-bush", "i-am-who-i-am", "moses-servant-christ-son", "israel-my-firstborn-son", "signs-that-they-may-believe"],
+    "ov-exodus-redemption": ["i-will-redeem-you", "my-people-your-god", "moses-like-god-aaron-prophet", "jannes-jambres-opposed-moses", "nile-turned-to-blood"],
+    "ov-exodus-plagues": ["finger-of-god", "pharaoh-raised-up", "darkness-light-for-israel", "moses-left-egypt-unafraid"],
+    "ov-exodus-passover": ["egypt-israel-distinction", "christ-our-passover-lamb", "not-a-bone-broken", "firstborn-holy-to-the-lord"],
   };
 
   function clusterLabel(id) {
