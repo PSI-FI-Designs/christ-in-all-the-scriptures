@@ -8,6 +8,4 @@ Hver forbindelse har en ærlig mærkat. Den er enten udtrykkeligt anført i Det 
 
 Nye forbindelser udgives på kortet til hver søndag morgen og onsdag aften. Daglige opslag og opdateringer findes på X hos @InterDweller. Du kan også installere kortet som en app på din telefon eller computer.
 
-Dette websted tæller besøg anonymt med GoatCounter (ingen cookies, ingen personoplysninger).
-
 »Og han begyndte fra Moses og fra alle Profeterne og udlagde dem i alle Skrifterne det, som handlede om ham.« (Lukasevangeliet 24:27, Bibelen 1907)

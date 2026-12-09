@@ -223,6 +223,24 @@ try{sessionStorage.setItem("langToggle","1");}catch(_){}
 location.href=a.getAttribute("href")+strip(location.search);});})();</script>"""
 
 
+
+# The "Living map" callout note is generated from the data at build time, so it
+# stays one short sentence no matter how many patterns are added.
+ASOF_NOTE_TEMPLATES = {
+    "en": "{n} connections across {range}. Browse them by book in the Catalog.",
+    "es": "{n} conexiones en {range}. Explóralas por libro en el Catálogo.",
+    "da": "{n} forbindelser i {range}. Se dem efter bog i kataloget.",
+}
+ASOF_NOTE_AND = {"en": "and", "es": "y", "da": "og"}
+
+
+def living_map_note(data: dict, code: str) -> str:
+    n = len(data["patterns"])
+    parts = [x.strip() for x in str(data.get("coverage", "")).replace(",", ";").split(";") if x.strip()]
+    conj = ASOF_NOTE_AND[code]
+    rng = parts[0] if len(parts) < 2 else ", ".join(parts[:-1]) + f" {conj} " + parts[-1]
+    return ASOF_NOTE_TEMPLATES[code].format(n=n, range=rng)
+
 def render_html(data: dict, about: dict, ctx: dict) -> str:
     code = ctx["code"]
     meta = i18n.LANG_META[code]
@@ -1065,6 +1083,7 @@ def build(skip_preview: bool = False) -> None:
     for code in i18n.LANGS:
         pg = pages[code]
         ctx = {"code": code, "ui": pg["ui"], "radial": pg["radial"]}
+        pg["data"] = {**pg["data"], "asOfNote": living_map_note(pg["data"], code)}
         out_dir = ROOT / i18n.LANG_META[code]["path"]
         out_dir.mkdir(parents=True, exist_ok=True)
         html_out = out_dir / "index.html"
