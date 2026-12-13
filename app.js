@@ -61,6 +61,7 @@
     "ov-exodus-tabernacle": ["sanctuary-dwell-in-their-midst", "pattern-shown-on-the-mountain", "mercy-seat-propitiation", "throne-of-grace", "bread-of-the-presence", "golden-lampstand-light", "veil-most-holy-place", "bronze-altar-outside-the-gate", "gate-of-the-court-the-door"],
     "ov-exodus-priesthood": ["called-by-god-as-aaron", "names-on-shoulders-and-heart", "holy-to-the-lord-bears-guilt", "consecration-i-consecrate-myself", "daily-lambs-single-offering", "altar-of-incense-prayers", "ransom-for-his-life", "bronze-basin-washed", "holy-anointing-oil-christ"],
     "ov-exodus-calf": ["bezalel-filled-with-the-spirit", "sabbath-sign-lord-sanctifies", "tablets-of-stone-tablets-of-hearts", "golden-calf-sat-down-to-eat", "moses-blot-me-out", "tent-outside-the-camp", "mercy-on-whom-i-will", "show-me-your-glory-grace-and-truth", "moses-face-shone-veil"],
+    "ov-exodus-finished": ["freewill-offerings-willing-hearts", "ransom-silver-bases-of-sanctuary", "as-the-lord-commanded-moses-finished", "aaron-perpetual-priesthood", "tabernacle-raised-first-day-first-month", "glory-fills-tabernacle-moses-cannot-enter", "cloud-fire-guides-all-journeys"],
   };
 
   function clusterLabel(id) {

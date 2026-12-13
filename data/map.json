@@ -10,7 +10,7 @@
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
   "asOf": "December 12, 2026",
   "asOfNote": "",
-  "coverage": "Genesis 1–50; Exodus 1–34",
+  "coverage": "Genesis 1–50; Exodus 1–40",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -20,12 +20,12 @@
     {
       "id": "word-light",
       "label": "Word & light / new creation",
-      "traces": "Creation’s Word and light, fulfilled in Christ, and the flood as a new creation. In the plague of darkness, Israel had light where they lived (Exod 10:23), and the cloud, the glory and the voice on the mountain, from Sinai to the Transfiguration (Exod 24:15–16; Matt 17:5), and the golden lampstand, with Christ the light of the world and the Lamb who is the lamp of the new Jerusalem (Exod 25:31–37; John 8:12; Rev 1:12; 21:23), and Moses’ shining face, with the glory of God in the face of Jesus Christ (Exod 34:29; 2 Cor 3:18; 4:6)."
+      "traces": "Creation’s Word and light, fulfilled in Christ, and the flood as a new creation. In the plague of darkness, Israel had light where they lived (Exod 10:23), and the cloud, the glory and the voice on the mountain, from Sinai to the Transfiguration (Exod 24:15–16; Matt 17:5), and the golden lampstand, with Christ the light of the world and the Lamb who is the lamp of the new Jerusalem (Exod 25:31–37; John 8:12; Rev 1:12; 21:23), and Moses’ shining face, with the glory of God in the face of Jesus Christ (Exod 34:29; 2 Cor 3:18; 4:6), and the glory of the Lord filling the tabernacle, with the Word who dwelt among us and in whom the whole fullness of deity dwells bodily (Exod 40:34–35; John 1:14; Col 2:9)."
     },
     {
       "id": "sabbath",
       "label": "Sabbath rest",
-      "traces": "The seventh-day rest, Noah’s name, and the rest Christ gives, and the Sabbath as the covenant sign that the Lord sanctifies his people, a shadow whose substance belongs to Christ (Exod 31:13; Heb 4:9–10; Col 2:16–17)."
+      "traces": "The seventh-day rest, Noah’s name, and the rest Christ gives, and the Sabbath as the covenant sign that the Lord sanctifies his people, a shadow whose substance belongs to Christ (Exod 31:13; Heb 4:9–10; Col 2:16–17), and the work finished as the LORD commanded, seen and blessed by Moses, beside the Son who accomplished the work he was given (Exod 39:32, 43; Heb 3:5–6; John 17:4; 19:30)."
     },
     {
       "id": "adam",
@@ -55,12 +55,12 @@
     {
       "id": "eden",
       "label": "Eden / temple access",
-      "traces": "The tree of life, the cherubim, the veil, Jacob’s ladder as the gate of heaven and the door of the sheep, and the new and living way, and the sanctuary where God dwells in the midst of his people, fulfilled in the Word who “dwelt among us” (Exod 25:8; John 1:14; Rev 21:3), the pattern shown on the mountain, a copy and shadow of the heavenly things (Exod 25:40; Heb 8:5), the veil of the Most Holy Place and the new and living way through the curtain (Exod 26:31–33; Matt 27:51; Heb 10:20), the bread of the Presence, with one greater than the temple (Exod 25:30; Matt 12:4, 6), and the gate of the court, a suggestive echo of “I am the door” (Exod 27:16; John 10:9), Bezalel filled with the Spirit of God to build the tent, a suggestive echo of the church built into a dwelling place for God by the Spirit (Exod 31:3; Eph 2:22), and the tent of meeting outside the camp, a suggestive echo of “let us go to him outside the camp” (Exod 33:7; Heb 13:13)."
+      "traces": "The tree of life, the cherubim, the veil, Jacob’s ladder as the gate of heaven and the door of the sheep, and the new and living way, and the sanctuary where God dwells in the midst of his people, fulfilled in the Word who “dwelt among us” (Exod 25:8; John 1:14; Rev 21:3), the pattern shown on the mountain, a copy and shadow of the heavenly things (Exod 25:40; Heb 8:5), the veil of the Most Holy Place and the new and living way through the curtain (Exod 26:31–33; Matt 27:51; Heb 10:20), the bread of the Presence, with one greater than the temple (Exod 25:30; Matt 12:4, 6), and the gate of the court, a suggestive echo of “I am the door” (Exod 27:16; John 10:9), Bezalel filled with the Spirit of God to build the tent, a suggestive echo of the church built into a dwelling place for God by the Spirit (Exod 31:3; Eph 2:22), and the tent of meeting outside the camp, a suggestive echo of “let us go to him outside the camp” (Exod 33:7; Heb 13:13), the freewill offerings for the dwelling, “much more than enough,” beside the grace of the Lord Jesus who became poor (Exod 35:21; 36:5; 2 Cor 8:1–9), and the ransom silver cast into the bases of the sanctuary and the veil, a suggestive echo of the blood of Christ and the foundation laid (Exod 38:27; 1 Pet 1:18–19; 1 Cor 3:11)."
     },
     {
       "id": "death-undone",
       "label": "Death undone",
-      "traces": "Enoch taken without seeing death, his prophecy of the Lord’s coming, a suggestive picture of the saints caught up, and Isaac received back from the dead in a figure, and the firstfruits of the harvest, with Christ the firstfruits of those who have fallen asleep (Exod 23:16, 19; 1 Cor 15:20)."
+      "traces": "Enoch taken without seeing death, his prophecy of the Lord’s coming, a suggestive picture of the saints caught up, and Isaac received back from the dead in a figure, and the firstfruits of the harvest, with Christ the firstfruits of those who have fallen asleep (Exod 23:16, 19; 1 Cor 15:20), and the tabernacle raised on the first day of the first month, a suggestive echo of the temple of his body raised up (Exod 40:17; John 2:19–22)."
     },
     {
       "id": "flood",
@@ -75,7 +75,7 @@
     {
       "id": "priest-king",
       "label": "Priest-king / Melchizedek",
-      "traces": "Melchizedek, king of righteousness and peace, a priest forever, fulfilled in Christ (Ps 110; Heb 7), and the LORD who will reign forever and ever (Exod 15:18; Rev 11:15), and Moses’ hands held up for Israel in battle, a suggestive picture of Christ’s intercession (Exod 17:11; Heb 7:25), and the kingdom of priests and holy nation made so by Christ’s blood (Exod 19:6; 1 Pet 2:9; Rev 1:6), and “a ruler of your people,” with Jesus as the great high priest (Exod 22:28; Acts 23:5; Heb 4:14), the true tent where Christ ministers (Exod 25:40; Heb 8:2), and the throne of grace, a suggestive echo of the mercy seat where God meets his people (Exod 25:22; Heb 4:16), Aaron called by God, as Christ was appointed (Exod 28:1; Heb 5:4–6), the names of Israel on the high priest’s shoulders and heart (Exod 28:12, 29; Heb 9:24), “Holy to the Lord,” the high priest bearing the guilt of the holy gifts (Exod 28:36–38; Heb 9:28), the consecration of the priests, a suggestive echo of “for their sake I consecrate myself” (Exod 29:7; John 17:19), the altar of incense and the prayers of the saints (Exod 30:6–8; Rev 8:3–4; Heb 7:25), the bronze basin, a suggestive echo of “our bodies washed with pure water” (Exod 30:19–21; Heb 10:22), and the holy anointing oil, with Jesus the Anointed One (Exod 30:25; Luke 4:18; Acts 10:38), and Moses’ plea “blot me out of your book,” beside Christ who became a curse for us and is our advocate (Exod 32:32; Gal 3:13; 1 John 2:1–2)."
+      "traces": "Melchizedek, king of righteousness and peace, a priest forever, fulfilled in Christ (Ps 110; Heb 7), and the LORD who will reign forever and ever (Exod 15:18; Rev 11:15), and Moses’ hands held up for Israel in battle, a suggestive picture of Christ’s intercession (Exod 17:11; Heb 7:25), and the kingdom of priests and holy nation made so by Christ’s blood (Exod 19:6; 1 Pet 2:9; Rev 1:6), and “a ruler of your people,” with Jesus as the great high priest (Exod 22:28; Acts 23:5; Heb 4:14), the true tent where Christ ministers (Exod 25:40; Heb 8:2), and the throne of grace, a suggestive echo of the mercy seat where God meets his people (Exod 25:22; Heb 4:16), Aaron called by God, as Christ was appointed (Exod 28:1; Heb 5:4–6), the names of Israel on the high priest’s shoulders and heart (Exod 28:12, 29; Heb 9:24), “Holy to the Lord,” the high priest bearing the guilt of the holy gifts (Exod 28:36–38; Heb 9:28), the consecration of the priests, a suggestive echo of “for their sake I consecrate myself” (Exod 29:7; John 17:19), the altar of incense and the prayers of the saints (Exod 30:6–8; Rev 8:3–4; Heb 7:25), the bronze basin, a suggestive echo of “our bodies washed with pure water” (Exod 30:19–21; Heb 10:22), and the holy anointing oil, with Jesus the Anointed One (Exod 30:25; Luke 4:18; Acts 10:38), and Moses’ plea “blot me out of your book,” beside Christ who became a curse for us and is our advocate (Exod 32:32; Gal 3:13; 1 John 2:1–2), and Aaron’s “perpetual priesthood,” beside the priest who holds his priesthood permanently because he continues forever (Exod 40:15; Heb 7:24)."
     },
     {
       "id": "justification",
@@ -85,7 +85,7 @@
     {
       "id": "christophany",
       "label": "Angel of the LORD",
-      "traces": "The Angel of the LORD who speaks as God, the LORD who stood above Jacob’s ladder, the angel who says “I am the God of Bethel,” and the man who wrestles Jacob at Peniel, read by many Reformed interpreters as the Son before His incarnation (John 1:18; 1:51), and the Shepherd and redeeming angel of Jacob’s last blessing, with the Shepherd, the Stone of Israel as a suggestive echo, and the angel of the LORD in the burning bush who names himself I AM, the name Jesus takes in “before Abraham was, I am” (John 8:58), and the angel who bears God’s name, “my name is in him” (Exod 23:20–21; Jude 5; John 5:43), and “Please show me your glory,” with the Word made flesh, full of grace and truth (Exod 33:18; 34:6; John 1:14, 18)."
+      "traces": "The Angel of the LORD who speaks as God, the LORD who stood above Jacob’s ladder, the angel who says “I am the God of Bethel,” and the man who wrestles Jacob at Peniel, read by many Reformed interpreters as the Son before His incarnation (John 1:18; 1:51), and the Shepherd and redeeming angel of Jacob’s last blessing, with the Shepherd, the Stone of Israel as a suggestive echo, and the angel of the LORD in the burning bush who names himself I AM, the name Jesus takes in “before Abraham was, I am” (John 8:58), and the angel who bears God’s name, “my name is in him” (Exod 23:20–21; Jude 5; John 5:43), and “Please show me your glory,” with the Word made flesh, full of grace and truth (Exod 33:18; 34:6; John 1:14, 18), and the cloud by day and fire by night over the tabernacle, a suggestive echo of Christ the light of the world and the Lamb who guides his people (Exod 40:36–38; John 8:12; Rev 7:15–17)."
     },
     {
       "id": "judgment-rescue",
@@ -118,7 +118,8 @@
     "exodus-covenant-blood": "The Book of the Covenant & the blood of the covenant (Exod 22–24)",
     "exodus-tabernacle": "The tabernacle: God dwelling with his people (Exod 25–27)",
     "exodus-priesthood": "The priests, the offerings & the incense (Exod 28–30)",
-    "exodus-calf-glory": "The golden calf, the mediator & the glory (Exod 31–34)"
+    "exodus-calf-glory": "The golden calf, the mediator & the glory (Exod 31–34)",
+    "exodus-finished-glory": "The tabernacle finished and filled with glory (Exod 35–40)"
   },
   "confidence": {
     "explicit": {
@@ -7177,6 +7178,284 @@
           "cite": "2 Corinthians 3:18"
         }
       ]
+    },
+    {
+      "id": "freewill-offerings-willing-hearts",
+      "title": "Freewill offerings from willing hearts, “much more than enough,” and the grace of the Lord Jesus",
+      "summary": "Moses tells the people, “Whoever is of a generous heart, let him bring the Lord’s contribution,” and they came, “everyone whose heart stirred him, and everyone whose spirit moved him.” They kept bringing “freewill offerings every morning,” until the craftsmen said to Moses, “The people bring much more than enough for doing the work that the Lord has commanded us to do,” and the camp was told, “Let no man or woman do anything more for the contribution for the sanctuary.” Paul holds up the same spirit in the churches of Macedonia: “they gave according to their means, as I can testify, and beyond their means, of their own accord,” and he teaches, “Each one must give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver.”",
+      "leadsToChrist": "Every willing gift in the church flows from Christ’s own: “For you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sake he became poor, so that you by his poverty might become rich” (2 Corinthians 8:9).",
+      "otRefs": "Exod 35:4–29; 36:2–7",
+      "otNote": "The people bring much more than enough for doing the work that the Lord has commanded us to do.",
+      "ntRefs": "2 Cor 8:1–5, 9; 9:6–8",
+      "ntNote": "Each one must give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver.",
+      "confidence": "strong",
+      "confidenceNote": "Paul does not quote Exodus here. The ESV cross-references Exodus 36:5 to 2 Corinthians 8:2–3 as a parallel (in brackets), and the likeness is plain: God’s people giving of their own accord, past what was asked, for his dwelling and his people. It is a pattern of grace rather than a type of Christ, so it is a Strong reading, not Explicit.",
+      "threads": [
+        "eden"
+      ],
+      "era": "exodus-finished-glory",
+      "canon": "Exodus 35",
+      "order": 346,
+      "mapLabel": "Freewill offerings, more than enough",
+      "otShort": "Exod 35:21; 36:5",
+      "ntShort": "2 Cor 8:3; 9:7",
+      "notes": [
+        "The willing spirit is itself given by God: the craftsmen were those “in whose mind the Lord had put skill” (Exodus 36:2).",
+        "Paul shows where such giving starts: “they gave themselves first to the Lord” (2 Corinthians 8:5)."
+      ],
+      "quotes": [
+        {
+          "text": "The people bring much more than enough for doing the work that the Lord has commanded us to do.",
+          "cite": "Exodus 36:5"
+        },
+        {
+          "text": "Each one must give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver.",
+          "cite": "2 Corinthians 9:7"
+        },
+        {
+          "text": "For you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sake he became poor, so that you by his poverty might become rich.",
+          "cite": "2 Corinthians 8:9"
+        }
+      ]
+    },
+    {
+      "id": "ransom-silver-bases-of-sanctuary",
+      "title": "The ransom silver cast into the bases of the sanctuary and of the veil",
+      "summary": "The atonement silver of Exodus 30 is finally counted: “a beka a head (that is, half a shekel, by the shekel of the sanctuary), for everyone who was listed in the records, from twenty years old and upward, for 603,550 men.” Then “the hundred talents of silver were for casting the bases of the sanctuary and the bases of the veil.” The ransom of the people lay under the walls of God’s dwelling and under the very curtain that screened the Most Holy Place. Peter says that “you were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ.” Paul says, “no one can lay a foundation other than that which is laid, which is Jesus Christ,” and Hebrews says Christ opened “the new and living way that he opened for us through the curtain, that is, through his flesh.”",
+      "otRefs": "Exod 38:25–28; 30:11–16",
+      "otNote": "The hundred talents of silver were for casting the bases of the sanctuary and the bases of the veil.",
+      "ntRefs": "1 Pet 1:18–19; 1 Cor 3:11; Heb 10:19–20",
+      "ntNote": "You were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the ransom silver: the half-shekel is “a ransom for his life” in Exodus 30:12, and here it is cast into the bases under the sanctuary and the veil. No New Testament text mentions Exodus 38:25–27; Peter’s contrast between silver or gold and the blood of Christ is the only echo, so this is Suggestive and drawn dashed.",
+      "threads": [
+        "sacrifice",
+        "eden"
+      ],
+      "era": "exodus-finished-glory",
+      "canon": "Exodus 38",
+      "order": 347,
+      "mapLabel": "Ransom silver under the sanctuary",
+      "otShort": "Exod 38:25–27",
+      "ntShort": "1 Pet 1:18–19; 1 Cor 3:11",
+      "notes": [
+        "The sum, 603,550 men at a half-shekel each, is the whole congregation counted as ransomed; the ESV cross-references Exodus 38:26 to Numbers 1:46.",
+        "The ransom is first mapped at “A ransom for his life” (Exod 30:11–16); this entry adds where the silver went."
+      ],
+      "quotes": [
+        {
+          "text": "The hundred talents of silver were for casting the bases of the sanctuary and the bases of the veil.",
+          "cite": "Exodus 38:27"
+        },
+        {
+          "text": "You were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ.",
+          "cite": "1 Peter 1:18–19"
+        },
+        {
+          "text": "For no one can lay a foundation other than that which is laid, which is Jesus Christ.",
+          "cite": "1 Corinthians 3:11"
+        }
+      ]
+    },
+    {
+      "id": "as-the-lord-commanded-moses-finished",
+      "title": "“As the Lord had commanded Moses”: the work finished, seen and blessed",
+      "summary": "Again and again the last chapters say it: “the people of Israel did according to all that the Lord had commanded Moses; so they did” (Exodus 39:32), and of Moses himself, “This Moses did; according to all that the Lord commanded him, so he did” (Exodus 40:16). “Thus all the work of the tabernacle of the tent of meeting was finished,” and “Moses saw all the work, and behold, they had done it; as the Lord had commanded, so had they done it. Then Moses blessed them.” “So Moses finished the work” (Exodus 40:33). The words are heard again from creation: “God saw everything that he had made, and behold, it was very good,” “on the seventh day God finished his work,” and “God blessed the seventh day.” Hebrews says, “Now Moses was faithful in all God’s house as a servant, to testify to the things that were to be spoken later, but Christ is faithful over God’s house as a son.” Jesus prays, “I glorified you on earth, having accomplished the work that you gave me to do,” and from the cross says, “It is finished.”",
+      "otRefs": "Exod 39:32, 42–43; 40:16, 33; Gen 1:31–2:3",
+      "otNote": "And Moses saw all the work, and behold, they had done it; as the Lord had commanded, so had they done it. Then Moses blessed them.",
+      "ntRefs": "Heb 3:1–6; John 17:4; John 19:30",
+      "ntNote": "Now Moses was faithful in all God’s house as a servant, to testify to the things that were to be spoken later, but Christ is faithful over God’s house as a son.",
+      "confidence": "strong",
+      "confidenceNote": "Hebrews 3:2 and 3:5 name Moses’ faithfulness “in all God’s house” (from Numbers 12:7) and set Christ over that house as a Son, and the ESV cross-references Exodus 40:33 to those verses (in brackets). Hebrews 3:5 says Moses’ faithfulness was “to testify to the things that were to be spoken later,” which supports reading his finished work as a pointer to Christ’s. The link to creation and to “It is finished” is drawn from the wording; no New Testament text ties Exodus 39:43 to John 19:30, so that part is only suggestive. The 1689 Confession (22.1) is why such exactness matters: the way of worship God accepts is “instituted by himself, and so limited by his own revealed will.”",
+      "threads": [
+        "sabbath",
+        "word-light"
+      ],
+      "era": "exodus-finished-glory",
+      "canon": "Exodus 39",
+      "order": 348,
+      "mapLabel": "As the Lord commanded Moses",
+      "otShort": "Exod 39:32, 43; 40:33",
+      "ntShort": "Heb 3:5–6; John 19:30",
+      "notes": [
+        "Many readers hear creation in these chapters: both stories move through seeing, finishing and blessing (Exodus 39:43; Genesis 1:31; 2:1–3). The Bible never says so outright, so treat it as an echo.",
+        "The refrain “as the Lord had commanded” answers the pattern shown on the mountain (Exodus 25:9, 40), mapped earlier in this book. Moses’ faithful servant-calling is first mapped at “Moses sent: faithful as a servant, Christ as a Son” (Exod 3–4)."
+      ],
+      "quotes": [
+        {
+          "text": "And Moses saw all the work, and behold, they had done it; as the Lord had commanded, so had they done it. Then Moses blessed them.",
+          "cite": "Exodus 39:43"
+        },
+        {
+          "text": "And on the seventh day God finished his work that he had done, and he rested on the seventh day from all his work that he had done. So God blessed the seventh day and made it holy.",
+          "cite": "Genesis 2:2–3"
+        },
+        {
+          "text": "Now Moses was faithful in all God’s house as a servant, to testify to the things that were to be spoken later, but Christ is faithful over God’s house as a son.",
+          "cite": "Hebrews 3:5–6"
+        },
+        {
+          "text": "I glorified you on earth, having accomplished the work that you gave me to do.",
+          "cite": "John 17:4"
+        },
+        {
+          "text": "When Jesus had received the sour wine, he said, “It is finished,” and he bowed his head and gave up his spirit.",
+          "cite": "John 19:30"
+        }
+      ]
+    },
+    {
+      "id": "aaron-perpetual-priesthood",
+      "title": "Washed, clothed and anointed: Aaron’s “perpetual priesthood” and the priest who “continues forever”",
+      "summary": "Moses is told, “Then you shall bring Aaron and his sons to the entrance of the tent of meeting and shall wash them with water and put on Aaron the holy garments. And you shall anoint him and consecrate him, that he may serve me as priest.” The anointing of his sons “shall admit them to a perpetual priesthood throughout their generations.” Hebrews sets the Levitical line beside Christ: “The former priests were many in number, because they were prevented by death from continuing in office, but he holds his priesthood permanently, because he continues forever. Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.”",
+      "otRefs": "Exod 40:12–15; 29:9",
+      "otNote": "And their anointing shall admit them to a perpetual priesthood throughout their generations.",
+      "ntRefs": "Heb 7:11–12, 23–25",
+      "ntNote": "The former priests were many in number, because they were prevented by death from continuing in office, but he holds his priesthood permanently, because he continues forever.",
+      "confidence": "strong",
+      "confidenceNote": "Hebrews 7 sets the Levitical priests, who died, beside Christ, who “continues forever,” and says that a change in the priesthood means a change in the law (Hebrews 7:11–12). Hebrews does not quote the word “perpetual” from Exodus 40:15, so the link to this verse is a Strong reading. The call, garments, consecration and oil are mapped in Exodus 28–30; this entry adds the priesthood meant to last, and its end in Christ.",
+      "threads": [
+        "priest-king"
+      ],
+      "era": "exodus-finished-glory",
+      "canon": "Exodus 40",
+      "order": 349,
+      "mapLabel": "Aaron’s perpetual priesthood",
+      "otShort": "Exod 40:12–15",
+      "ntShort": "Heb 7:23–25",
+      "notes": [
+        "Exodus 29:9 already says that “the priesthood shall be theirs by a statute forever.” Hebrews answers that the Levitical priests were prevented by death, and that “there is a change in the priesthood” to one after the order of Melchizedek (Hebrews 7:11–12)."
+      ],
+      "quotes": [
+        {
+          "text": "And their anointing shall admit them to a perpetual priesthood throughout their generations.",
+          "cite": "Exodus 40:15"
+        },
+        {
+          "text": "The former priests were many in number, because they were prevented by death from continuing in office, but he holds his priesthood permanently, because he continues forever.",
+          "cite": "Hebrews 7:23–24"
+        }
+      ]
+    },
+    {
+      "id": "tabernacle-raised-first-day-first-month",
+      "title": "The tabernacle raised on the first day of the first month, and the temple of his body raised up",
+      "summary": "The LORD says, “On the first day of the first month you shall erect the tabernacle of the tent of meeting,” and so it was: “In the first month in the second year, on the first day of the month, the tabernacle was erected.” That month was the Passover month, “the beginning of months” (Exodus 12:2), and God had said he brought Israel out of Egypt “that I might dwell among them” (Exodus 29:46). Jesus says, “Destroy this temple, and in three days I will raise it up,” and John explains, “he was speaking about the temple of his body.” His tomb was found empty “on the first day of the week” (John 20:1), and from the throne comes the word, “Behold, I am making all things new” (Revelation 21:5).",
+      "leadsToChrist": "The raised tabernacle finds its meaning in Christ’s own body: “he was speaking about the temple of his body” (John 2:21), and “in him the whole fullness of deity dwells bodily” (Colossians 2:9).",
+      "otRefs": "Exod 40:1–2, 17; 12:2; 29:46",
+      "otNote": "In the first month in the second year, on the first day of the month, the tabernacle was erected.",
+      "ntRefs": "John 2:19–22; John 20:1; Rev 21:1–5",
+      "ntNote": "But he was speaking about the temple of his body.",
+      "confidence": "suggestive",
+      "confidenceNote": "The hook is the wording and the timing: “first day,” “erected” and “raise it up.” No New Testament text mentions Exodus 40:2 or 40:17. The link from the first month to the Passover is grounded in Exodus 12:2 and 29:46, but tying the date to the day of the resurrection is a resemblance, not a stated type, so this is Suggestive and drawn dashed.",
+      "threads": [
+        "death-undone",
+        "word-light"
+      ],
+      "era": "exodus-finished-glory",
+      "canon": "Exodus 40",
+      "order": 350,
+      "mapLabel": "Raised on the first day of the first month",
+      "otShort": "Exod 40:2, 17",
+      "ntShort": "John 2:19–21; 20:1",
+      "notes": [
+        "The ESV cross-references Exodus 40:2 to Exodus 12:2 and 13:4 (in brackets): the dwelling goes up in the month that began with redemption."
+      ],
+      "quotes": [
+        {
+          "text": "In the first month in the second year, on the first day of the month, the tabernacle was erected.",
+          "cite": "Exodus 40:17"
+        },
+        {
+          "text": "But he was speaking about the temple of his body.",
+          "cite": "John 2:21"
+        },
+        {
+          "text": "And he who was seated on the throne said, “Behold, I am making all things new.”",
+          "cite": "Revelation 21:5"
+        }
+      ]
+    },
+    {
+      "id": "glory-fills-tabernacle-moses-cannot-enter",
+      "title": "The glory of the Lord fills the tabernacle, and in Christ “the whole fullness of deity dwells bodily”",
+      "summary": "Exodus ends with God come down to dwell: “Then the cloud covered the tent of meeting, and the glory of the Lord filled the tabernacle. And Moses was not able to enter the tent of meeting because the cloud settled on it, and the glory of the Lord filled the tabernacle.” John says, “the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth,” and Paul says, “in him the whole fullness of deity dwells bodily.” Where Moses could not enter, believers now “have confidence to enter the holy places by the blood of Jesus.” At the end of the Bible, “I saw no temple in the city, for its temple is the Lord God the Almighty and the Lamb,” and “the glory of God gives it light, and its lamp is the Lamb.”",
+      "otRefs": "Exod 40:34–35",
+      "otNote": "Then the cloud covered the tent of meeting, and the glory of the Lord filled the tabernacle.",
+      "ntRefs": "John 1:14; Col 2:9; Heb 10:19–20; Rev 15:8; Rev 21:22–23",
+      "ntNote": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
+      "confidence": "strong",
+      "confidenceNote": "No New Testament text quotes Exodus 40:34–35, but Revelation 15:8, where the sanctuary is “filled with smoke from the glory of God and from his power, and no one could enter,” plainly echoes it (the ESV cross-references Exodus 40:34 to it, in brackets), and John’s “dwelt among us” and “we have seen his glory” (John 1:14) use the tent’s own words. Reading the tabernacle as pointing to Christ is the Reformed reading, so this is Strong. It does not repeat the earlier link at “Let them make me a sanctuary” (Exod 25:8) but adds the arrival of the glory.",
+      "threads": [
+        "word-light",
+        "eden"
+      ],
+      "era": "exodus-finished-glory",
+      "canon": "Exodus 40",
+      "order": 351,
+      "mapLabel": "The glory fills the tabernacle",
+      "otShort": "Exod 40:34–35",
+      "ntShort": "John 1:14; Col 2:9",
+      "notes": [
+        "The same glory filled Solomon’s temple: “a cloud filled the house of the Lord, so that the priests could not stand to minister because of the cloud, for the glory of the Lord filled the house of the Lord” (1 Kings 8:10–11).",
+        "That Moses could not enter fits Hebrews 9:8: “the way into the holy places is not yet opened as long as the first section is still standing.”"
+      ],
+      "quotes": [
+        {
+          "text": "Then the cloud covered the tent of meeting, and the glory of the Lord filled the tabernacle. And Moses was not able to enter the tent of meeting because the cloud settled on it, and the glory of the Lord filled the tabernacle.",
+          "cite": "Exodus 40:34–35"
+        },
+        {
+          "text": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
+          "cite": "John 1:14"
+        },
+        {
+          "text": "For in him the whole fullness of deity dwells bodily",
+          "cite": "Colossians 2:9"
+        },
+        {
+          "text": "And I saw no temple in the city, for its temple is the Lord God the Almighty and the Lamb. And the city has no need of sun or moon to shine on it, for the glory of God gives it light, and its lamp is the Lamb.",
+          "cite": "Revelation 21:22–23"
+        }
+      ]
+    },
+    {
+      "id": "cloud-fire-guides-all-journeys",
+      "title": "The cloud by day and fire by night over the tabernacle, guiding “throughout all their journeys”",
+      "summary": "The book ends with Israel led by the presence it has built a dwelling for: “Throughout all their journeys, whenever the cloud was taken up from over the tabernacle, the people of Israel would set out. But if the cloud was not taken up, then they did not set out till the day that it was taken up.” “The cloud of the Lord was on the tabernacle by day, and fire was in it by night, in the sight of all the house of Israel throughout all their journeys.” Jesus says, “I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.” And at the end of the road the redeemed are told that God “will shelter them with his presence,” and “the Lamb in the midst of the throne will be their shepherd, and he will guide them to springs of living water.”",
+      "otRefs": "Exod 40:36–38",
+      "otNote": "For the cloud of the Lord was on the tabernacle by day, and fire was in it by night, in the sight of all the house of Israel throughout all their journeys.",
+      "ntRefs": "John 8:12; Rev 7:15–17",
+      "ntNote": "I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.",
+      "confidence": "suggestive",
+      "confidenceNote": "The pillar of cloud and fire is already traced at “Baptized into Moses in the cloud and in the sea” (Exod 13–14), where Paul himself makes the link. The new point here is the cloud resting on the finished tabernacle and leading Israel at every stage. No New Testament text quotes Exodus 40:36–38. The links to Jesus the light of the world and to the Lamb who shelters and guides rest on shared images, so this is Suggestive and drawn dashed.",
+      "threads": [
+        "christophany",
+        "word-light"
+      ],
+      "era": "exodus-finished-glory",
+      "canon": "Exodus 40",
+      "order": 352,
+      "mapLabel": "Cloud and fire over the tabernacle",
+      "otShort": "Exod 40:36–38",
+      "ntShort": "John 8:12; Rev 7:15–17",
+      "notes": [
+        "The verb in Revelation 7:15, “will shelter them with his presence,” is skēnōsei, “will tabernacle over them,” from the same word family as “dwelt among us” in John 1:14."
+      ],
+      "quotes": [
+        {
+          "text": "For the cloud of the Lord was on the tabernacle by day, and fire was in it by night, in the sight of all the house of Israel throughout all their journeys.",
+          "cite": "Exodus 40:38"
+        },
+        {
+          "text": "Again Jesus spoke to them, saying, “I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.”",
+          "cite": "John 8:12"
+        },
+        {
+          "text": "For the Lamb in the midst of the throne will be their shepherd, and he will guide them to springs of living water, and God will wipe away every tear from their eyes.",
+          "cite": "Revelation 7:17"
+        }
+      ]
     }
   ],
   "storyEdges": [
@@ -8215,6 +8494,37 @@
     {
       "from": "show-me-your-glory-grace-and-truth",
       "to": "moses-face-shone-veil"
+    },
+    {
+      "from": "moses-face-shone-veil",
+      "to": "freewill-offerings-willing-hearts"
+    },
+    {
+      "from": "freewill-offerings-willing-hearts",
+      "to": "ransom-silver-bases-of-sanctuary",
+      "dashed": true
+    },
+    {
+      "from": "ransom-silver-bases-of-sanctuary",
+      "to": "as-the-lord-commanded-moses-finished"
+    },
+    {
+      "from": "as-the-lord-commanded-moses-finished",
+      "to": "aaron-perpetual-priesthood"
+    },
+    {
+      "from": "aaron-perpetual-priesthood",
+      "to": "tabernacle-raised-first-day-first-month",
+      "dashed": true
+    },
+    {
+      "from": "tabernacle-raised-first-day-first-month",
+      "to": "glory-fills-tabernacle-moses-cannot-enter"
+    },
+    {
+      "from": "glory-fills-tabernacle-moses-cannot-enter",
+      "to": "cloud-fire-guides-all-journeys",
+      "dashed": true
     }
   ],
   "overviewNodes": [
@@ -8387,6 +8697,11 @@
       "id": "ov-exodus-calf",
       "label": "The golden calf, the mediator & the glory",
       "detail": "Exod 31–34; Eph 2:22; Heb 4:9; 2 Cor 3:3; 1 Cor 10:7; Gal 3:13; Heb 13:13; Rom 9:15; John 1:14; 2 Cor 3:18"
+    },
+    {
+      "id": "ov-exodus-finished",
+      "label": "The tabernacle finished and filled with glory",
+      "detail": "Exod 35–40; 2 Cor 8:9; 1 Pet 1:18; Heb 3:5; Heb 7:24; John 2:21; John 1:14; Col 2:9; John 8:12; Rev 7:17"
     }
   ],
   "overviewEdges": [
@@ -8564,7 +8879,12 @@
       "from": "ov-exodus-priesthood",
       "to": "ov-exodus-calf",
       "label": "exodus"
+    },
+    {
+      "from": "ov-exodus-calf",
+      "to": "ov-exodus-finished",
+      "label": "exodus"
     }
   ],
-  "patternCount": 206
+  "patternCount": 213
 }

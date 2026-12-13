@@ -176,16 +176,17 @@
   "exodus-covenant-blood": "El libro de la alianza y la sangre de la alianza (Éx 22–24)",
   "exodus-tabernacle": "El tabernáculo: Dios habita con su pueblo (Éx 25–27)",
   "exodus-priesthood": "Los sacerdotes, las ofrendas y el incienso (Éx 28–30)",
-  "exodus-calf-glory": "El becerro de oro, el mediador y la gloria (Éx 31–34)"
+  "exodus-calf-glory": "El becerro de oro, el mediador y la gloria (Éx 31–34)",
+  "exodus-finished-glory": "El tabernáculo acabado y lleno de gloria (Éx 35–40)"
  },
  "threads": {
   "word-light": {
    "label": "Verbo y luz / nueva creación",
-   "traces": "El Verbo y la luz de la creación, cumplidos en Cristo, y el diluvio como nueva creación. En la plaga de las tinieblas, Israel tenía luz en sus habitaciones (Éxodo 10:23), y la nube, la gloria y la voz en el monte, del Sinaí a la transfiguración (Éx 24:15–16; Mt 17:5), y el candelero de oro, con Cristo la luz del mundo y el Cordero que es la lumbrera de la nueva Jerusalén (Éx 25:31–37; Jn 8:12; Ap 1:12; 21:23), y el rostro resplandeciente de Moisés, con la gloria de Dios en la faz de Jesucristo (Éx 34:29; 2 Co 3:18; 4:6)."
+   "traces": "El Verbo y la luz de la creación, cumplidos en Cristo, y el diluvio como nueva creación. En la plaga de las tinieblas, Israel tenía luz en sus habitaciones (Éxodo 10:23), y la nube, la gloria y la voz en el monte, del Sinaí a la transfiguración (Éx 24:15–16; Mt 17:5), y el candelero de oro, con Cristo la luz del mundo y el Cordero que es la lumbrera de la nueva Jerusalén (Éx 25:31–37; Jn 8:12; Ap 1:12; 21:23), y el rostro resplandeciente de Moisés, con la gloria de Dios en la faz de Jesucristo (Éx 34:29; 2 Co 3:18; 4:6), y la gloria de Jehová que llena el tabernáculo, con el Verbo que habitó entre nosotros y en quien habita toda la plenitud de la divinidad corporalmente (Éx 40:34–35; Jn 1:14; Col 2:9)."
   },
   "sabbath": {
    "label": "Reposo del sábado",
-   "traces": "El reposo del séptimo día, el nombre de Noé y el reposo que da Cristo, y el sábado como señal del pacto de que Jehová santifica a su pueblo, una sombra cuyo cuerpo es de Cristo (Éx 31:13; Heb 4:9–10; Col 2:16–17)."
+   "traces": "El reposo del séptimo día, el nombre de Noé y el reposo que da Cristo, y el sábado como señal del pacto de que Jehová santifica a su pueblo, una sombra cuyo cuerpo es de Cristo (Éx 31:13; Heb 4:9–10; Col 2:16–17), y la obra acabada como Jehová mandó, vista y bendecida por Moisés, junto al Hijo que acabó la obra que se le dio (Éx 39:32, 43; Heb 3:5–6; Jn 17:4; 19:30)."
   },
   "adam": {
    "label": "Adán / El postrer Adán",
@@ -209,11 +210,11 @@
   },
   "eden": {
    "label": "Edén / acceso al templo",
-   "traces": "El árbol de la vida, los querubines, el velo, la escala de Jacob como puerta del cielo y la puerta de las ovejas, y el camino nuevo y vivo, y el santuario donde Dios habita en medio de su pueblo, cumplido en el Verbo que “habitó entre nosotros” (Éx 25:8; Jn 1:14; Ap 21:3), el modelo mostrado en el monte, bosquejo y sombra de las cosas celestiales (Éx 25:40; Heb 8:5), el velo del Lugar Santísimo y el camino nuevo y vivo por el velo (Éx 26:31–33; Mt 27:51; Heb 10:20), el pan de la proposición, con uno mayor que el templo (Éx 25:30; Mt 12:4, 6), y la puerta del atrio, eco sugerente de “Yo soy la puerta” (Éx 27:16; Jn 10:9), Bezaleel lleno del espíritu de Dios para hacer el tabernáculo, eco sugerente de la iglesia edificada para morada de Dios en Espíritu (Éx 31:3; Ef 2:22), y el tabernáculo del testimonio fuera del campo, eco sugerente de “salgamos pues á él fuera del real” (Éx 33:7; Heb 13:13)."
+   "traces": "El árbol de la vida, los querubines, el velo, la escala de Jacob como puerta del cielo y la puerta de las ovejas, y el camino nuevo y vivo, y el santuario donde Dios habita en medio de su pueblo, cumplido en el Verbo que “habitó entre nosotros” (Éx 25:8; Jn 1:14; Ap 21:3), el modelo mostrado en el monte, bosquejo y sombra de las cosas celestiales (Éx 25:40; Heb 8:5), el velo del Lugar Santísimo y el camino nuevo y vivo por el velo (Éx 26:31–33; Mt 27:51; Heb 10:20), el pan de la proposición, con uno mayor que el templo (Éx 25:30; Mt 12:4, 6), y la puerta del atrio, eco sugerente de “Yo soy la puerta” (Éx 27:16; Jn 10:9), Bezaleel lleno del espíritu de Dios para hacer el tabernáculo, eco sugerente de la iglesia edificada para morada de Dios en Espíritu (Éx 31:3; Ef 2:22), y el tabernáculo del testimonio fuera del campo, eco sugerente de “salgamos pues á él fuera del real” (Éx 33:7; Heb 13:13), las ofrendas voluntarias para la morada, “mucho más de lo que es menester”, junto a la gracia del Señor Jesús que se hizo pobre (Éx 35:21; 36:5; 2 Co 8:1–9), y la plata del rescate fundida en las basas del santuario y del velo, eco sugerente de la sangre de Cristo y del fundamento puesto (Éx 38:27; 1 Ped 1:18–19; 1 Co 3:11)."
   },
   "death-undone": {
    "label": "La muerte deshecha",
-   "traces": "Enoc llevado sin ver la muerte, su profecía de la venida del Señor, una imagen sugerente de los santos arrebatados, e Isaac recibido de entre los muertos en figura, y las primicias de la cosecha, con Cristo primicias de los que durmieron (Éx 23:16, 19; 1 Co 15:20)."
+   "traces": "Enoc llevado sin ver la muerte, su profecía de la venida del Señor, una imagen sugerente de los santos arrebatados, e Isaac recibido de entre los muertos en figura, y las primicias de la cosecha, con Cristo primicias de los que durmieron (Éx 23:16, 19; 1 Co 15:20), y el tabernáculo erigido el primer día del primer mes, eco sugerente del templo de su cuerpo levantado (Éx 40:17; Jn 2:19–22)."
   },
   "flood": {
    "label": "Diluvio / arca / bautismo",
@@ -225,7 +226,7 @@
   },
   "priest-king": {
    "label": "Rey-sacerdote / Melquisedec",
-   "traces": "Melquisedec, rey de justicia y de paz, sacerdote para siempre, cumplido en Cristo (Sal 110; Heb 7), y Jehová que reinará por los siglos de los siglos (Éx 15:18; Ap 11:15), y las manos de Moisés sostenidas por Israel en la batalla, figura sugerente de la intercesión de Cristo (Éx 17:11; Heb 7:25), y el reino de sacerdotes y gente santa hecho tal por la sangre de Cristo (Éx 19:6; 1 Ped 2:9; Ap 1:6), y “el príncipe de tu pueblo”, con Jesús como el gran sumo sacerdote (Éx 22:28; Hch 23:5; Heb 4:14), el verdadero tabernáculo donde Cristo ministra (Éx 25:40; Heb 8:2), y el trono de la gracia, eco sugerente de la cubierta donde Dios se encuentra con su pueblo (Éx 25:22; Heb 4:16), Aarón llamado de Dios, como Cristo fue designado (Éx 28:1; Heb 5:4–6), los nombres de Israel sobre los hombros y el corazón del sumo sacerdote (Éx 28:12, 29; Heb 9:24), “Santidad á Jehová”, el sumo sacerdote que lleva el pecado de las cosas santas (Éx 28:36–38; Heb 9:28), la consagración de los sacerdotes, eco sugerente de “por ellos yo me santifico á mí mismo” (Éx 29:7; Jn 17:19), el altar del incienso y las oraciones de los santos (Éx 30:6–8; Ap 8:3–4; Heb 7:25), la fuente de bronce, eco sugerente de “lavados los cuerpos con agua limpia” (Éx 30:19–21; Heb 10:22), y el aceite de la santa unción, con Jesús el Ungido (Éx 30:25; Lc 4:18; Hch 10:38), y la súplica de Moisés “ráeme de tu libro”, junto a Cristo que fue hecho maldición por nosotros y es nuestro abogado (Éx 32:32; Gál 3:13; 1 Jn 2:1–2)."
+   "traces": "Melquisedec, rey de justicia y de paz, sacerdote para siempre, cumplido en Cristo (Sal 110; Heb 7), y Jehová que reinará por los siglos de los siglos (Éx 15:18; Ap 11:15), y las manos de Moisés sostenidas por Israel en la batalla, figura sugerente de la intercesión de Cristo (Éx 17:11; Heb 7:25), y el reino de sacerdotes y gente santa hecho tal por la sangre de Cristo (Éx 19:6; 1 Ped 2:9; Ap 1:6), y “el príncipe de tu pueblo”, con Jesús como el gran sumo sacerdote (Éx 22:28; Hch 23:5; Heb 4:14), el verdadero tabernáculo donde Cristo ministra (Éx 25:40; Heb 8:2), y el trono de la gracia, eco sugerente de la cubierta donde Dios se encuentra con su pueblo (Éx 25:22; Heb 4:16), Aarón llamado de Dios, como Cristo fue designado (Éx 28:1; Heb 5:4–6), los nombres de Israel sobre los hombros y el corazón del sumo sacerdote (Éx 28:12, 29; Heb 9:24), “Santidad á Jehová”, el sumo sacerdote que lleva el pecado de las cosas santas (Éx 28:36–38; Heb 9:28), la consagración de los sacerdotes, eco sugerente de “por ellos yo me santifico á mí mismo” (Éx 29:7; Jn 17:19), el altar del incienso y las oraciones de los santos (Éx 30:6–8; Ap 8:3–4; Heb 7:25), la fuente de bronce, eco sugerente de “lavados los cuerpos con agua limpia” (Éx 30:19–21; Heb 10:22), y el aceite de la santa unción, con Jesús el Ungido (Éx 30:25; Lc 4:18; Hch 10:38), y la súplica de Moisés “ráeme de tu libro”, junto a Cristo que fue hecho maldición por nosotros y es nuestro abogado (Éx 32:32; Gál 3:13; 1 Jn 2:1–2), y el “sacerdocio perpetuo” de Aarón, junto al sacerdote que tiene un sacerdocio inmutable porque permanece para siempre (Éx 40:15; Heb 7:24)."
   },
   "justification": {
    "label": "Justicia por la fe",
@@ -233,7 +234,7 @@
   },
   "christophany": {
    "label": "El ángel de Jehová",
-   "traces": "El ángel de Jehová que habla como Dios, Jehová que estaba en lo alto de la escala de Jacob, el ángel que dice “Yo soy el Dios de Beth-el”, y el varón que lucha con Jacob en Peniel, leídos por muchos intérpretes reformados como el Hijo antes de su encarnación (Jn 1:18; 1:51), y el Pastor y el ángel redentor de la última bendición de Jacob, con el Pastor y la Piedra de Israel como eco sugerente, y el ángel de Jehová en la zarza ardiente que se nombra a sí mismo YO SOY, el nombre que Jesús toma en “antes que Abraham fuese, yo soy” (Jn 8:58), y el Ángel que lleva el nombre de Dios, “mi nombre está en él” (Éx 23:20–21; Jud 5; Jn 5:43), y “Ruégote que me muestres tu gloria”, con el Verbo hecho carne, lleno de gracia y de verdad (Éx 33:18; 34:6; Jn 1:14, 18)."
+   "traces": "El ángel de Jehová que habla como Dios, Jehová que estaba en lo alto de la escala de Jacob, el ángel que dice “Yo soy el Dios de Beth-el”, y el varón que lucha con Jacob en Peniel, leídos por muchos intérpretes reformados como el Hijo antes de su encarnación (Jn 1:18; 1:51), y el Pastor y el ángel redentor de la última bendición de Jacob, con el Pastor y la Piedra de Israel como eco sugerente, y el ángel de Jehová en la zarza ardiente que se nombra a sí mismo YO SOY, el nombre que Jesús toma en “antes que Abraham fuese, yo soy” (Jn 8:58), y el Ángel que lleva el nombre de Dios, “mi nombre está en él” (Éx 23:20–21; Jud 5; Jn 5:43), y “Ruégote que me muestres tu gloria”, con el Verbo hecho carne, lleno de gracia y de verdad (Éx 33:18; 34:6; Jn 1:14, 18), y la nube de día y el fuego de noche sobre el tabernáculo, eco sugerente de Cristo, la luz del mundo, y del Cordero que guía a su pueblo (Éx 40:36–38; Jn 8:12; Ap 7:15–17)."
   },
   "judgment-rescue": {
    "label": "Juicio y rescate",
@@ -380,6 +381,10 @@
   "ov-exodus-calf": {
    "label": "El becerro de oro, el mediador y la gloria",
    "detail": "Éx 31–34; Ef 2:22; Heb 4:9; 2 Co 3:3; 1 Co 10:7; Gál 3:13; Heb 13:13; Ro 9:15; Jn 1:14; 2 Co 3:18"
+  },
+  "ov-exodus-finished": {
+   "label": "El tabernáculo acabado y lleno de gloria",
+   "detail": "Éx 35–40; 2 Co 8:9; 1 Ped 1:18; Heb 3:5; Heb 7:24; Jn 2:21; Jn 1:14; Col 2:9; Jn 8:12; Ap 7:17"
   }
  },
  "edgeLabels": {
@@ -3986,13 +3991,133 @@
     "“Empero los sentidos de ellos se embotaron; porque hasta el día de hoy les queda el mismo velo no descubierto en la lección del antiguo testamento, el cual por Cristo es quitado.”",
     "“Por tanto, nosotros todos, mirando á cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma semejanza, como por el Espíritu del Señor.”"
    ]
+  },
+  "freewill-offerings-willing-hearts": {
+   "title": "Ofrendas voluntarias de corazones dispuestos, “mucho más de lo que es menester”, y la gracia del Señor Jesús",
+   "mapLabel": "Ofrendas voluntarias, más que suficiente",
+   "summary": "Moisés dice al pueblo: “todo liberal de corazón la traerá á Jehová”, y vino “todo varón á quien su corazón estimuló, y todo aquel á quien su espíritu le dió voluntad”. Le traían aún “ofrenda voluntaria cada mañana”, hasta que los artífices dijeron a Moisés: “El pueblo trae mucho más de lo que es menester para la atención de hacer la obra que Jehová ha mandado que se haga”, y se pregonó por el campo: “Ningún hombre ni mujer haga más obra para ofrecer para el santuario”. Pablo pone el mismo espíritu en las iglesias de Macedonia: “de su grado han dado conforme á sus fuerzas, yo testifico, y aun sobre sus fuerzas”, y enseña: “Cada uno dé como propuso en su corazón: no con tristeza, ó por necesidad; porque Dios ama el dador alegre”.",
+   "leadsToChrist": "Toda ofrenda voluntaria en la iglesia fluye de la de Cristo: “Porque ya sabéis la gracia de nuestro Señor Jesucristo, que por amor de vosotros se hizo pobre, siendo rico; para que vosotros con su pobreza fueseis enriquecidos” (2 Corintios 8:9).",
+   "otNote": "Y hablaron á Moisés, diciendo: El pueblo trae mucho más de lo que es menester para la atención de hacer la obra que Jehová ha mandado que se haga.",
+   "ntNote": "Cada uno dé como propuso en su corazón: no con tristeza, ó por necesidad; porque Dios ama el dador alegre.",
+   "confidenceNote": "Pablo no cita aquí Éxodo. La ESV remite Éxodo 36:5 a 2 Corintios 8:2–3 como paralelo (entre corchetes), y el parecido es claro: el pueblo de Dios dando de su propio grado, más de lo pedido, para su morada y su pueblo. Es un patrón de gracia más que un tipo de Cristo, así que es una lectura Fuerte, no Explícita.",
+   "notes": [
+    "El espíritu voluntario es don de Dios: los artífices eran aquellos “en cuyo corazón había dado Jehová sabiduría” (Éxodo 36:2).",
+    "Pablo muestra dónde empieza tal dar: “á sí mismos se dieron primeramente al Señor” (2 Corintios 8:5)."
+   ],
+   "quotes": [
+    "“Y hablaron á Moisés, diciendo: El pueblo trae mucho más de lo que es menester para la atención de hacer la obra que Jehová ha mandado que se haga.”",
+    "“Cada uno dé como propuso en su corazón: no con tristeza, ó por necesidad; porque Dios ama el dador alegre.”",
+    "“Porque ya sabéis la gracia de nuestro Señor Jesucristo, que por amor de vosotros se hizo pobre, siendo rico; para que vosotros con su pobreza fueseis enriquecidos.”"
+   ]
+  },
+  "ransom-silver-bases-of-sanctuary": {
+   "title": "La plata del rescate fundida en las basas del santuario y del velo",
+   "mapLabel": "La plata del rescate bajo el santuario",
+   "summary": "La plata de la expiación de Éxodo 30 por fin se cuenta: “Medio por cabeza, medio siclo, según el siclo del santuario, á todos los que pasaron por cuenta de edad de veinte años y arriba, que fueron seiscientos tres mil quinientos cincuenta.” Luego “hubo además cien talentos de plata para hacer de fundición las basas del santuario y las basas del velo”. El rescate del pueblo estaba bajo las paredes de la morada de Dios y bajo el mismo velo que cubría el Lugar Santísimo. Pedro dice que “habéis sido rescatados de vuestra vana conversación, la cual recibisteis de vuestros padres, no con cosas corruptibles, como oro ó plata; sino con la sangre preciosa de Cristo”. Pablo dice: “nadie puede poner otro fundamento que el que está puesto, el cual es Jesucristo”, y Hebreos dice que Cristo abrió el acceso “por el camino que él nos consagró nuevo y vivo, por el velo, esto es, por su carne”.",
+   "otNote": "Hubo además cien talentos de plata para hacer de fundición las basas del santuario y las basas del velo: en cien basas cien talentos, á talento por basa.",
+   "ntNote": "Sabiendo que habéis sido rescatados de vuestra vana conversación, la cual recibisteis de vuestros padres, no con cosas corruptibles, como oro ó plata; Sino con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación.",
+   "confidenceNote": "El enlace es la plata del rescate: el medio siclo es “el rescate de su persona” en Éxodo 30:12, y aquí se funde en las basas bajo el santuario y el velo. Ningún texto del Nuevo Testamento menciona Éxodo 38:25–27; el contraste de Pedro entre la plata o el oro y la sangre de Cristo es el único eco, así que es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "La suma, seiscientos tres mil quinientos cincuenta hombres a medio siclo cada uno, es toda la congregación contada como rescatada; la ESV remite Éxodo 38:26 a Números 1:46.",
+    "El rescate se traza primero en “El rescate de su persona” (Éx 30:11–16); esta entrada añade adónde fue la plata."
+   ],
+   "quotes": [
+    "“Hubo además cien talentos de plata para hacer de fundición las basas del santuario y las basas del velo: en cien basas cien talentos, á talento por basa.”",
+    "“Sabiendo que habéis sido rescatados de vuestra vana conversación, la cual recibisteis de vuestros padres, no con cosas corruptibles, como oro ó plata; Sino con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación.”",
+    "“Porque nadie puede poner otro fundamento que el que está puesto, el cual es Jesucristo.”"
+   ]
+  },
+  "as-the-lord-commanded-moses-finished": {
+   "title": "“Como Jehová había mandado á Moisés”: la obra acabada, vista y bendecida",
+   "mapLabel": "Como Jehová mandó a Moisés",
+   "summary": "Una y otra vez lo dicen los últimos capítulos: “hicieron los hijos de Israel como Jehová lo había mandado á Moisés: así lo hicieron” (Éxodo 39:32), y de Moisés mismo: “Y Moisés hizo conforme á todo lo que Jehová le mandó; así lo hizo” (Éxodo 40:16). “Fué acabada toda la obra del tabernáculo, del tabernáculo del testimonio”, y “vió Moisés toda la obra, y he aquí que la habían hecho como Jehová había mandado; y bendíjolos”. “Así acabó Moisés la obra” (Éxodo 40:33). Las palabras se oyen otra vez desde la creación: “Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera”, “acabó Dios en el día séptimo su obra que hizo”, y “bendijo Dios al día séptimo”. Hebreos dice: “Y Moisés á la verdad fué fiel sobre toda su casa, como siervo, para testificar lo que se había de decir; mas Cristo como hijo, sobre su casa”. Jesús ora: “Yo te he glorificado en la tierra: he acabado la obra que me diste que hiciese”, y desde la cruz dice: “Consumado es”.",
+   "otNote": "Y vió Moisés toda la obra, y he aquí que la habían hecho como Jehová había mandado; y bendíjolos.",
+   "ntNote": "Y Moisés á la verdad fué fiel sobre toda su casa, como siervo, para testificar lo que se había de decir; Mas Cristo como hijo, sobre su casa; la cual casa somos nosotros, si hasta el cabo retuviéremos firme la confianza y la gloria de la esperanza.",
+   "confidenceNote": "Hebreos 3:2 y 3:5 nombran la fidelidad de Moisés “sobre toda su casa” (de Números 12:7) y ponen a Cristo sobre esa casa como Hijo, y la ESV remite Éxodo 40:33 a esos versículos (entre corchetes). Hebreos 3:5 dice que la fidelidad de Moisés fue “para testificar lo que se había de decir”, lo que apoya leer su obra acabada como señal de la de Cristo. El vínculo con la creación y con “Consumado es” se saca de las palabras; ningún texto del Nuevo Testamento une Éxodo 39:43 con Juan 19:30, así que esa parte es solo sugerente. La Confesión de 1689 (22.1) explica por qué importa tanta exactitud: la manera aceptable de adorar a Dios es “instituida por él mismo, y tan limitada por su propia voluntad revelada”.",
+   "notes": [
+    "Muchos lectores oyen la creación en estos capítulos: ambos relatos pasan por ver, acabar y bendecir (Éxodo 39:43; Génesis 1:31; 2:1–3). La Biblia nunca lo dice abiertamente, así que tómalo como un eco.",
+    "El estribillo “como Jehová había mandado” responde al modelo mostrado en el monte (Éxodo 25:9, 40), trazado antes en este libro. El llamamiento de Moisés como siervo fiel se traza primero en “Moisés enviado: fiel como siervo, Cristo como Hijo” (Éx 3–4)."
+   ],
+   "quotes": [
+    "“Y vió Moisés toda la obra, y he aquí que la habían hecho como Jehová había mandado; y bendíjolos.”",
+    "“Y acabó Dios en el día séptimo su obra que hizo, y reposó el día séptimo de toda su obra que había hecho. Y bendijo Dios al día séptimo, y santificólo, porque en él reposó de toda su obra que había Dios criado y hecho.”",
+    "“Y Moisés á la verdad fué fiel sobre toda su casa, como siervo, para testificar lo que se había de decir; Mas Cristo como hijo, sobre su casa; la cual casa somos nosotros, si hasta el cabo retuviéremos firme la confianza y la gloria de la esperanza.”",
+    "“Yo te he glorificado en la tierra: he acabado la obra que me diste que hiciese.”",
+    "“Y como Jesús tomó el vinagre, dijo: Consumado es. Y habiendo inclinado la cabeza, dió el espíritu.”"
+   ]
+  },
+  "aaron-perpetual-priesthood": {
+   "title": "Lavados, vestidos y ungidos: el “sacerdocio perpetuo” de Aarón y el sacerdote que “permanece para siempre”",
+   "mapLabel": "El sacerdocio perpetuo de Aarón",
+   "summary": "A Moisés se le dice: “Y harás llegar á Aarón y á sus hijos á la puerta del tabernáculo del testimonio, y los lavarás con agua. Y harás vestir á Aarón las vestiduras sagradas, y lo ungirás, y lo consagrarás, para que sea mi sacerdote.” La unción de sus hijos “les servirá por sacerdocio perpetuo por sus generaciones”. Hebreos pone la línea levítica junto a Cristo: “Y los otros cierto fueron muchos sacerdotes, en cuanto por la muerte no podían permanecer. Mas éste, por cuanto permanece para siempre, tiene un sacerdocio inmutable”, y por eso “puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos”.",
+   "otNote": "Y los ungirás como ungiste á su padre, y serán mis sacerdotes: y será que su unción les servirá por sacerdocio perpetuo por sus generaciones.",
+   "ntNote": "Y los otros cierto fueron muchos sacerdotes, en cuanto por la muerte no podían permanecer. Mas éste, por cuanto permanece para siempre, tiene un sacerdocio inmutable.",
+   "confidenceNote": "Hebreos 7 pone a los sacerdotes levíticos, que morían, junto a Cristo, que “permanece para siempre”, y dice que si el sacerdocio cambia, también cambia la ley (Hebreos 7:11–12). Hebreos no cita la palabra “perpetuo” de Éxodo 40:15, así que el vínculo con este versículo es una lectura Fuerte. El llamamiento, las vestiduras, la consagración y el aceite se trazan en Éxodo 28–30; esta entrada añade el sacerdocio hecho para durar, y su fin en Cristo.",
+   "notes": [
+    "Éxodo 29:9 ya dice que “tendrán el sacerdocio por fuero perpetuo”. Hebreos responde que los sacerdotes levíticos no podían permanecer por la muerte, y que, “mudado el sacerdocio”, hay también mudanza de la ley, hacia uno según el orden de Melchîsedec (Hebreos 7:11–12)."
+   ],
+   "quotes": [
+    "“Y los ungirás como ungiste á su padre, y serán mis sacerdotes: y será que su unción les servirá por sacerdocio perpetuo por sus generaciones.”",
+    "“Y los otros cierto fueron muchos sacerdotes, en cuanto por la muerte no podían permanecer. Mas éste, por cuanto permanece para siempre, tiene un sacerdocio inmutable.”"
+   ]
+  },
+  "tabernacle-raised-first-day-first-month": {
+   "title": "El tabernáculo erigido el primer día del mes primero, y el templo de su cuerpo levantado",
+   "mapLabel": "Erigido el primer día del primer mes",
+   "summary": "Jehová dice: “En el primer día del mes primero harás levantar el tabernáculo, el tabernáculo del testimonio”, y así fue: “Y así en el día primero del primer mes, en el segundo año, el tabernáculo fué erigido.” Aquel mes era el mes de la Pascua, “principio de los meses” (Éxodo 12:2), y Dios había dicho que sacó a Israel de Egipto “para habitar en medio de ellos” (Éxodo 29:46). Jesús dice: “Destruid este templo, y en tres días lo levantaré”, y Juan explica: “él hablaba del templo de su cuerpo”. El sepulcro se halló vacío “el primer día de la semana” (Juan 20:1), y desde el trono viene la palabra: “He aquí, yo hago nuevas todas las cosas” (Apocalipsis 21:5).",
+   "leadsToChrist": "El tabernáculo levantado halla su sentido en el cuerpo de Cristo: “él hablaba del templo de su cuerpo” (Juan 2:21), y “en él habita toda la plenitud de la divinidad corporalmente” (Colosenses 2:9).",
+   "otNote": "Y así en el día primero del primer mes, en el segundo año, el tabernáculo fué erigido.",
+   "ntNote": "Mas él hablaba del templo de su cuerpo.",
+   "confidenceNote": "El enlace es la redacción y la fecha: “primer día”, “erigido” y “levantaré”. Ningún texto del Nuevo Testamento menciona Éxodo 40:2 ni 40:17. El vínculo del primer mes con la Pascua se apoya en Éxodo 12:2 y 29:46, pero unir la fecha con el día de la resurrección es un parecido, no un tipo declarado, así que es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "La ESV remite Éxodo 40:2 a Éxodo 12:2 y 13:4 (entre corchetes): la morada se levanta en el mes que comenzó con la redención."
+   ],
+   "quotes": [
+    "“Y así en el día primero del primer mes, en el segundo año, el tabernáculo fué erigido.”",
+    "“Mas él hablaba del templo de su cuerpo.”",
+    "“Y el que estaba sentado en el trono dijo: He aquí, yo hago nuevas todas las cosas. Y me dijo: Escribe; porque estas palabras son fieles y verdaderas.”"
+   ]
+  },
+  "glory-fills-tabernacle-moses-cannot-enter": {
+   "title": "La gloria de Jehová llena el tabernáculo, y en Cristo “habita toda la plenitud de la divinidad corporalmente”",
+   "mapLabel": "La gloria llena el tabernáculo",
+   "summary": "Éxodo termina con Dios que ha descendido para habitar: “Entonces una nube cubrió el tabernáculo del testimonio, y la gloria de Jehová hinchió el tabernáculo. Y no podía Moisés entrar en el tabernáculo del testimonio, porque la nube estaba sobre él, y la gloria de Jehová lo tenía lleno.” Juan dice: “aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad”, y Pablo dice: “en él habita toda la plenitud de la divinidad corporalmente”. Donde Moisés no podía entrar, los creyentes ahora tienen “libertad para entrar en el santuario por la sangre de Jesucristo”. Al final de la Biblia, “no vi en ella templo; porque el Señor Dios Todopoderoso es el templo de ella, y el Cordero”, y “la claridad de Dios la iluminó, y el Cordero era su lumbrera”.",
+   "otNote": "Entonces una nube cubrió el tabernáculo del testimonio, y la gloria de Jehová hinchió el tabernáculo. Y no podía Moisés entrar en el tabernáculo del testimonio, porque la nube estaba sobre él, y la gloria de Jehová lo tenía lleno.",
+   "ntNote": "Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.",
+   "confidenceNote": "Ningún texto del Nuevo Testamento cita Éxodo 40:34–35, pero Apocalipsis 15:8, donde el templo se llena “de humo por la majestad de Dios, y por su potencia; y ninguno podía entrar”, lo repite claramente (la ESV remite Éxodo 40:34 a ese versículo, entre corchetes), y el “habitó entre nosotros” y el “vimos su gloria” de Juan (Juan 1:14) usan las palabras mismas de la tienda. Leer el tabernáculo como señal de Cristo es la lectura reformada, así que es Fuerte. No repite el vínculo anterior de Éxodo 25:8, sino que añade la llegada de la gloria.",
+   "notes": [
+    "La misma gloria llenó el templo de Salomón: “la nube hinchió la casa de Jehová. Y los sacerdotes no pudieron estar para ministrar por causa de la nube; porque la gloria de Jehová había henchido la casa de Jehová” (1 Reyes 8:10–11).",
+    "Que Moisés no pudiera entrar encaja con Hebreos 9:8: “aun no estaba descubierto el camino para el santuario, entre tanto que el primer tabernáculo estuviese en pie”."
+   ],
+   "quotes": [
+    "“Entonces una nube cubrió el tabernáculo del testimonio, y la gloria de Jehová hinchió el tabernáculo. Y no podía Moisés entrar en el tabernáculo del testimonio, porque la nube estaba sobre él, y la gloria de Jehová lo tenía lleno.”",
+    "“Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.”",
+    "“Porque en él habita toda la plenitud de la divinidad corporalmente.”",
+    "“Y no vi en ella templo; porque el Señor Dios Todopoderoso es el templo de ella, y el Cordero. Y la ciudad no tenía necesidad de sol, ni de luna, para que resplandezcan en ella: porque la claridad de Dios la iluminó, y el Cordero era su lumbrera.”"
+   ]
+  },
+  "cloud-fire-guides-all-journeys": {
+   "title": "La nube de día y el fuego de noche sobre el tabernáculo, guiando “en todas sus jornadas”",
+   "mapLabel": "Nube y fuego sobre el tabernáculo",
+   "summary": "El libro termina con Israel guiado por la presencia para la cual construyó una morada: “Y cuando la nube se alzaba del tabernáculo, los hijos de Israel se movían en todas sus jornadas: pero si la nube no se alzaba, no se partían hasta el día en que ella se alzaba.” “La nube de Jehová estaba de día sobre el tabernáculo, y el fuego estaba de noche en él, á vista de toda la casa de Israel, en todas sus jornadas.” Jesús dice: “Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.” Y al final del camino se dice a los redimidos que Dios “tenderá su pabellón sobre ellos”, y que “el Cordero que está en medio del trono los pastoreará, y los guiará á fuentes vivas de aguas”.",
+   "otNote": "Porque la nube de Jehová estaba de día sobre el tabernáculo, y el fuego estaba de noche en él, á vista de toda la casa de Israel, en todas sus jornadas.",
+   "ntNote": "Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.",
+   "confidenceNote": "La columna de nube y de fuego ya se traza en “En Moisés fueron bautizados en la nube y en la mar” (Éx 13–14), donde Pablo mismo hace el vínculo. Lo nuevo aquí es la nube sobre el tabernáculo terminado, guiando a Israel en cada etapa. Ningún texto del Nuevo Testamento cita Éxodo 40:36–38. Los vínculos con Jesús, la luz del mundo, y con el Cordero que cobija y guía descansan en imágenes compartidas, así que es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "El verbo de Apocalipsis 7:15, “tenderá su pabellón sobre ellos”, es skēnōsei, “pondrá su tabernáculo sobre ellos”, de la misma familia de palabras que “habitó entre nosotros” en Juan 1:14."
+   ],
+   "quotes": [
+    "“Porque la nube de Jehová estaba de día sobre el tabernáculo, y el fuego estaba de noche en él, á vista de toda la casa de Israel, en todas sus jornadas.”",
+    "“Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.”",
+    "“Porque el Cordero que está en medio del trono los pastoreará, y los guiará á fuentes vivas de aguas: y Dios limpiará toda lágrima de los ojos de ellos.”"
+   ]
   }
  },
  "_src": {
-  "about": "fc31931c69",
+  "about": "274c60e856",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "4e598023f3",
+  "structure": "56e1aa38cf",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -4199,7 +4324,14 @@
    "tent-outside-the-camp": "a16e82a871",
    "mercy-on-whom-i-will": "41d93d057c",
    "show-me-your-glory-grace-and-truth": "a1feae7fa3",
-   "moses-face-shone-veil": "8ff6438b35"
+   "moses-face-shone-veil": "8ff6438b35",
+   "freewill-offerings-willing-hearts": "099b0a86d9",
+   "ransom-silver-bases-of-sanctuary": "15a826b119",
+   "as-the-lord-commanded-moses-finished": "db4aff80df",
+   "aaron-perpetual-priesthood": "af1968782d",
+   "tabernacle-raised-first-day-first-month": "957d8649cf",
+   "glory-fills-tabernacle-moses-cannot-enter": "31e5ec6410",
+   "cloud-fire-guides-all-journeys": "41b6b08920"
   }
  }
 }
