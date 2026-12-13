@@ -54,6 +54,13 @@
     "ov-exodus-redemption": ["i-will-redeem-you", "my-people-your-god", "moses-like-god-aaron-prophet", "jannes-jambres-opposed-moses", "nile-turned-to-blood"],
     "ov-exodus-plagues": ["finger-of-god", "pharaoh-raised-up", "darkness-light-for-israel", "moses-left-egypt-unafraid"],
     "ov-exodus-passover": ["egypt-israel-distinction", "christ-our-passover-lamb", "not-a-bone-broken", "firstborn-holy-to-the-lord"],
+    "ov-exodus-sea": ["baptized-into-moses", "crossed-red-sea-by-faith", "song-of-moses-song-of-lamb", "my-salvation-sing", "lord-man-of-war", "lord-will-reign-forever"],
+    "ov-exodus-manna": ["bread-from-heaven", "gathered-much-nothing-left-over", "daily-bread", "hidden-manna-jar", "rock-was-christ", "thirst-come-and-drink", "moses-hands-held-up"],
+    "ov-exodus-sinai": ["kingdom-of-priests", "sinai-and-zion", "ten-words-fulfilled", "honor-father-and-mother", "you-shall-not-covet", "name-remembered-i-will-come", "servant-who-loves-his-master", "eye-for-eye", "thirty-shekels-for-a-slave"],
+    "ov-exodus-covenant": ["restore-fourfold", "ruler-of-your-people", "not-acquit-the-wicked", "firstfruits-brought-to-the-lord", "angel-my-name-is-in-him", "we-will-do-the-better-covenant", "blood-of-the-covenant", "saw-god-ate-and-drank", "cloud-glory-six-days"],
+    "ov-exodus-tabernacle": ["sanctuary-dwell-in-their-midst", "pattern-shown-on-the-mountain", "mercy-seat-propitiation", "throne-of-grace", "bread-of-the-presence", "golden-lampstand-light", "veil-most-holy-place", "bronze-altar-outside-the-gate", "gate-of-the-court-the-door"],
+    "ov-exodus-priesthood": ["called-by-god-as-aaron", "names-on-shoulders-and-heart", "holy-to-the-lord-bears-guilt", "consecration-i-consecrate-myself", "daily-lambs-single-offering", "altar-of-incense-prayers", "ransom-for-his-life", "bronze-basin-washed", "holy-anointing-oil-christ"],
+    "ov-exodus-calf": ["bezalel-filled-with-the-spirit", "sabbath-sign-lord-sanctifies", "tablets-of-stone-tablets-of-hearts", "golden-calf-sat-down-to-eat", "moses-blot-me-out", "tent-outside-the-camp", "mercy-on-whom-i-will", "show-me-your-glory-grace-and-truth", "moses-face-shone-veil"],
   };
 
   function clusterLabel(id) {
