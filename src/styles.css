@@ -181,6 +181,13 @@ section > h2, .section-h {
 .thread-row .name { font-weight: 600; color: var(--cream); }
 .thread-row .count { color: var(--gold-text); font-variant-numeric: tabular-nums; font-size: 0.95rem; font-weight: 600; }
 .thread-row .traces { grid-column: 1 / -1; color: var(--muted); font-size: 0.98rem; margin: 0; }
+/* Long threads show a short teaser; the rest sits in a collapsed list (built in build.py). */
+.thread-item { border-bottom: 1px solid var(--line); }
+.thread-item .thread-row { border-bottom: 0; padding-bottom: 0.4rem; }
+.thread-more { padding: 0 0.2rem 0.6rem; }
+.thread-more > summary { cursor: pointer; color: var(--gold-text); font-size: 0.8rem; letter-spacing: 0.08em; font-weight: 600; padding: 0.55rem 0; min-height: 2.75rem; display: flex; align-items: center; }
+.thread-more ul { margin: 0.2rem 0 0; padding-left: 1.1rem; color: var(--muted); font-size: 0.94rem; }
+.thread-more li { margin: 0 0 0.45rem; }
 
 /* Filters */
 .filters { display: flex; flex-wrap: wrap; gap: 0.8rem 0.9rem; align-items: flex-end; margin-bottom: 1rem; }
@@ -402,11 +409,12 @@ section > h2, .section-h {
 .ring-wrap .ln { cursor: pointer; }
 .ring-wrap .ln-hit { fill: none; stroke: transparent; stroke-width: 14; }
 .ring-wrap .ln-case { fill: none; stroke: var(--lead); stroke-width: 2.1; stroke-linecap: round; opacity: 0.7; }
-.ring-wrap .ln-vis { fill: none; stroke-width: 1.15; stroke-linecap: round; opacity: 0.85; transition: opacity 0.15s, stroke-width 0.15s; }
+.ring-wrap .ln-vis { fill: none; stroke-width: 1.15; stroke-linecap: round; opacity: 0.85; }
 .ring-wrap .ln.explicit .ln-vis { stroke: var(--explicit); }
 .ring-wrap .ln.strong .ln-vis { stroke: var(--strong); }
 .ring-wrap .ln.suggestive .ln-vis { stroke: var(--suggestive); stroke-dasharray: 5 4; stroke-width: 1.05; }
-.ring-wrap .ln .dot { transition: opacity 0.15s; }
+/* No transitions on the ring: with ~300 lines, one tap would animate ~900 elements at once,
+   which is exactly the kind of load that made Android Chrome stop painting it. */
 .ring-wrap .ln.explicit .dot, .ring-wrap .ln.explicit .band { fill: var(--explicit); }
 .ring-wrap .ln.strong .dot, .ring-wrap .ln.strong .band { fill: var(--strong); }
 .ring-wrap .ln.suggestive .dot, .ring-wrap .ln.suggestive .band { fill: var(--suggestive); }

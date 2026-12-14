@@ -32,6 +32,7 @@
    "living_map": "Et levende kort",
    "threads_h": "Tematråde",
    "threads_cap": "Åbn en tråd for kun at se den række af forbindelser på kortet. En overfyldt tråd kan senere blive til sit eget kort.",
+   "threads_more": "og {n} flere",
    "map_h": "Kortet",
    "map_caption_initial": "Overblik over studiet indtil nu.",
    "search": "Søg",

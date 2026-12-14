@@ -74,7 +74,7 @@
 
   function mid(r) { return (r.f + r.t) / 2; }
 
-  function render() {
+  function drawRing() {
     const bi = state.sel;
     const book = BOOKS[bi];
     const lines = linesFor(bi);
@@ -191,7 +191,7 @@
       });
       lineSvg.push(
         `<g class="ln ${l.c}" data-p="${esc(l.p)}" data-o="${l.other.b}">` +
-        `<path class="ln-hit" d="${path}"/><path class="ln-glow" d="${path}"/><path class="ln-case" d="${path}"/><path class="ln-vis" d="${path}"/>` +
+        `<path class="ln-hit" d="${path}"/><path class="ln-case" d="${path}"/><path class="ln-vis" d="${path}"/>` +
         bands +
         `<circle class="dot" cx="${f(P1[0])}" cy="${f(P1[1])}" r="2"/><circle class="dot" cx="${f(P2[0])}" cy="${f(P2[1])}" r="2"/></g>`
       );
@@ -218,6 +218,41 @@
     renderList(lines);
     applyFilter();
     applyActive();
+  }
+
+
+  // ---- Guard: the ring must never be left empty ---------------------------
+  // On some Android WebViews the wheel has vanished after a run of taps. Every rebuild is
+  // therefore checked, and re-checked on tap, filter change, scroll back into view and when
+  // the page returns to the foreground. If anything is missing it is simply rebuilt.
+  let lastGood = 0;
+  function ringIntact() {
+    const svg = host.querySelector("svg");
+    if (!svg) return false;
+    const r = svg.getBoundingClientRect();
+    if (host.clientWidth > 0 && (r.width < 40 || r.height < 40)) return false;
+    if (svg.querySelectorAll(".slice-g").length !== N - 1) return false;
+    if (!svg.querySelector(".slice.sel")) return false;
+    if (svg.querySelectorAll(".ln").length !== curLines.length) return false;
+    return true;
+  }
+  function render() {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        if (!(state.sel >= 0 && state.sel < N)) state.sel = 0;
+        drawRing();
+        if (ringIntact()) { lastGood = Date.now(); return; }
+      } catch (err) {
+        if (window.console) console.error("ring render failed", err);
+        state.pin = null; state.hover = null;
+      }
+    }
+    // Last resort: plain text, never a blank box.
+    host.innerHTML = '<p class="ring-empty">' + esc(BOOKS[state.sel].name) + "</p>";
+  }
+  function verify() {
+    if (document.visibilityState === "hidden" || !host.isConnected) return;
+    if (!ringIntact()) render();
   }
 
   // ---- Map filter wiring: ghost lines (CSS class, no re-render) -----------
@@ -355,7 +390,22 @@
   function applyActive() {
     const id = state.hover || state.pin;
     host.classList.toggle("has-active", !!id);
-    host.querySelectorAll(".ln").forEach((g) => g.classList.toggle("on", !!id && g.dataset.p === id));
+    host.querySelectorAll(".ln-glow").forEach((n) => n.remove());
+    host.querySelectorAll(".ln").forEach((g) => {
+      const on = !!id && g.dataset.p === id;
+      g.classList.toggle("on", on);
+      // The soft glow is only ever visible on the active line, so it is made on demand
+      // instead of shipping a third stroked path for every line in the ring.
+      if (on && !g.querySelector(".ln-glow")) {
+        const vis = g.querySelector(".ln-vis");
+        if (vis) {
+          const gl = document.createElementNS("http://www.w3.org/2000/svg", "path");
+          gl.setAttribute("class", "ln-glow");
+          gl.setAttribute("d", vis.getAttribute("d"));
+          g.insertBefore(gl, g.querySelector(".ln-case"));
+        }
+      }
+    });
     if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => b.classList.toggle("on", !!id && b.dataset.p === id));
     renderDetail();
   }
@@ -366,7 +416,7 @@
   let frame = 0, urlTimer = 0;
   function scheduleRender() {
     if (frame) return;
-    frame = requestAnimationFrame(() => { frame = 0; render(); });
+    frame = requestAnimationFrame(() => { frame = 0; render(); setTimeout(verify, 250); });
   }
   function select(i, keepPin) {
     state.sel = ((i % N) + N) % N;
@@ -400,6 +450,10 @@
       if (id !== state.hover) { state.hover = id; applyActive(); }
     });
     host.addEventListener("pointerleave", () => { if (state.hover) { state.hover = null; applyActive(); } });
+    host.addEventListener("click", () => { setTimeout(verify, 120); }, true);
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver((entries) => { if (entries.some((en) => en.isIntersecting)) verify(); }).observe(host);
+    }
     host.addEventListener("click", (e) => {
       const g = e.target.closest && e.target.closest(".ln");
       if (g) { state.pin = state.pin === g.dataset.p ? null : g.dataset.p; applyActive(); return; }
@@ -432,12 +486,13 @@
         if (r) r.click();
       }
     });
-    window.addEventListener("map:filter", (e) => { FILTER = e.detail; applyFilter(); });
+    window.addEventListener("map:filter", (e) => { FILTER = e.detail; applyFilter(); setTimeout(verify, 120); });
     // Coming back to the installed app (or a restored tab) is a good moment to make sure the
     // wheel is really there and drawn at the current width.
     const heal = () => {
       if (document.visibilityState === "hidden") return;
-      if (!host.querySelector("svg") || host.clientWidth !== lastW) { lastW = host.clientWidth; render(); }
+      if (host.clientWidth !== lastW) { lastW = host.clientWidth; render(); }
+      else verify();
     };
     document.addEventListener("visibilitychange", heal);
     window.addEventListener("pageshow", heal);

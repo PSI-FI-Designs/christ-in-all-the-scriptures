@@ -18,6 +18,7 @@ import html
 import http.server
 import json
 import os
+import re
 import shutil
 import socket
 import struct
@@ -166,6 +167,74 @@ def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
+# --- Theme-thread summaries ---------------------------------------------------
+# A thread's "traces" text is a run of clauses, each ending in its references:
+#   "X (Exod 1:1; Rom 2), and Y (Exod 3; Heb 4), ..."
+# It grows every time a book is added, so it is never shown as one paragraph. The row shows a
+# short teaser (capped below) and the rest goes in a collapsed list, whatever the thread's size.
+TRACE_TEASER_MAX = 220      # characters shown before the "and N more" disclosure
+TRACE_TEASER_CLAUSES = 2    # at most this many clauses in the teaser
+TRACE_PARAGRAPH_MAX = 330   # build fails if any visible thread paragraph is longer than this
+GENERATED_PARAGRAPH_WARN = 700  # warn about any non-catalog paragraph longer than this
+_TRACE_SPLIT = re.compile(r"(?<=\)),\s+(?:(?:and|y|og)\s+)?")
+
+
+def split_traces(text: str) -> list[str]:
+    parts = [x.strip() for x in _TRACE_SPLIT.split(text.strip()) if x.strip()]
+    return [x.rstrip(" .") for x in parts]
+
+
+def trace_teaser(parts: list[str]) -> tuple[str, list[str]]:
+    """(short text, clauses left for the collapsed list)."""
+    shown, used = [], 0
+    for c in parts[:TRACE_TEASER_CLAUSES]:
+        if shown and used + len(c) > TRACE_TEASER_MAX:
+            break
+        shown.append(c)
+        used += len(c) + 2
+    text = ", ".join(shown)
+    rest = parts[len(shown):]
+    if len(text) > TRACE_TEASER_MAX:           # one very long clause: cut at a word, keep it all below
+        cut = text[:TRACE_TEASER_MAX].rsplit(" ", 1)[0].rstrip(",;:( ")
+        return cut + "…", parts
+    if rest:
+        text += "…"
+    return text, rest
+
+
+def thread_item_html(t: dict, n: int, more_tpl: str) -> str:
+    parts = split_traces(t["traces"])
+    teaser, rest = trace_teaser(parts)
+    row = (
+        "<button type='button' class='thread-row' data-thread='{id}'>"
+        "<span class='name'>{label}</span>"
+        "<span class='count'>{n}</span>"
+        "<p class='traces'>{teaser}</p>"
+        "</button>"
+    ).format(id=esc(t["id"]), label=esc(t["label"]), n=n, teaser=esc(teaser))
+    more = ""
+    if rest:
+        items = "".join("<li>{}</li>".format(esc(c[:1].upper() + c[1:])) for c in rest)
+        more = "<details class='thread-more'><summary>{}</summary><ul>{}</ul></details>".format(
+            esc(more_tpl.replace("{n}", str(len(rest)))), items)
+    return "<div class='thread-item'>" + row + more + "</div>"
+
+
+def check_generated_text(page_html: str, code: str) -> None:
+    """Build-time guard: nothing generated may balloon into a wall of text."""
+    body = page_html.split('id="catalog"', 1)[0]
+    bad = []
+    for m in re.finditer(r"<p([^>]*)>(.*?)</p>", body, re.S):
+        txt = html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).strip()
+        if "traces" in m.group(1) and len(txt) > TRACE_PARAGRAPH_MAX:
+            raise SystemExit(f"[{code}] thread summary paragraph is {len(txt)} chars (max {TRACE_PARAGRAPH_MAX}): {txt[:80]}...")
+        if len(txt) > GENERATED_PARAGRAPH_WARN:
+            bad.append((len(txt), txt[:70]))
+    for n, head in bad:
+        print(f"  WARNING [{code}] long paragraph ({n} chars): {head}...")
+
+
+
 def linkify_credit(escaped: str) -> str:
     return escaped.replace(
         "@InterDweller",
@@ -269,20 +338,10 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
         f'              <option value="{esc(eid)}">{esc(label)}</option>'
         for eid, label in eras.items()
     )
-    thread_rows = []
-    for t in threads:
-        thread_rows.append(
-            "          <button type='button' class='thread-row' data-thread='{id}'>"
-            "<span class='name'>{label}</span>"
-            "<span class='count'>{n}</span>"
-            "<p class='traces'>{traces}</p>"
-            "</button>".format(
-                id=esc(t["id"]),
-                label=esc(t["label"]),
-                n=thread_counts.get(t["id"], 0),
-                traces=esc(t["traces"]),
-            )
-        )
+    thread_rows = [
+        "          " + thread_item_html(t, thread_counts.get(t["id"], 0), u["threads_more"])
+        for t in threads
+    ]
 
     catalog = []
     current_canon = None
@@ -1087,7 +1146,9 @@ def build(skip_preview: bool = False) -> None:
         out_dir = ROOT / i18n.LANG_META[code]["path"]
         out_dir.mkdir(parents=True, exist_ok=True)
         html_out = out_dir / "index.html"
-        html_out.write_text(render_html(pg["data"], pg["about"], ctx), encoding="utf-8")
+        page_html = render_html(pg["data"], pg["about"], ctx)
+        check_generated_text(page_html, code)
+        html_out.write_text(page_html, encoding="utf-8")
         print(f"  wrote {html_out} ({html_out.stat().st_size} bytes)")
 
     print("Writing app manifests and service worker…")

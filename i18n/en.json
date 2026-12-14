@@ -32,6 +32,7 @@
    "living_map": "A living map",
    "threads_h": "Theme threads",
    "threads_cap": "Open a thread to see only that line of connections on the map. A crowded thread can later become its own map.",
+   "threads_more": "and {n} more",
    "map_h": "The map",
    "map_caption_initial": "Overview of the study so far.",
    "search": "Search",

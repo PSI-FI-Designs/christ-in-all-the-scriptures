@@ -32,6 +32,7 @@
    "living_map": "Un mapa vivo",
    "threads_h": "Hilos temáticos",
    "threads_cap": "Abre un hilo para ver en el mapa solo esa línea de conexiones. Un hilo muy cargado podría convertirse después en su propio mapa.",
+   "threads_more": "y {n} más",
    "map_h": "El mapa",
    "map_caption_initial": "Panorama del estudio hasta ahora.",
    "search": "Buscar",
