@@ -1,0 +1,28 @@
+# Christ in All the Scriptures (Typewheel)
+
+> A Christ-centered Bible typology map. It traces how the Old Testament types, shadows and patterns point to Jesus Christ and are fulfilled in him, with Scripture references, a confidence label on every link, and notes. Read through covenant theology, one book at a time, from Genesis toward Revelation. By PSI-FI Designs (@InterDweller on X).
+
+## Coverage
+
+- Studied so far: Genesis 1–50 and Exodus 1–40.
+- 213 patterns, joined by 251 story connections. Labels: 84 explicit in the New Testament, 69 strong historic Reformed reading, 60 suggestive or speculative.
+- The map grows one book at a time.
+- Available in English, Spanish (Reina-Valera 1909) and Danish (1871/1907). English quotations are from the ESV.
+
+## Confidence labels
+
+- Explicit in the New Testament: a New Testament author makes the link.
+- Strong Reformed reading: a well-established reading, including where the 1689 London Baptist Confession speaks, even when the New Testament does not cite the verse.
+- Suggestive / speculative: a fitting or traditional reading, offered cautiously and not settled doctrine.
+
+## Key pages
+
+- [Map, English](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/): the interactive Typewheel, theme threads and full pattern catalog.
+- [Map, Spanish](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/es/)
+- [Map, Danish](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/da/)
+- [Data (JSON)](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/data/map.json): every pattern, thread and connection in one file.
+- [Sitemap](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/sitemap.xml)
+
+## Licence and credit
+
+The map's data and notes are licensed under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Credit: "Christ in All the Scriptures (Typewheel), PSI-FI Designs, https://psi-fi-designs.github.io/christ-in-all-the-scriptures/". Scripture quotations remain under their own publishers' copyright (the ESV is copyright Crossway) and are not covered by this licence.

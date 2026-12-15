@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://psi-fi-designs.github.io/christ-in-all-the-scriptures/sitemap.xml

@@ -17,4 +17,12 @@ Daily study by [@InterDweller](https://x.com/InterDweller). This repository is o
 - `about.md` is the approved About text. Keep the wording as written; the build script does not overwrite it.
 - `canonicalUrl` in `data/map.json` must stay set to the live site URL so Open Graph / X card tags use an absolute `og:image`.
 
+## Licence
+
+The map's data and notes are CC BY 4.0 (credit PSI-FI Designs); see [LICENSE-DATA.md](LICENSE-DATA.md). Scripture quotations remain under their own copyright.
+
+## Search files
+
+`build.py` also writes `sitemap.xml`, `robots.txt` and `llms.txt`, plus the title, description, Open Graph and JSON-LD tags on each page (`seo.py`). To verify the site with Google or Bing, add `"searchVerification": {"google": "<token>", "bing": "<token>"}` to `data/map.json`; the tags are emitted only when set.
+
 Hosted on GitHub Pages from the `main` branch, site root.
