@@ -630,7 +630,7 @@
   function bindShare() {
     // Links on this page are relative to the page's own address; make them absolute paths now so
     // they keep working after the address bar shows a pattern permalink.
-    $$(".lang a").forEach((a) => {
+    $$(".lang a, a[data-abs]").forEach((a) => {
       try { a.setAttribute("href", new URL(a.getAttribute("href"), location.href).pathname); } catch (e) { /* keep */ }
     });
     document.addEventListener("click", (e) => {

@@ -535,3 +535,11 @@ section > h2, .section-h {
 .pp-n-title { font-family: var(--font-display); font-weight: 600; font-size: 1.08rem; color: var(--cream); }
 .pp-n-meta { color: var(--muted); font-size: 0.9rem; }
 .pp-list li:hover { background: var(--bg-hover); }
+
+/* About page */
+.ab > p, .ab-list { color: var(--cream-soft); font-size: 1.1rem; line-height: 1.7; margin: 0 0 1.05rem; }
+.ab .ab-lead { font-size: 1.2rem; color: var(--cream); }
+.ab-list { padding-left: 1.3rem; }
+.ab-list li { margin: 0 0 0.45rem; }
+.ab a { color: var(--gold-text); }
+.site-footer .footer-about { font-size: 0.9rem; }

@@ -33,6 +33,7 @@ from pathlib import Path
 from radial import BOOKS as RING_BOOKS, build_radial
 import glassart
 import og_card
+import aboutpage
 import i18n
 import patternpages
 import seo
@@ -706,6 +707,7 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
       <p>{u["footer_sources"]} {esc(sources)}. {u["footer_quotes"]}</p>
       <p>{u["footer_public"]}</p>
       <p>{seo.footer_license_html(code)}</p>
+      <p><a href="about/" data-abs>{esc(aboutpage.FOOTER_LINK[code])}</a></p>
     </div>
   </footer>
 
@@ -1170,9 +1172,10 @@ def build(skip_preview: bool = False) -> None:
     print("Writing search files…")
     base = seo.base_url(data)
     groups = [{c: seo.page_url(data, c) for c in i18n.LANGS}]
+    groups += aboutpage.write_all(pages, data, emblem_svg, GOATCOUNTER_CODE)
     groups += patternpages.write_all(pages, data, badge, emblem_svg, GOATCOUNTER_CODE)
     seo.write_sitemap(data, groups)
-    seo.write_llms(data, patterns=True)
+    seo.write_llms(data, extra=f"- [About, method and credits]({base}about/): what the map is, how patterns are chosen and sourced, coverage, how to cite and reuse, and credit to Chris Harrison and Christoph Römhild's Bible cross-reference chart (also {base}es/about/ and {base}da/about/).\n", patterns=True)
 
     print("Rendering og images…")
     for code in i18n.LANGS:

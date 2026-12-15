@@ -18,6 +18,7 @@ import shutil
 from html import escape as _esc
 from pathlib import Path
 
+import aboutpage
 import i18n
 import seo
 
@@ -208,6 +209,7 @@ def render_page(p: dict, data: dict, ui: dict, code: str, badge, emblem, nbrs: l
       <p>{u["footer_daily"]} <a href="https://x.com/InterDweller">@InterDweller</a>.</p>
       <p>{u["footer_public"]}</p>
       <p>{seo.footer_license_html(code)}</p>
+      <p><a href="../../about/">{esc(aboutpage.FOOTER_LINK[code])}</a></p>
     </div>
   </footer>
   <script data-goatcounter="https://__GC__.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
