@@ -86,7 +86,10 @@
    "install_ios": "Tap the Share button (the square with an arrow), scroll down, tap Add to Home Screen, then tap Add.",
    "install_desktop_h": "Computer (Chrome or Edge)",
    "install_desktop": "Click Get the app, or click the install icon at the right end of the address bar.",
-   "install_close": "Close"
+   "install_close": "Close",
+   "pp_open_map": "Open in the map",
+   "pp_connected": "Connected patterns",
+   "share_pattern": "Share this pattern"
   },
   "js": {
    "map_aria": "Typology map",
@@ -117,7 +120,9 @@
    "ring_chip_search": "Map search: {what}",
    "ring_chip_filter": "Map filter: {what}",
    "ring_chip_none": "Map filters: none · every connection shown",
-   "ring_clear": "Clear"
+   "ring_clear": "Clear",
+   "share_pattern": "Share this pattern",
+   "link_copied": "Link copied"
   }
  }
 }

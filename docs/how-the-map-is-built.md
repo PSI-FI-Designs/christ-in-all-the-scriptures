@@ -18,6 +18,10 @@ Not every connection is a type. Some link passages by a New Testament quotation 
 - The field is optional in `data/map.json`. Spanish and Danish text lives in `i18n/es.json` and `i18n/da.json` like the other pattern text, and `python3 i18n.py --check` reports it as missing or stale only when the English entry has it.
 - Entries from Exodus onward include it for every non-type entry as they are added. The Genesis entries were reviewed in December 2026.
 
+## Pattern pages
+
+`patternpages.py` writes one static page per pattern and language (`/pattern/<id>/`, `/es/pattern/<id>/`, `/da/pattern/<id>/`), generated from the same data as the map, so they are never edited by hand. The id in `data/map.json` is the permanent address, so an id should not be renamed once published. Each page links to its connected patterns and has an "Open in the map" link (`?pattern=<id>`). All of them are listed in `sitemap.xml`.
+
 ## The Book ring
 
 The Book ring is a second view of the same data. At build time, `radial.py` reads the Old and New Testament references in each pattern in `data/map.json` and turns them into lines between books and chapters; nothing is maintained by hand. The wheel always shows all 66 books in canonical order, with chapter ticks for the selected book only. A book with no lines yet is simply empty. It is drawn in the browser as SVG (`src/radial.js`); there is no server.

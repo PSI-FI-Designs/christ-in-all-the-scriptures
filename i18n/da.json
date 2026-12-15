@@ -86,7 +86,10 @@
    "install_ios": "Tryk på Del-knappen (firkanten med en pil), rul ned, tryk på Føj til hjemmeskærm, og tryk derefter på Tilføj.",
    "install_desktop_h": "Computer (Chrome eller Edge)",
    "install_desktop": "Klik på Hent appen, eller på installationsikonet yderst til højre i adresselinjen.",
-   "install_close": "Luk"
+   "install_close": "Luk",
+   "pp_open_map": "Åbn i kortet",
+   "pp_connected": "Forbundne mønstre",
+   "share_pattern": "Del dette mønster"
   },
   "js": {
    "map_aria": "Typologikort",
@@ -117,7 +120,9 @@
    "ring_chip_search": "Kortsøgning: {what}",
    "ring_chip_filter": "Kortfilter: {what}",
    "ring_chip_none": "Kortfiltre: ingen · alle forbindelser vises",
-   "ring_clear": "Ryd"
+   "ring_clear": "Ryd",
+   "share_pattern": "Del dette mønster",
+   "link_copied": "Link kopieret"
   }
  },
  "map": {

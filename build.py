@@ -34,6 +34,7 @@ from radial import BOOKS as RING_BOOKS, build_radial
 import glassart
 import og_card
 import i18n
+import patternpages
 import seo
 from fontTools.subset import Options, Subsetter
 from fontTools.ttLib import TTFont
@@ -410,6 +411,7 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
               </div>
 {os.linesep.join(quotes)}
 {notes}
+            <p class="pattern-share"><a href="pattern/{esc(p["id"])}/" data-pl="{esc(p["id"])}">{u["share_pattern"]}</a></p>
             </div>
           </details>'''
         )
@@ -1168,8 +1170,9 @@ def build(skip_preview: bool = False) -> None:
     print("Writing search files…")
     base = seo.base_url(data)
     groups = [{c: seo.page_url(data, c) for c in i18n.LANGS}]
+    groups += patternpages.write_all(pages, data, badge, emblem_svg, GOATCOUNTER_CODE)
     seo.write_sitemap(data, groups)
-    seo.write_llms(data)
+    seo.write_llms(data, patterns=True)
 
     print("Rendering og images…")
     for code in i18n.LANGS:

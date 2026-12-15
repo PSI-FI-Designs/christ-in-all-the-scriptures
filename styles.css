@@ -514,3 +514,24 @@ section > h2, .section-h {
 .install-panel dd { margin: 0.15rem 0 0; color: var(--cream-soft); font-size: 0.98rem; }
 .install-panel .btn { margin-top: 0.9rem; }
 @media print { .install { display: none !important; } }
+
+/* Share links (catalog entries and the Typewheel detail card): low-key */
+.pattern-share { margin: 0.9rem 0 0; font-size: 0.88rem; }
+.pattern-share a, .ring-share { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+.pattern-share a:hover, .ring-share:hover { color: var(--cream); border-bottom-color: var(--gold); }
+.ring-share { margin-left: 1.1rem; font-size: 0.9rem; }
+
+/* Pattern pages (/pattern/<id>/) */
+.pp { padding-top: 2.2rem; }
+.pp-title { font-size: clamp(1.9rem, 5.5vw, 2.7rem); line-height: 1.12; letter-spacing: -0.015em; margin: 0 0 0.7rem; color: var(--cream); }
+.pp-refs { margin: 0 0 1.3rem; color: var(--gold-text); font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.8rem; }
+.pp .summary { margin: 0 0 1.2rem; color: var(--cream-soft); font-size: 1.15rem; line-height: 1.65; }
+.pp-open { margin: 1.4rem 0 2rem; }
+.pp-open .btn { text-decoration: none; display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.2rem; }
+.pp-h { font-size: 1.3rem; margin: 2.4rem 0 0.8rem; color: var(--cream); }
+.pp-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.pp-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.3rem 0.8rem; background: var(--bg-elev); border: 1px solid var(--line); border-radius: 6px; padding: 0.7rem 0.95rem; }
+.pp-list a { display: flex; flex-direction: column; gap: 0.1rem; text-decoration: none; min-width: 0; }
+.pp-n-title { font-family: var(--font-display); font-weight: 600; font-size: 1.08rem; color: var(--cream); }
+.pp-n-meta { color: var(--muted); font-size: 0.9rem; }
+.pp-list li:hover { background: var(--bg-hover); }

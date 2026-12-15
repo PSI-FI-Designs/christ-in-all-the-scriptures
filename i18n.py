@@ -299,6 +299,7 @@ def apply_ring(radial: dict, books: list[dict]) -> dict:
     r = copy.deepcopy(radial)
     for i, b in enumerate(r["books"]):
         b["key"] = b["abbr"]
+        b["en"] = b["name"]  # English name, kept so ?ring=Exodus also works on the Spanish and Danish pages
         b["name"] = books[i]["name"]
         b["abbr"] = books[i]["abbr"]
     return r

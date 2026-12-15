@@ -8,7 +8,7 @@ The map is published in three languages. Each has its own page, built from the s
 | Español | `/es/` (or `/?lang=es`) |
 | Dansk | `/da/` (or `/?lang=da`) |
 
-A language switch at the top of every page changes language and remembers the choice in the browser. The `?ring=` link for the Book ring is the same in every language (`?ring=Heb` is Hebrews, Hebreos, and Hebræerbrevet).
+A language switch at the top of every page changes language and remembers the choice in the browser. The `?ring=` link for the Book ring is the same in every language (`?ring=Heb` is Hebrews, Hebreos, and Hebræerbrevet). It also accepts the English book name or a clear start of it (for example `?ring=Exodus` or `?ring=Exod`), and each language's own name.
 
 ## What is translated
 

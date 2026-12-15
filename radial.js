@@ -54,12 +54,21 @@
   const rad = (deg) => (deg * Math.PI) / 180;
   const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 
+  // ?ring=<book> accepts the book's own name or abbreviation and its English ones, so a link
+  // such as ?ring=Exodus (or Exod, or Exo) opens the same book on the Spanish and Danish pages.
+  const norm = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  function bookNames(b) { return [b.key, b.abbr, b.name, b.en].filter(Boolean).map(norm); }
   function bookFromParam(v) {
-    if (!v) return null;
-    const q = v.toLowerCase().replace(/\s+/g, "");
-    const i = BOOKS.findIndex((b) =>
-      (b.key || b.abbr).toLowerCase() === q || b.abbr.toLowerCase() === q || b.name.toLowerCase().replace(/\s+/g, "") === q);
-    return i < 0 ? null : i;
+    const q = norm(v);
+    if (!q) return null;
+    const i = BOOKS.findIndex((b) => bookNames(b).includes(q));
+    if (i >= 0) return i;
+    if (q.length >= 3) { // a clear start of one book's name, such as "Exod" or "1Sam"
+      const hits = [];
+      BOOKS.forEach((b, k) => { if (bookNames(b).some((n) => n.startsWith(q))) hits.push(k); });
+      if (hits.length === 1) return hits[0];
+    }
+    return null;
   }
 
   // Lines touching the selected book, oriented so `self` is on the selected book.
@@ -384,7 +393,8 @@
       `<span class="badge badge-${esc(p.confidence)}">${esc(CONF[p.confidence].label)}</span></div>` +
       `<p class="refs">${esc(p.otRefs)} <span aria-hidden="true">→</span> ${esc(nt)}</p>` +
       `<p>${esc(p.summary)}</p>` +
-      `<a class="ring-more" href="#${esc(p.id)}">${esc(UI.read_catalog)}</a></div>`;
+      `<a class="ring-more" href="#${esc(p.id)}">${esc(UI.read_catalog)}</a>` +
+      `<a class="ring-share" data-pl="${esc(p.id)}" href="${esc(permalink(p.id))}">${esc(UI.share_pattern || "Share this pattern")}</a></div>`;
   }
 
   function applyActive() {
@@ -418,18 +428,28 @@
     if (frame) return;
     frame = requestAnimationFrame(() => { frame = 0; render(); setTimeout(verify, 250); });
   }
+  const MU = () => window.MAP_URL || null;
+  function permalink(id) { const U = MU(); return U ? U.permalink(id) : "#" + id; }
+  // The address bar follows the wheel: a pinned pattern shows its permalink, otherwise the book
+  // shows as ?ring=. replaceState only; nothing reloads.
+  function writeUrl() {
+    try {
+      const U = MU();
+      if (state.pin && U) { history.replaceState(null, "", U.permalink(state.pin)); return; }
+      const atRoot = !U || location.pathname === U.root;
+      const sp = new URLSearchParams(atRoot ? location.search : "");
+      sp.delete("pattern");
+      sp.set("ring", BOOKS[state.sel].key || BOOKS[state.sel].abbr);
+      history.replaceState(null, "", (U ? U.root : location.pathname) + "?" + sp.toString() + (atRoot ? location.hash : ""));
+    } catch (e) { /* non-critical */ }
+  }
+  function scheduleUrl() { clearTimeout(urlTimer); urlTimer = setTimeout(writeUrl, 250); }
+  function setPin(id) { state.pin = id; applyActive(); scheduleUrl(); }
   function select(i, keepPin) {
     state.sel = ((i % N) + N) % N;
     if (!keepPin) { state.pin = null; state.hover = null; }
     scheduleRender();
-    clearTimeout(urlTimer);
-    urlTimer = setTimeout(() => {
-      try {
-        const u = new URL(location.href);
-        u.searchParams.set("ring", BOOKS[state.sel].key || BOOKS[state.sel].abbr);
-        history.replaceState(null, "", u);
-      } catch (e) { /* non-critical */ }
-    }, 250);
+    scheduleUrl();
   }
 
   function bind() {
@@ -441,7 +461,7 @@
     host.addEventListener("keydown", (e) => {
       if (e.key === "ArrowLeft") { e.preventDefault(); select(state.sel - 1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); select(state.sel + 1); }
-      else if (e.key === "Escape") { state.pin = null; state.hover = null; applyActive(); }
+      else if (e.key === "Escape") { state.hover = null; setPin(null); }
     });
     host.addEventListener("pointerover", (e) => {
       if (e.pointerType === "touch") return;
@@ -456,17 +476,16 @@
     }
     host.addEventListener("click", (e) => {
       const g = e.target.closest && e.target.closest(".ln");
-      if (g) { state.pin = state.pin === g.dataset.p ? null : g.dataset.p; applyActive(); return; }
+      if (g) { setPin(state.pin === g.dataset.p ? null : g.dataset.p); return; }
       const s = e.target.closest && e.target.closest(".slice-g");
       if (s) { select(parseInt(s.dataset.b, 10)); return; }
-      if (state.pin) { state.pin = null; applyActive(); }
+      if (state.pin) setPin(null);
     });
     if (els.list) {
       els.list.addEventListener("click", (e) => {
         const b = e.target.closest && e.target.closest(".ring-item");
         if (!b) return;
-        state.pin = state.pin === b.dataset.p ? null : b.dataset.p;
-        applyActive();
+        setPin(state.pin === b.dataset.p ? null : b.dataset.p);
       });
       els.list.addEventListener("pointerover", (e) => {
         if (e.pointerType === "touch") return;
@@ -504,10 +523,31 @@
   }
 
   function init() {
-    const fromUrl = bookFromParam(new URLSearchParams(location.search).get("ring"));
+    const sp = new URLSearchParams(location.search);
+    const fromUrl = bookFromParam(sp.get("ring"));
     if (fromUrl !== null) state.sel = fromUrl;
+    // ?pattern=<id> (from a pattern page): open the wheel with that pattern pinned, on the book
+    // the pattern is joined to, and show its permalink in the address bar.
+    const U = MU();
+    const want = (U && U.initialPattern) || sp.get("pattern");
+    let deep = false;
+    if (want && PATTERNS[want]) {
+      const edges = RING.edges.filter((e) => e.p === want);
+      const here = fromUrl !== null && edges.find((e) => e.a.b === fromUrl || e.z.b === fromUrl);
+      if (here) state.sel = fromUrl;
+      else if (edges.length) state.sel = edges[0].a.b;
+      state.pin = want;
+      deep = true;
+    }
     bind();
     render();
+    if (deep) {
+      writeUrl();
+      setTimeout(() => {
+        const sec = host.closest("section") || host;
+        sec.scrollIntoView({ behavior: "auto", block: "start" });
+      }, 120);
+    }
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

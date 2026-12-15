@@ -139,7 +139,7 @@ def write_sitemap(data: dict, groups: list[dict[str, str]]) -> None:
     print(f"  wrote sitemap.xml ({sum(len([c for c in i18n.LANGS if c in g]) for g in groups)} URLs), robots.txt")
 
 
-def write_llms(data: dict, extra: str = "") -> None:
+def write_llms(data: dict, extra: str = "", patterns: bool = False) -> None:
     base = base_url(data)
     n = len(data["patterns"])
     e = len(data.get("storyEdges", []))
@@ -147,6 +147,9 @@ def write_llms(data: dict, extra: str = "") -> None:
     for p in data["patterns"]:
         counts[p["confidence"]] = counts.get(p["confidence"], 0) + 1
     cov = coverage_phrase(data, "en")
+    if patterns:
+        extra = (extra + f"""- [Pattern pages]({base}pattern/<id>/): every pattern has its own page with its title, summary, Scripture references, confidence label and the patterns it connects to (also {base}es/pattern/<id>/ and {base}da/pattern/<id>/). Example: {base}pattern/{data["patterns"][0]["id"]}/
+""")
     txt = f"""# Christ in All the Scriptures (Typewheel)
 
 > A Christ-centered Bible typology map. It traces how the Old Testament types, shadows and patterns point to Jesus Christ and are fulfilled in him, with Scripture references, a confidence label on every link, and notes. Read through covenant theology, one book at a time, from Genesis toward Revelation. By {PUBLISHER} (@InterDweller on X).

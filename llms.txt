@@ -22,6 +22,7 @@
 - [Map, Danish](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/da/)
 - [Data (JSON)](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/data/map.json): every pattern, thread and connection in one file.
 - [Sitemap](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/sitemap.xml)
+- [Pattern pages](https://psi-fi-designs.github.io/christ-in-all-the-scriptures/pattern/<id>/): every pattern has its own page with its title, summary, Scripture references, confidence label and the patterns it connects to (also https://psi-fi-designs.github.io/christ-in-all-the-scriptures/es/pattern/<id>/ and https://psi-fi-designs.github.io/christ-in-all-the-scriptures/da/pattern/<id>/). Example: https://psi-fi-designs.github.io/christ-in-all-the-scriptures/pattern/word-creation/
 
 ## Licence and credit
 

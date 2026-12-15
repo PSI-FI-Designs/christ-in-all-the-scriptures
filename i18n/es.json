@@ -86,7 +86,10 @@
    "install_ios": "Toca el botón Compartir (el cuadrado con una flecha), desplázate hacia abajo, toca Añadir a pantalla de inicio y luego Añadir.",
    "install_desktop_h": "Computadora (Chrome o Edge)",
    "install_desktop": "Haz clic en Obtener la app, o en el icono de instalación al final de la barra de direcciones.",
-   "install_close": "Cerrar"
+   "install_close": "Cerrar",
+   "pp_open_map": "Abrir en el mapa",
+   "pp_connected": "Patrones conectados",
+   "share_pattern": "Compartir este patrón"
   },
   "js": {
    "map_aria": "Mapa tipológico",
@@ -117,7 +120,9 @@
    "ring_chip_search": "Búsqueda en el mapa: {what}",
    "ring_chip_filter": "Filtro del mapa: {what}",
    "ring_chip_none": "Filtros del mapa: ninguno · se muestran todas las conexiones",
-   "ring_clear": "Quitar"
+   "ring_clear": "Quitar",
+   "share_pattern": "Compartir este patrón",
+   "link_copied": "Enlace copiado"
   }
  },
  "map": {

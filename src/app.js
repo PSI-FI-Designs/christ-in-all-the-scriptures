@@ -7,6 +7,21 @@
   const UI = MAP.ui || {};
   const fmt = (s, v) => String(s).replace(/\{(\w+)\}/g, (_, k) => (v && v[k] != null ? v[k] : "{" + k + "}"));
 
+  // Address helpers shared with the Typewheel. root is this page's own folder (/, /es/ or /da/),
+  // read before anything changes the address bar, so permalinks work under any site path.
+  const ROOT_PATH = location.pathname.replace(/[^/]*$/, "");
+  const MAP_URL = window.MAP_URL = {
+    root: ROOT_PATH,
+    initialPattern: new URLSearchParams(location.search).get("pattern"),
+    permalink: (id) => ROOT_PATH + "pattern/" + encodeURIComponent(id) + "/",
+    hashUrl: (id) => {
+      const sp = new URLSearchParams(location.pathname === ROOT_PATH ? location.search : "");
+      sp.delete("pattern");
+      const q = sp.toString();
+      return ROOT_PATH + (q ? "?" + q : "") + "#" + id;
+    },
+  };
+
   const CONF_CLASS = {
     explicit: "explicit",
     strong: "strong",
@@ -414,8 +429,8 @@
     const p = MAP.patterns.find((x) => x.id === id);
     if (!p) return;
     state.selectedId = id;
-    if (location.hash !== "#" + id) {
-      history.replaceState(null, "", "#" + id);
+    if (location.hash !== "#" + id || location.pathname !== ROOT_PATH) {
+      history.replaceState(null, "", MAP_URL.hashUrl(id));
     }
     $$(".pattern").forEach((el) => {
       if (el.id === id) el.open = true;
@@ -560,16 +575,27 @@
     });
 
     $$(".pattern").forEach((el) => {
+      // Only a reader opening an entry changes the address; entries opened by the page itself
+      // (first paint, a link from a pattern page) leave it alone.
+      const sum = el.querySelector("summary");
+      if (sum) sum.addEventListener("click", () => { el._byUser = true; });
       el.addEventListener("toggle", () => {
-        if (el.open) {
+        const byUser = el._byUser;
+        el._byUser = false;
+        if (el.open && byUser) {
           state.selectedId = el.id;
-          if (location.hash !== "#" + el.id) history.replaceState(null, "", "#" + el.id);
+          if (location.hash !== "#" + el.id || location.pathname !== ROOT_PATH) history.replaceState(null, "", MAP_URL.hashUrl(el.id));
           draw();
         }
       });
     });
 
     window.addEventListener("hashchange", () => {
+      // After a pattern is pinned in the wheel the address bar shows its permalink; a click on an
+      // in-page link (#about, #catalog ...) should put the map's own address back.
+      if (location.pathname !== ROOT_PATH) {
+        try { history.replaceState(null, "", ROOT_PATH + location.hash); } catch (e) { /* non-critical */ }
+      }
       const id = location.hash.replace(/^#/, "");
       if (id) openPattern(id, true);
     });
@@ -589,9 +615,39 @@
     });
   }
 
+  function shareUrl(url, title, a) {
+    const label = a.textContent;
+    const done = () => { a.textContent = UI.link_copied || "Link copied"; setTimeout(() => { a.textContent = label; }, 2000); };
+    const touch = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+    if (touch && navigator.share) { navigator.share({ title: title, url: url }).catch(() => {}); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, () => { location.href = url; });
+      return;
+    }
+    location.href = url;
+  }
+
+  function bindShare() {
+    // Links on this page are relative to the page's own address; make them absolute paths now so
+    // they keep working after the address bar shows a pattern permalink.
+    $$(".lang a").forEach((a) => {
+      try { a.setAttribute("href", new URL(a.getAttribute("href"), location.href).pathname); } catch (e) { /* keep */ }
+    });
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest && e.target.closest("a[data-pl]");
+      if (!a) return;
+      e.preventDefault();
+      const p = MAP.patterns.find((x) => x.id === a.dataset.pl);
+      shareUrl(location.origin + MAP_URL.permalink(a.dataset.pl), p && p.title, a);
+    });
+  }
+
   function init() {
     bind();
+    bindShare();
+    const fromLink = MAP.patterns.some((x) => x.id === MAP_URL.initialPattern) ? MAP_URL.initialPattern : "";
     const id = location.hash.replace(/^#/, "");
+    if (!id && fromLink) state.selectedId = fromLink; // arrived from a pattern page: the wheel scrolls into view, the catalog stays put
     if (id && document.getElementById(id)) {
       openPattern(id, false);
       // Open without jumping on first paint; user landed with a hash, so scroll once.
