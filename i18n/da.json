@@ -89,7 +89,8 @@
    "install_close": "Luk",
    "pp_open_map": "Åbn i kortet",
    "pp_connected": "Forbundne mønstre",
-   "share_pattern": "Del dette mønster"
+   "share_pattern": "Del dette mønster",
+   "show_all": "Vis alle"
   },
   "js": {
    "map_aria": "Typologikort",
@@ -122,7 +123,8 @@
    "ring_chip_none": "Kortfiltre: ingen · alle forbindelser vises",
    "ring_clear": "Ryd",
    "share_pattern": "Del dette mønster",
-   "link_copied": "Link kopieret"
+   "link_copied": "Link kopieret",
+   "sel_note": "Ét mønster valgt"
   }
  },
  "map": {

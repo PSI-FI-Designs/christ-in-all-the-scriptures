@@ -397,7 +397,17 @@
       `<a class="ring-share" data-pl="${esc(p.id)}" href="${esc(permalink(p.id))}">${esc(UI.share_pattern || "Share this pattern")}</a></div>`;
   }
 
+  // Tell the map page which pattern is pinned, so its Show all button knows a selection exists.
+  let lastPin = null;
+  function emitPin() {
+    const cur = state.pin || null;
+    if (cur === lastPin) return;
+    lastPin = cur;
+    window.dispatchEvent(new CustomEvent("ring:pin", { detail: { id: cur } }));
+  }
+
   function applyActive() {
+    emitPin();
     const id = state.hover || state.pin;
     host.classList.toggle("has-active", !!id);
     host.querySelectorAll(".ln-glow").forEach((n) => n.remove());
@@ -447,7 +457,7 @@
   function setPin(id) { state.pin = id; applyActive(); scheduleUrl(); }
   function select(i, keepPin) {
     state.sel = ((i % N) + N) % N;
-    if (!keepPin) { state.pin = null; state.hover = null; }
+    if (!keepPin) { state.pin = null; state.hover = null; emitPin(); }
     scheduleRender();
     scheduleUrl();
   }
@@ -461,7 +471,7 @@
     host.addEventListener("keydown", (e) => {
       if (e.key === "ArrowLeft") { e.preventDefault(); select(state.sel - 1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); select(state.sel + 1); }
-      else if (e.key === "Escape") { state.hover = null; setPin(null); }
+      else if (e.key === "Escape") { e.preventDefault(); state.hover = null; setPin(null); }
     });
     host.addEventListener("pointerover", (e) => {
       if (e.pointerType === "touch") return;
@@ -505,6 +515,8 @@
         if (r) r.click();
       }
     });
+    // Show all on the map page: let go of the pinned line (the page has already cleaned the address).
+    window.addEventListener("map:reset", () => { state.pin = null; state.hover = null; applyActive(); });
     window.addEventListener("map:filter", (e) => { FILTER = e.detail; applyFilter(); setTimeout(verify, 120); });
     // Coming back to the installed app (or a restored tab) is a good moment to make sure the
     // wheel is really there and drawn at the current width.

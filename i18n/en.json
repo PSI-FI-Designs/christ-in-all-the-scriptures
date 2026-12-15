@@ -89,7 +89,8 @@
    "install_close": "Close",
    "pp_open_map": "Open in the map",
    "pp_connected": "Connected patterns",
-   "share_pattern": "Share this pattern"
+   "share_pattern": "Share this pattern",
+   "show_all": "Show all"
   },
   "js": {
    "map_aria": "Typology map",
@@ -122,7 +123,8 @@
    "ring_chip_none": "Map filters: none · every connection shown",
    "ring_clear": "Clear",
    "share_pattern": "Share this pattern",
-   "link_copied": "Link copied"
+   "link_copied": "Link copied",
+   "sel_note": "One pattern selected"
   }
  }
 }

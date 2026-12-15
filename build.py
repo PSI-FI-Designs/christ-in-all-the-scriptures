@@ -680,6 +680,10 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
     <section class="wrap" id="the-map" aria-labelledby="map-h">
       <h2 class="section-h" id="map-h">{u["map_h"]}</h2>
       <p class="map-caption" id="map-caption">{u["map_caption_initial"]}</p>
+      <div class="reset-bar" data-reset-bar hidden>
+        <span class="reset-note" data-reset-note aria-live="polite"></span>
+        <button type="button" class="btn btn-show-all" data-reset-all>{u["show_all"]}</button>
+      </div>
       <div class="seg" id="diag-mode" hidden>
         <button type="button" data-mode="patterns" aria-pressed="true">{u["pattern_map"]}</button>
         <button type="button" data-mode="fulfillment" aria-pressed="false">{u["ot_to_nt"]}</button>
@@ -695,7 +699,12 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
     <section class="wrap" id="catalog" aria-labelledby="catalog-h">
       <h2 class="section-h" id="catalog-h">{u["catalog_h"]}</h2>
       <p class="section-cap">{u["catalog_cap"]}</p>
-      <p class="count-line" id="catalog-count">{esc(ctx["ui"]["js"]["count_other"].replace("{n}", str(len(patterns))))}</p>
+      <div class="count-row">
+        <p class="count-line" id="catalog-count">{esc(ctx["ui"]["js"]["count_other"].replace("{n}", str(len(patterns))))}</p>
+        <div class="reset-bar" data-reset-bar hidden>
+          <button type="button" class="btn btn-show-all" data-reset-all>{u["show_all"]}</button>
+        </div>
+      </div>
       <p class="empty" id="catalog-empty" hidden>{esc(ctx["ui"]["js"]["no_match"])}</p>
 {os.linesep.join(catalog)}
     </section>

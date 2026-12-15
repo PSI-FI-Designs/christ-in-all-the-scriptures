@@ -89,7 +89,8 @@
    "install_close": "Cerrar",
    "pp_open_map": "Abrir en el mapa",
    "pp_connected": "Patrones conectados",
-   "share_pattern": "Compartir este patrón"
+   "share_pattern": "Compartir este patrón",
+   "show_all": "Mostrar todo"
   },
   "js": {
    "map_aria": "Mapa tipológico",
@@ -122,7 +123,8 @@
    "ring_chip_none": "Filtros del mapa: ninguno · se muestran todas las conexiones",
    "ring_clear": "Quitar",
    "share_pattern": "Compartir este patrón",
-   "link_copied": "Enlace copiado"
+   "link_copied": "Enlace copiado",
+   "sel_note": "Un patrón seleccionado"
   }
  },
  "map": {

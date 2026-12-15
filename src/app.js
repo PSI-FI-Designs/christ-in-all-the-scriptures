@@ -36,6 +36,9 @@
     diagMode: "patterns",
     selectedId: (location.hash || "").replace(/^#/, "") || "word-creation",
     clusterId: null,
+    picked: false, // a pattern was opened by the reader (map node, catalog entry, link)
+    ringPin: null, // pattern pinned in the Typewheel (set by radial.js)
+    shown: 0,
   };
 
   // Patterns that belong to each overview (cluster) node. Groups follow
@@ -177,7 +180,7 @@
       vbW = Math.max(320, width);
       const x = vbW / 2;
       const top = 36;
-      const gap = 92;
+      const gap = 108;
       nodes.forEach((n, i) => {
         pos[n.id] = { x: x, y: top + i * gap, w: Math.min(260, vbW - 48), h: 64 };
       });
@@ -239,7 +242,7 @@
   function layoutPatterns(items, width) {
     const vbW = Math.max(320, width);
     const nodeW = Math.min(280, vbW - 48);
-    const gap = 88;
+    const gap = 108;
     const top = 36;
     const x = vbW / 2;
     const nodes = items.map((p, i) => ({
@@ -267,10 +270,15 @@
 
   function layoutFulfillment(items, width) {
     const vbW = Math.max(340, width);
-    const rowH = 86;
     const top = 28;
     const otW = Math.min(150, (vbW - 80) / 2);
     const ntW = otW;
+    // Edge labels sit between the two cards when there is room; on a narrow screen they go in a
+    // gap under the pair instead, so they never cover a card.
+    const gapW = vbW * 0.44 - otW;
+    const widest = items.reduce((m, p) => Math.max(m, p.ntRefs ? labelWidth(MAP.confidence[p.confidence].label) : 0), 0);
+    const inline = gapW >= widest + 16;
+    const rowH = inline ? 86 : 108;
     const nodes = [];
     const edges = [];
     items.forEach((p, i) => {
@@ -304,6 +312,7 @@
         from: p.id + "-ot",
         to: p.id + "-nt",
         label: p.ntRefs ? MAP.confidence[p.confidence].label : undefined,
+        labelAt: inline ? undefined : { x: vbW / 2, y: y + 29 + 17 },
         dashed: p.confidence === "suggestive" || !p.ntRefs,
       });
     });
@@ -315,6 +324,9 @@
       vbH: top + Math.max(items.length - 1, 0) * rowH + 48,
     };
   }
+
+  // Rough width of an 11px italic edge label (checked against the real width after drawing).
+  function labelWidth(s) { return String(s).length * 5.9 + 8; }
 
   function edgePath(a, b) {
     const x1 = a.x;
@@ -346,9 +358,11 @@
       const cls = "edge" + (e.dashed ? " dashed" : "");
       let label = "";
       if (e.label) {
-        const mx = (a.x + b.x) / 2;
-        const my = (a.y + b.y) / 2 - 6;
-        label = `<text class="edge-label" text-anchor="middle" x="${mx}" y="${my}">${escapeXml(e.label)}</text>`;
+        // The spot is settled after drawing (placeEdgeLabels), once the real text width is known.
+        const fixed = e.labelAt ? ` data-fixed="1"` : "";
+        const mx = e.labelAt ? e.labelAt.x : (a.x + b.x) / 2;
+        const my = e.labelAt ? e.labelAt.y : (a.y + b.y) / 2;
+        label = `<text class="edge-label" text-anchor="middle" x="${mx}" y="${my}"${fixed}>${escapeXml(e.label)}</text>`;
       }
       return `<path class="${cls}" d="${d}" />${label}`;
     }).join("");
@@ -387,6 +401,35 @@
       <g>${edgeEls}</g>
       <g>${nodeEls}</g>
     </svg>`;
+  }
+
+  // Put each edge label where it touches no card: try points along its line, middle first, and
+  // keep the first spot whose box clears every card (with a little air) and stays inside the drawing.
+  function placeEdgeLabels(svg, layout) {
+    const vb = svg.viewBox.baseVal;
+    const boxes = layout.nodes.map((n) => ({ l: n.x - n.w / 2 - 4, r: n.x + n.w / 2 + 4, t: n.y - n.h / 2 - 4, b: n.y + n.h / 2 + 4 }));
+    const ts = [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82];
+    $$("text.edge-label", svg).forEach((label) => {
+      if (label.getAttribute("data-fixed")) { label.setAttribute("y", String(parseFloat(label.getAttribute("y")) + 4)); return; }
+      const path = label.previousElementSibling;
+      if (!path || !path.getTotalLength) return;
+      const w = label.getComputedTextLength() + 12;
+      const h = 18;
+      const len = path.getTotalLength();
+      let best = null;
+      for (const t of ts) {
+        const pt = path.getPointAtLength(len * t);
+        const box = { l: pt.x - w / 2, r: pt.x + w / 2, t: pt.y - h / 2, b: pt.y + h / 2 };
+        const inside = box.l >= 2 && box.r <= vb.width - 2;
+        const clear = !boxes.some((n) => box.l < n.r && box.r > n.l && box.t < n.b && box.b > n.t);
+        if (inside && clear) { best = pt; break; }
+        if (!best && t === 0.5) best = pt;
+      }
+      label.setAttribute("x", String(best.x));
+      label.setAttribute("y", String(best.y + 4));
+      // The next label keeps clear of this one.
+      boxes.push({ l: best.x - w / 2, r: best.x + w / 2, t: best.y - h / 2, b: best.y + h / 2 });
+    });
   }
 
   function escapeXml(s) {
@@ -429,6 +472,7 @@
     const p = MAP.patterns.find((x) => x.id === id);
     if (!p) return;
     state.selectedId = id;
+    state.picked = true;
     if (location.hash !== "#" + id || location.pathname !== ROOT_PATH) {
       history.replaceState(null, "", MAP_URL.hashUrl(id));
     }
@@ -478,9 +522,76 @@
     window.dispatchEvent(new CustomEvent("map:filter", { detail: detail }));
   }
 
+  // ---- Selection and reset ------------------------------------------------------------------
+  // "Selection" is a pattern the reader opened (map node, catalog entry, link) or pinned in the
+  // Typewheel. "Filters" are the search box, the three menus and an overview cluster. The
+  // Show all button appears whenever either is active and puts the whole map back.
+  function hasSelection() { return !!(state.picked || state.ringPin); }
+  function selectionId() { return state.picked ? state.selectedId : state.ringPin; }
+
+  function updateResetBars() {
+    const filtered = !showOverview();
+    const active = filtered || hasSelection();
+    $$("[data-reset-bar]").forEach((bar) => {
+      bar.hidden = !active;
+      const note = $("[data-reset-note]", bar);
+      if (note) {
+        note.textContent = filtered
+          ? fmt(UI.count_some, { shown: state.shown, total: MAP.patterns.length })
+          : (UI.sel_note || "");
+      }
+    });
+  }
+
+  // Take the pattern address (?pattern=, #id, permalink path) out of the address bar.
+  function clearAddress() {
+    try {
+      const sp = new URLSearchParams(location.pathname === ROOT_PATH ? location.search : "");
+      sp.delete("pattern");
+      const q = sp.toString();
+      history.replaceState(null, "", ROOT_PATH + (q ? "?" + q : ""));
+    } catch (e) { /* non-critical */ }
+    MAP_URL.initialPattern = null;
+  }
+
+  function dropSelection() {
+    state.picked = false;
+    state.ringPin = null;
+    state.selectedId = "";
+    $$(".pattern").forEach((el) => { el.open = false; });
+    clearAddress();
+    window.dispatchEvent(new CustomEvent("map:reset"));
+  }
+
+  function clearSelection() {
+    dropSelection();
+    draw();
+  }
+
+  function resetAll() {
+    state.query = "";
+    state.mapSel = "overview";
+    state.threadSel = "all";
+    state.confSel = "all";
+    state.clusterId = null;
+    state.diagMode = "patterns";
+    const q = $("#q"), mapSel = $("#map-sel"), threadSel = $("#thread-sel"), confSel = $("#conf-sel");
+    if (q) q.value = "";
+    if (mapSel) mapSel.value = "overview";
+    if (threadSel) threadSel.value = "all";
+    if (confSel) confSel.value = "all";
+    $$("#diag-mode button").forEach((x) =>
+      x.setAttribute("aria-pressed", String(x.getAttribute("data-mode") === "patterns"))
+    );
+    dropSelection();
+    draw();
+  }
+
   function draw() {
     const items = visiblePatterns();
+    state.shown = items.length;
     applyCatalogFilter(items);
+    updateResetBars();
     publishFilter(items);
     const wrap = $("#diagram");
     const cap = $("#map-caption");
@@ -500,6 +611,7 @@
       return;
     }
     wrap.innerHTML = renderDiagram(layout);
+    placeEdgeLabels(wrap.querySelector("svg"), layout);
     $$(".node[data-id]", wrap).forEach((g) => {
       const id = g.getAttribute("data-id");
       if (id && id.indexOf("ov-") === 0) {
@@ -514,7 +626,7 @@
         return;
       }
       if (!MAP.patterns.some((p) => p.id === id)) return;
-      const go = () => openPattern(id, true);
+      const go = () => (selectionId() === id ? clearSelection() : openPattern(id, true));
       g.addEventListener("click", go);
       g.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
@@ -544,25 +656,20 @@
       });
     });
 
-    const reset = $("#reset-view");
-    if (reset) {
-      reset.addEventListener("click", () => {
-        state.query = "";
-        state.mapSel = "overview";
-        state.threadSel = "all";
-        state.confSel = "all";
-        state.clusterId = null;
-        state.diagMode = "patterns";
-        if (q) q.value = "";
-        if (mapSel) mapSel.value = "overview";
-        if (threadSel) threadSel.value = "all";
-        if (confSel) confSel.value = "all";
-        $$("#diag-mode button").forEach((x) =>
-          x.setAttribute("aria-pressed", String(x.getAttribute("data-mode") === "patterns"))
-        );
-        draw();
-      });
-    }
+    $$("#reset-view, [data-reset-all]").forEach((b) => b.addEventListener("click", resetAll));
+
+    // Escape: close the selected pattern first; with nothing selected, put the whole map back.
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape" || e.defaultPrevented) return;
+      const t = e.target;
+      if (t && t.closest && t.closest("input, select, textarea, .install-panel")) return;
+      if (hasSelection()) clearSelection();
+      else if (!showOverview()) resetAll();
+    });
+    window.addEventListener("ring:pin", (e) => {
+      state.ringPin = (e.detail && e.detail.id) || null;
+      updateResetBars();
+    });
 
     $$(".thread-row").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -584,6 +691,7 @@
         el._byUser = false;
         if (el.open && byUser) {
           state.selectedId = el.id;
+          state.picked = true;
           if (location.hash !== "#" + el.id || location.pathname !== ROOT_PATH) history.replaceState(null, "", MAP_URL.hashUrl(el.id));
           draw();
         }
@@ -647,7 +755,8 @@
     bindShare();
     const fromLink = MAP.patterns.some((x) => x.id === MAP_URL.initialPattern) ? MAP_URL.initialPattern : "";
     const id = location.hash.replace(/^#/, "");
-    if (!id && fromLink) state.selectedId = fromLink; // arrived from a pattern page: the wheel scrolls into view, the catalog stays put
+    if (id && MAP.patterns.some((x) => x.id === id)) state.picked = true;
+    if (!id && fromLink) { state.selectedId = fromLink; state.picked = true; } // arrived from a pattern page: the wheel scrolls into view, the catalog stays put
     if (id && document.getElementById(id)) {
       openPattern(id, false);
       // Open without jumping on first paint; user landed with a hash, so scroll once.
