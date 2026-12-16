@@ -185,7 +185,11 @@
   "exodus-tabernacle": "Tabernaklet: Gud bor hos sit folk (2 Mos 25–27)",
   "exodus-priesthood": "Præsterne, ofrene og røgelsen (2 Mos 28–30)",
   "exodus-calf-glory": "Guldkalven, mellemmanden og herligheden (2 Mos 31–34)",
-  "exodus-finished-glory": "Tabernaklet færdigt og fyldt med herlighed (2 Mos 35–40)"
+  "exodus-finished-glory": "Tabernaklet færdigt og fyldt med herlighed (2 Mos 35–40)",
+  "leviticus-offerings": "Ofrene: brændoffer, madoffer, takoffer og syndoffer (3 Mos 1–4)",
+  "leviticus-guilt-thanksgiving": "Bekendelsen, skyldofret og lovofret (3 Mos 5–7)",
+  "leviticus-ordination-glory": "Præsterne indviet, herligheden ses og Nadab og Abihu (3 Mos 8–10)",
+  "leviticus-clean-unclean": "Rent og urent: føde, spedalskhed og flod (3 Mos 11–15)"
  },
  "threads": {
   "word-light": {
@@ -194,7 +198,7 @@
   },
   "sabbath": {
    "label": "Sabbatshvile",
-   "traces": "Hvilen på den syvende dag, Noas navn og den hvile, Kristus giver, og sabbatten som pagtstegnet på, at Herren helliger sit folk, en skygge, hvis legeme er Kristi (2 Mos 31:13; Hebr 4:9–10; Kol 2:16–17), og værket fuldført, som Herren havde befalet, set og velsignet af Mose, ved siden af Sønnen, som fuldbyrdede den gerning, han fik givet (2 Mos 39:32, 43; Hebr 3:5–6; Joh 17:4; 19:30)."
+   "traces": "Hvilen på den syvende dag, Noas navn og den hvile, Kristus giver, og sabbatten som pagtstegnet på, at Herren helliger sit folk, en skygge, hvis legeme er Kristi (2 Mos 31:13; Hebr 4:9–10; Kol 2:16–17), og værket fuldført, som Herren havde befalet, set og velsignet af Mose, ved siden af Sønnen, som fuldbyrdede den gerning, han fik givet (2 Mos 39:32, 43; Hebr 3:5–6; Joh 17:4; 19:30) og lovene om føde, som Paulus nævner sammen med sabbatten som »en Skygge af det, som skulde komme«, hvis legeme er Kristi (3 Mos 11; Kol 2:16–17)."
   },
   "adam": {
    "label": "Adam / Den sidste Adam",
@@ -214,7 +218,7 @@
   },
   "sacrifice": {
    "label": "Offer / blod",
-   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning, en behagelig duft, det lam, Gud sørger for på Moria, Judas tilbud om sig selv i stedet for drengen, Kristus vort påskelam og lammets ben, der ikke blev brudt, og de tredive sekel sølv, prisen for en træl i loven (2 Mos 21:32; Matt 26:15), og pagtens blod stænket på folket (2 Mos 24:8; Hebr 9:20), nådestolen, hvor blodet blev stænket, med Kristus fremstillet som sonemiddel ved sit blod (2 Mos 25:17–22; Rom 3:25; Hebr 9:5), og kobberalteret, med Jesus, der led uden for porten (2 Mos 27:1–8; Hebr 13:10–12), de daglige lam ved siden af Kristi ene offer (2 Mos 29:38–39; Hebr 10:11–14), og »Løsepenge for sin Sjæl«, en antydende genklang af Menneskesønnen, der gav sit liv til en genløsning for mange (2 Mos 30:12; Mark 10:45; 1 Pet 1:18–19)."
+   "traces": "Underforstået stedfortrædelse, Abels blod, arkens dækning, en behagelig duft, det lam, Gud sørger for på Moria, Judas tilbud om sig selv i stedet for drengen, Kristus vort påskelam og lammets ben, der ikke blev brudt, og de tredive sekel sølv, prisen for en træl i loven (2 Mos 21:32; Matt 26:15), og pagtens blod stænket på folket (2 Mos 24:8; Hebr 9:20), nådestolen, hvor blodet blev stænket, med Kristus fremstillet som sonemiddel ved sit blod (2 Mos 25:17–22; Rom 3:25; Hebr 9:5), og kobberalteret, med Jesus, der led uden for porten (2 Mos 27:1–8; Hebr 13:10–12), de daglige lam ved siden af Kristi ene offer (2 Mos 29:38–39; Hebr 10:11–14), og »Løsepenge for sin Sjæl«, en antydende genklang af Menneskesønnen, der gav sit liv til en genløsning for mange (2 Mos 30:12; Mark 10:45; 1 Pet 1:18–19) og i 3 Mosebog brændofret, »en sød Lugt for Herren«, ved siden af Kristus, som gav sig selv hen »Gud til en velbehagelig Lugt« (3 Mos 1:9; Ef 5:2), haanden lagt paa ofret, en antydende genklang af, at Herren lod vor skyld falde paa sin Tjener (3 Mos 1:4; Es 53:6), blodet stænket paa alteret, en antydende genklang af Jesu bestænkelses blod (3 Mos 1:5; Hebr 12:24), syndofret sendt »for Syndens Skyld« (3 Mos 4; Rom 8:3), dets blod stænket lige for forhænget (3 Mos 4:6; Hebr 9:12), og syndofret opbrændt uden for lejren, med Jesus, der led uden for porten (3 Mos 4:12; Hebr 13:11–12) og i 3 Mosebog 5–7 bekendelsen af synd med syndofret (3 Mos 5:5–6; 1 Joh 1:9), syndofret for den fattige (3 Mos 5:7–13; 2 Kor 8:9), skyldofret, ved siden af Tjeneren, hvis sjæl fuldbragte et skyldoffer (3 Mos 5:15; Es 53:10), præsten, som æder syndofret for at bære menighedens skyld (3 Mos 6:26; 10:17; Es 53:11), og lovofret, med lovprisningsofret frembaaret ved Kristus (3 Mos 7:12; Hebr 13:15) og ild fra Herrens ansigt, som fortærer brændofret, et antydet billede af, at Gud tager imod ofret (3 Mos 9:24; Hebr 10:14), og det hellige folk, løskøbt »med Kristi dyrebare Blod« (3 Mos 11:45; 1 Pet 1:15–19), og de to spurve for den, som renser sig, den ene slagtet og den levende dyppet i dens blod og ladet flyve, et antydet billede ved siden af blodet, som renser (3 Mos 14:4–7; Hebr 9:13–14)."
   },
   "eden": {
    "label": "Eden / adgang til templet",
@@ -222,7 +226,7 @@
   },
   "death-undone": {
    "label": "Døden omstødt",
-   "traces": "Enok taget bort uden at se døden, hans profeti om Herrens komme, et antydet billede af de hellige, der rykkes op, og Isak, som i et forbillede blev givet tilbage fra de døde, og høstens førstegrøde, med Kristus som førstegrøde af de hensovede (2 Mos 23:16, 19; 1 Kor 15:20), og tabernaklet oprejst på den første dag i den første måned, et antydet ekko af hans legemes tempel, der blev oprejst (2 Mos 40:17; Joh 2:19–22)."
+   "traces": "Enok taget bort uden at se døden, hans profeti om Herrens komme, et antydet billede af de hellige, der rykkes op, og Isak, som i et forbillede blev givet tilbage fra de døde, og høstens førstegrøde, med Kristus som førstegrøde af de hensovede (2 Mos 23:16, 19; 1 Kor 15:20), og tabernaklet oprejst på den første dag i den første måned, et antydet ekko af hans legemes tempel, der blev oprejst (2 Mos 40:17; Joh 2:19–22) og den spedalske, uren og boende uden for lejren, berørt og renset af Jesus og sendt til præsten (3 Mos 13:45–46; 14:2; Mark 1:40–44), og kvinden, som i tolv aar var uren ved blodflod, helbredet paa vejen til at opvække Jairus’ datter (3 Mos 15:25; Mark 5:25–42)."
   },
   "flood": {
    "label": "Syndflod / ark / dåb",
@@ -234,11 +238,11 @@
   },
   "priest-king": {
    "label": "Præst-konge / Melkisedek",
-   "traces": "Melkisedek, retfærdigheds og freds konge, præst for evigt, opfyldt i Kristus (Sl 110; Hebr 7), og Herren, der skal regere evindelig og altid (2 Mos 15:18; Åb 11:15), og Moses’ hænder, der holdes oppe for Israel i kampen, et antydende billede på Kristi forbøn (2 Mos 17:11; Hebr 7:25), og det præstelige kongerige og hellige folk, gjort til det ved Kristi blod (2 Mos 19:6; 1 Pet 2:9; Åb 1:6), og »en Fyrste i dit Folk«, med Jesus som den store ypperstepræst (2 Mos 22:28; ApG 23:5; Hebr 4:14), det sande tabernakel, hvor Kristus gør tjeneste (2 Mos 25:40; Hebr 8:2), og nådens trone, en antydende genklang af nådestolen, hvor Gud møder sit folk (2 Mos 25:22; Hebr 4:16), Aron kaldet af Gud, ligesom Kristus blev indsat (2 Mos 28:1; Hebr 5:4–6), Israels navne på ypperstepræstens skuldre og hjerte (2 Mos 28:12, 29; Hebr 9:24), »Helliget Herren«, ypperstepræsten, der bærer de hellige gavers synd (2 Mos 28:36–38; Hebr 9:28), præsternes indvielse, en antydende genklang af »jeg helliger mig selv for dem« (2 Mos 29:7; Joh 17:19), røgelsesalteret og de helliges bønner (2 Mos 30:6–8; Åb 8:3–4; Hebr 7:25), kobberkarret, en antydende genklang af »Legemet tvættet med rent Vand« (2 Mos 30:19–21; Hebr 10:22), og den hellige salveolie, med Jesus den Salvede (2 Mos 30:25; Luk 4:18; ApG 10:38), og Moses’ bøn »udslet mig af din Bog«, ved siden af Kristus, der blev en forbandelse for os og er vor talsmand (2 Mos 32:32; Gal 3:13; 1 Joh 2:1–2), og Arons »evige Præstedømme« ved siden af præsten, der har et uforgængeligt præstedømme, fordi han bliver til evig tid (2 Mos 40:15; Hebr 7:24)."
+   "traces": "Melkisedek, retfærdigheds og freds konge, præst for evigt, opfyldt i Kristus (Sl 110; Hebr 7), og Herren, der skal regere evindelig og altid (2 Mos 15:18; Åb 11:15), og Moses’ hænder, der holdes oppe for Israel i kampen, et antydende billede på Kristi forbøn (2 Mos 17:11; Hebr 7:25), og det præstelige kongerige og hellige folk, gjort til det ved Kristi blod (2 Mos 19:6; 1 Pet 2:9; Åb 1:6), og »en Fyrste i dit Folk«, med Jesus som den store ypperstepræst (2 Mos 22:28; ApG 23:5; Hebr 4:14), det sande tabernakel, hvor Kristus gør tjeneste (2 Mos 25:40; Hebr 8:2), og nådens trone, en antydende genklang af nådestolen, hvor Gud møder sit folk (2 Mos 25:22; Hebr 4:16), Aron kaldet af Gud, ligesom Kristus blev indsat (2 Mos 28:1; Hebr 5:4–6), Israels navne på ypperstepræstens skuldre og hjerte (2 Mos 28:12, 29; Hebr 9:24), »Helliget Herren«, ypperstepræsten, der bærer de hellige gavers synd (2 Mos 28:36–38; Hebr 9:28), præsternes indvielse, en antydende genklang af »jeg helliger mig selv for dem« (2 Mos 29:7; Joh 17:19), røgelsesalteret og de helliges bønner (2 Mos 30:6–8; Åb 8:3–4; Hebr 7:25), kobberkarret, en antydende genklang af »Legemet tvættet med rent Vand« (2 Mos 30:19–21; Hebr 10:22), og den hellige salveolie, med Jesus den Salvede (2 Mos 30:25; Luk 4:18; ApG 10:38), og Moses’ bøn »udslet mig af din Bog«, ved siden af Kristus, der blev en forbandelse for os og er vor talsmand (2 Mos 32:32; Gal 3:13; 1 Joh 2:1–2), og Arons »evige Præstedømme« ved siden af præsten, der har et uforgængeligt præstedømme, fordi han bliver til evig tid (2 Mos 40:15; Hebr 7:24) og den salvede præst, som ofrede syndoffer for sin egen synd, ved siden af Sønnen, som ikke havde nødig at ofre for sine egne synder (3 Mos 4:3; Hebr 7:27) og præsten, som æder syndofret, givet »at I skulle bære Menighedens Skyld« (3 Mos 6:26; 10:17) og Aron, som ofrer først for sig selv og derefter for folket, ved siden af Kristus, som ofrede sig selv een gang for alle (3 Mos 9:7–8; Hebr 7:27), og Aron, som opløfter sine hænder for at velsigne folket, en antydende genklang af den opstandne Jesus, som velsigner sine disciple (3 Mos 9:22; Luk 24:50)."
   },
   "justification": {
    "label": "Retfærdighed ved tro",
-   "traces": "Abram troede på Herren, og det blev regnet ham til retfærdighed; omskærelsen som troens segl; retfærdighed tilregnet alle, der tror på Kristus (Rom 4; Gal 3), lovens »jeg lader ikke den skyldige have Ret« ved siden af »den, som retfærdiggør den ugudelige« (2 Mos 23:7; Rom 3:26; 4:5), og Zakæus’ firefoldige erstatning (2 Mos 22:1; Luk 19:8), og nådestolen, med Kristus fremstillet som sonemiddel ved sit blod (2 Mos 25:17; Rom 3:25), og »jeg vil være den naadig, hvem jeg er naadig«, en barmhjertighed, der står til Gud (2 Mos 33:19; Rom 9:15–16)."
+   "traces": "Abram troede på Herren, og det blev regnet ham til retfærdighed; omskærelsen som troens segl; retfærdighed tilregnet alle, der tror på Kristus (Rom 4; Gal 3), lovens »jeg lader ikke den skyldige have Ret« ved siden af »den, som retfærdiggør den ugudelige« (2 Mos 23:7; Rom 3:26; 4:5), og Zakæus’ firefoldige erstatning (2 Mos 22:1; Luk 19:8), og nådestolen, med Kristus fremstillet som sonemiddel ved sit blod (2 Mos 25:17; Rom 3:25), og »jeg vil være den naadig, hvem jeg er naadig«, en barmhjertighed, der står til Gud (2 Mos 33:19; Rom 9:15–16) og haanden lagt paa brændofret, behageligt »til at gøre Forligelse for ham« (3 Mos 1:4; 2 Kor 5:21) og skyldofret, med Tjeneren, som retfærdiggør de mange (3 Mos 5:15–19; Es 53:10–11)."
   },
   "christophany": {
    "label": "Herrens Engel",
@@ -246,7 +250,7 @@
   },
   "judgment-rescue": {
    "label": "Dom og redning",
-   "traces": "Dommeren over den ganske jord, Noas og Lots dage som mønstre for den dag, Menneskesønnen åbenbares, og Herren, som udfrier de gudfrygtige (Luk 17:26–32; 2 Pet 2:5–9), og Nilen forvandlet til blod, med ekko i skålene i Johannes’ Åbenbaring (2 Mos 7:20; Åb 16:4), og mørket over Ægypten, med lys, hvor Israel boede (2 Mos 10:22–23; Åb 16:10), overgangen gennem havet og ægypterne, der druknede (2 Mos 14; Hebr 11:29), og Herren som en krigsmand (2 Mos 15:3; Åb 19:11), og guldkalven, Paulus’ advarsel mod afgudsdyrkelse (2 Mos 32:6; 1 Kor 10:7)."
+   "traces": "Dommeren over den ganske jord, Noas og Lots dage som mønstre for den dag, Menneskesønnen åbenbares, og Herren, som udfrier de gudfrygtige (Luk 17:26–32; 2 Pet 2:5–9), og Nilen forvandlet til blod, med ekko i skålene i Johannes’ Åbenbaring (2 Mos 7:20; Åb 16:4), og mørket over Ægypten, med lys, hvor Israel boede (2 Mos 10:22–23; Åb 16:10), overgangen gennem havet og ægypterne, der druknede (2 Mos 14; Hebr 11:29), og Herren som en krigsmand (2 Mos 15:3; Åb 19:11), og guldkalven, Paulus’ advarsel mod afgudsdyrkelse (2 Mos 32:6; 1 Kor 10:7) og Nadab og Abihu, som bragte fremmed ild, en antydende advarsel ved siden af »vor Gud er en fortærende Ild« (3 Mos 10:1–2; Hebr 12:28–29)."
   }
  },
  "overviewNodes": {
@@ -393,6 +397,22 @@
   "ov-exodus-finished": {
    "label": "Tabernaklet færdigt og fyldt med herlighed",
    "detail": "2 Mos 35–40; 2 Kor 8:9; 1 Pet 1:18; Hebr 3:5; Hebr 7:24; Joh 2:21; Joh 1:14; Kol 2:9; Joh 8:12; Åb 7:17"
+  },
+  "ov-leviticus-offerings": {
+   "label": "Ofrene: brændoffer, madoffer, takoffer og syndoffer",
+   "detail": "3 Mos 1–4; Ef 5:2; Hebr 10:10; Es 53:6; Hebr 12:24; 1 Kor 5:8; Ef 2:14; Hebr 7:27; Rom 8:3; Hebr 9:12; Hebr 13:11–12"
+  },
+  "ov-leviticus-guilt": {
+   "label": "Bekendelsen, skyldofret og lovofret",
+   "detail": "3 Mos 5–7; 1 Joh 1:9; 2 Kor 8:9; Es 53:10; Es 53:11; Hebr 13:15"
+  },
+  "ov-leviticus-ordination": {
+   "label": "Præsterne indviet, herligheden ses og Nadab og Abihu",
+   "detail": "3 Mos 8–10; Hebr 7:27; Luk 24:50; Hebr 9:14; Hebr 10:14; Hebr 12:28–29"
+  },
+  "ov-leviticus-clean": {
+   "label": "Rent og urent: føde, spedalskhed og flod",
+   "detail": "3 Mos 11–15; 1 Pet 1:16; Kol 2:17; Mark 1:41; Matt 8:4; Hebr 9:14; Mark 5:34"
   }
  },
  "edgeLabels": {
@@ -402,7 +422,8 @@
   "seed line": "afkomslinje",
   "days of Noah and Lot": "Noas og Lots dage",
   "bride": "brud",
-  "exodus": "udvandring"
+  "exodus": "udvandring",
+  "leviticus": "3. mosebog"
  },
  "words": {
   "Adam": "Adam",
@@ -1943,7 +1964,7 @@
    "summary": "Abraham kalder stedet »Herren skal se«, og ordsproget lever videre: »På Herrens bjerg skal ses«. Anden Krønikebog knytter Moria til tempelbjerget i Jerusalem. At Jesus led i den samme egn, uden for porten, og fuldbyrdede det, tempeloffrene pegede på, er en slutning.",
    "otNote": "Herren skal se; på Herrens bjerg skal ses.",
    "ntNote": "Også Jesus led uden for porten for at hellige folket ved sit eget blod.",
-   "confidenceNote": "Det Gamle Testamente knytter selv Moria til templet. Skridtet til Golgata er en slutning, og Skriften nævner ikke Golgatas nøjagtige sted.",
+   "confidenceNote": "Det Gamle Testamente knytter selv Moria til templet. Skridtet til Golgata er en slutning: Evangelierne nævner Golgata, men siger ikke, hvor det lå.",
    "notes": [],
    "quotes": [
     "»Paa Herrens Bjerg skal ses.«",
@@ -3369,7 +3390,7 @@
   "servant-who-loves-his-master": {
    "title": "Trællen, der siger: »Jeg elsker min Herre … jeg vil ikke gaa ud som fri«",
    "mapLabel": "Trællen, der elsker sin herre",
-   "summary": "En hebraisk træl tjener i seks år og går fri ud i det syvende, men »dersom Tjeneren siger saa: Jeg elsker min Herre, min Hustru og mine Børn, jeg vil ikke gaa ud som fri: Da skal hans Herre føre ham frem for Gud og holde ham op til Døren eller til Dørstolpen, og hans Herre skal gennemstikke hans Øre med en Syl, og han skal tjene ham evindelig«. Salme 40:7–9 siger: »du har gennemboret mine Øren … Se, jeg kommer … at gøre din Velbehagelighed, min Gud, har jeg Lyst til«, og Hebræerbrevet 10:5–7 lægger de ord i Kristi mund: »et Legeme har du beredt mig … Se, jeg er kommen … for at gøre, Gud! din Villie«. Filipperbrevet 2:7–8 siger, at han tog »en Tjeners Skikkelse« på og blev »lydig indtil Døden«.",
+   "summary": "En hebraisk træl tjener i seks år og går fri ud i det syvende, men »dersom Tjeneren siger saa: Jeg elsker min Herre, min Hustru og mine Børn, jeg vil ikke gaa ud som fri: Da skal hans Herre føre ham frem for Gud og holde ham op til Døren eller til Dørstolpen, og hans Herre skal gennemstikke hans Øre med en Syl, og han skal tjene ham evindelig«. Salme 40:7–9 siger: »du har gennemboret mine Øren … Se, jeg kommer … at gøre din Velbehagelighed, min Gud, har jeg Lyst til«, og Hebræerbrevet 10:5–7 lader Kristus sige de ord, da han kommer til verden: »et Legeme har du beredt mig … Se, jeg er kommen … for at gøre, Gud! din Villie«. Filipperbrevet 2:7–8 siger, at han tog »en Tjeners Skikkelse« på og blev »lydig indtil Døden«.",
    "leadsToChrist": "Sønnen tog en tjeners skikkelse på og gik ikke fri: »han fornedrede sig selv, saa han blev lydig indtil Døden, ja, Korsets Død« (Filipperbrevet 2:8).",
    "otNote": "Men dersom Tjeneren siger saa: Jeg elsker, min Herre, min Hustru og mine Børn, jeg vil ikke gaa ud som fri: Da skal hans Herre føre ham frem for Gud og holde ham op til Døren eller til Dørstolpen, og hans Herre skal gennemstikke hans Øre med en Syl; saa skal han tjene ham bestandig.",
    "ntNote": "Da sagde jeg: Se, jeg er kommen (i Bogrullen er der skrevet om mig) for at gøre, Gud! din Villie.",
@@ -4131,13 +4152,406 @@
     "»Jesus talte da atter til dem og sagde: Jeg er Verdens Lys; den, som følger mig, skal ikke vandre i Mørket, men have Livets Lys.«",
     "»Thi Lammet, som er midt for Tronen, skal vogte dem og lede dem til Livets Vandkilder; og Gud skal aftørre hver Taare af deres Øjne.«"
    ]
+  },
+  "burnt-offering-pleasing-aroma": {
+   "title": "Brændofret, »en sød Lugt for Herren«, og Kristus, som »gav sig selv hen for os som en Gave og et Slagtoffer, Gud til en velbehagelig Lugt«",
+   "mapLabel": "Brændofret, en sød lugt",
+   "summary": "Den første lov i 3 Mosebog er brændofret: »Dersom hans Offer er Brændoffer af stort Kvæg, skal han ofre en Han, som er uden Lyde; for Forsamlingens Pauluns Dør skal han ofre den, for sig til en Behagelighed for Herrens Ansigt.« Den, som ofrer, lægger sin haand paa dyrets hoved, og præsten gør et røgoffer af det alt sammen paa alteret; »det er et Brændoffer, et Ildoffer, en sød Lugt for Herren.« Paulus bruger det samme sprog om Kristus: »vandrer i Kærlighed, ligesom ogsaa Kristus elskede os og gav sig selv hen for os som en Gave og et Slagtoffer, Gud til en velbehagelig Lugt.« Hebræerbrevet stiller lovens ofre ved siden af Sønnen, som kom for at gøre Guds vilje: »Brændofre og Syndofre havde du ikke Behag i«, og »ved denne Villie ere vi helligede ved Ofringen af Jesu Kristi Legeme een Gang for alle«. Peter siger, at de troende blev løskøbt »med Kristi dyrebare Blod som et lydeløst og uplettet Lams«.",
+   "otNote": "Men dets Indvolde og dets Skanker skal man to i Vand, og Præsten skal gøre et Røgoffer af det alt sammen paa Alteret; det er et Brændoffer, et Ildoffer, en sød Lugt for Herren.",
+   "ntNote": "og vandrer i Kærlighed, ligesom ogsaa Kristus elskede os og gav sig selv hen for os som en Gave og et Slagtoffer, Gud til en velbehagelig Lugt.",
+   "confidenceNote": "Paulus citerer ikke 3 Mosebog 1, men beskriver Kristi offer af sig selv med ofrenes sprog, »en Gave og et Slagtoffer, Gud til en velbehagelig Lugt« (Efeserbrevet 5:2), og ESV henviser fra den vending til 1 Mosebog 8:21. Hebræerbrevet 10:6, 8 nævner »Brændofre og Syndofre« og stiller dem ved siden af ofringen af Kristi legeme een gang for alle (Hebræerbrevet 10:10). Det hele brændoffer, helt overgivet til Gud, er en stærk læsning af Kristi offer, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Brændofret kunne være en ung okse, et faar eller en ged, eller for de fattige »Turtelduer eller Dueunger« (3 Mosebog 1:14); senere bragte Maria og Josef »et Par Turtelduer eller to unge Duer« (Lukasevangeliet 2:24).",
+    "Herren talte disse love til Moses »fra Forsamlingens Paulun« (3 Mosebog 1:1), som herligheden havde fyldt ved slutningen af 2 Mosebog (2 Mosebog 40:34–35)."
+   ],
+   "quotes": [
+    "»Men dets Indvolde og dets Skanker skal man to i Vand, og Præsten skal gøre et Røgoffer af det alt sammen paa Alteret; det er et Brændoffer, et Ildoffer, en sød Lugt for Herren.«",
+    "»og vandrer i Kærlighed, ligesom ogsaa Kristus elskede os og gav sig selv hen for os som en Gave og et Slagtoffer, Gud til en velbehagelig Lugt.«",
+    "»Og ved denne Villie ere vi helligede ved Ofringen af Jesu Kristi Legeme een Gang for alle.«"
+   ]
+  },
+  "lay-his-hand-accepted-for-him": {
+   "title": "»Og han skal lægge sin Haand paa Brændofrets Hoved, saa bliver det for ham behageligt til at gøre Forligelse for ham«",
+   "mapLabel": "Haanden lagt paa ofret",
+   "summary": "Før brændofret slagtes, identificerer den, som ofrer, sig med det: »Og han skal lægge sin Haand paa Brændofrets Hoved, saa bliver det for ham behageligt til at gøre Forligelse for ham.« Den samme handling indleder takofret og syndofret (3 Mosebog 3:2; 4:4, 15, 24, 29, 33). Esajas siger om Tjeneren: »Vi for alle vild som Faar, vi vendte os hver sin Vej, men HERREN lod falde paa ham den Skyld, der laa paa os alle.« Paulus skriver: »Den, som ikke kendte Synd, har han gjort til Synd for os, for at vi skulle blive Guds Retfærdighed i ham«, og Peter: »han, som selv bar vore Synder paa sit Legeme op paa Træet«.",
+   "otNote": "Og han skal lægge sin Haand paa Brændofrets Hoved, saa bliver det for ham behageligt til at gøre Forligelse for ham.",
+   "ntNote": "men HERREN lod falde paa ham den Skyld, der laa paa os alle.",
+   "confidenceNote": "Holdepunktet er haandspaalæggelsen og ofret, som bliver »for ham behageligt«, i hans sted. Ingen nytestamentlig tekst nævner haandspaalæggelsen paa ofrene. Esajas 53:6 taler om, at Herren lod den skyld, der laa paa os alle, falde paa Tjeneren, et sidestykke i sproget om at lægge noget paa en anden, og selve stedfortrædelsen læres i 2 Korinterbrev 5:21 og 1 Petersbrev 2:24. Det er Antydet og tegnet stiplet.",
+   "notes": [
+    "ESV henviser fra 3 Mosebog 1:4 til 3 Mosebog 4:20, 26, 31, 35 og 4 Mosebog 15:25, hvor præsten gør forligelse, og den, som ofrer, faar forladelse."
+   ],
+   "quotes": [
+    "»Og han skal lægge sin Haand paa Brændofrets Hoved, saa bliver det for ham behageligt til at gøre Forligelse for ham.«",
+    "»Vi for alle vild som Faar, vi vendte os hver sin Vej, men HERREN lod falde paa ham den Skyld, der laa paa os alle.«",
+    "»Den, som ikke kendte Synd, har han gjort til Synd for os, for at vi skulle blive Guds Retfærdighed i ham.«"
+   ]
+  },
+  "blood-thrown-against-the-altar": {
+   "title": "Blodet stænket omkring paa alteret, og Jesu »Bestænkelsens Blod«",
+   "mapLabel": "Blodet stænket paa alteret",
+   "summary": "Ved brændofret skal »Præsterne, Arons Sønner, … bære Blodet frem og stænke Blodet omkring paa Alteret, som staar ved Døren til Forsamlingens Paulun«, og det samme sker med takofret (3 Mosebog 3:2, 8, 13). Hebræerbrevet fører sine læsere »til den nye Pagts Mellemmand, Jesus, og til Bestænkelsens Blod, som taler bedre end Abel«, og Peter skriver til de udvalgte »til Lydighed og Bestænkelse med Jesu Kristi Blod«. Hebræerbrevet siger ogsaa: »uden Blods Udgydelse sker der ikke Forladelse«.",
+   "otNote": "Og han skal slagte den unge Okse for Herrens Ansigt; og Præsterne, Arons Sønner, skulle bære Blodet frem og stænke Blodet omkring paa Alteret, som staar ved Døren til Forsamlingens Paulun.",
+   "ntNote": "og til den nye Pagts Mellemmand, Jesus, og til Bestænkelsens Blod, som taler bedre end Abel.",
+   "confidenceNote": "Holdepunktet er ofrets blod, som stænkes paa alteret. ESV henviser fra 3 Mosebog 1:5 til Hebræerbrevet 12:24 og 1 Petersbrev 1:2, som taler om Kristi bestænkelses blod, men ingen af teksterne citerer 3 Mosebog. Det er Antydet og tegnet stiplet.",
+   "notes": [
+    "Pagtens blod, som blev stænket paa folket ved Sinai (2 Mosebog 24:8), er kortlagt ved »Se, det er den Pagts Blod«."
+   ],
+   "quotes": [
+    "»og Præsterne, Arons Sønner, skulle bære Blodet frem og stænke Blodet omkring paa Alteret, som staar ved Døren til Forsamlingens Paulun.«",
+    "»og til den nye Pagts Mellemmand, Jesus, og til Bestænkelsens Blod, som taler bedre end Abel.«",
+    "»Og næsten alt bliver efter Loven renset med Blod, og uden Blods Udgydelse sker der ikke Forladelse.«"
+   ]
+  },
+  "grain-offering-no-leaven": {
+   "title": "Madofret uden surdejg, og »Renheds og Sandheds usyrede Brød«",
+   "mapLabel": "Madoffer uden surdejg",
+   "summary": "Madofret er af mel med olie og virak, og en del af det lader præsten gaa op i røg paa alteret som ihukommelsesofret, »et Ildoffer, en sød Lugt for Herren«. Loven tilføjer: »Alt det Madoffer, som I ville ofre til Herren, maa ikke tillaves med Surdejg; thi af Surdejg og af Honning skulle I ikke optænde Ildoffer for Herren.« Paulus siger til menigheden: »Udrenser den gamle Surdejg, for at I kunne være en ny Dejg, ligesom I jo ere usyrede; thi ogsaa vort Paaskelam er slagtet, nemlig Kristus. Derfor, lader os holde Højtid, ikke med gammel Surdejg, ej heller med Sletheds og Ondskabs Surdejg, men med Renheds og Sandheds usyrede Brød.«",
+   "leadsToChrist": "Det usyrede offer fører til Kristus, hvis offer kalder til et rent og sandt liv: »ogsaa vort Paaskelam er slagtet, nemlig Kristus. Derfor, lader os holde Højtid … med Renheds og Sandheds usyrede Brød« (1 Korinterbrev 5:7–8).",
+   "otNote": "Alt det Madoffer, som I ville ofre til Herren, maa ikke tillaves med Surdejg; thi af Surdejg og af Honning skulle I ikke optænde Ildoffer for Herren.",
+   "ntNote": "Derfor, lader os holde Højtid, ikke med gammel Surdejg, ej heller med Sletheds og Ondskabs Surdejg, men med Renheds og Sandheds usyrede Brød.",
+   "confidenceNote": "Holdepunktet er det fælles forbud mod surdejg. ESV henviser fra 3 Mosebog 2:11 til 1 Korinterbrev 5:8 (i parentes) blandt andre tekster, men Paulus henter sit usyrede brød fra paasken (2 Mosebog 12:15), som allerede er kortlagt ved »Vort Paaskelam er slagtet, nemlig Kristus«. Det er Antydet og tegnet stiplet; det er en forbindelse om det hellige liv, ikke et forbillede paa Kristus.",
+   "notes": [
+    "»Og alt dit Madoffer skal du salte med Salt og ikke lade din Guds Pagtes Salt fattes paa dit Madoffer« (3 Mosebog 2:13); ingen nytestamentlig tekst tager pagtens salt op, saa det er ikke kortlagt.",
+    "ESV henviser fra »Ihukommelsesofret« (3 Mosebog 2:2) til Apostlenes Gerninger 10:4 (i parentes), hvor Kornelius’ bønner og almisser ere opstegne til Ihukommelse for Gud."
+   ],
+   "quotes": [
+    "»Alt det Madoffer, som I ville ofre til Herren, maa ikke tillaves med Surdejg; thi af Surdejg og af Honning skulle I ikke optænde Ildoffer for Herren.«",
+    "»Derfor, lader os holde Højtid, ikke med gammel Surdejg, ej heller med Sletheds og Ondskabs Surdejg, men med Renheds og Sandheds usyrede Brød.«"
+   ]
+  },
+  "peace-offering-he-is-our-peace": {
+   "title": "Takofret, og Kristus, som »er vor Fred«",
+   "mapLabel": "Takofret; vor fred",
+   "summary": "Takofret bringes uden lyde for Herrens ansigt, den, som ofrer, lægger sin haand paa dets hoved, og præsterne stænke blodet paa alteret rundt omkring; fedtet brændes, for »alt Fedt hører Herren til«. Senere giver loven om takofret brystet og den højre bov til præsterne, og resten spises (3 Mosebog 7:31–34, 15). Paulus skriver: »Thi han er vor Fred, han, som gjorde begge til eet og nedbrød Gærdets Skillevæg«, og »ved ham have vi begge i een Aand Adgang til Faderen«. Han siger ogsaa: »Altsaa retfærdiggjorte af Tro have vi Fred med Gud ved vor Herre Jesus Kristus«, og at det behagede Gud »ved ham at forlige alle Ting med sig … idet han stiftede Fred ved hans Kors's Blod«.",
+   "leadsToChrist": "Takofret fører til Kristus, som stiftede fred ved sit eget blod: »han er vor Fred« (Efeserbrevet 2:14), og Gud forligte alle ting med sig, »idet han stiftede Fred ved hans Kors's Blod« (Kolossenserbrevet 1:20).",
+   "otNote": "Men dersom hans Offer er et Takoffer, dersom han ofrer af stort Kvæg, enten Han eller Hun, da skal han ofre det, som er uden Lyde for Herrens Ansigt.",
+   "ntNote": "Thi han er vor Fred, han, som gjorde begge til eet og nedbrød Gærdets Skillevæg,",
+   "confidenceNote": "Holdepunktet er ofrets navn, takofret eller fredsofret (hebraisk shelamim), og den fred, Kristus stiftede ved sit kors's blod. Paulus nævner ikke takofret, og ESV henviser fra 3 Mosebog 3 kun til gammeltestamentlige tekster, saa det er Antydet og tegnet stiplet.",
+   "notes": [
+    "Kapitlet slutter: »I skulle ikke æde noget Fedt eller noget Blod« (3 Mosebog 3:17); ESV henviser derfra til Apostlenes Gerninger 15:20, 29, hvor apostelmødet i Jerusalem beder de hedningekristne afholde sig fra blod."
+   ],
+   "quotes": [
+    "»alt Fedt hører Herren til.«",
+    "»Thi han er vor Fred, han, som gjorde begge til eet og nedbrød Gærdets Skillevæg,«",
+    "»Altsaa retfærdiggjorte af Tro have vi Fred med Gud ved vor Herre Jesus Kristus,«"
+   ]
+  },
+  "anointed-priest-offers-for-himself": {
+   "title": "Den salvede præst, som synder og ofrer for sig selv, og Sønnen, »en from, uskyldig, ubesmittet« ypperstepræst",
+   "mapLabel": "Den salvede præst ofrer for sig",
+   "summary": "Syndofret begynder med præsten: »dersom det er den salvede Præst, som synder til Skyld for Folket, da skal han fremføre for sin Synd, som han har syndet, en Tyrekalv, der er uden Lyde, for Herren som Syndoffer.« Hebræerbrevet siger om enhver ypperstepræst, at han »maa frembære Syndoffer, som for Folket saaledes ogsaa for sig selv«, og derefter om Kristus: »Thi en saadan Ypperstepræst var det ogsaa, som sømmede sig for os, en from, uskyldig, ubesmittet, adskilt fra Syndere og ophøjet over Himlene; en, som ikke hver Dag har nødig, som Ypperstepræsterne, at frembære Ofre først for sine egne Synder, derefter for Folkets; thi dette gjorde han een Gang for alle, da han ofrede sig selv.«",
+   "otNote": "dersom det er den salvede Præst, som synder til Skyld for Folket, da skal han fremføre for sin Synd, som han har syndet, en Tyrekalv, der er uden Lyde, for Herren som Syndoffer.",
+   "ntNote": "en, som ikke hver Dag har nødig, som Ypperstepræsterne, at frembære Ofre først for sine egne Synder, derefter for Folkets; thi dette gjorde han een Gang for alle, da han ofrede sig selv.",
+   "confidenceNote": "Hebræerbrevet 7:27 stiller ypperstepræsterne, som ofrede først for deres egne synder, over for Kristus, som ofrede sig selv een gang for alle. ESV henviser fra 3 Mosebog 4:3 til Hebræerbrevet 7:27–28 (i parentes). Hebræerbrevet citerer ikke 3 Mosebog 4, men modsætningen hviler paa præstens syndoffer for sig selv, saa det er en stærk læsning.",
+   "notes": [
+    "Kristus »ved en evig Aand frembar sig selv lydeløs for Gud« (Hebræerbrevet 9:14)."
+   ],
+   "quotes": [
+    "»dersom det er den salvede Præst, som synder til Skyld for Folket, da skal han fremføre for sin Synd, som han har syndet, en Tyrekalv, der er uden Lyde, for Herren som Syndoffer.«",
+    "»en, som ikke hver Dag har nødig, som Ypperstepræsterne, at frembære Ofre først for sine egne Synder, derefter for Folkets; thi dette gjorde han een Gang for alle, da han ofrede sig selv.«"
+   ]
+  },
+  "sent-for-sin-sin-offering": {
+   "title": "Syndofret, og Gud, som sendte »sin egen Søn i syndigt Køds Lighed og for Syndens Skyld«",
+   "mapLabel": "Syndofret; sendt for syndens skyld",
+   "summary": "Syndofret gælder synd, der sker af vanvare: »Naar nogen synder af Vanvare imod noget af Herrens Bud, hvad der ikke skulde ske, og handler imod eet af dem …« Omkvædet efter hvert tilfælde er: »og saa skal Præsten gøre Forligelse for ham, for hans Synd, saa bliver den ham forladt.« Paulus skriver: »Thi det, som var Loven umuligt, det, hvori den var afmægtig ved Kødet, det gjorde Gud, idet han sendte sin egen Søn i syndigt Køds Lighed og for Syndens Skyld og saaledes domfældte Synden i Kødet«, og »Den, som ikke kendte Synd, har han gjort til Synd for os, for at vi skulle blive Guds Retfærdighed i ham«.",
+   "otNote": "Men af alt dets Fedt skal han gøre et Røgoffer paa Alteret, ligesom af Fedtet af Takofret; og saa skal Præsten gøre Forligelse for ham, for hans Synd, saa bliver den ham forladt.",
+   "ntNote": "idet han sendte sin egen Søn i syndigt Køds Lighed og for Syndens Skyld og saaledes domfældte Synden i Kødet,",
+   "confidenceNote": "ESV’s fodnote til Romerbrevet 8:3 giver »Or and as a sin offering« for »for sin«, og ESV henviser fra vendingen til 3 Mosebog 16:5 og Hebræerbrevet 10:6, 8, hvor syndofre nævnes. Paulus citerer ikke 3 Mosebog 4, saa det er en stærk læsning snarere end et udtrykkeligt citat.",
+   "notes": [
+    "Syndofret dækkede synder, der skete »af Vanvare« (3 Mosebog 4:2); Hebræerbrevet taler om ypperstepræsten, som kan »bære over med de vankundige og vildfarende« (Hebræerbrevet 5:2)."
+   ],
+   "quotes": [
+    "»og saa skal Præsten gøre Forligelse for ham, for hans Synd, saa bliver den ham forladt.«",
+    "»idet han sendte sin egen Søn i syndigt Køds Lighed og for Syndens Skyld og saaledes domfældte Synden i Kødet,«",
+    "»Den, som ikke kendte Synd, har han gjort til Synd for os, for at vi skulle blive Guds Retfærdighed i ham.«"
+   ]
+  },
+  "sin-offering-blood-before-the-veil": {
+   "title": "Syndofrets blod baaret ind og stænket lige for forhænget, og Kristus, som gik ind »med sit eget Blod«",
+   "mapLabel": "Blod stænket for forhænget",
+   "summary": "For den salvede præst og for hele menigheden bæres syndofrets blod ind: »Og Præsten skal dyppe sin Finger i Blodet og stænke af Blodet syv Gange for Herrens Ansigt, lige for Helligdommens Forhæng.« Noget kommes paa røgelsesalterets horn, og resten udøses ved foden af brændofferalteret. Hebræerbrevet siger: »Men da Kristus kom som Ypperstepræst for de kommende Goder, gik han igennem det større og fuldkomnere Telt, som ikke er gjort med Hænder, det er: Som ikke er af denne Skabning, og gik ikke heller med Blod af Bukke eller Kalve, men med sit eget Blod een Gang for alle ind i Helligdommen og vandt en evig Forløsning.«",
+   "otNote": "Og Præsten skal dyppe sin Finger i Blodet og stænke af Blodet syv Gange for Herrens Ansigt, lige for Helligdommens Forhæng.",
+   "ntNote": "og gik ikke heller med Blod af Bukke eller Kalve, men med sit eget Blod een Gang for alle ind i Helligdommen og vandt en evig Forløsning.",
+   "confidenceNote": "Hebræerbrevet 9:12 stiller blodet af bukke og kalve, som blev baaret ind i helligdommen, over for Kristi eget blod. I 3 Mosebog 4 bliver syndofrets blod første gang baaret ind i paulunet og stænket lige for forhænget; Hebræerbrevet citerer ikke kapitlet, saa det er en stærk læsning.",
+   "notes": [
+    "De troende have nu »Frimodighed til den Indgang i Helligdommen ved Jesu Blod, som han indviede os som en ny og levende Vej igennem Forhænget, det er hans Kød« (Hebræerbrevet 10:19–20)."
+   ],
+   "quotes": [
+    "»Og Præsten skal dyppe sin Finger i Blodet og stænke af Blodet syv Gange for Herrens Ansigt, lige for Helligdommens Forhæng.«",
+    "»og gik ikke heller med Blod af Bukke eller Kalve, men med sit eget Blod een Gang for alle ind i Helligdommen og vandt en evig Forløsning.«"
+   ]
+  },
+  "sin-offering-burned-outside-the-camp": {
+   "title": "Syndofret opbrændt uden for lejren, og Jesus, som »led … uden for Porten«",
+   "mapLabel": "Opbrændt uden for lejren",
+   "summary": "Naar syndofrets blod blev baaret ind i paulunet, blev resten af tyren ikke spist: »ja, den hele Tyr skal han bringe uden for Lejren, til et rent Sted, der hvor Asken udslaas, og han skal brænde den paa Veddet i Ilden; den skal opbrændes der, hvor Asken udslaas.« Det samme sker med menighedens tyr (3 Mosebog 4:21). Hebræerbrevet siger: »Thi de Dyr, hvis Blod for Syndens Skyld bæres ind i Helligdommen af Ypperstepræsten, deres Kroppe opbrændes uden for Lejren. Derfor led ogsaa Jesus uden for Porten, for at han kunde hellige Folket ved sit eget Blod. Saa lader os da gaa ud til ham uden for Lejren, idet vi bære hans Forsmædelse;«",
+   "otNote": "ja, den hele Tyr skal han bringe uden for Lejren, til et rent Sted, der hvor Asken udslaas, og han skal brænde den paa Veddet i Ilden; den skal opbrændes der, hvor Asken udslaas.",
+   "ntNote": "Derfor led ogsaa Jesus uden for Porten, for at han kunde hellige Folket ved sit eget Blod.",
+   "confidenceNote": "Hebræerbrevet 13:11 beskriver de syndofre, hvis blod bæres ind i helligdommen, og hvis kroppe opbrændes uden for lejren, hvilket netop er reglen i 3 Mosebog 4:11–12, 21 og 6:30, og stiller Jesus, som led »uden for Porten«, ved siden af dem (Hebræerbrevet 13:12). ESV henviser fra 3 Mosebog 4:12 og 6:30 til Hebræerbrevet 13:11. Indgangen om kobberalteret (2 Mosebog 27) og teltet uden for lejren (2 Mosebog 33:7–11) berører Hebræerbrevet 13:11–13; denne indgang er den lov, de vers beskriver.",
+   "notes": [
+    "»Men hvert Syndoffer, af hvis Blod der bliver baaret ind i Forsamlingens Paulun, til at gøre Forligelse i Helligdommen, det skal ikke ædes, det skal opbrændes med Ild« (3 Mosebog 6:30)."
+   ],
+   "quotes": [
+    "»ja, den hele Tyr skal han bringe uden for Lejren, til et rent Sted, der hvor Asken udslaas, og han skal brænde den paa Veddet i Ilden; den skal opbrændes der, hvor Asken udslaas.«",
+    "»Thi de Dyr, hvis Blod for Syndens Skyld bæres ind i Helligdommen af Ypperstepræsten, deres Kroppe opbrændes uden for Lejren.«",
+    "»Derfor led ogsaa Jesus uden for Porten, for at han kunde hellige Folket ved sit eget Blod.«"
+   ]
+  },
+  "confesses-the-sin-faithful-to-forgive": {
+   "title": "»Naar nogen bliver skyldig i en af disse Ting og bekender, at han har syndet derimod«, og Gud, som er »trofast og retfærdig, saa at han forlader os Synderne«",
+   "mapLabel": "Bekender synden; faar forladelse",
+   "summary": "3 Mosebog 5 nævner synder, som gør et menneske skyldigt: at tie, naar man kaldes til at vidne, at røre ved noget urent uden at vide det, eller at sværge letsindigt. »Og det skal ske, naar nogen bliver skyldig i en af disse Ting og bekender, at han har syndet derimod, da skal han for sin Skyld, formedelst sin Synd, hvormed han syndede, fremføre for Herren en Hun af Smaakvæg, et Lam eller en ung Ged, til Syndoffer; saa skal Præsten gøre Forligelse for ham, for hans Synd.« Johannes skriver: »Dersom vi bekende vore Synder, er han trofast og retfærdig, saa at han forlader os Synderne og renser os fra al Uretfærdighed.«",
+   "leadsToChrist": "Bekendelsen ser hen til Kristus, for Johannes har lige sagt, at »Jesu, hans Søns, Blod renser os fra al Synd« (1 Johannesbrev 1:7), og han »er en Forsoning for vore Synder« (1 Johannesbrev 2:2).",
+   "otNote": "Og det skal ske, naar nogen bliver skyldig i en af disse Ting og bekender, at han har syndet derimod, da skal han for sin Skyld, formedelst sin Synd, hvormed han syndede, fremføre for Herren en Hun af Smaakvæg, et Lam eller en ung Ged, til Syndoffer;",
+   "ntNote": "Dersom vi bekende vore Synder, er han trofast og retfærdig, saa at han forlader os Synderne og renser os fra al Uretfærdighed.",
+   "confidenceNote": "Holdepunktet er det fælles ord »bekende«: den skyldige bekender, at han har syndet, og bringer et syndoffer, og den, som bekender sine synder, faar forladelse og bliver renset. Johannes citerer ikke 3 Mosebog 5, og ESV henviser fra 1 Johannesbrev 1:9 til Salmerne og Ordsprogene (Salme 32:5; Ordsprogene 28:13), saa det er Antydet og tegnet stiplet. Det er et mønster af bekendelse og tilgivelse, ikke et forbillede paa Kristus.",
+   "notes": [
+    "Ordsprogene siger: »At dølge sin Synd fører ikke til Held, men bekendes og slippes den, finder man Naade« (Ordsprogene 28:13)."
+   ],
+   "quotes": [
+    "»Og det skal ske, naar nogen bliver skyldig i en af disse Ting og bekender, at han har syndet derimod, da skal han for sin Skyld, formedelst sin Synd, hvormed han syndede, fremføre for Herren en Hun af Smaakvæg, et Lam eller en ung Ged, til Syndoffer;«",
+    "»Dersom vi bekende vore Synder, er han trofast og retfærdig, saa at han forlader os Synderne og renser os fra al Uretfærdighed.«"
+   ]
+  },
+  "sin-offering-for-the-poor": {
+   "title": "Syndofret for den, hvis haand »ikke et Lam« formaar, og Herren, som »blev fattig«",
+   "mapLabel": "Syndoffer for den fattige",
+   "summary": "Loven giver plads til de fattige: »Men formaar hans Haand ikke et Lam, da skal han for sin Skyld, i hvad han syndede, fremføre to Turtelduer eller to Dueunger for Herren, een til Syndoffer og een til Brændoffer.« Og formaar hans haand ikke to turtelduer eller to dueunger, skal han fremføre tiendeparten af en epha mel til syndoffer. Hver gang er løftet det samme: præsten skal gøre forligelse for ham, saa det bliver ham forladt. Da Jesus blev fremstillet i templet, bragte hans forældre »et Par Turtelduer eller to unge Duer«. Paulus skriver: »I kende jo vor Herres Jesu Kristi Naade, at han for eders Skyld blev fattig, da han var rig, for at I ved hans Fattigdom skulde blive rige.«",
+   "leadsToChrist": "Ofret, som er tilpasset de fattige, fører til Kristus, hvis naade rækker til alle: »han for eders Skyld blev fattig, da han var rig, for at I ved hans Fattigdom skulde blive rige« (2 Korinterbrev 8:9).",
+   "otNote": "Men formaar hans Haand ikke et Lam, da skal han for sin Skyld, i hvad han syndede, fremføre to Turtelduer eller to Dueunger for Herren, een til Syndoffer og een til Brændoffer.",
+   "ntNote": "I kende jo vor Herres Jesu Kristi Naade, at han for eders Skyld blev fattig, da han var rig, for at I ved hans Fattigdom skulde blive rige.",
+   "confidenceNote": "Holdepunktet er fugleofret, som var tilladt de fattige. Lukasevangeliet 2:24 citerer renselsesofret i 3 Mosebog 12:8, ikke 3 Mosebog 5:7, og ESV henviser fra 3 Mosebog 5:7 til 3 Mosebog 12:8. Ingen nytestamentlig tekst knytter den fattiges syndoffer til Kristi fattigdom, saa det er Antydet og tegnet stiplet. Det handler om Guds omsorg for de fattige, ikke om et forbillede paa Kristus.",
+   "notes": [
+    "Den fattigste mands meloffer havde ingen olie og ingen virak, »thi det er et Syndoffer« (3 Mosebog 5:11).",
+    "3 Mosebog 12:8 giver den samme mulighed til en moder efter fødslen: »Men formaar hendes Haand ikke et Lam, da skal hun tage to Turtelduer eller to unge Duer«. Det er den lov, Lukas citerer ved Jesu fremstilling (Lukasevangeliet 2:22–24)."
+   ],
+   "quotes": [
+    "»Men formaar hans Haand ikke et Lam, da skal han for sin Skyld, i hvad han syndede, fremføre to Turtelduer eller to Dueunger for Herren, een til Syndoffer og een til Brændoffer.«",
+    "»og for at bringe Offer efter det, som er sagt i Herrens Lov, et Par Turtelduer eller to unge Duer.«",
+    "»I kende jo vor Herres Jesu Kristi Naade, at han for eders Skyld blev fattig, da han var rig, for at I ved hans Fattigdom skulde blive rige.«"
+   ]
+  },
+  "guilt-offering-servant-offering-for-guilt": {
+   "title": "Skyldofret, med erstatning, og Tjeneren, hvis sjæl »havde fuldbragt et Skyldoffer«",
+   "mapLabel": "Skyldofret",
+   "summary": "Skyldofret er »en Væder uden Lyde af Smaakvæget« for den, som forgriber sig og synder af vanvare mod noget, som er Herren helliget, og han skal give tilbage, hvad han har syndet mod det hellige, og lægge femtedelen dertil. Det samme gælder den, som bedrager eller røver fra sin næste og sværger falsk: han skal betale det med den fulde sum og lægge den femte part dertil og fremføre »en Væder uden Lyde af Smaakvæget« til skyldoffer. Esajas siger om Tjeneren: »Det var HERRENS Vilje at slaa ham med Sygdom; naar hans Sjæl havde fuldbragt et Skyldoffer, skulde han se Afkom, leve længe og HERRENS Vilje lykkes ved hans Haand«, og »Naar han kendes, skal min retfærdige Tjener retfærdiggøre de mange, han, som bar deres Overtrædelser«. Hebræerbrevet siger: »saaledes skal ogsaa Kristus, efter at være bleven een Gang ofret for at bære manges Synder, anden Gang, uden Synd, vise sig for dem, som forvente ham til Frelse.«",
+   "otNote": "Naar nogen forgriber sig og synder af Vanvare mod noget, som er Herren helliget, da skal han for sin Skyld fremføre for Herren en Væder uden Lyde af Smaakvæget, efter din Vurdering i Sølvsekler, efter Helligdommens Sekel, til Skyldoffer.",
+   "ntNote": "naar hans Sjæl havde fuldbragt et Skyldoffer, skulde han se Afkom, leve længe og HERRENS Vilje lykkes ved hans Haand.",
+   "confidenceNote": "Esajas 53:10 siger, at Tjenerens sjæl »havde fuldbragt et Skyldoffer«, med ordet for skyldofret (hebraisk asham). Det Nye Testamente læser Esajas 53 som tale om Jesus: Filip, som »begyndte fra dette Skriftsted«, forkyndte den ætiopiske hofmand »Evangeliet om Jesus« (Apostlenes Gerninger 8:35), og Hebræerbrevet 9:28 genlyder af, at han bar »manges Synder« (Esajas 53:12). Ingen nytestamentlig tekst nævner skyldofret i 3 Mosebog 5–6, saa det er en stærk læsning, ikke et udtrykkeligt citat.",
+   "notes": [
+    "Skyldofret forbinder forligelse med erstatning: det, som blev taget, gives tilbage med den fulde sum og en femtedel lagt dertil (3 Mosebog 5:16; 6:5). Den firefoldige erstatning i 2 Mosebog 22:1 og Zakæus er kortlagt ved »Fire Lam for Lammet« og Zakæus.",
+    "»Og han skal fremføre en Væder uden Lyde af Faarene, efter din Vurdering, til et Skyldoffer, til Præsten; og Præsten skal gøre Forligelse for ham, for hans Vildfarelse, som han begik uvitterlig, saa skal det forlades ham« (3 Mosebog 5:18)."
+   ],
+   "quotes": [
+    "»Naar nogen forgriber sig og synder af Vanvare mod noget, som er Herren helliget, da skal han for sin Skyld fremføre for Herren en Væder uden Lyde af Smaakvæget, efter din Vurdering i Sølvsekler, efter Helligdommens Sekel, til Skyldoffer.«",
+    "»Det var HERRENS Vilje at slaa ham med Sygdom; naar hans Sjæl havde fuldbragt et Skyldoffer, skulde han se Afkom, leve længe og HERRENS Vilje lykkes ved hans Haand.«",
+    "»saaledes skal ogsaa Kristus, efter at være bleven een Gang ofret for at bære manges Synder, anden Gang, uden Synd, vise sig for dem, som forvente ham til Frelse.«"
+   ]
+  },
+  "priest-eats-sin-offering-bears-iniquity": {
+   "title": "Præsten, som æder syndofret, givet »at I skulle bære Menighedens Skyld«",
+   "mapLabel": "Præsten bærer skylden",
+   "summary": "Om syndofret siger loven: »Præsten, som gør et Syndoffer af det, skal æde det; det skal ædes paa et helligt Sted, i Forsamlingens Pauluns Forgaard«, og det er en højhellig ting. Senere spørger Moses, hvorfor syndofret ikke blev ædt: »Hvi have I ikke ædt Syndofret paa det hellige Sted? thi det er en højhellig Ting; og han har givet eder det, at I skulle bære Menighedens Skyld, for at I skulle gøre Forligelse for dem, for Herrens Ansigt.« Esajas siger om Tjeneren: »Naar han kendes, skal min retfærdige Tjener retfærdiggøre de mange, han, som bar deres Overtrædelser«, og Peter skriver: »han, som selv bar vore Synder paa sit Legeme op paa Træet, for at vi, afdøde fra vore Synder, skulle leve for Retfærdigheden«.",
+   "otNote": "Præsten, som gør et Syndoffer af det, skal æde det; det skal ædes paa et helligt Sted, i Forsamlingens Pauluns Forgaard.",
+   "ntNote": "han, som selv bar vore Synder paa sit Legeme op paa Træet, for at vi, afdøde fra vore Synder, skulle leve for Retfærdigheden,",
+   "confidenceNote": "Holdepunktet er det fælles sprog om at bære skyld: syndofret gives til præsterne, »at I skulle bære Menighedens Skyld« (3 Mosebog 10:17, som forklarer 3 Mosebog 6:26), og Tjeneren bar deres overtrædelser (Esajas 53:11). Ingen nytestamentlig tekst nævner, at præsterne æder syndofret, saa det er Antydet og tegnet stiplet.",
+   "notes": [
+    "Det syndoffer, hvis blod blev baaret ind i paulunet, blev ikke ædt, men opbrændt (3 Mosebog 6:30); den regel er kortlagt ved »Syndofret opbrændt uden for lejren«."
+   ],
+   "quotes": [
+    "»Præsten, som gør et Syndoffer af det, skal æde det; det skal ædes paa et helligt Sted, i Forsamlingens Pauluns Forgaard.«",
+    "»Hvi have I ikke ædt Syndofret paa det hellige Sted? thi det er en højhellig Ting; og han har givet eder det, at I skulle bære Menighedens Skyld, for at I skulle gøre Forligelse for dem, for Herrens Ansigt.«",
+    "»Fordi hans Sjæl har haft Møje, skal han se det, hvorved han skal mættes. Naar han kendes, skal min retfærdige Tjener retfærdiggøre de mange, han, som bar deres Overtrædelser.«"
+   ]
+  },
+  "thanksgiving-sacrifice-of-praise": {
+   "title": "Takofret bragt »til Lovoffer«, og »Lovprisnings Offer« frembaaret ved Kristus",
+   "mapLabel": "Lovoffer; lovprisnings offer",
+   "summary": "Takofret kunne bringes »til Lovoffer«, med usyrede kager og tynde kager, og kødet »skal ædes paa hans Offers Dag«. Hebræerbrevet kalder de troende til at takke ved Kristus selv: »Lader os da ved ham altid frembære Gud Lovprisnings Offer, det er: En Frugt af Læber, som bekende hans Navn. Men glemmer ikke at gøre vel og at meddele; thi i saadanne Ofre har Gud Velbehag.«",
+   "leadsToChrist": "Lovofret fører til Kristus, ved hvem lovprisningen frembæres: »Lader os da ved ham altid frembære Gud Lovprisnings Offer, det er: En Frugt af Læber, som bekende hans Navn« (Hebræerbrevet 13:15).",
+   "otNote": "Vil man ofre det til Lovoffer, da skal man tillige med Lovofrets Slagtoffer bringe usyrede Kager blandede med Olie og usyrede tynde Kager, overstrøgne med Olie, og Mel, æltet til Kager, som ere blandede med Olie.",
+   "ntNote": "Lader os da ved ham altid frembære Gud Lovprisnings Offer, det er: En Frugt af Læber, som bekende hans Navn.",
+   "confidenceNote": "ESV henviser fra Hebræerbrevet 13:15, »a sacrifice of praise«, til 3 Mosebog 7:12, takofret bragt til lovoffer, sammen med Salme 107:22 og 116:17. Hebræerbrevet citerer ikke 3 Mosebog, og verset handler om den lovprisning, de troende frembærer ved Kristus, snarere end om Kristus som et offer, saa det er en stærk læsning.",
+   "notes": [
+    "Salmisten siger: »Jeg vil ofre dig Lovprisningsoffer og paakalde HERRENS Navn« (Salme 116:17)."
+   ],
+   "quotes": [
+    "»Vil man ofre det til Lovoffer, da skal man tillige med Lovofrets Slagtoffer bringe usyrede Kager blandede med Olie og usyrede tynde Kager, overstrøgne med Olie, og Mel, æltet til Kager, som ere blandede med Olie.«",
+    "»Lader os da ved ham altid frembære Gud Lovprisnings Offer, det er: En Frugt af Læber, som bekende hans Navn.«"
+   ]
+  },
+  "aaron-offers-for-himself-and-the-people": {
+   "title": "Aron ofrer syndofret for sig selv og derefter for folket, og Kristus, som ikke har »nødig … at frembære Ofre først for sine egne Synder«",
+   "mapLabel": "Aron ofrer først for sig selv",
+   "summary": "Paa den ottende dag, da præsterne begynder deres tjeneste, siger Moses til Aron: »Træd frem for Alteret, og bring dit Syndoffer og dit Brændoffer, og gør Forligelse for dig og for Folket, og bring Folkets Offer og gør saa Forligelse for dem, saa som Herren har befalet.« Saa traadte Aron frem for alteret og slagtede den kalv til syndoffer, som var for ham selv, og derefter bragte han folkets offer. Hebræerbrevet siger om enhver ypperstepræst, at han »maa frembære Syndoffer, som for Folket saaledes ogsaa for sig selv«, men om Kristus: »en, som ikke hver Dag har nødig, som Ypperstepræsterne, at frembære Ofre først for sine egne Synder, derefter for Folkets; thi dette gjorde han een Gang for alle, da han ofrede sig selv.«",
+   "otNote": "Og Mose sagde til Aron: Træd frem for Alteret, og bring dit Syndoffer og dit Brændoffer, og gør Forligelse for dig og for Folket, og bring Folkets Offer og gør saa Forligelse for dem, saa som Herren har befalet.",
+   "ntNote": "en, som ikke hver Dag har nødig, som Ypperstepræsterne, at frembære Ofre først for sine egne Synder, derefter for Folkets; thi dette gjorde han een Gang for alle, da han ofrede sig selv.",
+   "confidenceNote": "ESV henviser fra 3 Mosebog 9:7 til Hebræerbrevet 5:1–3, 7:27 og 9:7, og fra 3 Mosebog 9:15 til Hebræerbrevet 5:3. Hebræerbrevet stiller ypperstepræsten, som ofrede for sine egne synder, ved siden af Kristus, som ofrede sig selv een gang for alle. Hebræerbrevet citerer ikke 3 Mosebog 9, saa det er en stærk læsning. Loven bagved, den salvede præsts syndoffer (3 Mosebog 4:3), er kortlagt ved »Den salvede præst, som synder og ofrer for sig selv«; denne indgang tilføjer Arons første tjeneste.",
+   "notes": [
+    "Paa forsoningsdagen ofrer ypperstepræsten igen »for sig selv og Folkets Forseelser« (Hebræerbrevet 9:7; jævnfør 3 Mosebog 16:6)."
+   ],
+   "quotes": [
+    "»Og Mose sagde til Aron: Træd frem for Alteret, og bring dit Syndoffer og dit Brændoffer, og gør Forligelse for dig og for Folket, og bring Folkets Offer og gør saa Forligelse for dem, saa som Herren har befalet.«",
+    "»en, som ikke hver Dag har nødig, som Ypperstepræsterne, at frembære Ofre først for sine egne Synder, derefter for Folkets; thi dette gjorde han een Gang for alle, da han ofrede sig selv.«"
+   ]
+  },
+  "aaron-blesses-glory-appears": {
+   "title": "Aron opløfter sine hænder og velsigner folket, og Herrens herlighed ses",
+   "mapLabel": "Aron velsigner; herligheden ses",
+   "summary": "Da ofrene er bragt, »opløftede Aron sine Hænder mod Folket og velsignede dem; og han steg ned, der han havde bragt Syndofret og Brændofret og Takofret. Og Mose og Aron gik ind i Forsamlingens Paulun, og de gik ud og velsignede Folket, og Herrens Herlighed saas af alt Folket.« Lukas fortæller, hvordan den opstandne Jesus »førte dem ud til hen imod Bethania, og han opløftede sine Hænder og velsignede dem. Og det skete, idet han velsignede dem, skiltes han fra dem og opløftedes til Himmelen.«",
+   "leadsToChrist": "Præstens velsignelse fører til Kristus, den opstandne ypperstepræst: »han opløftede sine Hænder og velsignede dem. Og det skete, idet han velsignede dem, skiltes han fra dem og opløftedes til Himmelen« (Lukasevangeliet 24:50–51).",
+   "otNote": "Og Aron opløftede sine Hænder mod Folket og velsignede dem; og han steg ned, der han havde bragt Syndofret og Brændofret og Takofret.",
+   "ntNote": "Men han førte dem ud til hen imod Bethania, og han opløftede sine Hænder og velsignede dem.",
+   "confidenceNote": "Holdepunktet er det fælles billede af opløftede hænder og velsignelse. ESV henviser fra 3 Mosebog 9:22 til Lukasevangeliet 24:50 (i parentes), men Lukas citerer ikke 3 Mosebog, saa det er Antydet og tegnet stiplet.",
+   "notes": [
+    "Velsignelsen er den præstelige velsignelse i 4 Mosebog 6:23–27, som ESV opfører ved siden af 3 Mosebog 9:22.",
+    "Moses havde sagt: »Dette Ord, som Herren har befalet, skulle I gøre, saa skal Herrens Herlighed ses af eder« (3 Mosebog 9:6); herligheden, der fyldte tabernaklet, er kortlagt ved 2 Mosebog 40:34–35."
+   ],
+   "quotes": [
+    "»Og Aron opløftede sine Hænder mod Folket og velsignede dem; og han steg ned, der han havde bragt Syndofret og Brændofret og Takofret.«",
+    "»Og Mose og Aron gik ind i Forsamlingens Paulun, og de gik ud og velsignede Folket, og Herrens Herlighed saas af alt Folket.«",
+    "»Men han førte dem ud til hen imod Bethania, og han opløftede sine Hænder og velsignede dem. Og det skete, idet han velsignede dem, skiltes han fra dem og opløftedes til Himmelen.«"
+   ]
+  },
+  "fire-consumes-burnt-offering-accepted": {
+   "title": "Ild kommer ud fra Herrens ansigt og fortærer brændofret",
+   "mapLabel": "Ilden fortærer ofret",
+   "summary": "Efter velsignelsen »kom Ild ud fra Herrens Ansigt og fortærede paa Alteret Brændofret og Fedtstykkerne; og alt Folket saa det, og de frydede sig, og de faldt ned paa deres Ansigter«. Gud selv tager imod ofret ved ild. Hebræerbrevet siger, at Kristus »ved en evig Aand frembar sig selv lydeløs for Gud«, og at han »med et eneste Offer har … for bestandig fuldkommet dem, som helliges«.",
+   "otNote": "Og Ild kom ud fra Herrens Ansigt og fortærede paa Alteret Brændofret og Fedtstykkerne; og alt Folket saa det, og de frydede sig, og de faldt ned paa deres Ansigter.",
+   "ntNote": "Hvor meget mere skal da Kristi Blod, hans, som ved en evig Aand frembar sig selv lydeløs for Gud, rense eders Samvittighed fra døde Gerninger til at tjene den levende Gud?",
+   "confidenceNote": "Holdepunktet er, at Gud tager imod ofret ved ild fra Herrens ansigt, stillet ved siden af Kristus, hvis offer Gud tog imod een gang for alle. Ingen nytestamentlig tekst nævner 3 Mosebog 9:24, og ESV henviser kun til gammeltestamentlige steder, hvor ild falder paa et offer (Dommernes Bog 6:21; 1 Kongernes Bog 18:38; 2 Krønikernes Bog 7:1). Det er Antydet og tegnet stiplet.",
+   "notes": [
+    "Den samme ild »for … ud fra Herrens Ansigt og fortærede« Nadab og Abihu (3 Mosebog 10:2); den ild, som tog imod ofret, dømte ogsaa den gudsdyrkelse, som ikke var befalet."
+   ],
+   "quotes": [
+    "»Og Ild kom ud fra Herrens Ansigt og fortærede paa Alteret Brændofret og Fedtstykkerne; og alt Folket saa det, og de frydede sig, og de faldt ned paa deres Ansigter.«",
+    "»Thi med et eneste Offer har han for bestandig fuldkommet dem, som helliges.«"
+   ]
+  },
+  "nadab-abihu-unauthorized-fire": {
+   "title": "Nadab og Abihu bringer »fremmed Ild …, hvilket han ikke havde befalet dem«, og Gud, som er »en fortærende Ild«",
+   "mapLabel": "Fremmed ild",
+   "summary": "Lige efter at herligheden var set, »toge Arons Sønner, Nadab og Abihu, hver sit Ildkar og lagde Ild derudi og lagde Røgelse derpaa, og de bragte fremmed Ild for Herrens Ansigt, hvilket han ikke havde befalet dem. Da for en Ild ud fra Herrens Ansigt og fortærede dem, og de døde for Herrens Ansigt.« Moses sagde til Aron: »Dette er det, som Herren har talet og sagt: Jeg vil helliggøres i dem, som staa mig nær, og jeg vil herliggøres for alt Folkets Aasyn; og Aron tav.« Hebræerbrevet kalder de troende til at tjene Gud, som han vil: »lader os være taknemmelige og derved tjene Gud til hans Velbehag, med Ængstelse og Frygt. Thi vor Gud er en fortærende Ild.«",
+   "leadsToChrist": "Advarslen fører til Kristus, ved hvem gudsdyrkelsen tages imod: Hebræerbrevet siger, at vi »have Frimodighed til den Indgang i Helligdommen ved Jesu Blod« (Hebræerbrevet 10:19), og kalder os til at »tjene Gud til hans Velbehag, med Ængstelse og Frygt« (Hebræerbrevet 12:28).",
+   "otNote": "Og Arons Sønner, Nadab og Abihu, toge hver sit Ildkar og lagde Ild derudi og lagde Røgelse derpaa, og de bragte fremmed Ild for Herrens Ansigt, hvilket han ikke havde befalet dem.",
+   "ntNote": "Derfor, efterdi vi modtage et Rige, som ikke kan rystes, saa lader os være taknemmelige og derved tjene Gud til hans Velbehag, med Ængstelse og Frygt. Thi vor Gud er en fortærende Ild.",
+   "confidenceNote": "Holdepunktet er det fælles billede af Gud som en fortærende ild og kaldet til at tjene ham, som han befaler. Hebræerbrevet 12:29 citerer 5 Mosebog 4:24, ikke 3 Mosebog 10, og ingen nytestamentlig tekst nævner Nadab og Abihu. Bekendelsen af 1689 siger, at den antagelige maade at tilbede Gud paa er indstiftet af ham selv og begrænset af hans egen aabenbarede vilje (LBCF 22.1). Det er et advarende eksempel, ikke et forbillede paa Kristus, og det er Antydet og tegnet stiplet.",
+   "notes": [
+    "Det næste kapitel begynder, »efter at de to af Arons Sønner vare døde, der de vare gangne frem for Herrens Ansigt og vare døde«, og advarer Aron om, at han ikke til enhver tid maa gaa ind i helligdommen, »at han ikke dør« (3 Mosebog 16:1–2)."
+   ],
+   "quotes": [
+    "»Og Arons Sønner, Nadab og Abihu, toge hver sit Ildkar og lagde Ild derudi og lagde Røgelse derpaa, og de bragte fremmed Ild for Herrens Ansigt, hvilket han ikke havde befalet dem.«",
+    "»Jeg vil helliggøres i dem, som staa mig nær, og jeg vil herliggøres for alt Folkets Aasyn«.",
+    "»Derfor, efterdi vi modtage et Rige, som ikke kan rystes, saa lader os være taknemmelige og derved tjene Gud til hans Velbehag, med Ængstelse og Frygt. Thi vor Gud er en fortærende Ild.«"
+   ]
+  },
+  "be-holy-for-i-am-holy": {
+   "title": "»I skulle være hellige, thi jeg er hellig«, og det hellige folk, løskøbt »med Kristi dyrebare Blod«",
+   "mapLabel": "Vær hellig, thi jeg er hellig",
+   "summary": "Lovene om føde slutter med grunden bag dem: »Thi jeg er Herren, som førte eder op af Ægyptens Land for at være eders Gud; og I skulle være hellige, thi jeg er hellig.« Peter giver menigheden det samme bud: »men efter den hellige, som kaldte eder, skulle ogsaa I vorde hellige i al eders Vandel; thi der er skrevet: „I skulle være hellige, thi jeg er hellig.“« Og ligesom 3 Mosebog grunder helligheden i udfrielsen af Ægypten, grunder Peter den i forløsningen: I bleve »løskøbte fra eders tomme Vandel, som var overleveret eder fra Fædrene«, »ikke … med forkrænkelige Ting, Sølv eller Guld, … men med Kristi dyrebare Blod som et lydeløst og uplettet Lams«.",
+   "leadsToChrist": "Kaldet til hellighed hviler paa en forløsning, som allerede er fuldbragt: vi blev løskøbt »med Kristi dyrebare Blod som et lydeløst og uplettet Lams« (1 Petersbrev 1:19).",
+   "otNote": "Thi jeg er Herren, som førte eder op af Ægyptens Land for at være eders Gud; og I skulle være hellige, thi jeg er hellig.",
+   "ntNote": "men efter den hellige, som kaldte eder, skulle ogsaa I vorde hellige i al eders Vandel; thi der er skrevet: „I skulle være hellige, thi jeg er hellig.“",
+   "confidenceNote": "Peter citerer 3 Mosebog ordret (»thi der er skrevet«), saa forbindelsen er Udtrykkelig. Den forbinder et skriftsted med et andet: den hellighed, Gud bød det folk, han førte ud af Ægypten, er den hellighed, han kalder menigheden til, nu grundet i Kristi blod. Det er ikke et forbillede paa Kristus.",
+   "notes": [
+    "Det samme bud kommer igen senere i 3 Mosebog: »I skulle være hellige; thi jeg Herren eders Gud er hellig« (3 Mosebog 19:2; se ogsaa 20:7, 26)."
+   ],
+   "quotes": [
+    "»og I skulle være hellige, thi jeg er hellig.«",
+    "»men efter den hellige, som kaldte eder, skulle ogsaa I vorde hellige i al eders Vandel; thi der er skrevet: „I skulle være hellige, thi jeg er hellig.“«",
+    "»vel vidende, at det ikke var med forkrænkelige Ting, Sølv eller Guld, at I bleve løskøbte fra eders tomme Vandel, som var overleveret eder fra Fædrene, men med Kristi dyrebare Blod som et lydeløst og uplettet Lams,«"
+   ]
+  },
+  "clean-unclean-foods-shadow-of-christ": {
+   "title": "Ren og uren føde, »en Skygge af det, som skulde komme«, og Kristus, ved hvem »renses al Maden«",
+   "mapLabel": "Ren og uren føde",
+   "summary": "3 Mosebog 11 deler de levende væsener i rene og urene, »at der kan gøres Forskel imellem det urene og det rene, og imellem det Dyr, som maa ædes, og det Dyr, som ikke maa ædes«. Jesus lærte, at »intet, som udenfra gaar ind i Mennesket, kan gøre ham uren«, »thi det gaar ikke ind i hans Hjerte, men i hans Bug og gaar ud ad den naturlige Vej«, og Markus tilføjer: »og saaledes renses al Maden.« Peter hørte i et syn: »Hvad Gud har renset, holde du ikke for vanhelligt!« Paulus siger, at spørgsmaal om mad og drikke er »en Skygge af det, som skulde komme, men Legemet er Kristi«.",
+   "otNote": "at der kan gøres Forskel imellem det urene og det rene, og imellem det Dyr, som maa ædes, og det Dyr, som ikke maa ædes.",
+   "ntNote": "Lad derfor ingen dømme eder for Mad eller for Drikke eller i Henseende til Højtid eller Nymaane eller Sabbat, hvilket er en Skygge af det, som skulde komme, men Legemet er Kristi.",
+   "confidenceNote": "Paulus kalder spørgsmaal om mad og drikke en skygge, hvis legeme er Kristi, og Markus siger, at ved Jesu ord renses al maden, saa forbindelsen er Udtrykkelig. Bekendelsen af 1689 lærer, at de ceremonielle love, som blev givet Israel, var forbilleder paa Kristus og kun var forordnede indtil reformationens tid, og at Kristus har afskaffet og borttaget dem (LBCF 19.3). Selve kaldet til hellighed bliver staaende (se »Vær hellig, thi jeg er hellig«).",
+   "notes": [
+    "Apostlenes Gerninger 10 anvender synet paa mennesker saavel som paa føde: Peter siger: »mig har Gud vist, at jeg ikke skulde kalde noget Menneske vanhelligt eller urent« (Apostlenes Gerninger 10:28)."
+   ],
+   "quotes": [
+    "»at der kan gøres Forskel imellem det urene og det rene, og imellem det Dyr, som maa ædes, og det Dyr, som ikke maa ædes.«",
+    "»og saaledes renses al Maden.«",
+    "»hvilket er en Skygge af det, som skulde komme, men Legemet er Kristi.«"
+   ]
+  },
+  "leper-outside-the-camp-touched": {
+   "title": "Den spedalske raaber »Uren! uren!« og bor »uden for Lejren«, og Jesus »udrakte Haanden og rørte ved ham«",
+   "mapLabel": "Den spedalske berørt",
+   "summary": "Loven kunne genkende spedalskhed, men ikke helbrede den: »Og den spedalske, som Plagen er paa, hans Klæder skulle være sønderrevne, og hans Hoved skal være bart, og han skal skjule Skægget over Munden, og han skal raabe: Uren! uren! Alle Dage, som den Plage er paa ham, skal han være uren; han er uren, han skal bo alene, hans Bolig skal være uden for Lejren.« At røre ved et menneske, som var urent, gjorde en selv uren (3 Mosebog 5:3). En spedalsk kom til Jesus og sagde: »Om du vil, saa kan du rense mig.« »Og han ynkedes inderligt og udrakte Haanden og rørte ved ham og siger til ham: „Jeg vil; bliv ren!“ Og straks forlod Spedalskheden ham, og han blev renset.«",
+   "leadsToChrist": "Da Johannes Døber spurgte, om Jesus var den, som skulde komme, pegede Jesus paa det, han gjorde, ogsaa dette: »spedalske renses« (Matthæusevangeliet 11:5).",
+   "otNote": "Alle Dage, som den Plage er paa ham, skal han være uren; han er uren, han skal bo alene, hans Bolig skal være uden for Lejren.",
+   "ntNote": "Og han ynkedes inderligt og udrakte Haanden og rørte ved ham og siger til ham: „Jeg vil; bliv ren!“",
+   "confidenceNote": "Evangeliernes beretninger hviler direkte paa 3 Mosebog 13–14: en mand, som er uren efter loven og holdt adskilt, kommer til Jesus, Jesus rører ved ham, han bliver renset, og Jesus sender ham til præsten, som loven kræver. Ingen tekst kalder loven om spedalskhed et forbillede, og tanken om, at Jesu berøring gjorde den spedalske ren i stedet for at gøre Jesus uren, er udledt af beretningen, saa det er Stærkt, ikke Udtrykkeligt. Det forbinder et skriftsted med et andet.",
+   "notes": [
+    "4 Mosebog 12:12 skildrer spedalskhed som en levende død: »Kære, lad hende ikke være som en Død, hvis halve Kød, naar han kommer ud af sin Moders Liv, er fortæret.«"
+   ],
+   "quotes": [
+    "»Og den spedalske, som Plagen er paa, hans Klæder skulle være sønderrevne, og hans Hoved skal være bart, og han skal skjule Skægget over Munden, og han skal raabe: Uren! uren!«",
+    "»Alle Dage, som den Plage er paa ham, skal han være uren; han er uren, han skal bo alene, hans Bolig skal være uden for Lejren.«",
+    "»Og han ynkedes inderligt og udrakte Haanden og rørte ved ham og siger til ham: „Jeg vil; bliv ren!“«"
+   ]
+  },
+  "show-yourself-to-the-priest": {
+   "title": "»Han skal fremføres til Præsten«, og Jesus: »fremstil dig selv for Præsten, og offer den Gave, som Moses har befalet«",
+   "mapLabel": "Fremstil dig for præsten",
+   "summary": "»Dette skal være Loven for den spedalske paa hans Renselsesdag, at han skal fremføres til Præsten. Og Præsten skal gaa ud, uden for Lejren; og Præsten skal bese ham.« Præsten kunne kun bekræfte en helbredelse, som allerede var sket. Da Jesus rensede en spedalsk, sagde han til ham: »Se til, at du ikke siger det til nogen; men gaa hen, fremstil dig selv for Præsten, og offer den Gave, som Moses har befalet, til Vidnesbyrd for dem.« Han sendte ti spedalske af sted paa samme maade, »og det skete, medens de gik bort, bleve de rensede«. En af dem, en samaritan, »vendte tilbage, da han saa, at han var helbredet, og priste Gud med høj Røst. Og han faldt paa sit Ansigt for hans Fødder og takkede ham«.",
+   "leadsToChrist": "Præsten kunne kun erklære den spedalske ren; Jesus gjorde ham ren. Til den, som vendte tilbage for at takke, sagde Jesus: »Staa op, gaa bort; din Tro har frelst dig!« (Lukasevangeliet 17:19).",
+   "otNote": "Dette skal være Loven for den spedalske paa hans Renselsesdag, at han skal fremføres til Præsten.",
+   "ntNote": "Og Jesus siger til ham: „Se til, at du ikke siger det til nogen; men gaa hen, fremstil dig selv for Præsten, og offer den Gave, som Moses har befalet, til Vidnesbyrd for dem.“",
+   "confidenceNote": "Jesus selv sender de rensede til præsten for at ofre »det, som Moses har befalet«, som er loven i 3 Mosebog 14, saa forbindelsen er Udtrykkelig. Den forbinder et skriftsted med et andet og er ikke et forbillede paa Kristus.",
+   "notes": [
+    "Den rensede spedalske fik skyldofrets blod og derefter olie paa »den højre Ørelæp af ham, som lader sig rense, og paa hans højre Tommelfinger og paa hans højre Tommeltaa« (3 Mosebog 14:14, 17), ligesom Aron og hans sønner ved deres indvielse."
+   ],
+   "quotes": [
+    "»Dette skal være Loven for den spedalske paa hans Renselsesdag, at han skal fremføres til Præsten.«",
+    "»Se til, at du ikke siger det til nogen; men gaa hen, fremstil dig selv for Præsten, og offer den Gave, som Moses har befalet, til Vidnesbyrd for dem.«",
+    "»Men en af dem vendte tilbage, da han saa, at han var helbredet, og priste Gud med høj Røst. Og han faldt paa sit Ansigt for hans Fødder og takkede ham; og denne var en Samaritan.«"
+   ]
+  },
+  "two-birds-one-killed-one-set-free": {
+   "title": "To spurve for den, som renser sig: den ene slagtet over rindende vand, den levende dyppet i dens blod og ladet flyve",
+   "mapLabel": "De to spurve",
+   "summary": "Paa renselsesdagen »skal Præsten befale, at man slagter den ene Spurv over et Lerkar over rindende Vand. Han skal tage den levende Spurv og Cedertræet og Skarlagenet og Isopen, og han skal dyppe dem og den levende Spurv i den slagtede Spurvs Blod, over rindende Vand. Og han skal stænke syv Gange paa den, som lader sig rense for Spedalskheden, og han skal rense ham og lade den levende Spurv flyve ud paa Marken.« Hebræerbrevet taler om »Aske af en Kvie ved at stænkes paa de besmittede«, som »helliger til Kødets Renhed«, og siger derefter: »Hvor meget mere skal da Kristi Blod, hans, som ved en evig Aand frembar sig selv lydeløs for Gud, rense eders Samvittighed fra døde Gerninger til at tjene den levende Gud?« Paulus siger, at Kristus »blev hengiven for vore Overtrædelsers Skyld og oprejst for vor Retfærdiggørelses Skyld«.",
+   "otNote": "Og han skal stænke syv Gange paa den, som lader sig rense for Spedalskheden, og han skal rense ham og lade den levende Spurv flyve ud paa Marken.",
+   "ntNote": "Hvor meget mere skal da Kristi Blod, hans, som ved en evig Aand frembar sig selv lydeløs for Gud, rense eders Samvittighed fra døde Gerninger til at tjene den levende Gud?",
+   "confidenceNote": "Ingen nytestamentlig tekst nævner de to spurve. Holdepunktet er blod, som stænkes for at rense den urene, og som Hebræerbrevet 9:13–14 stiller ved siden af Kristi blod, skønt Hebræerbrevet nævner blodet af bukke og tyre og aske af en kvie (4 Mosebog 19), ikke spurvene. At læse den slagtede spurv og den levende spurv, som lades flyve, som Kristi død og opstandelse er en traditionel læsning, men det er en slutning, saa det er Antydet og tegnet stiplet.",
+   "notes": [
+    "Cedertræ, skarlagen og isop kommer igen ved asken af den røde kvie (4 Mosebog 19:6). Ved korset »satte de da en Svamp fuld af Eddike paa en Isopstængel og holdt den til hans Mund« (Johannesevangeliet 19:29)."
+   ],
+   "quotes": [
+    "»Og Præsten skal befale, at man slagter den ene Spurv over et Lerkar over rindende Vand.«",
+    "»Og han skal stænke syv Gange paa den, som lader sig rense for Spedalskheden, og han skal rense ham og lade den levende Spurv flyve ud paa Marken.«",
+    "»Thi dersom Blodet af Bukke og Tyre og Aske af en Kvie ved at stænkes paa de besmittede helliger til Kødets Renhed: Hvor meget mere skal da Kristi Blod, hans, som ved en evig Aand frembar sig selv lydeløs for Gud, rense eders Samvittighed fra døde Gerninger til at tjene den levende Gud?«"
+   ]
+  },
+  "woman-with-discharge-touches-his-garment": {
+   "title": "»Sit Blodflod mange Dage« gør en kvinde uren, og kvinden, som rørte ved Jesu klædebon, blev helbredet",
+   "mapLabel": "Hun rørte ved hans klædebon",
+   "summary": "»Og naar en Kvinde har sit Blodflod mange Dage, udenfor hendes Svagheds Tid, eller naar det flyder over hendes Svagheds Tid, alle de Dage, hun har sin Urenheds Flod, skal hun være som i hendes Svagheds Dage; hun er uren.« »Og hver den, som rører ved de Ting, skal være uren.« Markus fortæller om »en Kvinde, som havde haft Blodflod i tolv Aar«. »Da hun havde hørt om Jesus, kom hun bagfra i Skaren og rørte ved hans Klædebon«, og »straks tørredes hendes Blods Kilde«. Jesus viste hende ikke bort. Han søgte efter hende, og da hun »kom … frygtende og bævende og faldt ned for ham«, sagde han: »Datter! din Tro har frelst dig; gaa bort med Fred, og vær helbredet fra din Plage!«",
+   "leadsToChrist": "Hun kom bævende og blev modtaget med fred. Derfor siger Hebræerbrevet: »Derfor lader os træde frem med Frimodighed for Naadens Trone, for at vi kunne faa Barmhjertighed og finde Naade til betimelig Hjælp« (Hebræerbrevet 4:16).",
+   "otNote": "Og naar en Kvinde har sit Blodflod mange Dage, udenfor hendes Svagheds Tid, eller naar det flyder over hendes Svagheds Tid, alle de Dage, hun har sin Urenheds Flod, skal hun være som i hendes Svagheds Dage; hun er uren.",
+   "ntNote": "Men han sagde til hende: „Datter! din Tro har frelst dig; gaa bort med Fred, og vær helbredet fra din Plage!“",
+   "confidenceNote": "Markus’ ord, »Blodflod«, svarer til 3 Mosebog 15:25, og beretningen drejer sig om loven, hvorefter berøring fører urenhed videre. Ingen tekst kalder dette en opfyldelse, og tanken om, at hendes berøring ikke gjorde Jesus uren, er udledt af beretningen, saa det er Stærkt, ikke Udtrykkeligt. Det forbinder et skriftsted med et andet.",
+   "notes": [
+    "Markus sætter hendes helbredelse ind i opvækkelsen af Jairus’ datter: en kvinde, som var uren i tolv aar, og en pige, som døde og »var tolv Aar gammel«, som Jesus tog ved haanden og rejste op (Markusevangeliet 5:41–42)."
+   ],
+   "quotes": [
+    "»Og naar en Kvinde har sit Blodflod mange Dage, udenfor hendes Svagheds Tid, eller naar det flyder over hendes Svagheds Tid, alle de Dage, hun har sin Urenheds Flod, skal hun være som i hendes Svagheds Dage; hun er uren.«",
+    "»Da hun havde hørt om Jesus, kom hun bagfra i Skaren og rørte ved hans Klædebon.«",
+    "»Men han sagde til hende: „Datter! din Tro har frelst dig; gaa bort med Fred, og vær helbredet fra din Plage!“«"
+   ]
   }
  },
  "_src": {
-  "about": "d5cb6fba04",
+  "about": "ddac5287ee",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "56e1aa38cf",
+  "structure": "2bf34546a1",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -4218,7 +4632,7 @@
    "isaac-carries-wood": "acbc9f46de",
    "lamb-provided": "b235c48dc2",
    "ram-in-his-place": "8c5bd11b54",
-   "mount-of-the-lord": "60cdba5b16",
+   "mount-of-the-lord": "7783b80806",
    "faith-shown-offering": "eedd8ec052",
    "oath-by-himself": "d62766b898",
    "abrahamic-seed": "1fc9e305ae",
@@ -4306,7 +4720,7 @@
    "honor-father-and-mother": "59bec5bd43",
    "you-shall-not-covet": "321e0bd902",
    "name-remembered-i-will-come": "43cf1437e3",
-   "servant-who-loves-his-master": "f25d8e9736",
+   "servant-who-loves-his-master": "7ed7290f82",
    "eye-for-eye": "1b584c0cbc",
    "thirty-shekels-for-a-slave": "94d40ca17f",
    "restore-fourfold": "c98f5008f4",
@@ -4351,7 +4765,31 @@
    "aaron-perpetual-priesthood": "af1968782d",
    "tabernacle-raised-first-day-first-month": "957d8649cf",
    "glory-fills-tabernacle-moses-cannot-enter": "31e5ec6410",
-   "cloud-fire-guides-all-journeys": "41b6b08920"
+   "cloud-fire-guides-all-journeys": "41b6b08920",
+   "burnt-offering-pleasing-aroma": "9234360af3",
+   "lay-his-hand-accepted-for-him": "6c26b667dc",
+   "blood-thrown-against-the-altar": "e9d6c14700",
+   "grain-offering-no-leaven": "01680aab51",
+   "peace-offering-he-is-our-peace": "20c6165a02",
+   "anointed-priest-offers-for-himself": "d169a0b76a",
+   "sent-for-sin-sin-offering": "80131524aa",
+   "sin-offering-blood-before-the-veil": "0c3007dd62",
+   "sin-offering-burned-outside-the-camp": "08bc77e375",
+   "confesses-the-sin-faithful-to-forgive": "78f602fd02",
+   "sin-offering-for-the-poor": "c8642b36b0",
+   "guilt-offering-servant-offering-for-guilt": "12fa695bbf",
+   "priest-eats-sin-offering-bears-iniquity": "3bd5a589b7",
+   "thanksgiving-sacrifice-of-praise": "12cb7a3aaa",
+   "aaron-offers-for-himself-and-the-people": "bf7e5d64f6",
+   "aaron-blesses-glory-appears": "a2127e1df9",
+   "fire-consumes-burnt-offering-accepted": "326c111bbf",
+   "nadab-abihu-unauthorized-fire": "4887dbc5c7",
+   "be-holy-for-i-am-holy": "2ac78646ec",
+   "clean-unclean-foods-shadow-of-christ": "4da42e141e",
+   "leper-outside-the-camp-touched": "10f24aba7f",
+   "show-yourself-to-the-priest": "dd91ac8a57",
+   "two-birds-one-killed-one-set-free": "527e093737",
+   "woman-with-discharge-touches-his-garment": "60f5466a0d"
   }
  }
 }

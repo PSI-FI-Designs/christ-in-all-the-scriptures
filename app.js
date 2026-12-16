@@ -80,6 +80,10 @@
     "ov-exodus-priesthood": ["called-by-god-as-aaron", "names-on-shoulders-and-heart", "holy-to-the-lord-bears-guilt", "consecration-i-consecrate-myself", "daily-lambs-single-offering", "altar-of-incense-prayers", "ransom-for-his-life", "bronze-basin-washed", "holy-anointing-oil-christ"],
     "ov-exodus-calf": ["bezalel-filled-with-the-spirit", "sabbath-sign-lord-sanctifies", "tablets-of-stone-tablets-of-hearts", "golden-calf-sat-down-to-eat", "moses-blot-me-out", "tent-outside-the-camp", "mercy-on-whom-i-will", "show-me-your-glory-grace-and-truth", "moses-face-shone-veil"],
     "ov-exodus-finished": ["freewill-offerings-willing-hearts", "ransom-silver-bases-of-sanctuary", "as-the-lord-commanded-moses-finished", "aaron-perpetual-priesthood", "tabernacle-raised-first-day-first-month", "glory-fills-tabernacle-moses-cannot-enter", "cloud-fire-guides-all-journeys"],
+    "ov-leviticus-offerings": ["burnt-offering-pleasing-aroma", "lay-his-hand-accepted-for-him", "blood-thrown-against-the-altar", "grain-offering-no-leaven", "peace-offering-he-is-our-peace", "anointed-priest-offers-for-himself", "sent-for-sin-sin-offering", "sin-offering-blood-before-the-veil", "sin-offering-burned-outside-the-camp"],
+    "ov-leviticus-guilt": ["confesses-the-sin-faithful-to-forgive", "sin-offering-for-the-poor", "guilt-offering-servant-offering-for-guilt", "priest-eats-sin-offering-bears-iniquity", "thanksgiving-sacrifice-of-praise"],
+    "ov-leviticus-ordination": ["aaron-offers-for-himself-and-the-people", "aaron-blesses-glory-appears", "fire-consumes-burnt-offering-accepted", "nadab-abihu-unauthorized-fire"],
+    "ov-leviticus-clean": ["be-holy-for-i-am-holy", "clean-unclean-foods-shadow-of-christ", "leper-outside-the-camp-touched", "show-yourself-to-the-priest", "two-birds-one-killed-one-set-free", "woman-with-discharge-touches-his-garment"],
   };
 
   function clusterLabel(id) {

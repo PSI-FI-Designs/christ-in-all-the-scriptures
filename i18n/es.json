@@ -185,7 +185,11 @@
   "exodus-tabernacle": "El tabernáculo: Dios habita con su pueblo (Éx 25–27)",
   "exodus-priesthood": "Los sacerdotes, las ofrendas y el incienso (Éx 28–30)",
   "exodus-calf-glory": "El becerro de oro, el mediador y la gloria (Éx 31–34)",
-  "exodus-finished-glory": "El tabernáculo acabado y lleno de gloria (Éx 35–40)"
+  "exodus-finished-glory": "El tabernáculo acabado y lleno de gloria (Éx 35–40)",
+  "leviticus-offerings": "Las ofrendas: holocausto, presente, paces y expiación (Lev 1–4)",
+  "leviticus-guilt-thanksgiving": "La confesión, la ofrenda por la culpa y la acción de gracias (Lev 5–7)",
+  "leviticus-ordination-glory": "Los sacerdotes consagrados, la gloria aparece y Nadab y Abiú (Lev 8–10)",
+  "leviticus-clean-unclean": "Limpio e inmundo: alimentos, lepra y flujos (Lev 11–15)"
  },
  "threads": {
   "word-light": {
@@ -194,7 +198,7 @@
   },
   "sabbath": {
    "label": "Reposo del sábado",
-   "traces": "El reposo del séptimo día, el nombre de Noé y el reposo que da Cristo, y el sábado como señal del pacto de que Jehová santifica a su pueblo, una sombra cuyo cuerpo es de Cristo (Éx 31:13; Heb 4:9–10; Col 2:16–17), y la obra acabada como Jehová mandó, vista y bendecida por Moisés, junto al Hijo que acabó la obra que se le dio (Éx 39:32, 43; Heb 3:5–6; Jn 17:4; 19:30)."
+   "traces": "El reposo del séptimo día, el nombre de Noé y el reposo que da Cristo, y el sábado como señal del pacto de que Jehová santifica a su pueblo, una sombra cuyo cuerpo es de Cristo (Éx 31:13; Heb 4:9–10; Col 2:16–17), y la obra acabada como Jehová mandó, vista y bendecida por Moisés, junto al Hijo que acabó la obra que se le dio (Éx 39:32, 43; Heb 3:5–6; Jn 17:4; 19:30) y las leyes sobre los alimentos, que Pablo nombra junto con el sábado como “la sombra de lo por venir”, cuyo cuerpo es de Cristo (Lev 11; Col 2:16–17)."
   },
   "adam": {
    "label": "Adán / El postrer Adán",
@@ -214,7 +218,7 @@
   },
   "sacrifice": {
    "label": "Sacrificio / sangre",
-   "traces": "Sustitución implícita, la sangre de Abel, la cobertura del arca, un aroma agradable, el cordero que Dios provee en Moriah, el ofrecimiento de Judá de sí mismo en lugar del mozo, Cristo nuestra pascua, y el hueso del cordero que no fue quebrado, y los treinta siclos de plata, el precio de un siervo en la ley (Éx 21:32; Mt 26:15), y la sangre de la alianza rociada sobre el pueblo (Éx 24:8; Heb 9:20), la cubierta donde se rociaba la sangre, con Cristo propuesto en propiciación por su sangre (Éx 25:17–22; Ro 3:25; Heb 9:5), y el altar de bronce, con Jesús que padeció fuera de la puerta (Éx 27:1–8; Heb 13:10–12), los corderos diarios junto a la única ofrenda de Cristo (Éx 29:38–39; Heb 10:11–14), y “el rescate de su persona”, eco sugerente del Hijo del hombre que dio su vida en rescate por muchos (Éx 30:12; Mr 10:45; 1 Ped 1:18–19)."
+   "traces": "Sustitución implícita, la sangre de Abel, la cobertura del arca, un aroma agradable, el cordero que Dios provee en Moriah, el ofrecimiento de Judá de sí mismo en lugar del mozo, Cristo nuestra pascua, y el hueso del cordero que no fue quebrado, y los treinta siclos de plata, el precio de un siervo en la ley (Éx 21:32; Mt 26:15), y la sangre de la alianza rociada sobre el pueblo (Éx 24:8; Heb 9:20), la cubierta donde se rociaba la sangre, con Cristo propuesto en propiciación por su sangre (Éx 25:17–22; Ro 3:25; Heb 9:5), y el altar de bronce, con Jesús que padeció fuera de la puerta (Éx 27:1–8; Heb 13:10–12), los corderos diarios junto a la única ofrenda de Cristo (Éx 29:38–39; Heb 10:11–14), y “el rescate de su persona”, eco sugerente del Hijo del hombre que dio su vida en rescate por muchos (Éx 30:12; Mr 10:45; 1 Ped 1:18–19) y en Levítico el holocausto, “ofrenda encendida de olor suave á Jehová”, junto a Cristo que se entregó “ofrenda y sacrificio á Dios en olor suave” (Lev 1:9; Ef 5:2), la mano puesta sobre la ofrenda, eco sugerente de Jehová que cargó en su Siervo el pecado de todos nosotros (Lev 1:4; Is 53:6), la sangre rociada sobre el altar, eco sugerente de la sangre del esparcimiento de Jesús (Lev 1:5; Heb 12:24), la ofrenda por el pecado enviada “á causa del pecado” (Lev 4; Ro 8:3), su sangre rociada hacia el velo (Lev 4:6; Heb 9:12), y la ofrenda por el pecado quemada fuera del campo, con Jesús que padeció fuera de la puerta (Lev 4:12; Heb 13:11–12) y en Levítico 5–7 la confesión del pecado con la ofrenda por el pecado (Lev 5:5–6; 1 Jn 1:9), la ofrenda por el pecado del pobre (Lev 5:7–13; 2 Co 8:9), la ofrenda por la culpa, junto al Siervo que pone su vida en expiación por el pecado (Lev 5:15; Is 53:10), el sacerdote que come la ofrenda por el pecado para llevar la iniquidad de la congregación (Lev 6:26; 10:17; Is 53:11), y la ofrenda de acción de gracias, con el sacrificio de alabanza ofrecido por medio de Cristo (Lev 7:12; Heb 13:15) y el fuego de delante de Jehová que consume el holocausto, imagen sugerente de que Dios acepta la ofrenda (Lev 9:24; Heb 10:14), y el pueblo santo rescatado “con la sangre preciosa de Cristo” (Lev 11:45; 1 Ped 1:15–19), y las dos avecillas para el leproso que se purifica, una muerta y la viva mojada en su sangre y soltada, imagen sugerente junto a la sangre que limpia (Lev 14:4–7; Heb 9:13–14)."
   },
   "eden": {
    "label": "Edén / acceso al templo",
@@ -222,7 +226,7 @@
   },
   "death-undone": {
    "label": "La muerte deshecha",
-   "traces": "Enoc llevado sin ver la muerte, su profecía de la venida del Señor, una imagen sugerente de los santos arrebatados, e Isaac recibido de entre los muertos en figura, y las primicias de la cosecha, con Cristo primicias de los que durmieron (Éx 23:16, 19; 1 Co 15:20), y el tabernáculo erigido el primer día del primer mes, eco sugerente del templo de su cuerpo levantado (Éx 40:17; Jn 2:19–22)."
+   "traces": "Enoc llevado sin ver la muerte, su profecía de la venida del Señor, una imagen sugerente de los santos arrebatados, e Isaac recibido de entre los muertos en figura, y las primicias de la cosecha, con Cristo primicias de los que durmieron (Éx 23:16, 19; 1 Co 15:20), y el tabernáculo erigido el primer día del primer mes, eco sugerente del templo de su cuerpo levantado (Éx 40:17; Jn 2:19–22) y el leproso, inmundo y habitando fuera del real, tocado y limpiado por Jesús y enviado al sacerdote (Lev 13:45–46; 14:2; Mr 1:40–44), y la mujer inmunda durante doce años con flujo de sangre, sanada camino de resucitar a la hija de Jairo (Lev 15:25; Mr 5:25–42)."
   },
   "flood": {
    "label": "Diluvio / arca / bautismo",
@@ -234,11 +238,11 @@
   },
   "priest-king": {
    "label": "Rey-sacerdote / Melquisedec",
-   "traces": "Melquisedec, rey de justicia y de paz, sacerdote para siempre, cumplido en Cristo (Sal 110; Heb 7), y Jehová que reinará por los siglos de los siglos (Éx 15:18; Ap 11:15), y las manos de Moisés sostenidas por Israel en la batalla, figura sugerente de la intercesión de Cristo (Éx 17:11; Heb 7:25), y el reino de sacerdotes y gente santa hecho tal por la sangre de Cristo (Éx 19:6; 1 Ped 2:9; Ap 1:6), y “el príncipe de tu pueblo”, con Jesús como el gran sumo sacerdote (Éx 22:28; Hch 23:5; Heb 4:14), el verdadero tabernáculo donde Cristo ministra (Éx 25:40; Heb 8:2), y el trono de la gracia, eco sugerente de la cubierta donde Dios se encuentra con su pueblo (Éx 25:22; Heb 4:16), Aarón llamado de Dios, como Cristo fue designado (Éx 28:1; Heb 5:4–6), los nombres de Israel sobre los hombros y el corazón del sumo sacerdote (Éx 28:12, 29; Heb 9:24), “Santidad á Jehová”, el sumo sacerdote que lleva el pecado de las cosas santas (Éx 28:36–38; Heb 9:28), la consagración de los sacerdotes, eco sugerente de “por ellos yo me santifico á mí mismo” (Éx 29:7; Jn 17:19), el altar del incienso y las oraciones de los santos (Éx 30:6–8; Ap 8:3–4; Heb 7:25), la fuente de bronce, eco sugerente de “lavados los cuerpos con agua limpia” (Éx 30:19–21; Heb 10:22), y el aceite de la santa unción, con Jesús el Ungido (Éx 30:25; Lc 4:18; Hch 10:38), y la súplica de Moisés “ráeme de tu libro”, junto a Cristo que fue hecho maldición por nosotros y es nuestro abogado (Éx 32:32; Gál 3:13; 1 Jn 2:1–2), y el “sacerdocio perpetuo” de Aarón, junto al sacerdote que tiene un sacerdocio inmutable porque permanece para siempre (Éx 40:15; Heb 7:24)."
+   "traces": "Melquisedec, rey de justicia y de paz, sacerdote para siempre, cumplido en Cristo (Sal 110; Heb 7), y Jehová que reinará por los siglos de los siglos (Éx 15:18; Ap 11:15), y las manos de Moisés sostenidas por Israel en la batalla, figura sugerente de la intercesión de Cristo (Éx 17:11; Heb 7:25), y el reino de sacerdotes y gente santa hecho tal por la sangre de Cristo (Éx 19:6; 1 Ped 2:9; Ap 1:6), y “el príncipe de tu pueblo”, con Jesús como el gran sumo sacerdote (Éx 22:28; Hch 23:5; Heb 4:14), el verdadero tabernáculo donde Cristo ministra (Éx 25:40; Heb 8:2), y el trono de la gracia, eco sugerente de la cubierta donde Dios se encuentra con su pueblo (Éx 25:22; Heb 4:16), Aarón llamado de Dios, como Cristo fue designado (Éx 28:1; Heb 5:4–6), los nombres de Israel sobre los hombros y el corazón del sumo sacerdote (Éx 28:12, 29; Heb 9:24), “Santidad á Jehová”, el sumo sacerdote que lleva el pecado de las cosas santas (Éx 28:36–38; Heb 9:28), la consagración de los sacerdotes, eco sugerente de “por ellos yo me santifico á mí mismo” (Éx 29:7; Jn 17:19), el altar del incienso y las oraciones de los santos (Éx 30:6–8; Ap 8:3–4; Heb 7:25), la fuente de bronce, eco sugerente de “lavados los cuerpos con agua limpia” (Éx 30:19–21; Heb 10:22), y el aceite de la santa unción, con Jesús el Ungido (Éx 30:25; Lc 4:18; Hch 10:38), y la súplica de Moisés “ráeme de tu libro”, junto a Cristo que fue hecho maldición por nosotros y es nuestro abogado (Éx 32:32; Gál 3:13; 1 Jn 2:1–2), y el “sacerdocio perpetuo” de Aarón, junto al sacerdote que tiene un sacerdocio inmutable porque permanece para siempre (Éx 40:15; Heb 7:24) y el sacerdote ungido que ofrecía por su propio pecado, junto al Hijo que no tenía necesidad de ofrecer por sus propios pecados (Lev 4:3; Heb 7:27) y el sacerdote que come la ofrenda por el pecado, dada “para llevar la iniquidad de la congregación” (Lev 6:26; 10:17) y Aarón ofreciendo primero por sí mismo y luego por el pueblo, junto a Cristo que se ofreció a sí mismo una sola vez (Lev 9:7–8; Heb 7:27), y Aarón alzando sus manos para bendecir al pueblo, eco sugerente de Jesús resucitado bendiciendo a sus discípulos (Lev 9:22; Lc 24:50)."
   },
   "justification": {
    "label": "Justicia por la fe",
-   "traces": "Abram creyó a Jehová y le fue contado por justicia; la circuncisión como sello de la fe; la justicia contada a todos los que creen en Cristo (Ro 4; Gál 3), el “no justificaré al impío” de la ley junto a “aquel que justifica al impío” (Éx 23:7; Ro 3:26; 4:5), y la devolución con el cuatro tanto de Zaqueo (Éx 22:1; Lc 19:8), y la cubierta, con Cristo propuesto en propiciación por su sangre (Éx 25:17; Ro 3:25), y “tendré misericordia del que tendré misericordia”, una misericordia que depende de Dios (Éx 33:19; Ro 9:15–16)."
+   "traces": "Abram creyó a Jehová y le fue contado por justicia; la circuncisión como sello de la fe; la justicia contada a todos los que creen en Cristo (Ro 4; Gál 3), el “no justificaré al impío” de la ley junto a “aquel que justifica al impío” (Éx 23:7; Ro 3:26; 4:5), y la devolución con el cuatro tanto de Zaqueo (Éx 22:1; Lc 19:8), y la cubierta, con Cristo propuesto en propiciación por su sangre (Éx 25:17; Ro 3:25), y “tendré misericordia del que tendré misericordia”, una misericordia que depende de Dios (Éx 33:19; Ro 9:15–16) y la mano puesta sobre el holocausto, aceptado “para expiarle” (Lev 1:4; 2 Co 5:21) y la ofrenda por la culpa, con el Siervo que justifica a muchos (Lev 5:15–19; Is 53:10–11)."
   },
   "christophany": {
    "label": "El ángel de Jehová",
@@ -246,7 +250,7 @@
   },
   "judgment-rescue": {
    "label": "Juicio y rescate",
-   "traces": "El Juez de toda la tierra, los días de Noé y de Lot como patrones del día en que el Hijo del hombre se manifestará, y el Señor que libra a los piadosos (Lc 17:26–32; 2 Pe 2:5–9), y el Nilo convertido en sangre, con eco en las copas de Apocalipsis (Éx 7:20; Ap 16:4), y las tinieblas sobre Egipto, con luz donde habitaba Israel (Éx 10:22–23; Ap 16:10), el paso de la mar y los egipcios ahogados (Éx 14; Heb 11:29), y Jehová varón de guerra (Éx 15:3; Ap 19:11), y el becerro de oro, la advertencia de Pablo contra la idolatría (Éx 32:6; 1 Co 10:7)."
+   "traces": "El Juez de toda la tierra, los días de Noé y de Lot como patrones del día en que el Hijo del hombre se manifestará, y el Señor que libra a los piadosos (Lc 17:26–32; 2 Pe 2:5–9), y el Nilo convertido en sangre, con eco en las copas de Apocalipsis (Éx 7:20; Ap 16:4), y las tinieblas sobre Egipto, con luz donde habitaba Israel (Éx 10:22–23; Ap 16:10), el paso de la mar y los egipcios ahogados (Éx 14; Heb 11:29), y Jehová varón de guerra (Éx 15:3; Ap 19:11), y el becerro de oro, la advertencia de Pablo contra la idolatría (Éx 32:6; 1 Co 10:7) y Nadab y Abiú, que ofrecieron fuego extraño, advertencia sugerente junto a “nuestro Dios es fuego consumidor” (Lev 10:1–2; Heb 12:28–29)."
   }
  },
  "overviewNodes": {
@@ -393,6 +397,22 @@
   "ov-exodus-finished": {
    "label": "El tabernáculo acabado y lleno de gloria",
    "detail": "Éx 35–40; 2 Co 8:9; 1 Ped 1:18; Heb 3:5; Heb 7:24; Jn 2:21; Jn 1:14; Col 2:9; Jn 8:12; Ap 7:17"
+  },
+  "ov-leviticus-offerings": {
+   "label": "Las ofrendas: holocausto, presente, paces y expiación",
+   "detail": "Lev 1–4; Ef 5:2; Heb 10:10; Is 53:6; Heb 12:24; 1 Co 5:8; Ef 2:14; Heb 7:27; Ro 8:3; Heb 9:12; Heb 13:11–12"
+  },
+  "ov-leviticus-guilt": {
+   "label": "La confesión, la ofrenda por la culpa y la acción de gracias",
+   "detail": "Lev 5–7; 1 Jn 1:9; 2 Co 8:9; Is 53:10; Is 53:11; Heb 13:15"
+  },
+  "ov-leviticus-ordination": {
+   "label": "Los sacerdotes consagrados, la gloria aparece y Nadab y Abiú",
+   "detail": "Lev 8–10; Heb 7:27; Lc 24:50; Heb 9:14; Heb 10:14; Heb 12:28–29"
+  },
+  "ov-leviticus-clean": {
+   "label": "Limpio e inmundo: alimentos, lepra y flujos",
+   "detail": "Lev 11–15; 1 Ped 1:16; Col 2:17; Mr 1:41; Mt 8:4; Heb 9:14; Mr 5:34"
   }
  },
  "edgeLabels": {
@@ -402,7 +422,8 @@
   "seed line": "línea de la simiente",
   "days of Noah and Lot": "días de Noé y de Lot",
   "bride": "esposa",
-  "exodus": "éxodo"
+  "exodus": "éxodo",
+  "leviticus": "levítico"
  },
  "words": {
   "Adam": "Adán",
@@ -1936,7 +1957,7 @@
    "summary": "Abraham llama al lugar “Jehová proveerá”, y el dicho perdura: “En el monte de Jehová será provisto”. Segunda de Crónicas vincula Moriah con el monte del templo en Jerusalén. Que Jesús padeciera en la misma región, fuera de la puerta, completando lo que señalaban los sacrificios del templo, es una inferencia.",
    "otNote": "Jehová proveerá; en el monte de Jehová será provisto.",
    "ntNote": "También Jesús padeció fuera de la puerta para santificar al pueblo por su propia sangre.",
-   "confidenceNote": "El propio Antiguo Testamento vincula Moriah con el templo. El paso hacia el Calvario es una inferencia, y la Escritura no nombra el sitio exacto del Gólgota.",
+   "confidenceNote": "El propio Antiguo Testamento vincula Moriah con el templo. El paso hacia el Calvario es una inferencia: los Evangelios nombran el Gólgota, pero no dicen dónde estaba.",
    "notes": [],
    "quotes": [
     "“En el monte de Jehová será provisto”.",
@@ -3357,7 +3378,7 @@
   "servant-who-loves-his-master": {
    "title": "El siervo que dice: “Yo amo á mi señor… no saldré libre”",
    "mapLabel": "El siervo que ama a su señor",
-   "summary": "Un siervo hebreo sirve seis años y en el séptimo sale libre, pero “si el siervo dijere: Yo amo á mi señor, á mi mujer y á mis hijos, no saldré libre: entonces su amo lo hará llegar á los jueces, y harále llegar á la puerta ó al poste; y su amo le horadará la oreja con lesna, y será su siervo para siempre”. El Salmo 40:6–8 dice: “has abierto mis oídos… He aquí, vengo… El hacer tu voluntad, Dios mío, hame agradado”, y Hebreos 10:5–7 pone esas palabras en boca de Cristo: “me apropiaste cuerpo… Heme aquí… para que haga, oh Dios, tu voluntad”. Filipenses 2:7–8 dice que tomó “forma de siervo” y se hizo “obediente hasta la muerte”.",
+   "summary": "Un siervo hebreo sirve seis años y en el séptimo sale libre, pero “si el siervo dijere: Yo amo á mi señor, á mi mujer y á mis hijos, no saldré libre: entonces su amo lo hará llegar á los jueces, y harále llegar á la puerta ó al poste; y su amo le horadará la oreja con lesna, y será su siervo para siempre”. El Salmo 40:6–8 dice: “has abierto mis oídos… He aquí, vengo… El hacer tu voluntad, Dios mío, hame agradado”, y Hebreos 10:5–7 atribuye esas palabras a Cristo al entrar en el mundo: “me apropiaste cuerpo… Heme aquí… para que haga, oh Dios, tu voluntad”. Filipenses 2:7–8 dice que tomó “forma de siervo” y se hizo “obediente hasta la muerte”.",
    "leadsToChrist": "El Hijo tomó forma de siervo y no salió libre: “se humilló á sí mismo, hecho obediente hasta la muerte, y muerte de cruz” (Filipenses 2:8).",
    "otNote": "Y si el siervo dijere: Yo amo á mi señor, á mi mujer y á mis hijos, no saldré libre: Entonces su amo lo hará llegar á los jueces, y harále llegar á la puerta ó al poste; y su amo le horadará la oreja con lesna, y será su siervo para siempre.",
    "ntNote": "Entonces dije: Heme aquí (en la cabecera del libro está escrito de mí) para que haga, oh Dios, tu voluntad.",
@@ -4119,13 +4140,406 @@
     "“Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.”",
     "“Porque el Cordero que está en medio del trono los pastoreará, y los guiará á fuentes vivas de aguas: y Dios limpiará toda lágrima de los ojos de ellos.”"
    ]
+  },
+  "burnt-offering-pleasing-aroma": {
+   "title": "El holocausto, “ofrenda encendida de olor suave á Jehová”, y Cristo, que “se entregó á sí mismo por nosotros, ofrenda y sacrificio á Dios en olor suave”",
+   "mapLabel": "Holocausto, olor suave",
+   "summary": "La primera ley de Levítico es el holocausto: “Si su ofrenda fuere holocausto de vacas, macho sin tacha lo ofrecerá: de su voluntad lo ofrecerá á la puerta del tabernáculo del testimonio delante de Jehová.” El que ofrece pone su mano sobre la cabeza del animal, y el sacerdote lo hace arder todo sobre el altar: “holocausto es, ofrenda encendida de olor suave á Jehová.” Pablo usa ese mismo lenguaje de Cristo: “Andad en amor, como también Cristo nos amó, y se entregó á sí mismo por nosotros, ofrenda y sacrificio á Dios en olor suave.” Hebreos pone las ofrendas de la ley junto al Hijo que vino a hacer la voluntad de Dios: “Holocaustos y expiaciones por el pecado no te agradaron”, y “En la cual voluntad somos santificados por la ofrenda del cuerpo de Jesucristo hecha una sola vez.” Pedro dice que los creyentes fueron rescatados “con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación”.",
+   "otNote": "Y lavará con agua sus intestinos y sus piernas: y el sacerdote hará arder todo sobre el altar: holocausto es, ofrenda encendida de olor suave á Jehová.",
+   "ntNote": "Y andad en amor, como también Cristo nos amó, y se entregó á sí mismo por nosotros, ofrenda y sacrificio á Dios en olor suave.",
+   "confidenceNote": "Pablo no cita Levítico 1, pero describe la ofrenda de Cristo de sí mismo con el lenguaje de las ofrendas, “ofrenda y sacrificio á Dios en olor suave” (Efesios 5:2), y la ESV remite esa frase a Génesis 8:21. Hebreos 10:6, 8 nombra los “holocaustos y expiaciones por el pecado” y los pone junto a la ofrenda del cuerpo de Cristo hecha una sola vez (Hebreos 10:10). El holocausto entero, entregado por completo a Dios, es una lectura Sólida de la ofrenda de Cristo, no una cita explícita.",
+   "notes": [
+    "El holocausto podía ser un becerro, una oveja o una cabra, o, para los pobres, tórtolas o palominos (Levítico 1:14); más tarde María y José trajeron “un par de tórtolas, ó dos palominos” (Lucas 2:24).",
+    "Jehová habló estas leyes a Moisés “desde el tabernáculo del testimonio” (Levítico 1:1), que la gloria había llenado al final de Éxodo (Éxodo 40:34–35)."
+   ],
+   "quotes": [
+    "“Y lavará con agua sus intestinos y sus piernas: y el sacerdote hará arder todo sobre el altar: holocausto es, ofrenda encendida de olor suave á Jehová.”",
+    "“Y andad en amor, como también Cristo nos amó, y se entregó á sí mismo por nosotros, ofrenda y sacrificio á Dios en olor suave.”",
+    "“En la cual voluntad somos santificados por la ofrenda del cuerpo de Jesucristo hecha una sola vez.”"
+   ]
+  },
+  "lay-his-hand-accepted-for-him": {
+   "title": "“Y pondrá su mano sobre la cabeza del holocausto; y él lo aceptará para expiarle”",
+   "mapLabel": "La mano sobre la ofrenda",
+   "summary": "Antes de degollar el holocausto, el que lo ofrece se identifica con él: “Y pondrá su mano sobre la cabeza del holocausto; y él lo aceptará para expiarle.” El mismo acto abre el sacrificio de las paces y la ofrenda por el pecado (Levítico 3:2; 4:4, 15, 24, 29, 33). Isaías dice del Siervo: “Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino: mas Jehová cargó en él el pecado de todos nosotros.” Pablo escribe: “Al que no conoció pecado, hizo pecado por nosotros, para que nosotros fuésemos hechos justicia de Dios en él”, y Pedro: “El cual mismo llevó nuestros pecados en su cuerpo sobre el madero”.",
+   "otNote": "Y pondrá su mano sobre la cabeza del holocausto; y él lo aceptará para expiarle.",
+   "ntNote": "Mas Jehová cargó en él el pecado de todos nosotros.",
+   "confidenceNote": "El punto de contacto es la imposición de la mano y la ofrenda aceptada “para expiarle”, en su lugar. Ningún texto del Nuevo Testamento menciona la imposición de manos sobre las ofrendas. Isaías 53:6 habla de Jehová que cargó en el Siervo el pecado de todos nosotros, un paralelo en el lenguaje de poner o cargar sobre alguien, y la sustitución misma se enseña en 2 Corintios 5:21 y 1 Pedro 2:24. Es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "La ESV remite Levítico 1:4 a Levítico 4:20, 26, 31, 35 y Números 15:25, donde el sacerdote hace expiación y el que ofrece es perdonado."
+   ],
+   "quotes": [
+    "“Y pondrá su mano sobre la cabeza del holocausto; y él lo aceptará para expiarle.”",
+    "“Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino: mas Jehová cargó en él el pecado de todos nosotros.”",
+    "“Al que no conoció pecado, hizo pecado por nosotros, para que nosotros fuésemos hechos justicia de Dios en él.”"
+   ]
+  },
+  "blood-thrown-against-the-altar": {
+   "title": "La sangre rociada alrededor sobre el altar, y “la sangre del esparcimiento” de Jesús",
+   "mapLabel": "Sangre rociada sobre el altar",
+   "summary": "En el holocausto, “los sacerdotes, hijos de Aarón, ofrecerán la sangre, y la rociarán alrededor sobre el altar, el cual está á la puerta del tabernáculo del testimonio”, y lo mismo se hace con el sacrificio de las paces (Levítico 3:2, 8, 13). Hebreos lleva a sus lectores “á Jesús el Mediador del nuevo testamento, y á la sangre del esparcimiento que habla mejor que la de Abel”, y Pedro escribe a los elegidos “para obedecer y ser rociados con la sangre de Jesucristo”. Hebreos dice también: “sin derramamiento de sangre no se hace remisión”.",
+   "otNote": "Entonces degollará el becerro en la presencia de Jehová; y los sacerdotes, hijos de Aarón, ofrecerán la sangre, y la rociarán alrededor sobre el altar, el cual está á la puerta del tabernáculo del testimonio.",
+   "ntNote": "Y á Jesús el Mediador del nuevo testamento, y á la sangre del esparcimiento que habla mejor que la de Abel.",
+   "confidenceNote": "El punto de contacto es la sangre de la ofrenda rociada sobre el altar. La ESV remite Levítico 1:5 a Hebreos 12:24 y 1 Pedro 1:2, que hablan de la sangre rociada de Cristo, pero ninguno de los dos textos cita Levítico. Es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "La sangre de la alianza, rociada sobre el pueblo en el Sinaí (Éxodo 24:8), está trazada en “He aquí la sangre de la alianza”."
+   ],
+   "quotes": [
+    "“Y los sacerdotes, hijos de Aarón, ofrecerán la sangre, y la rociarán alrededor sobre el altar, el cual está á la puerta del tabernáculo del testimonio.”",
+    "“Y á Jesús el Mediador del nuevo testamento, y á la sangre del esparcimiento que habla mejor que la de Abel.”",
+    "“Y casi todo es purificado según la ley con sangre; y sin derramamiento de sangre no se hace remisión.”"
+   ]
+  },
+  "grain-offering-no-leaven": {
+   "title": "El presente sin levadura, y “ázimos de sinceridad y de verdad”",
+   "mapLabel": "Presente sin levadura",
+   "summary": "El presente es de flor de harina con aceite e incienso, y una parte se quema sobre el altar como su memorial, ofrenda encendida de olor suave á Jehová. La ley añade: “Ningún presente que ofreciereis á Jehová, será con levadura: porque de ninguna cosa leuda, ni de ninguna miel, se ha de quemar ofrenda á Jehová.” Pablo dice a la iglesia: “Limpiad pues la vieja levadura, para que seáis nueva masa, como sois sin levadura: porque nuestra pascua, que es Cristo, fué sacrificada por nosotros. Así que hagamos fiesta, no en la vieja levadura, ni en la levadura de malicia y de maldad, sino en ázimos de sinceridad y de verdad.”",
+   "leadsToChrist": "La ofrenda sin levadura lleva a Cristo, cuyo sacrificio pide una vida sincera y verdadera: “nuestra pascua, que es Cristo, fué sacrificada por nosotros. Así que hagamos fiesta … en ázimos de sinceridad y de verdad” (1 Corintios 5:7–8).",
+   "otNote": "Ningún presente que ofreciereis á Jehová, será con levadura: porque de ninguna cosa leuda, ni de ninguna miel, se ha de quemar ofrenda á Jehová.",
+   "ntNote": "Así que hagamos fiesta, no en la vieja levadura, ni en la levadura de malicia y de maldad, sino en ázimos de sinceridad y de verdad.",
+   "confidenceNote": "El punto de contacto es la prohibición compartida de la levadura. La ESV remite Levítico 2:11 a 1 Corintios 5:8 (entre corchetes), entre otros textos, pero Pablo toma su pan sin levadura de la Pascua (Éxodo 12:15), ya trazada en “Nuestra pascua, que es Cristo, fué sacrificada por nosotros”. Es Sugerente y se dibuja con trazo discontinuo; es un vínculo sobre la vida santa, no un tipo de Cristo.",
+   "notes": [
+    "“Y sazonarás toda ofrenda de tu presente con sal; y no harás que falte jamás de tu presente la sal de la alianza de tu Dios” (Levítico 2:13); ningún texto del Nuevo Testamento retoma la sal de la alianza, así que no se traza.",
+    "La ESV remite el “memorial” (Levítico 2:2) a Hechos 10:4 (entre corchetes), donde las oraciones y limosnas de Cornelio han subido en memoria delante de Dios."
+   ],
+   "quotes": [
+    "“Ningún presente que ofreciereis á Jehová, será con levadura: porque de ninguna cosa leuda, ni de ninguna miel, se ha de quemar ofrenda á Jehová.”",
+    "“Así que hagamos fiesta, no en la vieja levadura, ni en la levadura de malicia y de maldad, sino en ázimos de sinceridad y de verdad.”"
+   ]
+  },
+  "peace-offering-he-is-our-peace": {
+   "title": "El sacrificio de las paces, y Cristo, que es “nuestra paz”",
+   "mapLabel": "Sacrificio de las paces",
+   "summary": "El sacrificio de las paces se presenta sin tacha delante de Jehová, el que lo ofrece pone su mano sobre la cabeza del animal, y los sacerdotes rocían su sangre sobre el altar en derredor; el sebo se quema, porque “el sebo todo es de Jehová”. Más adelante la ley del sacrificio de las paces da el pecho y la espaldilla derecha a los sacerdotes, y el resto se come (Levítico 7:31–34, 15). Pablo escribe: “Porque él es nuestra paz, que de ambos hizo uno, derribando la pared intermedia de separación”, y “por él los unos y los otros tenemos entrada por un mismo Espíritu al Padre”. Dice también: “Justificados pues por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo”, y que Dios quiso “por él reconciliar todas las cosas á sí, pacificando por la sangre de su cruz”.",
+   "leadsToChrist": "El sacrificio de las paces lleva a Cristo, que hizo la paz por su propia sangre: “él es nuestra paz” (Efesios 2:14), y Dios reconcilió todas las cosas consigo, “pacificando por la sangre de su cruz” (Colosenses 1:20).",
+   "otNote": "Y si su ofrenda fuere sacrificio de paces, si hubiere de ofrecerlo de ganado vacuno, sea macho ó hembra, sin defecto lo ofrecerá delante de Jehová:",
+   "ntNote": "Porque él es nuestra paz, que de ambos hizo uno, derribando la pared intermedia de separación;",
+   "confidenceNote": "El punto de contacto es el nombre de la ofrenda, el sacrificio de las paces (en hebreo shelamim), y la paz que Cristo hizo por la sangre de su cruz. Pablo no menciona el sacrificio de las paces, y la ESV remite Levítico 3 solo a textos del Antiguo Testamento, así que es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "El capítulo termina: “Estatuto perpetuo por vuestras edades en todas vuestras moradas: ningún sebo ni ninguna sangre comeréis” (Levítico 3:17); la ESV lo remite a Hechos 15:20, 29, donde el concilio de Jerusalén pide a los creyentes gentiles que se abstengan de sangre."
+   ],
+   "quotes": [
+    "“El sebo todo es de Jehová.”",
+    "“Porque él es nuestra paz, que de ambos hizo uno, derribando la pared intermedia de separación;”",
+    "“Justificados pues por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo:”"
+   ]
+  },
+  "anointed-priest-offers-for-himself": {
+   "title": "El sacerdote ungido que peca y ofrece por sí mismo, y el Hijo “santo, inocente, limpio”",
+   "mapLabel": "El sacerdote ungido ofrece por sí",
+   "summary": "La ofrenda por el pecado empieza con el sacerdote: “Si sacerdote ungido pecare según el pecado del pueblo, ofrecerá á Jehová, por su pecado que habrá cometido, un becerro sin tacha para expiación.” Hebreos dice de todo sumo sacerdote que debe, “como por sí mismo, así también por el pueblo, ofrecer por los pecados”, y luego de Cristo: “Porque tal pontífice nos convenía: santo, inocente, limpio, apartado de los pecadores, y hecho más sublime que los cielos; que no tiene necesidad cada día, como los otros sacerdotes, de ofrecer primero sacrificios por sus pecados, y luego por los del pueblo: porque esto lo hizo una sola vez, ofreciéndose á sí mismo.”",
+   "otNote": "Si sacerdote ungido pecare según el pecado del pueblo, ofrecerá á Jehová, por su pecado que habrá cometido, un becerro sin tacha para expiación.",
+   "ntNote": "Que no tiene necesidad cada día, como los otros sacerdotes, de ofrecer primero sacrificios por sus pecados, y luego por los del pueblo: porque esto lo hizo una sola vez, ofreciéndose á sí mismo.",
+   "confidenceNote": "Hebreos 7:27 contrasta a los sumos sacerdotes, que ofrecían primero por sus propios pecados, con Cristo, que se ofreció a sí mismo una sola vez. La ESV remite Levítico 4:3 a Hebreos 7:27–28 (entre corchetes). Hebreos no cita Levítico 4, pero el contraste descansa en la ofrenda del sacerdote por su propio pecado, así que es una lectura Sólida.",
+   "notes": [
+    "Cristo “por el Espíritu eterno se ofreció á sí mismo sin mancha á Dios” (Hebreos 9:14)."
+   ],
+   "quotes": [
+    "“Si sacerdote ungido pecare según el pecado del pueblo, ofrecerá á Jehová, por su pecado que habrá cometido, un becerro sin tacha para expiación.”",
+    "“Que no tiene necesidad cada día, como los otros sacerdotes, de ofrecer primero sacrificios por sus pecados, y luego por los del pueblo: porque esto lo hizo una sola vez, ofreciéndose á sí mismo.”"
+   ]
+  },
+  "sent-for-sin-sin-offering": {
+   "title": "La ofrenda por el pecado, y Dios “enviando á su Hijo en semejanza de carne de pecado, y á causa del pecado”",
+   "mapLabel": "Ofrenda por el pecado",
+   "summary": "La ofrenda por el pecado es por el pecado cometido por yerro: “Cuando alguna persona pecare por yerro en alguno de los mandamientos de Jehová sobre cosas que no se han de hacer, y obrare contra alguno de ellos…” El estribillo que sigue a cada caso es: “así hará el sacerdote por él la expiación de su pecado, y tendrá perdón.” Pablo escribe: “Porque lo que era imposible á la ley, por cuanto era débil por la carne, Dios enviando á su Hijo en semejanza de carne de pecado, y á causa del pecado, condenó al pecado en la carne”, y “Al que no conoció pecado, hizo pecado por nosotros, para que nosotros fuésemos hechos justicia de Dios en él”.",
+   "otNote": "Y quemará todo su sebo sobre el altar, como el sebo del sacrificio de las paces: así hará el sacerdote por él la expiación de su pecado, y tendrá perdón.",
+   "ntNote": "Dios enviando á su Hijo en semejanza de carne de pecado, y á causa del pecado, condenó al pecado en la carne;",
+   "confidenceNote": "La nota al pie de la ESV en Romanos 8:3 da “Or and as a sin offering” para “for sin”, y la ESV remite la frase a Levítico 16:5 y Hebreos 10:6, 8, donde se nombran las ofrendas por el pecado. Pablo no cita Levítico 4, así que es una lectura Sólida más que una cita explícita.",
+   "notes": [
+    "La ofrenda por el pecado cubría los pecados cometidos por yerro (Levítico 4:2); Hebreos habla del sumo sacerdote que se puede compadecer “de los ignorantes y extraviados” (Hebreos 5:2)."
+   ],
+   "quotes": [
+    "“Así hará el sacerdote por él la expiación de su pecado, y tendrá perdón.”",
+    "“Dios enviando á su Hijo en semejanza de carne de pecado, y á causa del pecado, condenó al pecado en la carne;”",
+    "“Al que no conoció pecado, hizo pecado por nosotros, para que nosotros fuésemos hechos justicia de Dios en él.”"
+   ]
+  },
+  "sin-offering-blood-before-the-veil": {
+   "title": "La sangre de la ofrenda por el pecado llevada adentro y rociada hacia el velo, y Cristo que entra “por su propia sangre”",
+   "mapLabel": "Sangre rociada hacia el velo",
+   "summary": "Por el sacerdote ungido y por toda la congregación, la sangre de la ofrenda por el pecado se lleva adentro: “mojará el sacerdote su dedo en la sangre, y rociará de aquella sangre siete veces delante de Jehová, hacia el velo del santuario.” Parte se pone sobre los cuernos del altar del incienso, y el resto se derrama al pie del altar del holocausto. Hebreos dice: “Mas estando ya presente Cristo, pontífice de los bienes que habían de venir, por el más amplio y más perfecto tabernáculo, no hecho de manos, es á saber, no de esta creación; y no por sangre de machos cabríos ni de becerros, mas por su propia sangre, entró una sola vez en el santuario, habiendo obtenido eterna redención.”",
+   "otNote": "Y mojará el sacerdote su dedo en la sangre, y rociará de aquella sangre siete veces delante de Jehová, hacia el velo del santuario.",
+   "ntNote": "Y no por sangre de machos cabríos ni de becerros, mas por su propia sangre, entró una sola vez en el santuario, habiendo obtenido eterna redención.",
+   "confidenceNote": "Hebreos 9:12 contrasta la sangre de machos cabríos y de becerros llevada al santuario con la propia sangre de Cristo. En Levítico 4 es donde por primera vez la sangre de la ofrenda por el pecado se lleva al tabernáculo y se rocía hacia el velo; Hebreos no cita el capítulo, así que es una lectura Sólida.",
+   "notes": [
+    "Los creyentes tienen ahora “libertad para entrar en el santuario por la sangre de Jesucristo, por el camino que él nos consagró nuevo y vivo, por el velo, esto es, por su carne” (Hebreos 10:19–20)."
+   ],
+   "quotes": [
+    "“Y mojará el sacerdote su dedo en la sangre, y rociará de aquella sangre siete veces delante de Jehová, hacia el velo del santuario.”",
+    "“Y no por sangre de machos cabríos ni de becerros, mas por su propia sangre, entró una sola vez en el santuario, habiendo obtenido eterna redención.”"
+   ]
+  },
+  "sin-offering-burned-outside-the-camp": {
+   "title": "La ofrenda por el pecado quemada fuera del campo, y Jesús, que “padeció fuera de la puerta”",
+   "mapLabel": "Quemada fuera del campo",
+   "summary": "Cuando la sangre de la ofrenda por el pecado se llevaba al tabernáculo, el resto del becerro no se comía: “En fin, todo el becerro sacará fuera del campo, á un lugar limpio, donde se echan las cenizas, y lo quemará al fuego sobre la leña: en donde se echan las cenizas será quemado.” Lo mismo se hace con el becerro de la congregación (Levítico 4:21). Hebreos dice: “Porque los cuerpos de aquellos animales, la sangre de los cuales es metida por el pecado en el santuario por el pontífice, son quemados fuera del real. Por lo cual también Jesús, para santificar al pueblo por su propia sangre, padeció fuera de la puerta. Salgamos pues á él fuera del real, llevando su vituperio.”",
+   "otNote": "En fin, todo el becerro sacará fuera del campo, á un lugar limpio, donde se echan las cenizas, y lo quemará al fuego sobre la leña: en donde se echan las cenizas será quemado.",
+   "ntNote": "Por lo cual también Jesús, para santificar al pueblo por su propia sangre, padeció fuera de la puerta.",
+   "confidenceNote": "Hebreos 13:11 describe las ofrendas por el pecado cuya sangre se mete en el santuario y cuyos cuerpos se queman fuera del real, que es exactamente la regla de Levítico 4:11–12, 21 y 6:30, y pone junto a ellas a Jesús, que padeció “fuera de la puerta” (Hebreos 13:12). La ESV remite Levítico 4:12 y 6:30 a Hebreos 13:11. La entrada del altar de bronce (Éxodo 27) y la tienda fuera del campo (Éxodo 33:7–11) tocan Hebreos 13:11–13; esta entrada es la ley que esos versículos describen.",
+   "notes": [
+    "“Mas no se comerá de expiación alguna, de cuya sangre se metiere en el tabernáculo del testimonio para reconciliar en el santuario: al fuego será quemada” (Levítico 6:30)."
+   ],
+   "quotes": [
+    "“En fin, todo el becerro sacará fuera del campo, á un lugar limpio, donde se echan las cenizas, y lo quemará al fuego sobre la leña: en donde se echan las cenizas será quemado.”",
+    "“Porque los cuerpos de aquellos animales, la sangre de los cuales es metida por el pecado en el santuario por el pontífice, son quemados fuera del real.”",
+    "“Por lo cual también Jesús, para santificar al pueblo por su propia sangre, padeció fuera de la puerta.”"
+   ]
+  },
+  "confesses-the-sin-faithful-to-forgive": {
+   "title": "“Cuando pecare en alguna de estas cosas, confesará aquello en que pecó”, y Dios, que es “fiel y justo para que nos perdone nuestros pecados”",
+   "mapLabel": "Confiesa el pecado; perdonado",
+   "summary": "Levítico 5 nombra pecados que dejan culpable a una persona: callar cuando se le llama a testificar, tocar algo inmundo sin saberlo, o jurar con ligereza. “Y será que cuando pecare en alguna de estas cosas, confesará aquello en que pecó: y para su expiación traerá á Jehová por su pecado que ha cometido, una hembra de los rebaños, una cordera ó una cabra como ofrenda de expiación; y el sacerdote hará expiación por él de su pecado.” Juan escribe: “Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.”",
+   "leadsToChrist": "La confesión mira a Cristo, porque Juan acaba de decir que “la sangre de Jesucristo su Hijo nos limpia de todo pecado” (1 Juan 1:7), y él es “la propiciación por nuestros pecados” (1 Juan 2:2).",
+   "otNote": "Y será que cuando pecare en alguna de estas cosas, confesará aquello en que pecó: y para su expiación traerá á Jehová por su pecado que ha cometido, una hembra de los rebaños, una cordera ó una cabra como ofrenda de expiación;",
+   "ntNote": "Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.",
+   "confidenceNote": "El punto de contacto es la palabra compartida “confesar”: el culpable confiesa aquello en que pecó y trae una ofrenda por el pecado, y el que confiesa sus pecados es perdonado y limpiado. Juan no cita Levítico 5, y la ESV remite 1 Juan 1:9 a los Salmos y Proverbios (Salmo 32:5; Proverbios 28:13), así que es Sugerente y se dibuja con trazo discontinuo. Es un patrón de confesión y perdón, no un tipo de Cristo.",
+   "notes": [
+    "Proverbios dice: “El que encubre sus pecados, no prosperará: mas el que los confiesa y se aparta, alcanzará misericordia” (Proverbios 28:13)."
+   ],
+   "quotes": [
+    "“Y será que cuando pecare en alguna de estas cosas, confesará aquello en que pecó: y para su expiación traerá á Jehová por su pecado que ha cometido, una hembra de los rebaños, una cordera ó una cabra como ofrenda de expiación;”",
+    "“Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.”"
+   ]
+  },
+  "sin-offering-for-the-poor": {
+   "title": "La ofrenda por el pecado del que no alcanza “para un cordero”, y el Señor que “se hizo pobre”",
+   "mapLabel": "Ofrenda por el pecado del pobre",
+   "summary": "La ley hace lugar para los pobres: “Y si no le alcanzare para un cordero, traerá en expiación por su pecado que cometió, dos tórtolas ó dos palominos á Jehová; el uno para expiación, y el otro para holocausto.” Y si no le alcanzare para dos tórtolas o dos palominos, traerá por su ofrenda la décima parte de un epha de flor de harina por expiación. Cada vez la promesa es la misma: el sacerdote hará expiación por él, y será perdonado. Cuando Jesús fue presentado en el templo, sus padres trajeron “un par de tórtolas, ó dos palominos”. Pablo escribe: “Porque ya sabéis la gracia de nuestro Señor Jesucristo, que por amor de vosotros se hizo pobre, siendo rico; para que vosotros con su pobreza fueseis enriquecidos.”",
+   "leadsToChrist": "La ofrenda ajustada a los pobres lleva a Cristo, cuya gracia alcanza a todos: “por amor de vosotros se hizo pobre, siendo rico; para que vosotros con su pobreza fueseis enriquecidos” (2 Corintios 8:9).",
+   "otNote": "Y si no le alcanzare para un cordero, traerá en expiación por su pecado que cometió, dos tórtolas ó dos palominos á Jehová; el uno para expiación, y el otro para holocausto.",
+   "ntNote": "Porque ya sabéis la gracia de nuestro Señor Jesucristo, que por amor de vosotros se hizo pobre, siendo rico; para que vosotros con su pobreza fueseis enriquecidos.",
+   "confidenceNote": "El punto de contacto es la ofrenda de aves permitida a los pobres. Lucas 2:24 cita la ofrenda de la purificación de Levítico 12:8, no Levítico 5:7, y la ESV remite Levítico 5:7 a Levítico 12:8. Ningún texto del Nuevo Testamento vincula la ofrenda por el pecado del pobre con la pobreza de Cristo, así que es Sugerente y se dibuja con trazo discontinuo. Trata de la provisión de Dios para los pobres, no de un tipo de Cristo.",
+   "notes": [
+    "La ofrenda de harina de los más pobres no llevaba aceite ni incienso, “porque es expiación” (Levítico 5:11).",
+    "Levítico 12:8 hace la misma provisión para la madre después del parto: “Y si no alcanzare su mano lo suficiente para un cordero, tomará entonces dos tórtolas ó dos palominos”. Esa es la ley que Lucas cita en la presentación de Jesús (Lucas 2:22–24)."
+   ],
+   "quotes": [
+    "“Y si no le alcanzare para un cordero, traerá en expiación por su pecado que cometió, dos tórtolas ó dos palominos á Jehová; el uno para expiación, y el otro para holocausto.”",
+    "“Y para dar la ofrenda, conforme á lo que está dicho en la ley del Señor: un par de tórtolas, ó dos palominos.”",
+    "“Porque ya sabéis la gracia de nuestro Señor Jesucristo, que por amor de vosotros se hizo pobre, siendo rico; para que vosotros con su pobreza fueseis enriquecidos.”"
+   ]
+  },
+  "guilt-offering-servant-offering-for-guilt": {
+   "title": "La ofrenda por la culpa, con restitución, y el Siervo que pone “su vida en expiación por el pecado”",
+   "mapLabel": "Ofrenda por la culpa",
+   "summary": "La ofrenda por la culpa es “un carnero sin tacha de los rebaños” para quien comete falta y peca por yerro en las cosas santificadas á Jehová, y además restituye lo que dañó de la cosa santa y añade la quinta parte. Lo mismo vale para quien engaña o roba a su prójimo y jura en falso: lo restituye por entero y añade la quinta parte, y trae “un carnero sin tacha de los rebaños” para expiación. Isaías dice del Siervo: “Con todo eso Jehová quiso quebrantarlo, sujetándole á padecimiento. Cuando hubiere puesto su vida en expiación por el pecado, verá linaje, vivirá por largos días, y la voluntad de Jehová será en su mano prosperada”, y “con su conocimiento justificará mi siervo justo á muchos, y él llevará las iniquidades de ellos”. Hebreos dice: “Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.”",
+   "otNote": "Cuando alguna persona cometiere falta, y pecare por yerro en las cosas santificadas á Jehová, traerá su expiación á Jehová, un carnero sin tacha de los rebaños, conforme á tu estimación, en siclos de plata del siclo del santuario, en ofrenda por el pecado:",
+   "ntNote": "Cuando hubiere puesto su vida en expiación por el pecado, verá linaje, vivirá por largos días, y la voluntad de Jehová será en su mano prosperada.",
+   "confidenceNote": "Isaías 53:10 dice que el Siervo pone “su vida en expiación por el pecado”, usando la palabra de la ofrenda por la culpa (en hebreo asham). El Nuevo Testamento lee Isaías 53 como palabra acerca de Jesús: Felipe, “comenzando desde esta escritura”, le anunció al eunuco etíope “el evangelio de Jesús” (Hechos 8:35), y Hebreos 9:28 hace eco de que él llevó “los pecados de muchos” (Isaías 53:12). Ningún texto del Nuevo Testamento nombra la ofrenda por la culpa de Levítico 5–6, así que es una lectura Sólida, no una cita explícita.",
+   "notes": [
+    "La ofrenda por la culpa une la expiación con la restitución: lo tomado se restituye por entero, con una quinta parte añadida (Levítico 5:16; 6:5). La devolución con el cuatro tanto de Éxodo 22:1 y Zaqueo está trazada en “Por aquella oveja cuatro ovejas” y Zaqueo.",
+    "“Traerá, pues, al sacerdote por expiación, según tú lo estimes, un carnero sin tacha de los rebaños: y el sacerdote hará expiación por él de su yerro que cometió por ignorancia, y será perdonado” (Levítico 5:18)."
+   ],
+   "quotes": [
+    "“Cuando alguna persona cometiere falta, y pecare por yerro en las cosas santificadas á Jehová, traerá su expiación á Jehová, un carnero sin tacha de los rebaños, conforme á tu estimación, en siclos de plata del siclo del santuario, en ofrenda por el pecado:”",
+    "“Con todo eso Jehová quiso quebrantarlo, sujetándole á padecimiento. Cuando hubiere puesto su vida en expiación por el pecado, verá linaje, vivirá por largos días, y la voluntad de Jehová será en su mano prosperada.”",
+    "“Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.”"
+   ]
+  },
+  "priest-eats-sin-offering-bears-iniquity": {
+   "title": "El sacerdote que come la ofrenda por el pecado, dada “para llevar la iniquidad de la congregación”",
+   "mapLabel": "El sacerdote lleva la iniquidad",
+   "summary": "De la ofrenda por el pecado la ley dice: “El sacerdote que la ofreciere por expiación, la comerá: en el lugar santo será comida, en el atrio del tabernáculo del testimonio”, y es cosa muy santa. Más tarde Moisés pregunta por qué no se comió la ofrenda por el pecado: “¿Por qué no comisteis la expiación en el lugar santo? porque es muy santa, y dióla él á vosotros para llevar la iniquidad de la congregación, para que sean reconciliados delante de Jehová.” Isaías dice del Siervo: “con su conocimiento justificará mi siervo justo á muchos, y él llevará las iniquidades de ellos”, y Pedro escribe: “El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos á los pecados, vivamos á la justicia”.",
+   "otNote": "El sacerdote que la ofreciere por expiación, la comerá: en el lugar santo será comida, en el atrio del tabernáculo del testimonio.",
+   "ntNote": "El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos á los pecados, vivamos á la justicia:",
+   "confidenceNote": "El punto de contacto es el lenguaje compartido de llevar la iniquidad: la ofrenda por el pecado se da a los sacerdotes “para llevar la iniquidad de la congregación” (Levítico 10:17, que explica Levítico 6:26), y el Siervo “llevará las iniquidades de ellos” (Isaías 53:11). Ningún texto del Nuevo Testamento menciona a los sacerdotes comiendo la ofrenda por el pecado, así que es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "La ofrenda por el pecado cuya sangre se metía en el tabernáculo no se comía, sino que se quemaba (Levítico 6:30); esa regla está trazada en “La ofrenda por el pecado quemada fuera del campo”."
+   ],
+   "quotes": [
+    "“El sacerdote que la ofreciere por expiación, la comerá: en el lugar santo será comida, en el atrio del tabernáculo del testimonio.”",
+    "“¿Por qué no comisteis la expiación en el lugar santo? porque es muy santa, y dióla él á vosotros para llevar la iniquidad de la congregación, para que sean reconciliados delante de Jehová.”",
+    "“Del trabajo de su alma verá y será saciado; con su conocimiento justificará mi siervo justo á muchos, y él llevará las iniquidades de ellos.”"
+   ]
+  },
+  "thanksgiving-sacrifice-of-praise": {
+   "title": "El sacrificio de las paces “en hacimiento de gracias”, y el “sacrificio de alabanza” ofrecido por medio de Cristo",
+   "mapLabel": "Acción de gracias; sacrificio de alabanza",
+   "summary": "El sacrificio de las paces podía ofrecerse “en hacimiento de gracias”, con tortas sin levadura y hojaldres, y su carne “se comerá en el día que fuere ofrecida”. Hebreos llama a los creyentes a dar gracias por medio de Cristo mismo: “Así que, ofrezcamos por medio de él á Dios siempre sacrificio de alabanza, es á saber, fruto de labios que confiesen á su nombre. Y de hacer bien y de la comunicación no os olvidéis: porque de tales sacrificios se agrada Dios.”",
+   "leadsToChrist": "La ofrenda de acción de gracias lleva a Cristo, por medio de quien se ofrece la alabanza: “ofrezcamos por medio de él á Dios siempre sacrificio de alabanza, es á saber, fruto de labios que confiesen á su nombre” (Hebreos 13:15).",
+   "otNote": "Si se ofreciere en hacimiento de gracias, ofrecerá por sacrificio de hacimiento de gracias tortas sin levadura amasadas con aceite, y hojaldres sin levadura untadas con aceite, y flor de harina frita en tortas amasadas con aceite.",
+   "ntNote": "Así que, ofrezcamos por medio de él á Dios siempre sacrificio de alabanza, es á saber, fruto de labios que confiesen á su nombre.",
+   "confidenceNote": "La ESV remite Hebreos 13:15, “a sacrifice of praise”, a Levítico 7:12, el sacrificio de las paces en hacimiento de gracias, junto con los Salmos 107:22 y 116:17. Hebreos no cita Levítico, y el versículo trata de la alabanza que los creyentes ofrecen por medio de Cristo más que de Cristo como ofrenda, así que es una lectura Sólida.",
+   "notes": [
+    "El salmista dice: “Te ofreceré sacrificio de alabanza, é invocaré el nombre de Jehová” (Salmo 116:17)."
+   ],
+   "quotes": [
+    "“Si se ofreciere en hacimiento de gracias, ofrecerá por sacrificio de hacimiento de gracias tortas sin levadura amasadas con aceite, y hojaldres sin levadura untadas con aceite, y flor de harina frita en tortas amasadas con aceite.”",
+    "“Así que, ofrezcamos por medio de él á Dios siempre sacrificio de alabanza, es á saber, fruto de labios que confiesen á su nombre.”"
+   ]
+  },
+  "aaron-offers-for-himself-and-the-people": {
+   "title": "Aarón ofrece la expiación por sí mismo y luego por el pueblo, y Cristo, que no tiene necesidad “de ofrecer primero sacrificios por sus pecados”",
+   "mapLabel": "Aarón ofrece primero por sí",
+   "summary": "En el octavo día, cuando los sacerdotes comienzan su servicio, Moisés dice a Aarón: “Llégate al altar, y haz tu expiación, y tu holocausto, y haz la reconciliación por ti y por el pueblo: haz también la ofrenda del pueblo, y haz la reconciliación por ellos; como ha mandado Jehová.” Así Aarón se llegó al altar y degolló el becerro de la expiación que era por él mismo, y luego presentó la ofrenda del pueblo. Hebreos dice de todo sumo sacerdote que debe, “como por sí mismo, así también por el pueblo, ofrecer por los pecados”, pero de Cristo: “Que no tiene necesidad cada día, como los otros sacerdotes, de ofrecer primero sacrificios por sus pecados, y luego por los del pueblo: porque esto lo hizo una sola vez, ofreciéndose á sí mismo.”",
+   "otNote": "Y dijo Moisés á Aarón: Llégate al altar, y haz tu expiación, y tu holocausto, y haz la reconciliación por ti y por el pueblo: haz también la ofrenda del pueblo, y haz la reconciliación por ellos; como ha mandado Jehová.",
+   "ntNote": "Que no tiene necesidad cada día, como los otros sacerdotes, de ofrecer primero sacrificios por sus pecados, y luego por los del pueblo: porque esto lo hizo una sola vez, ofreciéndose á sí mismo.",
+   "confidenceNote": "La ESV remite Levítico 9:7 a Hebreos 5:1–3, 7:27 y 9:7, y Levítico 9:15 a Hebreos 5:3. Hebreos pone al sumo sacerdote que ofrecía por sus propios pecados junto a Cristo, que se ofreció a sí mismo una sola vez. Hebreos no cita Levítico 9, así que es una lectura Sólida. La ley que está detrás, la ofrenda del sacerdote ungido por su pecado (Levítico 4:3), está trazada en “El sacerdote ungido que peca y ofrece por sí mismo”; esta entrada añade el primer servicio de Aarón.",
+   "notes": [
+    "En el Día de la Expiación el sumo sacerdote vuelve a ofrecer “por sí mismo, y por los pecados de ignorancia del pueblo” (Hebreos 9:7; compárese Levítico 16:6)."
+   ],
+   "quotes": [
+    "“Y dijo Moisés á Aarón: Llégate al altar, y haz tu expiación, y tu holocausto, y haz la reconciliación por ti y por el pueblo: haz también la ofrenda del pueblo, y haz la reconciliación por ellos; como ha mandado Jehová.”",
+    "“Que no tiene necesidad cada día, como los otros sacerdotes, de ofrecer primero sacrificios por sus pecados, y luego por los del pueblo: porque esto lo hizo una sola vez, ofreciéndose á sí mismo.”"
+   ]
+  },
+  "aaron-blesses-glory-appears": {
+   "title": "Aarón alza sus manos y bendice al pueblo, y la gloria de Jehová se aparece",
+   "mapLabel": "Aarón bendice; aparece la gloria",
+   "summary": "Hechas las ofrendas, “alzó Aarón sus manos hacia el pueblo y bendíjolos: y descendió de hacer la expiación, y el holocausto, y el sacrificio de las paces. Y entraron Moisés y Aarón en el tabernáculo del testimonio; y salieron, y bendijeron al pueblo: y la gloria de Jehová se apareció á todo el pueblo.” Lucas cuenta cómo Jesús resucitado “sacólos fuera hasta Bethania, y alzando sus manos, los bendijo. Y aconteció que bendiciéndolos, se fué de ellos; y era llevado arriba al cielo.”",
+   "leadsToChrist": "La bendición del sacerdote lleva a Cristo, el sumo sacerdote resucitado: “alzando sus manos, los bendijo. Y aconteció que bendiciéndolos, se fué de ellos; y era llevado arriba al cielo” (Lucas 24:50–51).",
+   "otNote": "Después alzó Aarón sus manos hacia el pueblo y bendíjolos: y descendió de hacer la expiación, y el holocausto, y el sacrificio de las paces.",
+   "ntNote": "Y sacólos fuera hasta Bethania, y alzando sus manos, los bendijo.",
+   "confidenceNote": "El punto de contacto es la imagen compartida de las manos alzadas y la bendición. La ESV remite Levítico 9:22 a Lucas 24:50 (entre corchetes), pero Lucas no cita Levítico, así que es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "La bendición es la bendición sacerdotal de Números 6:23–27, que la ESV enumera junto a Levítico 9:22.",
+    "Moisés había dicho: “Esto es lo que mandó Jehová; hacedlo, y la gloria de Jehová se os aparecerá” (Levítico 9:6); la gloria que llenó el tabernáculo está trazada en Éxodo 40:34–35."
+   ],
+   "quotes": [
+    "“Después alzó Aarón sus manos hacia el pueblo y bendíjolos: y descendió de hacer la expiación, y el holocausto, y el sacrificio de las paces.”",
+    "“Y entraron Moisés y Aarón en el tabernáculo del testimonio; y salieron, y bendijeron al pueblo: y la gloria de Jehová se apareció á todo el pueblo.”",
+    "“Y sacólos fuera hasta Bethania, y alzando sus manos, los bendijo. Y aconteció que bendiciéndolos, se fué de ellos; y era llevado arriba al cielo.”"
+   ]
+  },
+  "fire-consumes-burnt-offering-accepted": {
+   "title": "Sale fuego de delante de Jehová y consume el holocausto",
+   "mapLabel": "El fuego consume la ofrenda",
+   "summary": "Después de la bendición, “salió fuego de delante de Jehová, y consumió el holocausto y los sebos sobre el altar; y viéndolo todo el pueblo, alabaron, y cayeron sobre sus rostros.” Dios mismo acepta la ofrenda por medio del fuego. Hebreos dice que Cristo “por el Espíritu eterno se ofreció á sí mismo sin mancha á Dios”, y que “con una sola ofrenda hizo perfectos para siempre á los santificados”.",
+   "otNote": "Y salió fuego de delante de Jehová, y consumió el holocausto y los sebos sobre el altar; y viéndolo todo el pueblo, alabaron, y cayeron sobre sus rostros.",
+   "ntNote": "¿Cuánto más la sangre de Cristo, el cual por el Espíritu eterno se ofreció á sí mismo sin mancha á Dios, limpiará vuestras conciencias de las obras de muerte para que sirváis al Dios vivo?",
+   "confidenceNote": "El punto de contacto es que Dios acepta la ofrenda por medio del fuego que sale de delante de Jehová, puesto junto a Cristo, cuya ofrenda Dios aceptó una sola vez. Ningún texto del Nuevo Testamento menciona Levítico 9:24, y la ESV lo remite solo a pasajes del Antiguo Testamento donde cae fuego sobre una ofrenda (Jueces 6:21; 1 Reyes 18:38; 2 Crónicas 7:1). Es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "El mismo fuego “salió … de delante de Jehová” y quemó a Nadab y Abiú (Levítico 10:2); el fuego que aceptó la ofrenda también juzgó el culto no mandado."
+   ],
+   "quotes": [
+    "“Y salió fuego de delante de Jehová, y consumió el holocausto y los sebos sobre el altar; y viéndolo todo el pueblo, alabaron, y cayeron sobre sus rostros.”",
+    "“Porque con una sola ofrenda hizo perfectos para siempre á los santificados.”"
+   ]
+  },
+  "nadab-abihu-unauthorized-fire": {
+   "title": "Nadab y Abiú ofrecen “fuego extraño, que él nunca les mandó”, y Dios, que es “fuego consumidor”",
+   "mapLabel": "Fuego extraño",
+   "summary": "Justo después de que se apareció la gloria, “los hijos de Aarón, Nadab y Abiú, tomaron cada uno su incensario, y pusieron fuego en ellos, sobre el cual pusieron perfume, y ofrecieron delante de Jehová fuego extraño, que él nunca les mandó. Y salió fuego de delante de Jehová que los quemó, y murieron delante de Jehová.” Moisés dijo a Aarón: “Esto es lo que habló Jehová, diciendo: En mis allegados me santificaré, y en presencia de todo el pueblo seré glorificado. Y Aarón calló.” Hebreos llama a los creyentes a dar culto como Dios quiere: “sirvamos á Dios agradándole con temor y reverencia; porque nuestro Dios es fuego consumidor.”",
+   "leadsToChrist": "La advertencia lleva a Cristo, por medio de quien el culto es aceptado: Hebreos dice que tenemos “libertad para entrar en el santuario por la sangre de Jesucristo” (Hebreos 10:19), y nos llama a servir “á Dios agradándole con temor y reverencia” (Hebreos 12:28).",
+   "otNote": "Y los hijos de Aarón, Nadab y Abiú, tomaron cada uno su incensario, y pusieron fuego en ellos, sobre el cual pusieron perfume, y ofrecieron delante de Jehová fuego extraño, que él nunca les mandó.",
+   "ntNote": "Así que, tomando el reino inmóvil, retengamos la gracia por la cual sirvamos á Dios agradándole con temor y reverencia; porque nuestro Dios es fuego consumidor.",
+   "confidenceNote": "El punto de contacto es la imagen compartida de Dios como fuego consumidor y el llamado a darle culto como él manda. Hebreos 12:29 cita Deuteronomio 4:24, no Levítico 10, y ningún texto del Nuevo Testamento menciona a Nadab y Abiú. La Confesión de 1689 dice que la manera aceptable de dar culto a Dios es instituida por él mismo y limitada por su propia voluntad revelada (CBLF 22.1). Es un ejemplo de advertencia, no un tipo de Cristo, y es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "El capítulo siguiente comienza “después de la muerte de los dos hijos de Aarón, cuando se llegaron delante de Jehová, y murieron”, y advierte a Aarón que no entre en todo tiempo en el santuario, “porque no muera” (Levítico 16:1–2)."
+   ],
+   "quotes": [
+    "“Y los hijos de Aarón, Nadab y Abiú, tomaron cada uno su incensario, y pusieron fuego en ellos, sobre el cual pusieron perfume, y ofrecieron delante de Jehová fuego extraño, que él nunca les mandó.”",
+    "“En mis allegados me santificaré, y en presencia de todo el pueblo seré glorificado.”",
+    "“Así que, tomando el reino inmóvil, retengamos la gracia por la cual sirvamos á Dios agradándole con temor y reverencia; porque nuestro Dios es fuego consumidor.”"
+   ]
+  },
+  "be-holy-for-i-am-holy": {
+   "title": "“Seréis pues santos, porque yo soy santo”, y el pueblo santo rescatado “con la sangre preciosa de Cristo”",
+   "mapLabel": "Sed santos, porque yo soy santo",
+   "summary": "Las leyes sobre los alimentos terminan con la razón que hay detrás de ellas: “Porque yo soy Jehová, que os hago subir de la tierra de Egipto para seros por Dios: seréis pues santos, porque yo soy santo.” Pedro da el mismo mandamiento a la iglesia: “como aquel que os ha llamado es santo, sed también vosotros santos en toda conversación: porque escrito está: Sed santos, porque yo soy santo.” Y así como Levítico funda la santidad en el éxodo, Pedro la funda en la redención: “habéis sido rescatados de vuestra vana conversación, la cual recibisteis de vuestros padres, no con cosas corruptibles, como oro ó plata; sino con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación”.",
+   "leadsToChrist": "El llamado a la santidad descansa en una redención ya cumplida: fuimos rescatados “con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación” (1 Pedro 1:19).",
+   "otNote": "Porque yo soy Jehová, que os hago subir de la tierra de Egipto para seros por Dios: seréis pues santos, porque yo soy santo.",
+   "ntNote": "Sino como aquel que os ha llamado es santo, sed también vosotros santos en toda conversación: porque escrito está: Sed santos, porque yo soy santo.",
+   "confidenceNote": "Pedro cita Levítico palabra por palabra (“porque escrito está”), así que el vínculo es Explícito. Conecta un pasaje con otro pasaje: la santidad que Dios mandó al pueblo que sacó de Egipto es la santidad a la que llama a la iglesia, ahora fundada en la sangre de Cristo. No es un tipo de Cristo.",
+   "notes": [
+    "El mismo mandamiento vuelve a aparecer más adelante en Levítico: “Santos seréis, porque santo soy yo Jehová vuestro Dios” (Levítico 19:2; véanse también 20:7, 26)."
+   ],
+   "quotes": [
+    "“Seréis pues santos, porque yo soy santo.”",
+    "“Sino como aquel que os ha llamado es santo, sed también vosotros santos en toda conversación: porque escrito está: Sed santos, porque yo soy santo.”",
+    "“Sabiendo que habéis sido rescatados de vuestra vana conversación, la cual recibisteis de vuestros padres, no con cosas corruptibles, como oro ó plata; sino con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación:”"
+   ]
+  },
+  "clean-unclean-foods-shadow-of-christ": {
+   "title": "Alimentos limpios e inmundos, “la sombra de lo por venir”, y Cristo, que hizo “limpias todas las viandas”",
+   "mapLabel": "Alimentos limpios e inmundos",
+   "summary": "Levítico 11 clasifica los seres vivos en limpios e inmundos, “para hacer diferencia entre inmundo y limpio, y entre los animales que se pueden comer y los animales que no se pueden comer”. Jesús enseñó que “todo lo de fuera que entra en el hombre, no le puede contaminar; porque no entra en su corazón, sino en el vientre, y sale á la secreta”, y Marcos añade: “Esto decía, haciendo limpias todas las viandas.” Pedro oyó en una visión: “Lo que Dios limpió, no lo llames tú común.” Pablo dice que las cuestiones de comida y bebida son “la sombra de lo por venir; mas el cuerpo es de Cristo”.",
+   "otNote": "Para hacer diferencia entre inmundo y limpio, y entre los animales que se pueden comer y los animales que no se pueden comer.",
+   "ntNote": "Por tanto, nadie os juzgue en comida, ó en bebida, ó en parte de día de fiesta, ó de nueva luna, ó de sábados: lo cual es la sombra de lo por venir; mas el cuerpo es de Cristo.",
+   "confidenceNote": "Pablo llama a las cuestiones de comida y bebida una sombra cuyo cuerpo es de Cristo, y Marcos dice que Jesús hizo limpias todas las viandas, así que el vínculo es Explícito. La Confesión de 1689 enseña que las leyes ceremoniales dadas a Israel prefiguraban a Cristo y fueron ordenadas solo hasta el tiempo de la reformación, y que Cristo las abrogó y quitó (CBLF 19.3). El llamado mismo a la santidad permanece (véase “Sed santos, porque yo soy santo”).",
+   "notes": [
+    "Hechos 10 aplica la visión a las personas además de a los alimentos: Pedro dice: “me ha mostrado Dios que á ningún hombre llame común ó inmundo” (Hechos 10:28)."
+   ],
+   "quotes": [
+    "“Para hacer diferencia entre inmundo y limpio, y entre los animales que se pueden comer y los animales que no se pueden comer.”",
+    "“Esto decía, haciendo limpias todas las viandas.”",
+    "“Lo cual es la sombra de lo por venir; mas el cuerpo es de Cristo.”"
+   ]
+  },
+  "leper-outside-the-camp-touched": {
+   "title": "El leproso pregona “¡Inmundo! ¡inmundo!” y habita “fuera del real”, y Jesús “extendió su mano, y le tocó”",
+   "mapLabel": "El leproso tocado",
+   "summary": "La ley podía reconocer la lepra, pero no sanarla: “Y el leproso en quien hubiere llaga, sus vestidos serán deshechos y su cabeza descubierta, y embozado pregonará: ¡Inmundo! ¡inmundo! Todo el tiempo que la llaga estuviere en él, será inmundo; estará impuro: habitará solo; fuera del real será su morada.” Tocar a un hombre inmundo dejaba inmunda a la persona (Levítico 5:3). Un leproso vino a Jesús y dijo: “Si quieres, puedes limpiarme.” “Y Jesús, teniendo misericordia de él, extendió su mano, y le tocó, y le dice: Quiero, sé limpio. Y así que hubo él hablado, la lepra se fué luego de aquél, y fué limpio.”",
+   "leadsToChrist": "Cuando Juan el Bautista preguntó si Jesús era el que había de venir, Jesús señaló lo que estaba haciendo, incluido esto: “los leprosos son limpiados” (Mateo 11:5).",
+   "otNote": "Todo el tiempo que la llaga estuviere en él, será inmundo; estará impuro: habitará solo; fuera del real será su morada.",
+   "ntNote": "Y Jesús, teniendo misericordia de él, extendió su mano, y le tocó, y le dice: Quiero, sé limpio.",
+   "confidenceNote": "Los relatos de los Evangelios descansan directamente en Levítico 13–14: un hombre inmundo según la ley y apartado viene a Jesús, Jesús lo toca, queda limpio, y Jesús lo envía al sacerdote como manda la ley. Ningún texto llama tipo a la ley de la lepra, y la idea de que el toque de Jesús limpió al leproso en lugar de dejar inmundo a Jesús se deduce del relato, así que es Sólido, no Explícito. Conecta un pasaje con otro pasaje.",
+   "notes": [
+    "Números 12:12 presenta la lepra como una muerte en vida: “No sea ella ahora como el que sale muerto del vientre de su madre, consumida la mitad de su carne.”"
+   ],
+   "quotes": [
+    "“Y el leproso en quien hubiere llaga, sus vestidos serán deshechos y su cabeza descubierta, y embozado pregonará: ¡Inmundo! ¡inmundo!”",
+    "“Todo el tiempo que la llaga estuviere en él, será inmundo; estará impuro: habitará solo; fuera del real será su morada.”",
+    "“Y Jesús, teniendo misericordia de él, extendió su mano, y le tocó, y le dice: Quiero, sé limpio.”"
+   ]
+  },
+  "show-yourself-to-the-priest": {
+   "title": "“Será traído al sacerdote”, y Jesús: “ve, muéstrate al sacerdote, y ofrece el presente que mandó Moisés”",
+   "mapLabel": "Muéstrate al sacerdote",
+   "summary": "“Esta será la ley del leproso cuando se limpiare: Será traído al sacerdote: y el sacerdote saldrá fuera del real; y mirará el sacerdote.” El sacerdote solo podía confirmar una sanidad que ya había ocurrido. Cuando Jesús limpió a un leproso, le dijo: “Mira, no lo digas á nadie; mas ve, muéstrate al sacerdote, y ofrece el presente que mandó Moisés, para testimonio á ellos.” Envió de la misma manera a diez leprosos, “y aconteció, que yendo ellos, fueron limpios”. Uno de ellos, samaritano, “volvió, glorificando á Dios á gran voz; y derribóse sobre el rostro á sus pies, dándole gracias”.",
+   "leadsToChrist": "El sacerdote solo podía declarar limpio al leproso; Jesús lo limpió. Al que volvió a dar gracias, Jesús le dijo: “Levántate, vete; tu fe te ha salvado” (Lucas 17:19).",
+   "otNote": "Esta será la ley del leproso cuando se limpiare: Será traído al sacerdote:",
+   "ntNote": "Entonces Jesús le dijo: Mira, no lo digas á nadie; mas ve, muéstrate al sacerdote, y ofrece el presente que mandó Moisés, para testimonio á ellos.",
+   "confidenceNote": "Jesús mismo envía a los limpios al sacerdote a ofrecer “lo que Moisés mandó”, que es la ley de Levítico 14, así que el vínculo es Explícito. Conecta un pasaje con otro pasaje y no es un tipo de Cristo.",
+   "notes": [
+    "Al leproso limpio se le ponía sangre de la ofrenda por la culpa y luego aceite “sobre la ternilla de la oreja derecha del que se purifica, y sobre el pulgar de su mano derecha, y sobre el pulgar de su pie derecho” (Levítico 14:14, 17), como se hizo con Aarón y sus hijos en su consagración."
+   ],
+   "quotes": [
+    "“Esta será la ley del leproso cuando se limpiare: Será traído al sacerdote:”",
+    "“Mira, no lo digas á nadie; mas ve, muéstrate al sacerdote, y ofrece el presente que mandó Moisés, para testimonio á ellos.”",
+    "“Entonces uno de ellos, como se vió que estaba limpio, volvió, glorificando á Dios á gran voz; y derribóse sobre el rostro á sus pies, dándole gracias: y éste era Samaritano.”"
+   ]
+  },
+  "two-birds-one-killed-one-set-free": {
+   "title": "Dos avecillas para el leproso que se purifica: una muerta sobre aguas vivas, la viva mojada en su sangre y soltada",
+   "mapLabel": "Las dos avecillas",
+   "summary": "En el día de la purificación, “mandará el sacerdote matar la una avecilla en un vaso de barro sobre aguas vivas; después tomará la avecilla viva, y el palo de cedro, y la grana, y el hisopo, y lo mojará con la avecilla viva en la sangre de la avecilla muerta sobre las aguas vivas: y rociará siete veces sobre el que se purifica de la lepra, y le dará por limpio; y soltará la avecilla viva sobre la haz del campo.” Hebreos habla de la “ceniza de la becerra, rociada á los inmundos”, que “santifica para la purificación de la carne”, y luego dice: “¿Cuánto más la sangre de Cristo, el cual por el Espíritu eterno se ofreció á sí mismo sin mancha á Dios, limpiará vuestras conciencias de las obras de muerte para que sirváis al Dios vivo?” Pablo dice que Cristo “fué entregado por nuestros delitos, y resucitado para nuestra justificación”.",
+   "otNote": "Y rociará siete veces sobre el que se purifica de la lepra, y le dará por limpio; y soltará la avecilla viva sobre la haz del campo.",
+   "ntNote": "¿Cuánto más la sangre de Cristo, el cual por el Espíritu eterno se ofreció á sí mismo sin mancha á Dios, limpiará vuestras conciencias de las obras de muerte para que sirváis al Dios vivo?",
+   "confidenceNote": "Ningún texto del Nuevo Testamento menciona las dos avecillas. El punto de contacto es la sangre rociada para limpiar al inmundo, que Hebreos 9:13–14 pone junto a la sangre de Cristo, aunque Hebreos nombra la sangre de los toros y de los machos cabríos y la ceniza de la becerra (Números 19), no las avecillas. Leer el ave muerta y el ave viva soltada como la muerte y la resurrección de Cristo es una lectura tradicional, pero es una inferencia, así que es Sugerente y se dibuja con trazo discontinuo.",
+   "notes": [
+    "El palo de cedro, la grana y el hisopo vuelven a aparecer con la ceniza de la vaca bermeja (Números 19:6). En la cruz, “ellos hinchieron una esponja de vinagre, y rodeada á un hisopo, se la llegaron á la boca” (Juan 19:29)."
+   ],
+   "quotes": [
+    "“Y mandará el sacerdote matar la una avecilla en un vaso de barro sobre aguas vivas;”",
+    "“Y rociará siete veces sobre el que se purifica de la lepra, y le dará por limpio; y soltará la avecilla viva sobre la haz del campo.”",
+    "“Porque si la sangre de los toros y de los machos cabríos, y la ceniza de la becerra, rociada á los inmundos, santifica para la purificación de la carne, ¿cuánto más la sangre de Cristo, el cual por el Espíritu eterno se ofreció á sí mismo sin mancha á Dios, limpiará vuestras conciencias de las obras de muerte para que sirváis al Dios vivo?”"
+   ]
+  },
+  "woman-with-discharge-touches-his-garment": {
+   "title": "“El flujo de su sangre por muchos días” deja inmunda a una mujer, y la mujer que tocó el vestido de Jesús fue sanada",
+   "mapLabel": "Tocó su vestido",
+   "summary": "“Y la mujer, cuando siguiere el flujo de su sangre por muchos días fuera del tiempo de su costumbre, ó cuando tuviere flujo de sangre más de su costumbre; todo el tiempo del flujo de su inmundicia, será inmunda como en los días de su costumbre.” “Cualquiera que tocare en esas cosas será inmundo.” Marcos cuenta de “una mujer que estaba con flujo de sangre doce años hacía”. “Como oyó hablar de Jesús, llegó por detrás entre la compañía, y tocó su vestido”, y “luego la fuente de su sangre se secó”. Jesús no la apartó. La buscó, y cuando ella, “temiendo y temblando … vino y se postró delante de él”, le dijo: “Hija, tu fe te ha hecho salva: ve en paz, y queda sana de tu azote.”",
+   "leadsToChrist": "Ella vino temblando y fue recibida con paz. Por eso Hebreos dice: “Lleguémonos pues confiadamente al trono de la gracia, para alcanzar misericordia, y hallar gracia para el oportuno socorro” (Hebreos 4:16).",
+   "otNote": "Y la mujer, cuando siguiere el flujo de su sangre por muchos días fuera del tiempo de su costumbre, ó cuando tuviere flujo de sangre más de su costumbre; todo el tiempo del flujo de su inmundicia, será inmunda como en los días de su costumbre.",
+   "ntNote": "Y él le dijo: Hija, tu fe te ha hecho salva: ve en paz, y queda sana de tu azote.",
+   "confidenceNote": "Las palabras de Marcos, “con flujo de sangre”, coinciden con Levítico 15:25, y el relato gira en torno a la ley según la cual el contacto transmite la inmundicia. Ningún texto llama a esto un cumplimiento, y la idea de que su toque no dejó inmundo a Jesús se deduce del relato, así que es Sólido, no Explícito. Conecta un pasaje con otro pasaje.",
+   "notes": [
+    "Marcos coloca su sanidad dentro de la resurrección de la hija de Jairo: una mujer inmunda durante doce años, y una muchacha que murió y “tenía doce años”, a quien Jesús tomó de la mano y levantó (Marcos 5:41–42)."
+   ],
+   "quotes": [
+    "“Y la mujer, cuando siguiere el flujo de su sangre por muchos días fuera del tiempo de su costumbre, ó cuando tuviere flujo de sangre más de su costumbre; todo el tiempo del flujo de su inmundicia, será inmunda como en los días de su costumbre.”",
+    "“Como oyó hablar de Jesús, llegó por detrás entre la compañía, y tocó su vestido.”",
+    "“Y él le dijo: Hija, tu fe te ha hecho salva: ve en paz, y queda sana de tu azote.”"
+   ]
   }
  },
  "_src": {
-  "about": "d5cb6fba04",
+  "about": "ddac5287ee",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "56e1aa38cf",
+  "structure": "2bf34546a1",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",
@@ -4206,7 +4620,7 @@
    "isaac-carries-wood": "acbc9f46de",
    "lamb-provided": "b235c48dc2",
    "ram-in-his-place": "8c5bd11b54",
-   "mount-of-the-lord": "60cdba5b16",
+   "mount-of-the-lord": "7783b80806",
    "faith-shown-offering": "eedd8ec052",
    "oath-by-himself": "d62766b898",
    "abrahamic-seed": "1fc9e305ae",
@@ -4294,7 +4708,7 @@
    "honor-father-and-mother": "59bec5bd43",
    "you-shall-not-covet": "321e0bd902",
    "name-remembered-i-will-come": "43cf1437e3",
-   "servant-who-loves-his-master": "f25d8e9736",
+   "servant-who-loves-his-master": "7ed7290f82",
    "eye-for-eye": "1b584c0cbc",
    "thirty-shekels-for-a-slave": "94d40ca17f",
    "restore-fourfold": "c98f5008f4",
@@ -4339,7 +4753,31 @@
    "aaron-perpetual-priesthood": "af1968782d",
    "tabernacle-raised-first-day-first-month": "957d8649cf",
    "glory-fills-tabernacle-moses-cannot-enter": "31e5ec6410",
-   "cloud-fire-guides-all-journeys": "41b6b08920"
+   "cloud-fire-guides-all-journeys": "41b6b08920",
+   "burnt-offering-pleasing-aroma": "9234360af3",
+   "lay-his-hand-accepted-for-him": "6c26b667dc",
+   "blood-thrown-against-the-altar": "e9d6c14700",
+   "grain-offering-no-leaven": "01680aab51",
+   "peace-offering-he-is-our-peace": "20c6165a02",
+   "anointed-priest-offers-for-himself": "d169a0b76a",
+   "sent-for-sin-sin-offering": "80131524aa",
+   "sin-offering-blood-before-the-veil": "0c3007dd62",
+   "sin-offering-burned-outside-the-camp": "08bc77e375",
+   "confesses-the-sin-faithful-to-forgive": "78f602fd02",
+   "sin-offering-for-the-poor": "c8642b36b0",
+   "guilt-offering-servant-offering-for-guilt": "12fa695bbf",
+   "priest-eats-sin-offering-bears-iniquity": "3bd5a589b7",
+   "thanksgiving-sacrifice-of-praise": "12cb7a3aaa",
+   "aaron-offers-for-himself-and-the-people": "bf7e5d64f6",
+   "aaron-blesses-glory-appears": "a2127e1df9",
+   "fire-consumes-burnt-offering-accepted": "326c111bbf",
+   "nadab-abihu-unauthorized-fire": "4887dbc5c7",
+   "be-holy-for-i-am-holy": "2ac78646ec",
+   "clean-unclean-foods-shadow-of-christ": "4da42e141e",
+   "leper-outside-the-camp-touched": "10f24aba7f",
+   "show-yourself-to-the-priest": "dd91ac8a57",
+   "two-birds-one-killed-one-set-free": "527e093737",
+   "woman-with-discharge-touches-his-garment": "60f5466a0d"
   }
  }
 }
