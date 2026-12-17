@@ -1219,7 +1219,9 @@
     const id = location.hash.replace(/^#/, "");
     if (id && MAP.patterns.some((x) => x.id === id)) state.picked = true;
     if (!id && fromLink) { state.selectedId = fromLink; state.picked = true; } // arrived from a pattern page: the wheel scrolls into view, the catalog stays put
-    if (id && document.getElementById(id)) {
+    // Only a pattern id opens a pattern. A section anchor (#the-map, #catalog, #about ...) names a
+    // page section, not a pattern, so the map is still drawn and the browser's own jump stands.
+    if (id && MAP.patterns.some((x) => x.id === id) && document.getElementById(id)) {
       openPattern(id, false);
       // Open without jumping on first paint; user landed with a hash, so scroll once.
       requestAnimationFrame(() => openPattern(id, true));

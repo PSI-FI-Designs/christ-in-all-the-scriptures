@@ -34,7 +34,7 @@
    "threads_cap": "Open a thread to see only that line of connections on the map. A crowded thread can later become its own map.",
    "threads_more": "and {n} more",
    "map_h": "The map",
-   "map_caption_initial": "Overview of the study so far.",
+   "map_caption_initial": "The storyline of the study so far, book by book. Each era shows its chapters, its pattern count and its mix of confidence labels. Open an era to see its patterns.",
    "search": "Search",
    "search_ph": "Pattern, reference, or word",
    "map_label": "Map",

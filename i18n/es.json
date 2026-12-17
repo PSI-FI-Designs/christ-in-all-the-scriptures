@@ -34,7 +34,7 @@
    "threads_cap": "Abre un hilo para ver en el mapa solo esa línea de conexiones. Un hilo muy cargado podría convertirse después en su propio mapa.",
    "threads_more": "y {n} más",
    "map_h": "El mapa",
-   "map_caption_initial": "Panorama del estudio hasta ahora.",
+   "map_caption_initial": "La línea del relato del estudio hasta ahora, libro por libro. Cada época muestra sus capítulos, su número de patrones y su mezcla de etiquetas de confianza. Abre una época para ver sus patrones.",
    "search": "Buscar",
    "search_ph": "Patrón, referencia o palabra",
    "map_label": "Mapa",
