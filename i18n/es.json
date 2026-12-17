@@ -53,6 +53,8 @@
    "ring_group": "Anillo de libros. Las flechas izquierda y derecha cambian el libro.",
    "catalog_h": "Catálogo de patrones",
    "catalog_cap": "Abre un patrón para leer sus referencias y notas. La lista sigue el orden canónico y respeta los filtros de arriba.",
+   "see_scripture": "Ver en la Escritura",
+   "see_scripture_aria": "{label}: {chapter} (se abre en una pestaña nueva)",
    "p_confidence": "Confianza",
    "p_why": "Por qué esta etiqueta",
    "p_ot": "Antiguo Testamento",

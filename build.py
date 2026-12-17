@@ -313,7 +313,62 @@ def living_map_note(data: dict, code: str) -> str:
     rng = parts[0] if len(parts) < 2 else ", ".join(parts[:-1]) + f" {conj} " + parts[-1]
     return ASOF_NOTE_TEMPLATES[code].format(n=n, range=rng)
 
-def render_html(data: dict, about: dict, ctx: dict) -> str:
+# "See in Scripture" links on the catalog's chapter headings. Each link is built from the
+# English canon label (e.g. "Genesis 1–3", "Exodus 1–2; 4", "Exodus 7; Deuteronomy 18"),
+# so every book works the same way, and the reference is kept whole (ranges and lists).
+# English opens ESV.org; Spanish and Danish open BibleGateway in the Reina-Valera Antigua
+# (the 1909 text) and the Danish 1933 Bible. BibleGateway reads English book names in every
+# version, which keeps one reference format for all three languages.
+SCRIPTURE_LINKS = {
+    "en": ("https://www.esv.org/{ref}/", "ESV"),
+    "es": ("https://www.biblegateway.com/passage/?search={ref}&version=RVA", "Reina-Valera"),
+    "da": ("https://www.biblegateway.com/passage/?search={ref}&version=DN1933", "1933"),
+}
+_SCRIPTURE_BOOKS = sorted((b[0] for b in RING_BOOKS), key=len, reverse=True)
+
+
+def scripture_ref(canon_en: str) -> str | None:
+    """Turn an English canon label into a Bible reference both sites accept, or None."""
+    text = (canon_en or "").replace("\u2013", "-").replace("\u2014", "-").strip()
+    if not text:
+        return None
+    out, book = [], None
+    for part in (x.strip() for x in text.split(";")):
+        if not part:
+            return None
+        name = next((b for b in _SCRIPTURE_BOOKS if part == b or part.startswith(b + " ")), None)
+        if name:
+            book = name
+            rest = part[len(name):].strip()
+        else:
+            rest = part
+        if book is None:
+            return None
+        chapters = book if not rest else f"{book} {rest}"
+        if rest and not re.fullmatch(r"\d+(?:-\d+)?", rest):
+            return None  # anything that is not a chapter or chapter range
+        if not rest and not name:
+            return None
+        out.append(chapters)
+    return "; ".join(out)
+
+
+def scripture_link_html(canon_en: str, shown: str, code: str, ui: dict) -> str:
+    ref = scripture_ref(canon_en)
+    if not ref or "see_scripture" not in ui:
+        return ""
+    template, _version = SCRIPTURE_LINKS[code]
+    href = template.format(ref=urllib.parse.quote(ref, safe="").replace("%20", "+"))
+    label = ui["see_scripture"]
+    aria = ui.get("see_scripture_aria", "{label}: {chapter}").format(label=label, chapter=shown)
+    return (
+        f'<a class="see-scripture" href="{esc(href)}" target="_blank" rel="noopener noreferrer"'
+        f' aria-label="{esc(aria)}">{esc(label)}<span class="see-scripture-ext" aria-hidden="true">&#8599;</span></a>'
+    )
+
+
+def render_html(
+data: dict, about: dict, ctx: dict) -> str:
     code = ctx["code"]
     meta = i18n.LANG_META[code]
     pfx = "" if code == "en" else "../"
@@ -356,7 +411,12 @@ def render_html(data: dict, about: dict, ctx: dict) -> str:
             catalog.append(
                 f'        <div class="canon-group" data-canon="{esc(p["canon"])}">'
             )
-            catalog.append(f'          <h3 class="group-h">{esc(p["canon"])}</h3>')
+            link = scripture_link_html(
+                ctx.get("canon_en", {}).get(p["id"], p["canon"]), p["canon"], code, ui
+            )
+            catalog.append(
+                f'          <div class="group-row"><h3 class="group-h">{esc(p["canon"])}</h3>{link}</div>'
+            )
         label = conf[p["confidence"]]["label"]
         arrow = f'{esc(p["otShort"])} → {esc(p["ntShort"])}' if p["ntShort"] else esc(p["otShort"])
         quotes = []
@@ -1164,7 +1224,8 @@ def build(skip_preview: bool = False) -> None:
     write_favicon()
     for code in i18n.LANGS:
         pg = pages[code]
-        ctx = {"code": code, "ui": pg["ui"], "radial": pg["radial"]}
+        ctx = {"code": code, "ui": pg["ui"], "radial": pg["radial"],
+               "canon_en": {p["id"]: p["canon"] for p in data["patterns"]}}
         pg["data"] = {**pg["data"], "asOfNote": living_map_note(pg["data"], code)}
         out_dir = ROOT / i18n.LANG_META[code]["path"]
         out_dir.mkdir(parents=True, exist_ok=True)

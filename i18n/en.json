@@ -53,6 +53,8 @@
    "ring_group": "Book ring. Left and right arrow keys change the book.",
    "catalog_h": "Pattern catalog",
    "catalog_cap": "Open a pattern to read its references and notes. The list follows canonical order and respects the filters above.",
+   "see_scripture": "See in Scripture",
+   "see_scripture_aria": "{label}: {chapter} (opens in a new tab)",
    "p_confidence": "Confidence",
    "p_why": "Why this label",
    "p_ot": "Old Testament",

@@ -53,6 +53,8 @@
    "ring_group": "Bogring. Venstre- og højrepil skifter bog.",
    "catalog_h": "Mønsterkatalog",
    "catalog_cap": "Åbn et mønster for at læse dets henvisninger og noter. Listen følger den kanoniske rækkefølge og respekterer filtrene ovenfor.",
+   "see_scripture": "Se i Skriften",
+   "see_scripture_aria": "{label}: {chapter} (åbner i en ny fane)",
    "p_confidence": "Sikkerhed",
    "p_why": "Hvorfor denne mærkat",
    "p_ot": "Det Gamle Testamente",
