@@ -791,25 +791,34 @@
         if (!bs.length) { add(NONE, UI.ful_no_nt || "No New Testament citation yet", "", p); return; }
         bs.forEach((b) => add("b-" + b, bookName(b), BOOKS[b] && BOOKS[b].t === "OT" ? (UI.ful_ot_cited || "") : "", p));
       });
-      groups.sort((a, b) => {
-        if (a.key === NONE) return 1;
-        if (b.key === NONE) return -1;
-        return Number(a.key.slice(2)) - Number(b.key.slice(2));
-      });
+      // New Testament books first, in canonical order; Old Testament books cited alongside
+      // New Testament passages follow Revelation in a separate trailing group; then patterns
+      // with no New Testament citation yet.
+      const rank = (g) => {
+        if (g.key === NONE) return 2;
+        const b = BOOKS[Number(g.key.slice(2))];
+        return b && b.t === "OT" ? 1 : 0;
+      };
+      groups.sort((a, b) => rank(a) - rank(b) || Number(a.key.slice(2)) - Number(b.key.slice(2)));
+      groups.forEach((g) => { g.otCited = rank(g) === 1; });
     }
     const toggle = '<div class="ful-bar"><div class="seg ful-group" role="group" aria-label="' + escapeXml(UI.ful_group_label || "Group by") + '">' +
       '<button type="button" data-group="book" aria-pressed="' + String(!byTheme) + '">' + escapeXml(UI.ful_by_book || "By New Testament book") + "</button>" +
       '<button type="button" data-group="theme" aria-pressed="' + String(byTheme) + '">' + escapeXml(UI.ful_by_theme || "By theme of Christ") + "</button>" +
       "</div></div>";
+    const otLabel = UI.ful_ot_group || "Old Testament cross-references cited alongside the New Testament";
+    const firstOt = !byTheme && groups.findIndex((g) => g.otCited);
     const jump = '<nav class="ful-jump" aria-label="' + escapeXml(UI.tl_jump || "Jump to") + '">' +
-      groups.map((g) => '<button type="button" class="book-jump-btn" data-jump="ful-' + escapeXml(g.key) + '">' + escapeXml(g.label) +
+      groups.map((g, i) => (i === firstOt && firstOt > 0 ? '<span class="ful-ot-divider" role="presentation">' + escapeXml(otLabel) + "</span>" : "") +
+        '<button type="button" class="book-jump-btn" data-jump="ful-' + escapeXml(g.key) + '">' + escapeXml(g.label) +
         ' <span class="ful-jump-n">' + g.items.length + "</span></button>").join("") + "</nav>";
-    const html = groups.map((g) => {
+    const html = groups.map((g, i) => {
       const otBooks = [];
       g.items.forEach((p) => { if (p.book != null && otBooks.indexOf(p.book) === -1) otBooks.push(p.book); });
       otBooks.sort((a, b) => a - b);
       const from = otBooks.map(bookName).join(", ");
-      return '<section class="ful-group-card" id="ful-' + escapeXml(g.key) + '" aria-labelledby="ful-' + escapeXml(g.key) + '-h">' +
+      const divider = (i === firstOt && firstOt > 0) ? '<h3 class="ful-ot-heading">' + escapeXml(otLabel) + "</h3>" : "";
+      return divider + '<section class="ful-group-card' + (g.otCited ? " is-ot-cited" : "") + '" id="ful-' + escapeXml(g.key) + '" aria-labelledby="ful-' + escapeXml(g.key) + '-h">' +
         '<div class="ful-shadows"><p class="ful-side-label">' + escapeXml(UI.ful_shadows || "Old Testament shadows") +
         (from ? ' \u00b7 ' + escapeXml(from) : "") + '</p><div class="shadow-list">' + g.items.map(fulChip).join("") + "</div></div>" +
         '<div class="ful-arrow" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M2,12 H32 M25,5 L33,12 L25,19"/></svg></div>' +

@@ -139,7 +139,8 @@
    "ful_shadow_one": "{n} skygge",
    "ful_shadow_other": "{n} skygger",
    "ful_no_nt": "Ingen henvisning til Det Nye Testamente endnu",
-   "ful_ot_cited": "citeret sammen med Det Nye Testamente"
+   "ful_ot_cited": "citeret sammen med Det Nye Testamente",
+   "ful_ot_group": "Gammeltestamentlige henvisninger anført sammen med Det Nye Testamente"
   }
  },
  "map": {
@@ -225,11 +226,19 @@
   },
   "seed": {
    "label": "Afkom / konflikten med slangen",
-   "traces": "Protoevangeliet, den truede afkomslinje, Sem, folkene, Abram, Judas fødsel, Rakels grav på vejen til Bethlehem, Benjamin som højre hånds søn, Josef hadet og solgt af sine brødre, Juda og Tamar, Josef gjort til hersker i Ægypten og korn til hele jorden, Josef, der giver sig til kende og er sendt for at holde folk i live, Juda, der tilbyder sig selv i stedet for drengen, Judas kongespir, føl og klæder, Jakobs venten på frelsen, Josefs svar om, at Gud tænkte at vende det til det gode, Faraos påbud mod de hebraiske drenge og udfrieren, der blev skånet, Israel, Guds førstefødte søn, kaldt ud af Ægypten (Matt 2:15), troldmændenes bekendelse »Det er Guds Finger« (2 Mos 8:19; Luk 11:20), og Satans nederlag."
+   "traces": "Protoevangeliet, det ene Afkom (1 Mos 3:15; Gal 3:16), og hælen, der knuses, og hovedet, der knuses på korset (1 Mos 3:15; Hebr 2:14; 1 Joh 3:8; Kol 2:15), og kvindens Afkom, født af en kvinde (1 Mos 3:15; Gal 4:4), og Satan, der knuses til sidst (1 Mos 3:15; Rom 16:20; Åb 20:10), og den truede afkomslinje, da Kain, som var af den Onde, dræber Abel, og Gud giver Set (1 Mos 4:8, 25; 1 Joh 3:12), og Abels blod, der råber fra jorden (1 Mos 4:10; Hebr 12:24), og Gud, der værner moderen til den lovede søn, mens dragen står og venter på at sluge kvindens barn (1 Mos 20; Åb 12:4–5), og Rakel, der græder på vejen til Bethlehem, da Herodes dræber drengene (1 Mos 35:19; Jer 31:15; Matt 2:16–18), og Faraos befaling mod de hebraiske drenge, mens befrieren bliver skånet (2 Mos 1:15–22; 2:1–10; Matt 2:13–16), og Jannes og Jambres, som stod Moses imod (2 Mos 7:11; 2 Tim 3:8), og troldmændenes bekendelse: »Det er Guds Finger« (2 Mos 8:19; Luk 11:20)."
+  },
+  "promised-son": {
+   "label": "Den lovede Søn / den kongelige linje",
+   "traces": "Det lovede afkom og den kongelige linje: Sem, linjen fra Sem til Abram i Jesu slægtsbog (1 Mos 9:26; 11:10–26; Luk 3:34–36), og kongerne, der loves fra Abraham og fra Jakob (1 Mos 17:6; 35:11; Matt 1:1), og løftets barn fra et ufrugtbart moderliv, født i kraft af løftet (1 Mos 17:15–21; 21:1–7; Gal 4:23, 28), og Abrahams afkom, det ene Afkom, som er Kristus (1 Mos 22:18; Gal 3:16), og Isak som arving til alt, og førstefødselsretten, som Esau ringeagtede (1 Mos 25:5; 25:29–34; Hebr 1:2; 12:16–17), og Judas fødsel, Perez i Kristi slægtslinje, og Judas scepter (1 Mos 29:35; 38:29; 49:8–10; Matt 1:2–3; Åb 5:5), og Israel, Guds førstefødte søn, kaldet ud af Ægypten (2 Mos 4:22–23; Matt 2:15), og den førstefødte, der er hellig for Herren og fremstilles i templet (2 Mos 13:2; Luk 2:22–23)."
+  },
+  "rejected-servant": {
+   "label": "Den forkastede og ophøjede tjener",
+   "traces": "Josef, den elskede søn, som blev hadet og solgt af sine brødre (1 Mos 37:4, 28; ApG 7:9), og solgt for sølv af Juda, ligesom den udsendte søn dræbes af vingårdsmændene (1 Mos 37:18–28; Matt 21:37–39; 26:14–16), og Josef, som hentes op af fængslet for at herske over Ægypten, og foran hvem man råber: »Bøj Knæ!« (1 Mos 41:14, 40–44; ApG 7:10; Fil 2:9–11), og »Gå til Josef«, ham som giver hele jorden brød (1 Mos 41:55–57; Joh 6:35), og Josef, som giver sig til kende for sine brødre, sendt forud for at holde folk i live (1 Mos 45:1–8; ApG 7:13), og Juda, som tilbyder sig selv i stedet for drengen (1 Mos 44:33; Mark 10:45), og Moses, forkastet som fyrste og dommer, som Gud sendte som høvding og befrier (2 Mos 2:14; 3:10; ApG 7:35)."
   },
   "garments": {
    "label": "Klæder / dækning",
-   "traces": "Figenblade over for Gud-gjorte skind og det at være iklædt Kristus."
+   "traces": "Figenblade over for Gud-gjorte skind og det at være iklædt Kristus, og Juda, som tvætter sin klædning i vin, ved siden af kappen, der er dyppet i blod (1 Mos 49:11; Åb 19:13)."
   },
   "sacrifice": {
    "label": "Offer / blod",
@@ -249,7 +258,7 @@
   },
   "covenant": {
    "label": "Pagtsløfte",
-   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram, dernæst Isak, dernæst Jakob i Betel, skal alle jordens slægter velsignes, med konger lovet fra Jakobs eget legeme; Herren med Josef i Ægypten, som sættes over landet og giver folkene føde, og som er sendt forud for at holde folk i live; Jakobs velsignelse af Josefs sønner, og Josefs ben og løftet om, at Gud skal besøge sit folk; og i 2 Mosebog Gud, der husker sin pagt, Moses’ udsendelse, tro som en tjener, hvor Kristus er tro som en Søn (Hebr 3:5–6), Guds løfte »jeg vil udløse eder med en udrakt Arm« og »jeg vil tage mig eder til et Folk, og jeg vil være eder en Gud« (2 Mos 6:6–7; Luk 1:68; 2 Kor 6:16), og Moses gjort som en gud for Farao med Aron som sin profet, mannaen som brød fra himlen og den skjulte manna (2 Mos 16; Joh 6:35; Åb 2:17), den, der sankede meget, fik ikke for meget (2 Mos 16:18; 2 Kor 8:15), og klippen, der var Kristus (2 Mos 17:6; 1 Kor 10:4), Sinaj og Zion med Jesus, en ny pagts mellemmand (2 Mos 19; Hebr 12:24), de ti ord fuldkommet i Kristus (2 Mos 20; Matt 5:17; Rom 13:9), budene om at ære far og mor og ikke at begære (2 Mos 20:12, 17; Ef 6:2; Rom 7:7), og »øje for øje« (2 Mos 21:24; Matt 5:38), »vi ville gøre det« og den bedre pagt (2 Mos 24:3, 7; Hebr 8:6–9), og pagtens blod, fra Moses til Herrens nadver (2 Mos 24:8; Hebr 9:20; Matt 26:28), og helligdommen, gjort for at Gud kan bo midt i sit folk (2 Mos 25:8; Åb 21:3), stentavlerne skrevet med Guds finger, med den nye pagt skrevet i hjerterne (2 Mos 31:18; 2 Kor 3:3; Hebr 8:10), og Moses’ tildækkede, forgængelige herlighed ved siden af Herrens herlighed skuet med ubedækket ansigt (2 Mos 34:29–35; 2 Kor 3:13–18)."
+   "traces": "Regnbuen, Sems Gud og løftet om, at i Abram, dernæst Isak, dernæst Jakob i Betel, skal alle jordens slægter velsignes; jordens slægter i Folketavlen, og Babel besvaret i pinsen (1 Mos 10:32; 11:1–9; ApG 2:1–11); og patriarkerne som fremmede og udlændinge, der søger et bedre fædreland (1 Mos 23:4; Hebr 11:13–16), med konger lovet fra Jakobs eget legeme; Herren med Josef i Ægypten, Jakobs velsignelse af Josefs sønner, og Josefs ben og løftet om, at Gud skal besøge sit folk; og i 2 Mosebog Gud, der husker sin pagt, Moses’ udsendelse, tro som en tjener, hvor Kristus er tro som en Søn (Hebr 3:5–6), Guds løfte »jeg vil udløse eder med en udrakt Arm« og »jeg vil tage mig eder til et Folk, og jeg vil være eder en Gud« (2 Mos 6:6–7; Luk 1:68; 2 Kor 6:16), og Moses gjort som en gud for Farao med Aron som sin profet, mannaen som brød fra himlen og den skjulte manna (2 Mos 16; Joh 6:35; Åb 2:17), den, der sankede meget, fik ikke for meget (2 Mos 16:18; 2 Kor 8:15), og klippen, der var Kristus (2 Mos 17:6; 1 Kor 10:4), Sinaj og Zion med Jesus, en ny pagts mellemmand (2 Mos 19; Hebr 12:24), de ti ord fuldkommet i Kristus (2 Mos 20; Matt 5:17; Rom 13:9), budene om at ære far og mor og ikke at begære (2 Mos 20:12, 17; Ef 6:2; Rom 7:7), og »øje for øje« (2 Mos 21:24; Matt 5:38), »vi ville gøre det« og den bedre pagt (2 Mos 24:3, 7; Hebr 8:6–9), og pagtens blod, fra Moses til Herrens nadver (2 Mos 24:8; Hebr 9:20; Matt 26:28), og helligdommen, gjort for at Gud kan bo midt i sit folk (2 Mos 25:8; Åb 21:3), stentavlerne skrevet med Guds finger, med den nye pagt skrevet i hjerterne (2 Mos 31:18; 2 Kor 3:3; Hebr 8:10), og Moses’ tildækkede, forgængelige herlighed ved siden af Herrens herlighed skuet med ubedækket ansigt (2 Mos 34:29–35; 2 Kor 3:13–18)."
   },
   "priest-king": {
    "label": "Præst-konge / Melkisedek",
@@ -4566,7 +4575,7 @@
   "about": "ddac5287ee",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "2bf34546a1",
+  "structure": "941489cf58",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",

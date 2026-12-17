@@ -782,7 +782,7 @@ data: dict, about: dict, ctx: dict) -> str:
     </div>
   </footer>
 
-  <button type="button" class="back-top" id="back-top" hidden>{u["back_top"]}</button>
+  <button type="button" class="back-top" id="back-top" hidden aria-label="{esc(u['back_top'])}" title="{esc(u['back_top'])}"><span class="back-top-text">{u["back_top"]}</span><span class="back-top-icon" aria-hidden="true">↑</span></button>
   <script>window.MAP = {map_json};</script>
   <script src="{pfx}app.js" defer></script>
   <script src="{pfx}radial.js" defer></script>

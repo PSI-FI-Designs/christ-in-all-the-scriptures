@@ -3,11 +3,11 @@
  "ui": {
   "html": {
    "lang_label": "Idioma",
-   "nav_about": "Acerca de",
-   "nav_how": "Cómo leerlo",
+   "nav_about": "Acerca",
+   "nav_how": "Cómo leer",
    "nav_threads": "Hilos",
    "nav_map": "Mapa",
-   "nav_ring": "Anillo de libros",
+   "nav_ring": "Anillo",
    "nav_catalog": "Catálogo",
    "nav_aria": "Secciones",
    "eyebrow": "Un mapa tipológico vivo",
@@ -139,7 +139,8 @@
    "ful_shadow_one": "{n} sombra",
    "ful_shadow_other": "{n} sombras",
    "ful_no_nt": "Sin cita del Nuevo Testamento todavía",
-   "ful_ot_cited": "citado junto al Nuevo Testamento"
+   "ful_ot_cited": "citado junto al Nuevo Testamento",
+   "ful_ot_group": "Referencias del Antiguo Testamento citadas junto al Nuevo Testamento"
   }
  },
  "map": {
@@ -225,11 +226,19 @@
   },
   "seed": {
    "label": "Simiente / conflicto con la serpiente",
-   "traces": "El protoevangelio, la línea amenazada de la simiente, Sem, las naciones, Abram, el nacimiento de Judá, la tumba de Raquel en el camino de Belén, Benjamín como hijo de la mano derecha, José aborrecido y vendido por sus hermanos, Judá y Tamar, José hecho gobernador en Egipto y el grano para toda la tierra, José que se da a conocer y es enviado para preservar la vida, Judá que se ofrece en lugar del mozo, el cetro, el pollino y las vestiduras de Judá, la espera de Jacob por la salvación, la respuesta de José de que Dios lo encaminó a bien, el decreto de Faraón contra los niños hebreos y el libertador salvado, Israel hijo primogénito de Dios llamado de Egipto (Mt 2:15), la confesión de los magos “Dedo de Dios es este” (Éx 8:19; Lc 11:20), y la derrota de Satanás."
+   "traces": "El protoevangelio, la simiente singular (Gn 3:15; Gál 3:16), y el calcañar herido y la cabeza aplastada en la cruz (Gn 3:15; Heb 2:14; 1 Jn 3:8; Col 2:15), y la simiente de la mujer, nacido de mujer (Gn 3:15; Gál 4:4), y Satanás aplastado al final (Gn 3:15; Ro 16:20; Ap 20:10), y la línea de la simiente amenazada cuando Caín, que era del maligno, mata a Abel, y Dios da a Set (Gn 4:8, 25; 1 Jn 3:12), y la sangre de Abel que clama desde la tierra (Gn 4:10; Heb 12:24), y Dios que guarda a la madre del hijo prometido, mientras el dragón espera para devorar al hijo de la mujer (Gn 20; Ap 12:4–5), y Raquel que llora en el camino de Belén cuando Herodes mata a los niños (Gn 35:19; Jer 31:15; Mt 2:16–18), y el decreto de Faraón contra los niños hebreos, con el libertador salvado (Éx 1:15–22; 2:1–10; Mt 2:13–16), y Janes y Jambres que resistieron a Moisés (Éx 7:11; 2 Ti 3:8), y la confesión de los magos, “Dedo de Dios es este” (Éx 8:19; Lc 11:20)."
+  },
+  "promised-son": {
+   "label": "Hijo prometido / linaje real",
+   "traces": "La descendencia prometida y el linaje real: Sem, la línea de Sem a Abram en la genealogía de Jesús (Gn 9:26; 11:10–26; Lc 3:34–36), y los reyes prometidos de Abraham y de Jacob (Gn 17:6; 35:11; Mt 1:1), y el hijo de la promesa nacido de un vientre estéril, nacido por la promesa (Gn 17:15–21; 21:1–7; Gál 4:23, 28), y la simiente de Abraham, la simiente singular que es Cristo (Gn 22:18; Gál 3:16), e Isaac heredero de todo, y la primogenitura que Esaú menospreció (Gn 25:5; 25:29–34; Heb 1:2; 12:16–17), y el nacimiento de Judá, Fares en el linaje de Cristo, y el cetro de Judá (Gn 29:35; 38:29; 49:8–10; Mt 1:2–3; Ap 5:5), e Israel, hijo primogénito de Dios, llamado de Egipto (Éx 4:22–23; Mt 2:15), y el primogénito santo a Jehová, presentado en el templo (Éx 13:2; Lc 2:22–23)."
+  },
+  "rejected-servant": {
+   "label": "Siervo rechazado y exaltado",
+   "traces": "José, el hijo amado aborrecido y vendido por sus hermanos (Gn 37:4, 28; Hch 7:9), y vendido por plata por Judá, como el hijo enviado es muerto por los labradores (Gn 37:18–28; Mt 21:37–39; 26:14–16), y José sacado del calabozo para gobernar Egipto, delante de quien claman “¡Doblad la rodilla!” (Gn 41:14, 40–44; Hch 7:10; Fil 2:9–11), y “Id á José”, el que da pan a toda la tierra (Gn 41:55–57; Jn 6:35), y José que se da a conocer a sus hermanos, enviado delante para preservar la vida (Gn 45:1–8; Hch 7:13), y Judá que se ofrece en lugar del mozo (Gn 44:33; Mr 10:45), y Moisés, rechazado como príncipe y juez, a quien Dios envió como príncipe y redentor (Éx 2:14; 3:10; Hch 7:35)."
   },
   "garments": {
    "label": "Vestiduras / cobertura",
-   "traces": "Hojas de higuera frente a pieles hechas por Dios, y ser revestidos de Cristo."
+   "traces": "Hojas de higuera frente a pieles hechas por Dios, y ser revestidos de Cristo, y Judá que lava sus vestiduras en vino, junto al manto teñido en sangre (Gn 49:11; Ap 19:13)."
   },
   "sacrifice": {
    "label": "Sacrificio / sangre",
@@ -249,7 +258,7 @@
   },
   "covenant": {
    "label": "Promesa del pacto",
-   "traces": "El arco iris, el Dios de Sem y la promesa de que en Abram, luego en Isaac, luego en Jacob en Betel, serán benditas todas las familias de la tierra, con reyes prometidos del propio cuerpo de Jacob; Jehová con José en Egipto, puesto sobre la tierra para alimentar a las naciones y enviado delante para preservar la vida; la bendición de Jacob a los hijos de José, y los huesos de José y la promesa de que Dios visitará a su pueblo; y en Éxodo, Dios acordándose de su pacto, el envío de Moisés, fiel como siervo donde Cristo es fiel como Hijo (Heb 3:5–6), la promesa de Dios “yo os redimiré con brazo extendido” y “os tomaré por mi pueblo y seré vuestro Dios” (Éx 6:6–7; Lc 1:68; 2 Co 6:16), y Moisés hecho como dios para Faraón con Aarón como su profeta, el maná como pan del cielo y el maná escondido (Éx 16; Jn 6:35; Ap 2:17), el que recogió mucho no tuvo más (Éx 16:18; 2 Co 8:15), y la piedra que era Cristo (Éx 17:6; 1 Co 10:4), Sinaí y Sión con Jesús el Mediador del nuevo pacto (Éx 19; Heb 12:24), las Diez Palabras cumplidas en Cristo (Éx 20; Mt 5:17; Ro 13:9), los mandamientos de honrar padre y madre y de no codiciar (Éx 20:12, 17; Ef 6:2; Ro 7:7), y “ojo por ojo” (Éx 21:24; Mt 5:38), “haremos” y el mejor pacto (Éx 24:3, 7; Heb 8:6–9), y la sangre de la alianza, de Moisés a la Cena del Señor (Éx 24:8; Heb 9:20; Mt 26:28), y el santuario hecho para que Dios habite en medio de su pueblo (Éx 25:8; Ap 21:3), las tablas de piedra escritas con el dedo de Dios, con el nuevo pacto escrito en los corazones (Éx 31:18; 2 Co 3:3; Heb 8:10), y la gloria velada y pasajera de Moisés junto a la gloria del Señor a cara descubierta (Éx 34:29–35; 2 Co 3:13–18)."
+   "traces": "El arco iris, el Dios de Sem y la promesa de que en Abram, luego en Isaac, luego en Jacob en Betel, serán benditas todas las familias de la tierra; las familias de la tierra en la Tabla de las Naciones, y Babel respondida en Pentecostés (Gn 10:32; 11:1–9; Hch 2:1–11); y los patriarcas como extranjeros y peregrinos que buscan una patria mejor (Gn 23:4; Heb 11:13–16), con reyes prometidos del propio cuerpo de Jacob; Jehová con José en Egipto, la bendición de Jacob a los hijos de José, y los huesos de José y la promesa de que Dios visitará a su pueblo; y en Éxodo, Dios acordándose de su pacto, el envío de Moisés, fiel como siervo donde Cristo es fiel como Hijo (Heb 3:5–6), la promesa de Dios “yo os redimiré con brazo extendido” y “os tomaré por mi pueblo y seré vuestro Dios” (Éx 6:6–7; Lc 1:68; 2 Co 6:16), y Moisés hecho como dios para Faraón con Aarón como su profeta, el maná como pan del cielo y el maná escondido (Éx 16; Jn 6:35; Ap 2:17), el que recogió mucho no tuvo más (Éx 16:18; 2 Co 8:15), y la piedra que era Cristo (Éx 17:6; 1 Co 10:4), Sinaí y Sión con Jesús el Mediador del nuevo pacto (Éx 19; Heb 12:24), las Diez Palabras cumplidas en Cristo (Éx 20; Mt 5:17; Ro 13:9), los mandamientos de honrar padre y madre y de no codiciar (Éx 20:12, 17; Ef 6:2; Ro 7:7), y “ojo por ojo” (Éx 21:24; Mt 5:38), “haremos” y el mejor pacto (Éx 24:3, 7; Heb 8:6–9), y la sangre de la alianza, de Moisés a la Cena del Señor (Éx 24:8; Heb 9:20; Mt 26:28), y el santuario hecho para que Dios habite en medio de su pueblo (Éx 25:8; Ap 21:3), las tablas de piedra escritas con el dedo de Dios, con el nuevo pacto escrito en los corazones (Éx 31:18; 2 Co 3:3; Heb 8:10), y la gloria velada y pasajera de Moisés junto a la gloria del Señor a cara descubierta (Éx 34:29–35; 2 Co 3:13–18)."
   },
   "priest-king": {
    "label": "Rey-sacerdote / Melquisedec",
@@ -4554,7 +4563,7 @@
   "about": "ddac5287ee",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "2bf34546a1",
+  "structure": "941489cf58",
   "patterns": {
    "word-creation": "dc818d8d62",
    "light-darkness": "cf14f093aa",

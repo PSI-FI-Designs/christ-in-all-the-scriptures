@@ -653,3 +653,43 @@ section > h2, .section-h {
   .ful-group.seg { display: flex; width: 100%; }
   .ful-group.seg button { flex: 1; padding: 0.5rem 0.5rem; font-size: 0.9rem; }
 }
+
+/* Fulfillment: Old Testament cross-reference books follow Revelation, set apart by a quiet divider. */
+.ful-ot-heading {
+  margin: 1.1rem 0 0.1rem; padding-top: 1rem; border-top: 1px solid var(--line-strong);
+  font-family: var(--font-body, inherit); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.ful-ot-divider {
+  flex-basis: 100%; margin-top: 0.35rem; font-size: 0.76rem; font-weight: 600; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--muted);
+}
+.ful-group-card.is-ot-cited { border-style: dashed; }
+.ful-jump .ful-ot-divider + .book-jump-btn { border-style: dashed; }
+
+/* Back-to-top: text on wider screens; on phones a compact round up-arrow button tucked into the corner. */
+.back-top-icon { display: none; }
+@media (max-width: 600px) {
+  .back-top {
+    right: max(0.6rem, env(safe-area-inset-right)); bottom: max(0.6rem, env(safe-area-inset-bottom));
+    width: 2.6rem; height: 2.6rem; min-height: 0; padding: 0; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: rgba(21, 16, 31, 0.88); opacity: 0.9; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  }
+  .back-top[hidden] { display: none; }
+  .back-top-text {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .back-top-icon { display: block; font-size: 1.2rem; line-height: 1; }
+  .back-top:focus-visible, .back-top:active { opacity: 1; }
+  .site-footer { padding-bottom: 4rem; }
+}
+/* Phones: slightly tighter header nav so all six links sit on one row at 390px. */
+@media (max-width: 640px) {
+  .site-header .inner .nav { gap: 0.2rem 0.6rem; justify-content: space-between; }
+  .nav a { font-size: 0.78rem; }
+}
+@media (max-width: 360px) {
+  .site-header .inner .nav { gap: 0.2rem 0.4rem; }
+  .nav a { font-size: 0.74rem; }
+}

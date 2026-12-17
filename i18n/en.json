@@ -139,7 +139,8 @@
    "ful_shadow_one": "{n} shadow",
    "ful_shadow_other": "{n} shadows",
    "ful_no_nt": "No New Testament citation yet",
-   "ful_ot_cited": "cited alongside the New Testament"
+   "ful_ot_cited": "cited alongside the New Testament",
+   "ful_ot_group": "Old Testament cross-references cited alongside the New Testament"
   }
  }
 }
