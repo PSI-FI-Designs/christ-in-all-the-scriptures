@@ -96,8 +96,8 @@
   },
   "js": {
    "map_aria": "Mapa tipológico",
-   "cap_overview": "Panorama del estudio hasta ahora, agrupado para que cada grupo pueda convertirse después en su propio mapa. Abre una época o un hilo más abajo para ver los patrones mismos.",
-   "cap_fulfillment": "Cada línea va del ancla del Antiguo Testamento a su cumplimiento o lectura en el Nuevo Testamento. Las líneas discontinuas son sugerentes, especulativas o aún no unidas a una cita del NT.",
+   "cap_overview": "La línea del relato del estudio hasta ahora, libro por libro. Cada época muestra sus capítulos, su número de patrones y su mezcla de etiquetas de confianza. Abre una época para ver sus patrones.",
+   "cap_fulfillment": "De la sombra a la realidad: las sombras del Antiguo Testamento reunidas bajo cada libro del Nuevo Testamento al que apuntan, o bajo cada tema de Cristo. Abre una sombra para leer su patrón.",
    "cap_patterns": "Nodos de patrones en orden canónico, con líneas para las conexiones claras entre ellos. Las líneas discontinuas son sugerentes. Cambia a AT a NT para ver las conexiones de cumplimiento.",
    "count_one": "{n} patrón",
    "count_other": "{n} patrones",
@@ -126,7 +126,20 @@
    "ring_clear": "Quitar",
    "share_pattern": "Compartir este patrón",
    "link_copied": "Enlace copiado",
-   "sel_note": "Un patrón seleccionado"
+   "sel_note": "Un patrón seleccionado",
+   "cap_highway": "Senda del hilo: {thread}. El camino dorado pasa por las épocas que llevan este hilo, en orden canónico; las demás épocas siguen a la vista, atenuadas.",
+   "tl_jump": "Ir a un libro",
+   "tl_highway": "Senda del hilo",
+   "tl_all": "Todos",
+   "tl_in_thread": "{n} en {thread}",
+   "ful_group_label": "Agrupar los cumplimientos por",
+   "ful_by_book": "Por libro del Nuevo Testamento",
+   "ful_by_theme": "Por tema de Cristo",
+   "ful_shadows": "Sombras del Antiguo Testamento",
+   "ful_shadow_one": "{n} sombra",
+   "ful_shadow_other": "{n} sombras",
+   "ful_no_nt": "Sin cita del Nuevo Testamento todavía",
+   "ful_ot_cited": "citado junto al Nuevo Testamento"
   }
  },
  "map": {

@@ -513,8 +513,9 @@ data: dict, about: dict, ctx: dict) -> str:
     ring_opts = "\n".join(
         f'          <option value="{i}">{esc(b["name"])}</option>' for i, b in enumerate(radial["books"])
     )
+    add_map_index(data, load_map())
     map_json = json.dumps(
-        {**data, "radial": radial, "ui": ctx["ui"]["js"], "lang": code},
+        {**data, "radial": radial, "ui": ctx["ui"]["js"], "lang": code, "booksEn": [b[0] for b in RING_BOOKS]},
         ensure_ascii=False, separators=(",", ":"),
     ).replace("</", "<\\/")
 
@@ -744,8 +745,9 @@ data: dict, about: dict, ctx: dict) -> str:
         <span class="reset-note" data-reset-note aria-live="polite"></span>
         <button type="button" class="btn btn-show-all" data-reset-all>{u["show_all"]}</button>
       </div>
-      <div class="seg" id="diag-mode" hidden>
-        <button type="button" data-mode="patterns" aria-pressed="true">{u["pattern_map"]}</button>
+      <div class="seg" id="diag-mode">
+        <button type="button" data-mode="overview" aria-pressed="true">{u["overview"]}</button>
+        <button type="button" data-mode="patterns" aria-pressed="false">{u["pattern_map"]}</button>
         <button type="button" data-mode="fulfillment" aria-pressed="false">{u["ot_to_nt"]}</button>
       </div>
       <div class="diagram-wrap" id="diagram"></div>
@@ -788,6 +790,95 @@ data: dict, about: dict, ctx: dict) -> str:
 </body>
 </html>
 """
+
+
+
+
+def add_map_index(loc: dict, data: dict) -> None:
+    """Language-neutral indexes the Map uses (book numbers, chapter spans, cluster members).
+
+    Everything is derived from the English data so the Spanish and Danish pages group the
+    same way. Pattern IDs are never changed; the fields are added to the page payload only.
+    """
+    from radial import parse_refs, BOOKS
+    clusters = {k: list(v) for k, v in (data.get("overviewClusters") or {}).items()}
+    by_id = {p["id"]: p for p in data["patterns"]}
+    canon = {}
+    for p in data["patterns"]:
+        anchors, _ = parse_refs(p.get("canon") or p.get("otRefs") or "")
+        if not anchors:
+            anchors, _ = parse_refs(p.get("otRefs") or "")
+        canon[p["id"]] = anchors
+    nt = {}
+    for p in data["patterns"]:
+        anchors, _ = parse_refs(p.get("ntRefs") or "")
+        seen = []
+        for b, _a, _c in anchors:
+            if b not in seen:
+                seen.append(b)
+        nt[p["id"]] = seen
+
+    nodes = data.get("overviewNodes") or []
+    claimed = {pid for ids in clusters.values() for pid in ids}
+    # Nodes without an explicit cluster list take the unclaimed patterns whose chapters
+    # overlap the node's own Old Testament references, so later books need no JS edits.
+    for n in nodes:
+        if clusters.get(n["id"]):
+            continue
+        refs, _ = parse_refs(n.get("detail") or "")
+        refs = [r for r in refs if BOOKS[r[0]][3] == "OT"]
+        ids = []
+        for p in data["patterns"]:
+            if p["id"] in claimed:
+                continue
+            if any(b == rb and not (c < ra or a > rc) for b, a, c in canon[p["id"]] for rb, ra, rc in refs):
+                ids.append(p["id"])
+        clusters[n["id"]] = ids
+        claimed.update(ids)
+    # Anything still unclaimed joins the nearest earlier cluster of the same book.
+    order = {p["id"]: p.get("order", 0) for p in data["patterns"]}
+    for p in data["patterns"]:
+        if p["id"] in claimed or not nodes:
+            continue
+        book = canon[p["id"]][0][0] if canon[p["id"]] else None
+        best = None
+        for n in nodes:
+            for pid in clusters.get(n["id"], []):
+                if canon.get(pid) and canon[pid][0][0] == book and order.get(pid, 0) <= order[p["id"]]:
+                    if best is None or order.get(pid, 0) >= best[0]:
+                        best = (order.get(pid, 0), n["id"])
+        target = best[1] if best else nodes[0]["id"]
+        clusters.setdefault(target, []).append(p["id"])
+        claimed.add(p["id"])
+
+    info = {}
+    for n in nodes:
+        ids = [pid for pid in clusters.get(n["id"], []) if pid in by_id]
+        ids.sort(key=lambda pid: order.get(pid, 0))
+        counts = {}
+        for pid in ids:
+            if canon[pid]:
+                b = canon[pid][0][0]
+                counts[b] = counts.get(b, 0) + 1
+        book = max(counts, key=lambda b: (counts[b], -b)) if counts else None
+        chs = [c for pid in ids for b, a, z in canon[pid] if b == book for c in (a, z)]
+        info[n["id"]] = {
+            "patterns": ids,
+            "book": book,
+            "ch": [min(chs), max(chs)] if chs else None,
+        }
+
+    loc["overviewClusters"] = {n["id"]: info[n["id"]]["patterns"] for n in nodes}
+    for n in loc.get("overviewNodes") or []:
+        x = info.get(n["id"])
+        if x:
+            n["book"] = x["book"]
+            n["ch"] = x["ch"]
+    for p in loc["patterns"]:
+        p["ntBooks"] = nt.get(p["id"], [])
+        a = canon.get(p["id"]) or []
+        p["book"] = a[0][0] if a else None
+
 
 
 def write_favicon() -> None:

@@ -33,7 +33,8 @@
     mapSel: "overview",
     threadSel: "all",
     confSel: "all",
-    diagMode: "patterns",
+    diagMode: "overview", // overview timeline | patterns | fulfillment
+    fulGroup: "book", // fulfillment grouping: book | theme
     selectedId: (location.hash || "").replace(/^#/, "") || "word-creation",
     clusterId: null,
     picked: false, // a pattern was opened by the reader (map node, catalog entry, link)
@@ -41,50 +42,9 @@
     shown: 0,
   };
 
-  // Patterns that belong to each overview (cluster) node. Groups follow
-  // the node's own label and Bible references, so a click opens that
-  // stretch of the study rather than a whole theme thread.
-  const OVERVIEW_PATTERNS = {
-    "ov-word": ["word-creation", "light-darkness"],
-    "ov-sabbath": ["sabbath-rest"],
-    "ov-adam": ["adam-type", "marriage-mystery", "bride-side"],
-    "ov-gospel": ["proto-seed", "heel-head", "seed-of-woman", "satan-crushed"],
-    "ov-covering": ["garments-christ", "skins-sacrifice", "curse-bearing", "thorns-sweat", "abel-blood"],
-    "ov-eden": ["tree-of-life", "cherubim-veil"],
-    "ov-enoch": ["enoch-taken", "enoch-prophecy", "enoch-caught-up"],
-    "ov-noah": ["ark-baptism", "days-of-noah", "noah-herald", "pitch-atonement", "one-door", "flood-new-creation", "ark-rest-nisan", "dove-spirit"],
-    "ov-covenant": ["rainbow-covenant", "shem-blessing", "shem-abram-line"],
-    "ov-nations": ["table-of-nations", "babel-pentecost", "babel-name"],
-    "ov-call": ["abram-gospel", "abram-faith-city", "land-better-country"],
-    "ov-melchizedek": ["melchizedek-priest", "king-righteousness-peace", "greater-than-levi", "priest-forever", "bread-and-wine", "salem-zion"],
-    "ov-faith": ["stars-offspring", "faith-counted", "covenant-pieces", "exodus-foretold", "hagar-sarah", "angel-of-the-lord", "named-before-birth", "father-of-many", "kings-from-you", "god-to-offspring", "circumcision-heart", "eighth-day", "isaac-promise"],
-    "ov-mamre": ["lord-at-mamre", "nothing-too-hard", "friend-of-god", "abraham-intercedes", "judge-of-all-earth", "for-the-righteous", "days-of-lot", "lot-rescued", "lots-wife", "more-bearable-sodom", "moab-ammon-line", "promised-mother-guarded"],
-    "ov-moriah": ["born-by-promise", "cast-out-slave-woman", "well-in-wilderness", "only-son-loved", "third-day-received-back", "isaac-carries-wood", "lamb-provided", "ram-in-his-place", "mount-of-the-lord", "faith-shown-offering", "oath-by-himself", "stranger-grave", "abrahamic-seed"],
-    "ov-rebekah": ["bride-for-the-son", "i-will-go", "heir-of-all", "older-serves-younger", "birthright-despised", "oath-renewed-isaac", "with-you", "wells-room"],
-    "ov-bethel": ["isaac-blesses-jacob", "esau-seeks-blessing", "jacobs-ladder", "bethel-gate-door", "promise-renewed-jacob", "judah-born"],
-    "ov-peniel": ["god-of-bethel", "peniel-face-to-face"],
-    "ov-shechem": ["esau-embraces-jacob", "jacobs-well", "kings-from-jacob", "rachel-bethlehem", "benjamin-right-hand"],
-    "ov-joseph": ["joseph-hated-sold", "come-let-us-kill-him", "reign-over-us", "sold-for-silver-by-judah", "judah-tamar-perez"],
-    "ov-joseph-egypt": ["lord-with-joseph", "joseph-ruler-egypt", "go-to-joseph", "bow-the-knee"],
-    "ov-joseph-known": ["joseph-made-known", "judah-offers-himself", "god-sent-to-preserve-life", "i-am-joseph-whom-you-sold"],
-    "ov-goshen": ["jacob-blessed-josephs-sons", "angel-redeemer-shepherd", "judah-scepter", "judah-colt-garments", "wait-for-your-salvation", "shepherd-stone-of-israel", "joseph-bones-faith", "god-will-visit-his-people"],
-    "ov-exodus": ["pharaoh-decree-child-spared", "moses-hidden-by-faith", "moses-rejected-ruler-redeemer", "god-of-the-living", "angel-in-the-bush", "i-am-who-i-am", "moses-servant-christ-son", "israel-my-firstborn-son", "signs-that-they-may-believe"],
-    "ov-exodus-redemption": ["i-will-redeem-you", "my-people-your-god", "moses-like-god-aaron-prophet", "jannes-jambres-opposed-moses", "nile-turned-to-blood"],
-    "ov-exodus-plagues": ["finger-of-god", "pharaoh-raised-up", "darkness-light-for-israel", "moses-left-egypt-unafraid"],
-    "ov-exodus-passover": ["egypt-israel-distinction", "christ-our-passover-lamb", "not-a-bone-broken", "firstborn-holy-to-the-lord"],
-    "ov-exodus-sea": ["baptized-into-moses", "crossed-red-sea-by-faith", "song-of-moses-song-of-lamb", "my-salvation-sing", "lord-man-of-war", "lord-will-reign-forever"],
-    "ov-exodus-manna": ["bread-from-heaven", "gathered-much-nothing-left-over", "daily-bread", "hidden-manna-jar", "rock-was-christ", "thirst-come-and-drink", "moses-hands-held-up"],
-    "ov-exodus-sinai": ["kingdom-of-priests", "sinai-and-zion", "ten-words-fulfilled", "honor-father-and-mother", "you-shall-not-covet", "name-remembered-i-will-come", "servant-who-loves-his-master", "eye-for-eye", "thirty-shekels-for-a-slave"],
-    "ov-exodus-covenant": ["restore-fourfold", "ruler-of-your-people", "not-acquit-the-wicked", "firstfruits-brought-to-the-lord", "angel-my-name-is-in-him", "we-will-do-the-better-covenant", "blood-of-the-covenant", "saw-god-ate-and-drank", "cloud-glory-six-days"],
-    "ov-exodus-tabernacle": ["sanctuary-dwell-in-their-midst", "pattern-shown-on-the-mountain", "mercy-seat-propitiation", "throne-of-grace", "bread-of-the-presence", "golden-lampstand-light", "veil-most-holy-place", "bronze-altar-outside-the-gate", "gate-of-the-court-the-door"],
-    "ov-exodus-priesthood": ["called-by-god-as-aaron", "names-on-shoulders-and-heart", "holy-to-the-lord-bears-guilt", "consecration-i-consecrate-myself", "daily-lambs-single-offering", "altar-of-incense-prayers", "ransom-for-his-life", "bronze-basin-washed", "holy-anointing-oil-christ"],
-    "ov-exodus-calf": ["bezalel-filled-with-the-spirit", "sabbath-sign-lord-sanctifies", "tablets-of-stone-tablets-of-hearts", "golden-calf-sat-down-to-eat", "moses-blot-me-out", "tent-outside-the-camp", "mercy-on-whom-i-will", "show-me-your-glory-grace-and-truth", "moses-face-shone-veil"],
-    "ov-exodus-finished": ["freewill-offerings-willing-hearts", "ransom-silver-bases-of-sanctuary", "as-the-lord-commanded-moses-finished", "aaron-perpetual-priesthood", "tabernacle-raised-first-day-first-month", "glory-fills-tabernacle-moses-cannot-enter", "cloud-fire-guides-all-journeys"],
-    "ov-leviticus-offerings": ["burnt-offering-pleasing-aroma", "lay-his-hand-accepted-for-him", "blood-thrown-against-the-altar", "grain-offering-no-leaven", "peace-offering-he-is-our-peace", "anointed-priest-offers-for-himself", "sent-for-sin-sin-offering", "sin-offering-blood-before-the-veil", "sin-offering-burned-outside-the-camp"],
-    "ov-leviticus-guilt": ["confesses-the-sin-faithful-to-forgive", "sin-offering-for-the-poor", "guilt-offering-servant-offering-for-guilt", "priest-eats-sin-offering-bears-iniquity", "thanksgiving-sacrifice-of-praise"],
-    "ov-leviticus-ordination": ["aaron-offers-for-himself-and-the-people", "aaron-blesses-glory-appears", "fire-consumes-burnt-offering-accepted", "nadab-abihu-unauthorized-fire"],
-    "ov-leviticus-clean": ["be-holy-for-i-am-holy", "clean-unclean-foods-shadow-of-christ", "leper-outside-the-camp-touched", "show-yourself-to-the-priest", "two-birds-one-killed-one-set-free", "woman-with-discharge-touches-his-garment"],
-  };
+  // Patterns that belong to each overview (cluster) node, from the data (overviewClusters,
+  // computed at build time from data/map.json), so later books need no edits here.
+  const OVERVIEW_PATTERNS = MAP.overviewClusters || {};
 
   function clusterLabel(id) {
     const n = (MAP.overviewNodes || []).find((x) => x.id === id);
@@ -220,8 +180,9 @@
       const extra = nodes.filter((n) => !pos[n.id]);
       const cols = [200, 450, 700];
       const rowH = 140;
+      const baseY = maxY;
       extra.forEach((n, i) => {
-        const y = maxY + rowH + Math.floor(i / 3) * rowH;
+        const y = baseY + rowH + Math.floor(i / 3) * rowH;
         pos[n.id] = { x: cols[i % 3], y, w: nw, h: nh };
         if (y > maxY) maxY = y;
       });
@@ -495,8 +456,417 @@
     return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   }
 
+  // ---- Map: epoch timeline, thread highways, Shadow -> Substance ------------------------------
+  const BOOKS = (MAP.radial && MAP.radial.books) || [];
+  const PATTERNS_BY_ID = {};
+  MAP.patterns.forEach((p) => { PATTERNS_BY_ID[p.id] = p; });
+  const CONFS = ["explicit", "strong", "suggestive"];
+
+  function bookName(i) { return BOOKS[i] ? BOOKS[i].name : ""; }
+  function bookAbbr(i) { return BOOKS[i] ? (BOOKS[i].ref || BOOKS[i].abbr) : ""; }
+  function countText(n) { return fmt(n === 1 ? UI.count_one : UI.count_other, { n: n }); }
+  function clusterPatterns(id) {
+    return (OVERVIEW_PATTERNS[id] || []).map((pid) => PATTERNS_BY_ID[pid]).filter(Boolean);
+  }
+
+  // Chapter range shown on an era card: the node's own reference when its detail opens with one
+  // (already localized, e.g. "Lev 1–4"), otherwise the span of its patterns' chapters.
+  function eraRange(n) {
+    const first = String(n.detail || "").split(";")[0].trim();
+    if (/^[^\d:;,]+\s\d+(?::\d+(?:[–-]\d+)?)?(?:[–-]\d+)?$/.test(first) && first.length <= 24) {
+      return first.replace(/:\d+(?:[–-]\d+)?$/, "");
+    }
+    if (n.book == null || !n.ch) return "";
+    const [a, b] = n.ch;
+    return bookAbbr(n.book) + " " + (a === b ? a : a + "\u2013" + b);
+  }
+
+  function confCounts(ps) {
+    const c = { explicit: 0, strong: 0, suggestive: 0 };
+    ps.forEach((p) => { if (c[p.confidence] != null) c[p.confidence] += 1; });
+    return c;
+  }
+
+  function confBar(ps) {
+    const c = confCounts(ps);
+    const total = ps.length || 1;
+    const label = CONFS.map((k) => c[k] + " " + MAP.confidence[k].short).join(", ");
+    return '<span class="conf-bar" role="img" aria-label="' + escapeXml(label) + '" title="' + escapeXml(label) + '">' +
+      CONFS.map((k) => (c[k] ? '<i class="' + k + '" style="flex:' + c[k] + ' 0 0"></i>' : "")).join("") +
+      (ps.length ? "" : '<i class="none" style="flex:1"></i>') + "</span>";
+  }
+
+  // The timeline is the Map's default view: whole overview, no cluster, search or confidence
+  // filter, and the Overview mode chosen. A theme thread keeps the timeline and lights a highway.
+  function timelineShown() {
+    return (
+      state.diagMode === "overview" &&
+      state.mapSel === "overview" &&
+      !state.clusterId &&
+      state.confSel === "all" &&
+      state.query.trim() === ""
+    );
+  }
+
+  function bookSlug(i) {
+    return "map-book-" + String((MAP.booksEn && MAP.booksEn[i]) || i).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  }
+
+  // Book bands in canonical order, each with its era nodes in overview order.
+  function timelineBands() {
+    const bands = [];
+    const byBook = {};
+    (MAP.overviewNodes || []).forEach((n) => {
+      const b = n.book == null ? -1 : n.book;
+      if (!byBook[b]) { byBook[b] = { book: b, nodes: [] }; bands.push(byBook[b]); }
+      byBook[b].nodes.push(n);
+    });
+    return bands;
+  }
+
+  function eraCard(n, thread) {
+    const ps = clusterPatterns(n.id);
+    const range = eraRange(n);
+    const inThread = thread ? ps.filter((p) => p.threads.indexOf(thread) !== -1).length : 0;
+    const match = !thread || inThread > 0;
+    const cls = "era-card" + (thread ? (match ? " is-match" : " is-dim") : "") +
+      (state.clusterId === n.id ? " is-selected" : "");
+    const badge = thread && inThread
+      ? '<span class="era-badge">' + escapeXml(fmt(UI.tl_in_thread || "{n} in {thread}", { n: inThread, thread: threadLabel(thread) })) + "</span>"
+      : "";
+    const meta = [range, countText(ps.length)].filter(Boolean).join(" \u00b7 ");
+    const aria = n.label + (range ? ", " + range : "") + ", " + countText(ps.length) +
+      (thread && inThread ? ", " + fmt(UI.tl_in_thread || "{n} in {thread}", { n: inThread, thread: threadLabel(thread) }) : "");
+    return '<button type="button" class="' + cls + '" data-era="' + escapeXml(n.id) + '" aria-label="' + escapeXml(aria) + '">' +
+      '<span class="era-title">' + escapeXml(n.label) + "</span>" +
+      '<span class="era-meta">' + escapeXml(meta) + "</span>" +
+      confBar(ps) + badge + "</button>";
+  }
+
+  function renderTimeline(wrap) {
+    const thread = state.threadSel !== "all" ? state.threadSel : null;
+    const bands = timelineBands();
+    const jump = bands.length > 1
+      ? '<nav class="book-jump" aria-label="' + escapeXml(UI.tl_jump || "Jump to a book") + '"><span class="book-jump-label">' +
+        escapeXml(UI.tl_jump || "Jump to a book") + "</span>" +
+        bands.map((bd, i) => (i ? '<span class="book-jump-sep" aria-hidden="true">\u00b7</span>' : "") +
+          '<button type="button" class="book-jump-btn" data-jump="' + bookSlug(bd.book) + '">' + escapeXml(bookName(bd.book)) + "</button>").join("") +
+        "</nav>"
+      : "";
+    const chips = '<div class="highway-bar" role="group" aria-label="' + escapeXml(UI.tl_highway || "Thread highway") + '">' +
+      '<span class="highway-label">' + escapeXml(UI.tl_highway || "Thread highway") + "</span>" +
+      '<button type="button" class="chip chip-all" data-highway="all" aria-pressed="' + String(!thread) + '">' + escapeXml(UI.tl_all || "All") + "</button>" +
+      MAP.threads.map((t) => '<button type="button" class="chip" data-highway="' + escapeXml(t.id) + '" aria-pressed="' + String(thread === t.id) + '">' +
+        escapeXml(t.label) + "</button>").join("") + "</div>";
+    const body = bands.map((bd) => {
+      const ps = bd.nodes.flatMap((n) => clusterPatterns(n.id));
+      const hit = thread ? ps.filter((p) => p.threads.indexOf(thread) !== -1).length : 0;
+      const meta = countText(ps.length) + (thread ? " \u00b7 " + fmt(UI.tl_in_thread || "{n} in {thread}", { n: hit, thread: threadLabel(thread) }) : "");
+      return '<section class="book-band' + (thread && !hit ? " is-dim" : "") + '" id="' + bookSlug(bd.book) + '" aria-labelledby="' + bookSlug(bd.book) + '-h">' +
+        '<header class="book-band-h"><h3 id="' + bookSlug(bd.book) + '-h">' + escapeXml(bookName(bd.book) || UI.overview || "") + "</h3>" +
+        '<span class="book-band-meta">' + escapeXml(meta) + "</span></header>" +
+        '<div class="snake">' + bd.nodes.map((n) => eraCard(n, thread)).join("") + "</div></section>";
+    }).join("");
+    wrap.innerHTML = '<div class="timeline' + (thread ? " has-highway" : "") + '">' + jump + chips +
+      '<div class="timeline-body"><svg class="highway" aria-hidden="true" focusable="false"></svg>' +
+      '<svg class="flow" aria-hidden="true" focusable="false"></svg>' + body + "</div></div>";
+    placeSnake(wrap);
+    drawTimelineLines(wrap);
+  }
+
+  // Snake (boustrophedon) rows inside each book band: odd rows run right to left, so the
+  // arrow to the next era is always a short step sideways or straight down.
+  function placeSnake(wrap) {
+    const body = $(".timeline-body", wrap);
+    if (!body) return;
+    const w = body.clientWidth;
+    const cols = w >= 860 ? 3 : w >= 560 ? 2 : 1;
+    $$(".snake", body).forEach((sn) => {
+      sn.style.setProperty("--cols", String(cols));
+      $$(".era-card", sn).forEach((card, i) => {
+        const row = Math.floor(i / cols);
+        let col = i % cols;
+        if (cols > 1 && row % 2 === 1) col = cols - 1 - col;
+        card.style.gridColumn = String(col + 1);
+        card.style.gridRow = String(row + 1);
+      });
+    });
+  }
+
+  // Connector arrows between consecutive eras, and the golden highway through the eras that
+  // carry the active thread. Both are measured from the rendered cards, so they follow any
+  // layout (snake on wide screens, single column on narrow ones) and any future book.
+  function drawTimelineLines(wrap) {
+    const tl = $(".timeline", wrap);
+    if (!tl) return;
+    const body = $(".timeline-body", tl);
+    const flow = $("svg.flow", body);
+    const high = $("svg.highway", body);
+    const base = body.getBoundingClientRect();
+    const cards = $$(".era-card", body);
+    const box = (el) => {
+      const r = el.getBoundingClientRect();
+      return { l: r.left - base.left, r: r.right - base.left, t: r.top - base.top, b: r.bottom - base.top,
+        cx: (r.left + r.right) / 2 - base.left, cy: (r.top + r.bottom) / 2 - base.top };
+    };
+    const W = body.clientWidth, H = body.clientHeight;
+    [flow, high].forEach((s) => { s.setAttribute("viewBox", "0 0 " + W + " " + H); s.setAttribute("width", W); s.setAttribute("height", H); });
+    const boxes = cards.map(box);
+    const bands = $$(".book-band", body).map((el) => {
+      const r = el.getBoundingClientRect();
+      const hd = $(".book-band-h", el).getBoundingClientRect();
+      return { t: r.top - base.top, b: r.bottom - base.top, headB: hd.bottom - base.top };
+    });
+
+    // Rows of cards (cards on one visual row share a centre line), top to bottom.
+    const rows = [];
+    boxes.forEach((bx, i) => {
+      const row = rows.find((rw) => Math.abs(rw.cy - bx.cy) < 6);
+      if (row) row.cards.push(i); else rows.push({ cy: bx.cy, cards: [i] });
+    });
+    rows.sort((a, b) => a.cy - b.cy);
+    const rowOf = {};
+    rows.forEach((rw, ri) => {
+      rw.t = Math.min(...rw.cards.map((i) => boxes[i].t));
+      rw.b = Math.max(...rw.cards.map((i) => boxes[i].b));
+      rw.cards.forEach((i) => { rowOf[i] = ri; });
+    });
+    // Horizontal lane in the gap under a row: midway to whatever comes next below it
+    // (the next row, or the next book heading), so lines never run through a heading.
+    const laneBelow = (ri) => {
+      const rw = rows[ri];
+      let next = ri + 1 < rows.length ? rows[ri + 1].t : H;
+      bands.forEach((bd) => { if (bd.t > rw.b + 1 && bd.t < next) next = bd.t; });
+      return (rw.b + next) / 2;
+    };
+    const laneAbove = (ri) => {
+      const rw = rows[ri];
+      let prev = ri > 0 ? rows[ri - 1].b : 0;
+      bands.forEach((bd) => { if (bd.headB < rw.t - 1 && bd.headB > prev) prev = bd.headB; });
+      return (prev + rw.t) / 2;
+    };
+    // A vertical channel beside a card: the middle of the gap to its neighbour on that side,
+    // or just outside the card at the edge of the grid.
+    const channel = (i, side) => {
+      const bx = boxes[i];
+      const mates = rows[rowOf[i]].cards.map((j) => boxes[j]);
+      if (side === "left") {
+        const lefts = mates.filter((m) => m.r <= bx.l + 1).map((m) => m.r);
+        return lefts.length ? (Math.max(...lefts) + bx.l) / 2 : Math.max(3, bx.l - 12);
+      }
+      const rights = mates.filter((m) => m.l >= bx.r - 1).map((m) => m.l);
+      return rights.length ? (bx.r + Math.min(...rights)) / 2 : Math.min(W - 3, bx.r + 12);
+    };
+    const between = (a, b, x) => x > Math.min(a, b) && x < Math.max(a, b);
+
+    const link = (a, b) => {
+      const sameRow = Math.abs(a.cy - b.cy) < 6;
+      if (sameRow) {
+        if (b.l >= a.r) return { d: "M" + a.r + "," + a.cy + " L" + (b.l - 7) + "," + b.cy, tip: [b.l - 1, b.cy, 0] };
+        return { d: "M" + a.l + "," + a.cy + " L" + (b.r + 7) + "," + b.cy, tip: [b.r + 1, b.cy, 180] };
+      }
+      if (Math.abs(a.cx - b.cx) < 6) return { d: "M" + a.cx + "," + a.b + " L" + b.cx + "," + (b.t - 7), tip: [b.cx, b.t - 1, 90] };
+      const my = (a.b + b.t) / 2;
+      return { d: "M" + a.cx + "," + a.b + " C" + a.cx + "," + my + " " + b.cx + "," + my + " " + b.cx + "," + (b.t - 7), tip: [b.cx, b.t - 1, 90] };
+    };
+    const arrow = (x, y, deg) => '<path class="flow-tip" d="M-7,-4.5 L0,0 L-7,4.5 Z" transform="translate(' + x + "," + y + ") rotate(" + deg + ')"/>';
+
+    let f = "";
+    for (let i = 1; i < cards.length; i++) {
+      const L = link(boxes[i - 1], boxes[i]);
+      f += '<path class="flow-line" d="' + L.d + '"/>' + arrow(L.tip[0], L.tip[1], L.tip[2]);
+    }
+    flow.innerHTML = f;
+
+    // Highway: an orthogonal gold path that runs only through the gaps between cards.
+    const orth = (pts) => {
+      const out = [];
+      pts.forEach((p) => {
+        const q = out[out.length - 1];
+        if (q && Math.abs(q[0] - p[0]) < 0.5 && Math.abs(q[1] - p[1]) < 0.5) return;
+        out.push(p);
+      });
+      // drop collinear middle points
+      const slim = out.filter((p, i) => {
+        if (i === 0 || i === out.length - 1) return true;
+        const a = out[i - 1], b = out[i + 1];
+        return !((Math.abs(a[0] - p[0]) < 0.5 && Math.abs(b[0] - p[0]) < 0.5) || (Math.abs(a[1] - p[1]) < 0.5 && Math.abs(b[1] - p[1]) < 0.5));
+      });
+      return slim;
+    };
+    const rounded = (pts) => {
+      const p = orth(pts);
+      if (p.length < 2) return "";
+      let d = "M" + p[0][0] + "," + p[0][1];
+      for (let i = 1; i < p.length - 1; i++) {
+        const a = p[i - 1], c = p[i], b = p[i + 1];
+        const r1 = Math.min(10, Math.hypot(c[0] - a[0], c[1] - a[1]) / 2);
+        const r2 = Math.min(10, Math.hypot(b[0] - c[0], b[1] - c[1]) / 2);
+        const u1 = [c[0] - Math.sign(c[0] - a[0]) * r1, c[1] - Math.sign(c[1] - a[1]) * r1];
+        const u2 = [c[0] + Math.sign(b[0] - c[0]) * r2, c[1] + Math.sign(b[1] - c[1]) * r2];
+        d += " L" + u1[0] + "," + u1[1] + " Q" + c[0] + "," + c[1] + " " + u2[0] + "," + u2[1];
+      }
+      d += " L" + p[p.length - 1][0] + "," + p[p.length - 1][1];
+      return d;
+    };
+
+    const thread = state.threadSel !== "all" ? state.threadSel : null;
+    let h = "";
+    if (thread) {
+      const hits = cards.map((c, i) => i).filter((i) => cards[i].classList.contains("is-match"));
+      const pts = [];
+      const stops = [];
+      hits.forEach((i, k) => {
+        const b = boxes[i];
+        if (k === 0) return;
+        const j = hits[k - 1], a = boxes[j];
+        const ra = rowOf[j], rb = rowOf[i];
+        if (ra === rb) {
+          const blocked = rows[ra].cards.some((m) => m !== i && m !== j && Math.abs(boxes[m].cy - a.cy) < 6 &&
+            boxes[m].l < Math.max(a.r, b.r) && boxes[m].r > Math.min(a.l, b.l) && between(a.cx, b.cx, boxes[m].cx));
+          if (!blocked) {
+            const fwd = b.l >= a.r;
+            const x1 = fwd ? a.r : a.l, x2 = fwd ? b.l : b.r;
+            if (k === 1) pts.push([x1, a.cy]);
+            else pts.push([x1, a.cy]);
+            pts.push([x2, b.cy]);
+            stops.push([x1, a.cy], [x2, b.cy]);
+          } else {
+            const lane = laneBelow(ra);
+            if (k === 1) pts.push([a.cx, a.b]);
+            pts.push([a.cx, a.b], [a.cx, lane], [b.cx, lane], [b.cx, b.b]);
+            stops.push([a.cx, a.b], [b.cx, b.b]);
+          }
+          return;
+        }
+        // Down to the lane under a's row, then to a channel beside b, down (or up) that channel
+        // to b's row, then sideways into b's side.
+        const lane = laneBelow(ra);
+        const side = b.cx >= a.cx ? "left" : "right";
+        let ch = channel(i, side);
+        // If b has a neighbour on that side that is itself a match in b's row, the other side is fine too.
+        if (k === 1) pts.push([a.cx, a.b]);
+        pts.push([a.cx, a.b], [a.cx, lane], [ch, lane], [ch, b.cy], [side === "left" ? b.l : b.r, b.cy]);
+        stops.push([a.cx, a.b], [side === "left" ? b.l : b.r, b.cy]);
+      });
+      if (hits.length === 1) {
+        const b = boxes[hits[0]];
+        stops.push([b.cx, b.b]);
+      }
+      const d = rounded(pts);
+      h = (d ? '<path class="highway-glow" d="' + d + '"/><path class="highway-line" d="' + d + '"/>' : "") +
+        stops.map((p) => '<circle class="highway-stop" cx="' + p[0] + '" cy="' + p[1] + '" r="4"/>').join("");
+    }
+    high.innerHTML = h;
+  }
+
+  // ---- Shadow -> Substance ----------------------------------------------------------------
+  function fulChip(p) {
+    const sel = selectionId() === p.id && hasSelection();
+    const conf = MAP.confidence[p.confidence] ? MAP.confidence[p.confidence].short : "";
+    return '<button type="button" class="shadow-chip ' + escapeXml(p.confidence) + (sel ? " is-selected" : "") + '" data-id="' + escapeXml(p.id) + '"' +
+      ' aria-pressed="' + String(!!sel) + '" title="' + escapeXml(p.title + (conf ? " \u2014 " + conf : "")) + '">' +
+      '<i class="chip-dot" aria-hidden="true"></i><span class="shadow-ot">' + escapeXml(p.otShort) + "</span>" +
+      '<span class="shadow-name">' + escapeXml(p.mapLabel || p.title) + "</span></button>";
+  }
+
+  function shadowWord(n) { return fmt(n === 1 ? (UI.ful_shadow_one || "{n} shadow") : (UI.ful_shadow_other || "{n} shadows"), { n: n }); }
+
+  function renderFulfillment(wrap, items) {
+    const byTheme = state.fulGroup === "theme";
+    const groups = [];
+    const index = {};
+    const add = (key, label, sub, p) => {
+      if (!index[key]) { index[key] = { key: key, label: label, sub: sub, items: [] }; groups.push(index[key]); }
+      if (index[key].items.indexOf(p) === -1) index[key].items.push(p);
+    };
+    if (byTheme) {
+      MAP.threads.forEach((t) => {
+        items.forEach((p) => { if (p.threads.indexOf(t.id) !== -1) add("t-" + t.id, t.label, "", p); });
+      });
+    } else {
+      const NONE = "none";
+      items.forEach((p) => {
+        const bs = p.ntBooks || [];
+        if (!bs.length) { add(NONE, UI.ful_no_nt || "No New Testament citation yet", "", p); return; }
+        bs.forEach((b) => add("b-" + b, bookName(b), BOOKS[b] && BOOKS[b].t === "OT" ? (UI.ful_ot_cited || "") : "", p));
+      });
+      groups.sort((a, b) => {
+        if (a.key === NONE) return 1;
+        if (b.key === NONE) return -1;
+        return Number(a.key.slice(2)) - Number(b.key.slice(2));
+      });
+    }
+    const toggle = '<div class="ful-bar"><div class="seg ful-group" role="group" aria-label="' + escapeXml(UI.ful_group_label || "Group by") + '">' +
+      '<button type="button" data-group="book" aria-pressed="' + String(!byTheme) + '">' + escapeXml(UI.ful_by_book || "By New Testament book") + "</button>" +
+      '<button type="button" data-group="theme" aria-pressed="' + String(byTheme) + '">' + escapeXml(UI.ful_by_theme || "By theme of Christ") + "</button>" +
+      "</div></div>";
+    const jump = '<nav class="ful-jump" aria-label="' + escapeXml(UI.tl_jump || "Jump to") + '">' +
+      groups.map((g) => '<button type="button" class="book-jump-btn" data-jump="ful-' + escapeXml(g.key) + '">' + escapeXml(g.label) +
+        ' <span class="ful-jump-n">' + g.items.length + "</span></button>").join("") + "</nav>";
+    const html = groups.map((g) => {
+      const otBooks = [];
+      g.items.forEach((p) => { if (p.book != null && otBooks.indexOf(p.book) === -1) otBooks.push(p.book); });
+      otBooks.sort((a, b) => a - b);
+      const from = otBooks.map(bookName).join(", ");
+      return '<section class="ful-group-card" id="ful-' + escapeXml(g.key) + '" aria-labelledby="ful-' + escapeXml(g.key) + '-h">' +
+        '<div class="ful-shadows"><p class="ful-side-label">' + escapeXml(UI.ful_shadows || "Old Testament shadows") +
+        (from ? ' \u00b7 ' + escapeXml(from) : "") + '</p><div class="shadow-list">' + g.items.map(fulChip).join("") + "</div></div>" +
+        '<div class="ful-arrow" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M2,12 H32 M25,5 L33,12 L25,19"/></svg></div>' +
+        '<div class="ful-target"><h3 id="ful-' + escapeXml(g.key) + '-h">' + escapeXml(g.label) + "</h3>" +
+        '<p class="ful-count">' + escapeXml(shadowWord(g.items.length)) + (g.sub ? ' \u00b7 ' + escapeXml(g.sub) : "") + "</p></div></section>";
+    }).join("");
+    wrap.innerHTML = '<div class="fulfillment">' + toggle + jump + '<div class="ful-groups">' + html + "</div></div>";
+  }
+
+  function scrollMapIntoView() {
+    const sec = $("#the-map");
+    if (sec) sec.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
+  }
+
+  function bindMapViews(wrap) {
+    $$(".era-card[data-era]", wrap).forEach((b) => b.addEventListener("click", () => {
+      const id = b.getAttribute("data-era");
+      applyCluster(id);
+      scrollMapIntoView();
+    }));
+    $$("[data-jump]", wrap).forEach((b) => b.addEventListener("click", () => scrollToBand(b.getAttribute("data-jump"))));
+    $$("[data-highway]", wrap).forEach((b) => b.addEventListener("click", () => {
+      setThread(b.getAttribute("data-highway"));
+      draw();
+      const again = $('.chip[data-highway="' + state.threadSel + '"]', $("#diagram"));
+      if (again) again.focus({ preventScroll: true });
+    }));
+    $$(".ful-group [data-group]", wrap).forEach((b) => b.addEventListener("click", () => {
+      state.fulGroup = b.getAttribute("data-group");
+      draw();
+    }));
+    $$(".shadow-chip[data-id]", wrap).forEach((b) => {
+      const id = b.getAttribute("data-id");
+      b.addEventListener("click", () => {
+        if (selectionId() === id && hasSelection()) clearSelection();
+        else openPattern(id, true);
+      });
+    });
+  }
+
+  function scrollToBand(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
+    const h = el.querySelector("h3");
+    if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+  }
+
+  function setThread(id) {
+    state.threadSel = id;
+    const threadSel = $("#thread-sel");
+    if (threadSel) threadSel.value = id;
+  }
+
   function mapCaption() {
-    if (showOverview()) {
+    if (timelineShown()) {
+      if (state.threadSel !== "all") return fmt(UI.cap_highway || UI.cap_overview, { thread: threadLabel(state.threadSel) });
       return UI.cap_overview;
     }
     if (state.diagMode === "fulfillment") {
@@ -578,14 +948,14 @@
     state.threadSel = "all";
     state.confSel = "all";
     state.clusterId = null;
-    state.diagMode = "patterns";
+    state.diagMode = "overview";
     const q = $("#q"), mapSel = $("#map-sel"), threadSel = $("#thread-sel"), confSel = $("#conf-sel");
     if (q) q.value = "";
     if (mapSel) mapSel.value = "overview";
     if (threadSel) threadSel.value = "all";
     if (confSel) confSel.value = "all";
     $$("#diag-mode button").forEach((x) =>
-      x.setAttribute("aria-pressed", String(x.getAttribute("data-mode") === "patterns"))
+      x.setAttribute("aria-pressed", String(x.getAttribute("data-mode") === "overview"))
     );
     dropSelection();
     draw();
@@ -601,17 +971,36 @@
     const cap = $("#map-caption");
     const modeWrap = $("#diag-mode");
     if (cap) cap.textContent = mapCaption();
-    if (modeWrap) modeWrap.hidden = showOverview();
+    if (modeWrap) {
+      modeWrap.hidden = false;
+      const cur = timelineShown() ? "overview" : (state.diagMode === "fulfillment" ? "fulfillment" : "patterns");
+      $$("button", modeWrap).forEach((x) => x.setAttribute("aria-pressed", String(x.getAttribute("data-mode") === cur)));
+    }
 
     if (!wrap) return;
+    if (timelineShown()) {
+      wrap.classList.add("is-html");
+      renderTimeline(wrap);
+      bindMapViews(wrap);
+      syncThreadRows();
+      return;
+    }
+    if (state.diagMode === "fulfillment") {
+      wrap.classList.add("is-html");
+      if (!items.length) wrap.innerHTML = "<p class='empty'>" + escapeXml(UI.no_match || "") + "</p>";
+      else { renderFulfillment(wrap, items); bindMapViews(wrap); }
+      syncThreadRows();
+      return;
+    }
+    wrap.classList.remove("is-html");
     const width = Math.max(300, wrap.clientWidth - 8);
     let layout;
-    if (showOverview()) layout = layoutOverview(width);
-    else if (state.diagMode === "fulfillment") layout = layoutFulfillment(items, width);
+    // The overview is now the HTML timeline; Pattern map lists the patterns.
+    if (state.diagMode === "fulfillment") layout = layoutFulfillment(items, width);
     else layout = layoutPatterns(items, width);
 
     if (!layout.nodes.length) {
-      wrap.innerHTML = "<p class='empty'>No patterns match these filters.</p>";
+      wrap.innerHTML = "<p class='empty'>" + escapeXml(UI.no_match || "") + "</p>";
       return;
     }
     wrap.innerHTML = renderDiagram(layout);
@@ -649,13 +1038,23 @@
     const confSel = $("#conf-sel");
     if (q) q.addEventListener("input", () => { state.query = q.value; state.clusterId = null; draw(); });
     if (mapSel) mapSel.addEventListener("change", () => { state.mapSel = mapSel.value; state.clusterId = null; draw(); });
-    if (threadSel) threadSel.addEventListener("change", () => { state.threadSel = threadSel.value; state.clusterId = null; draw(); });
+    if (threadSel) threadSel.addEventListener("change", () => {
+      state.threadSel = threadSel.value; state.clusterId = null;
+      if (state.threadSel !== "all") state.diagMode = "overview";
+      draw();
+      if (state.threadSel !== "all") scrollMapIntoView();
+    });
     if (confSel) confSel.addEventListener("change", () => { state.confSel = confSel.value; state.clusterId = null; draw(); });
 
     $$("#diag-mode button").forEach((b) => {
       b.addEventListener("click", () => {
         state.diagMode = b.getAttribute("data-mode");
-        $$("#diag-mode button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        if (state.diagMode === "overview") {
+          // Back to the whole timeline, keeping any thread highway.
+          state.clusterId = null;
+          state.mapSel = "overview";
+          if (mapSel) mapSel.value = "overview";
+        }
         draw();
       });
     });
@@ -679,9 +1078,12 @@
       btn.addEventListener("click", () => {
         const id = btn.getAttribute("data-thread");
         state.clusterId = null;
-        state.threadSel = id;
-        if (threadSel) threadSel.value = id;
+        setThread(id);
+        state.diagMode = "overview";
+        state.mapSel = "overview";
+        if (mapSel) mapSel.value = "overview";
         draw();
+        scrollMapIntoView();
       });
     });
 

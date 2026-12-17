@@ -9923,5 +9923,322 @@
       "label": "leviticus"
     }
   ],
-  "patternCount": 237
+  "patternCount": 237,
+  "overviewClusters": {
+    "ov-word": [
+      "word-creation",
+      "light-darkness"
+    ],
+    "ov-sabbath": [
+      "sabbath-rest"
+    ],
+    "ov-adam": [
+      "adam-type",
+      "marriage-mystery",
+      "bride-side"
+    ],
+    "ov-gospel": [
+      "proto-seed",
+      "heel-head",
+      "seed-of-woman",
+      "satan-crushed"
+    ],
+    "ov-covering": [
+      "garments-christ",
+      "skins-sacrifice",
+      "curse-bearing",
+      "thorns-sweat",
+      "abel-blood",
+      "seed-line"
+    ],
+    "ov-eden": [
+      "tree-of-life",
+      "cherubim-veil"
+    ],
+    "ov-enoch": [
+      "enoch-taken",
+      "enoch-prophecy",
+      "enoch-caught-up",
+      "noah-name"
+    ],
+    "ov-noah": [
+      "ark-baptism",
+      "days-of-noah",
+      "noah-herald",
+      "pitch-atonement",
+      "one-door",
+      "flood-new-creation",
+      "ark-rest-nisan",
+      "dove-spirit"
+    ],
+    "ov-covenant": [
+      "rainbow-covenant",
+      "shem-blessing",
+      "shem-abram-line",
+      "noah-aroma"
+    ],
+    "ov-nations": [
+      "table-of-nations",
+      "babel-pentecost",
+      "babel-name"
+    ],
+    "ov-call": [
+      "abram-gospel",
+      "abram-faith-city",
+      "land-better-country"
+    ],
+    "ov-melchizedek": [
+      "melchizedek-priest",
+      "king-righteousness-peace",
+      "greater-than-levi",
+      "priest-forever",
+      "bread-and-wine",
+      "salem-zion"
+    ],
+    "ov-faith": [
+      "stars-offspring",
+      "faith-counted",
+      "covenant-pieces",
+      "exodus-foretold",
+      "hagar-sarah",
+      "angel-of-the-lord",
+      "named-before-birth",
+      "father-of-many",
+      "kings-from-you",
+      "god-to-offspring",
+      "circumcision-heart",
+      "eighth-day",
+      "isaac-promise"
+    ],
+    "ov-mamre": [
+      "lord-at-mamre",
+      "nothing-too-hard",
+      "friend-of-god",
+      "abraham-intercedes",
+      "judge-of-all-earth",
+      "for-the-righteous",
+      "days-of-lot",
+      "lot-rescued",
+      "lots-wife",
+      "more-bearable-sodom",
+      "moab-ammon-line",
+      "promised-mother-guarded"
+    ],
+    "ov-moriah": [
+      "born-by-promise",
+      "cast-out-slave-woman",
+      "well-in-wilderness",
+      "only-son-loved",
+      "third-day-received-back",
+      "isaac-carries-wood",
+      "lamb-provided",
+      "ram-in-his-place",
+      "mount-of-the-lord",
+      "faith-shown-offering",
+      "oath-by-himself",
+      "stranger-grave",
+      "abrahamic-seed"
+    ],
+    "ov-rebekah": [
+      "bride-for-the-son",
+      "i-will-go",
+      "heir-of-all",
+      "older-serves-younger",
+      "birthright-despised",
+      "oath-renewed-isaac",
+      "with-you",
+      "wells-room"
+    ],
+    "ov-bethel": [
+      "isaac-blesses-jacob",
+      "esau-seeks-blessing",
+      "jacobs-ladder",
+      "bethel-gate-door",
+      "promise-renewed-jacob",
+      "judah-born"
+    ],
+    "ov-peniel": [
+      "god-of-bethel",
+      "peniel-face-to-face"
+    ],
+    "ov-shechem": [
+      "esau-embraces-jacob",
+      "jacobs-well",
+      "kings-from-jacob",
+      "rachel-bethlehem",
+      "benjamin-right-hand"
+    ],
+    "ov-joseph": [
+      "joseph-hated-sold",
+      "come-let-us-kill-him",
+      "reign-over-us",
+      "sold-for-silver-by-judah",
+      "judah-tamar-perez"
+    ],
+    "ov-joseph-egypt": [
+      "lord-with-joseph",
+      "joseph-ruler-egypt",
+      "go-to-joseph",
+      "bow-the-knee"
+    ],
+    "ov-joseph-known": [
+      "joseph-made-known",
+      "judah-offers-himself",
+      "god-sent-to-preserve-life",
+      "i-am-joseph-whom-you-sold"
+    ],
+    "ov-goshen": [
+      "jacob-blessed-josephs-sons",
+      "angel-redeemer-shepherd",
+      "judah-scepter",
+      "judah-colt-garments",
+      "wait-for-your-salvation",
+      "shepherd-stone-of-israel",
+      "joseph-bones-faith",
+      "god-will-visit-his-people"
+    ],
+    "ov-exodus": [
+      "pharaoh-decree-child-spared",
+      "moses-hidden-by-faith",
+      "moses-rejected-ruler-redeemer",
+      "god-of-the-living",
+      "angel-in-the-bush",
+      "i-am-who-i-am",
+      "moses-servant-christ-son",
+      "israel-my-firstborn-son",
+      "signs-that-they-may-believe"
+    ],
+    "ov-exodus-redemption": [
+      "i-will-redeem-you",
+      "my-people-your-god",
+      "moses-like-god-aaron-prophet",
+      "jannes-jambres-opposed-moses",
+      "nile-turned-to-blood"
+    ],
+    "ov-exodus-plagues": [
+      "finger-of-god",
+      "pharaoh-raised-up",
+      "darkness-light-for-israel",
+      "moses-left-egypt-unafraid"
+    ],
+    "ov-exodus-passover": [
+      "egypt-israel-distinction",
+      "christ-our-passover-lamb",
+      "not-a-bone-broken",
+      "firstborn-holy-to-the-lord"
+    ],
+    "ov-exodus-sea": [
+      "baptized-into-moses",
+      "crossed-red-sea-by-faith",
+      "song-of-moses-song-of-lamb",
+      "my-salvation-sing",
+      "lord-man-of-war",
+      "lord-will-reign-forever"
+    ],
+    "ov-exodus-manna": [
+      "bread-from-heaven",
+      "gathered-much-nothing-left-over",
+      "daily-bread",
+      "hidden-manna-jar",
+      "rock-was-christ",
+      "thirst-come-and-drink",
+      "moses-hands-held-up"
+    ],
+    "ov-exodus-sinai": [
+      "kingdom-of-priests",
+      "sinai-and-zion",
+      "ten-words-fulfilled",
+      "honor-father-and-mother",
+      "you-shall-not-covet",
+      "name-remembered-i-will-come",
+      "servant-who-loves-his-master",
+      "eye-for-eye",
+      "thirty-shekels-for-a-slave"
+    ],
+    "ov-exodus-covenant": [
+      "restore-fourfold",
+      "ruler-of-your-people",
+      "not-acquit-the-wicked",
+      "firstfruits-brought-to-the-lord",
+      "angel-my-name-is-in-him",
+      "we-will-do-the-better-covenant",
+      "blood-of-the-covenant",
+      "saw-god-ate-and-drank",
+      "cloud-glory-six-days"
+    ],
+    "ov-exodus-tabernacle": [
+      "sanctuary-dwell-in-their-midst",
+      "pattern-shown-on-the-mountain",
+      "mercy-seat-propitiation",
+      "throne-of-grace",
+      "bread-of-the-presence",
+      "golden-lampstand-light",
+      "veil-most-holy-place",
+      "bronze-altar-outside-the-gate",
+      "gate-of-the-court-the-door"
+    ],
+    "ov-exodus-priesthood": [
+      "called-by-god-as-aaron",
+      "names-on-shoulders-and-heart",
+      "holy-to-the-lord-bears-guilt",
+      "consecration-i-consecrate-myself",
+      "daily-lambs-single-offering",
+      "altar-of-incense-prayers",
+      "ransom-for-his-life",
+      "bronze-basin-washed",
+      "holy-anointing-oil-christ"
+    ],
+    "ov-exodus-calf": [
+      "bezalel-filled-with-the-spirit",
+      "sabbath-sign-lord-sanctifies",
+      "tablets-of-stone-tablets-of-hearts",
+      "golden-calf-sat-down-to-eat",
+      "moses-blot-me-out",
+      "tent-outside-the-camp",
+      "mercy-on-whom-i-will",
+      "show-me-your-glory-grace-and-truth",
+      "moses-face-shone-veil"
+    ],
+    "ov-exodus-finished": [
+      "freewill-offerings-willing-hearts",
+      "ransom-silver-bases-of-sanctuary",
+      "as-the-lord-commanded-moses-finished",
+      "aaron-perpetual-priesthood",
+      "tabernacle-raised-first-day-first-month",
+      "glory-fills-tabernacle-moses-cannot-enter",
+      "cloud-fire-guides-all-journeys"
+    ],
+    "ov-leviticus-offerings": [
+      "burnt-offering-pleasing-aroma",
+      "lay-his-hand-accepted-for-him",
+      "blood-thrown-against-the-altar",
+      "grain-offering-no-leaven",
+      "peace-offering-he-is-our-peace",
+      "anointed-priest-offers-for-himself",
+      "sent-for-sin-sin-offering",
+      "sin-offering-blood-before-the-veil",
+      "sin-offering-burned-outside-the-camp"
+    ],
+    "ov-leviticus-guilt": [
+      "confesses-the-sin-faithful-to-forgive",
+      "sin-offering-for-the-poor",
+      "guilt-offering-servant-offering-for-guilt",
+      "priest-eats-sin-offering-bears-iniquity",
+      "thanksgiving-sacrifice-of-praise"
+    ],
+    "ov-leviticus-ordination": [
+      "aaron-offers-for-himself-and-the-people",
+      "aaron-blesses-glory-appears",
+      "fire-consumes-burnt-offering-accepted",
+      "nadab-abihu-unauthorized-fire"
+    ],
+    "ov-leviticus-clean": [
+      "be-holy-for-i-am-holy",
+      "clean-unclean-foods-shadow-of-christ",
+      "leper-outside-the-camp-touched",
+      "show-yourself-to-the-priest",
+      "two-birds-one-killed-one-set-free",
+      "woman-with-discharge-touches-his-garment"
+    ]
+  }
 }

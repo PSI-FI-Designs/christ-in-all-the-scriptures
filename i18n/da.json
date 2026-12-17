@@ -96,8 +96,8 @@
   },
   "js": {
    "map_aria": "Typologikort",
-   "cap_overview": "Overblik over studiet indtil nu, grupperet så hver klynge senere kan blive til sit eget kort. Åbn en tidsperiode eller en tråd nedenfor for at se selve mønstrene.",
-   "cap_fulfillment": "Hver linje løber fra forankringen i Det Gamle Testamente til dens opfyldelse eller læsning i Det Nye Testamente. Stiplede linjer er antydede, spekulative eller endnu ikke knyttet til en NT-henvisning.",
+   "cap_overview": "Studiets fortælling indtil nu, bog for bog. Hver tidsperiode viser sine kapitler, sit antal mønstre og sin fordeling af sikkerhedsmærker. Åbn en tidsperiode for at se dens mønstre.",
+   "cap_fulfillment": "Fra skygge til virkelighed: Det Gamle Testamentes skygger samlet under hver bog i Det Nye Testamente, de peger på, eller under hvert tema om Kristus. Åbn en skygge for at læse dens mønster.",
    "cap_patterns": "Mønsterknuder i kanonisk rækkefølge, med linjer for klare forbindelser mellem dem. Stiplede linjer er antydede. Skift til GT til NT for at se opfyldelsesforbindelserne.",
    "count_one": "{n} mønster",
    "count_other": "{n} mønstre",
@@ -126,7 +126,20 @@
    "ring_clear": "Ryd",
    "share_pattern": "Del dette mønster",
    "link_copied": "Link kopieret",
-   "sel_note": "Ét mønster valgt"
+   "sel_note": "Ét mønster valgt",
+   "cap_highway": "Trådens spor: {thread}. Den gyldne vej løber gennem de tidsperioder, der bærer denne tråd, i kanonisk rækkefølge; de øvrige tidsperioder forbliver synlige, nedtonede.",
+   "tl_jump": "Gå til en bog",
+   "tl_highway": "Trådens spor",
+   "tl_all": "Alle",
+   "tl_in_thread": "{n} i {thread}",
+   "ful_group_label": "Gruppér opfyldelserne efter",
+   "ful_by_book": "Efter bog i Det Nye Testamente",
+   "ful_by_theme": "Efter tema om Kristus",
+   "ful_shadows": "Skygger fra Det Gamle Testamente",
+   "ful_shadow_one": "{n} skygge",
+   "ful_shadow_other": "{n} skygger",
+   "ful_no_nt": "Ingen henvisning til Det Nye Testamente endnu",
+   "ful_ot_cited": "citeret sammen med Det Nye Testamente"
   }
  },
  "map": {

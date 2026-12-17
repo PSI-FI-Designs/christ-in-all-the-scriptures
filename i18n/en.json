@@ -96,8 +96,8 @@
   },
   "js": {
    "map_aria": "Typology map",
-   "cap_overview": "Overview of the study so far, grouped so each cluster can later become its own map. Open an era or a thread below to see the patterns themselves.",
-   "cap_fulfillment": "Each line runs from the Old Testament anchor to its New Testament fulfillment or reading. Dashed lines are suggestive, speculative, or not yet joined to a NT citation.",
+   "cap_overview": "The storyline of the study so far, book by book. Each era shows its chapters, its pattern count and its mix of confidence labels. Open an era to see its patterns.",
+   "cap_fulfillment": "Shadow to substance: the Old Testament shadows gathered under each New Testament book they point to, or under each theme of Christ. Open a shadow to read its pattern.",
    "cap_patterns": "Pattern nodes in canonical order, with lines for clear connections between them. Dashed lines are suggestive. Switch to OT to NT to see fulfillment edges.",
    "count_one": "{n} pattern",
    "count_other": "{n} patterns",
@@ -126,7 +126,20 @@
    "ring_clear": "Clear",
    "share_pattern": "Share this pattern",
    "link_copied": "Link copied",
-   "sel_note": "One pattern selected"
+   "sel_note": "One pattern selected",
+   "cap_highway": "Thread highway: {thread}. The gold path runs through the eras that carry this thread, in canonical order; the other eras stay in view, dimmed.",
+   "tl_jump": "Jump to a book",
+   "tl_highway": "Thread highway",
+   "tl_all": "All",
+   "tl_in_thread": "{n} in {thread}",
+   "ful_group_label": "Group the fulfillments by",
+   "ful_by_book": "By New Testament book",
+   "ful_by_theme": "By theme of Christ",
+   "ful_shadows": "Old Testament shadows",
+   "ful_shadow_one": "{n} shadow",
+   "ful_shadow_other": "{n} shadows",
+   "ful_no_nt": "No New Testament citation yet",
+   "ful_ot_cited": "cited alongside the New Testament"
   }
  }
 }
