@@ -205,7 +205,8 @@
   "leviticus-offerings": "Las ofrendas: holocausto, presente, paces y expiación (Lev 1–4)",
   "leviticus-guilt-thanksgiving": "La confesión, la ofrenda por la culpa y la acción de gracias (Lev 5–7)",
   "leviticus-ordination-glory": "Los sacerdotes consagrados, la gloria aparece y Nadab y Abiú (Lev 8–10)",
-  "leviticus-clean-unclean": "Limpio e inmundo: alimentos, lepra y flujos (Lev 11–15)"
+  "leviticus-clean-unclean": "Limpio e inmundo: alimentos, lepra y flujos (Lev 11–15)",
+  "leviticus-atonement": "El día de la expiación (Lev 16)"
  },
  "threads": {
   "word-light": {
@@ -437,6 +438,10 @@
   "ov-leviticus-clean": {
    "label": "Limpio e inmundo: alimentos, lepra y flujos",
    "detail": "Lev 11–15; 1 Ped 1:16; Col 2:17; Mr 1:41; Mt 8:4; Heb 9:14; Mr 5:34"
+  },
+  "ov-leviticus-atonement": {
+   "label": "El día de la expiación",
+   "detail": "Lev 16; Heb 9:7–8, 12; 10:3, 14; 13:11–12; Ro 3:25"
   }
  },
  "edgeLabels": {
@@ -4799,13 +4804,218 @@
     "“Como oyó hablar de Jesús, llegó por detrás entre la compañía, y tocó su vestido.”",
     "“Y él le dijo: Hija, tu fe te ha hecho salva: ve en paz, y queda sana de tu azote.”"
    ]
+  },
+  "high-priest-enters-once-a-year-with-blood": {
+   "title": "El sumo sacerdote entra en el Lugar Santísimo una vez al año con sangre, y Cristo “por su propia sangre, entró una sola vez en el santuario”",
+   "mapLabel": "Una vez al año, no sin sangre",
+   "summary": "En el día de la expiación Aarón pasa el velo, pero solo en los términos de Dios: “Con esto entrará Aarón en el santuario: con un becerro por expiación, y un carnero en holocausto”, y dentro esparce la sangre del becerro y del macho cabrío del pueblo sobre la cubierta (Levítico 16:3, 14–15). “Y esto tendréis por estatuto perpetuo, para expiar á los hijos de Israel de todos sus pecados una vez en el año.” Hebreos describe este mismo día: “en el segundo, sólo el pontífice una vez en el año, no sin sangre, la cual ofrece por sí mismo, y por los pecados de ignorancia del pueblo.” Luego pone a Cristo a su lado: “no por sangre de machos cabríos ni de becerros, mas por su propia sangre, entró una sola vez en el santuario, habiendo obtenido eterna redención.”",
+   "otNote": "Y esto tendréis por estatuto perpetuo, para expiar á los hijos de Israel de todos sus pecados una vez en el año.",
+   "ntNote": "Y no por sangre de machos cabríos ni de becerros, mas por su propia sangre, entró una sola vez en el santuario, habiendo obtenido eterna redención.",
+   "confidenceNote": "Hebreos 9:7 describe el día de la expiación de Levítico 16 (solo el sumo sacerdote, una vez al año, no sin sangre, por sí mismo y por el pueblo), y Hebreos 9:11–12 y 9:24–26 ponen a su lado la entrada de Cristo con su propia sangre. Un autor del Nuevo Testamento establece el vínculo directamente, así que es Explícito. La ofrenda de Aarón por sí mismo ya está en el mapa en la entrada de Levítico 9; esta entrada es la entrada anual misma.",
+   "notes": [
+    "Hebreos 9:24 dice adónde entró Cristo: no en el santuario hecho de mano, figura del verdadero, sino en el mismo cielo para presentarse ahora por nosotros en la presencia de Dios.",
+    "La Confesión de 1689 enseña que el Señor Jesús, por su perfecta obediencia y el sacrificio de sí mismo, ofrecido una vez a Dios por el Espíritu eterno, satisfizo plenamente la justicia de Dios (LBCF 8.5)."
+   ],
+   "quotes": [
+    "“Y esto tendréis por estatuto perpetuo, para expiar á los hijos de Israel de todos sus pecados una vez en el año.”",
+    "“Mas en el segundo, sólo el pontífice una vez en el año, no sin sangre, la cual ofrece por sí mismo, y por los pecados de ignorancia del pueblo.”",
+    "“Y no por sangre de machos cabríos ni de becerros, mas por su propia sangre, entró una sola vez en el santuario, habiendo obtenido eterna redención.”"
+   ]
+  },
+  "way-into-the-holy-places-not-yet-opened": {
+   "title": "“Que no en todo tiempo entre… del velo adentro”, y el camino nuevo y vivo que Jesús abrió por el velo",
+   "mapLabel": "El camino ya abierto",
+   "summary": "El capítulo comienza “después que murieron los dos hijos de Aarón, cuando se llegaron delante de Jehová, y murieron”, con una advertencia: “Di á Aarón tu hermano, que no en todo tiempo entre en el santuario del velo adentro, delante de la cubierta que está sobre el arca, para que no muera.” Un solo hombre, un solo día, con sangre, podía pasar el velo; nadie más podía seguirle (Levítico 16:17). Hebreos lee esta restricción como una lección de Dios: “Dando en esto á entender el Espíritu Santo, que aun no estaba descubierto el camino para el santuario, entre tanto que el primer tabernáculo estuviese en pie.” Ahora todos los que son de Cristo son llamados a entrar: “teniendo libertad para entrar en el santuario por la sangre de Jesucristo, por el camino que él nos consagró nuevo y vivo, por el velo, esto es, por su carne… lleguémonos con corazón verdadero, en plena certidumbre de fe.”",
+   "otNote": "Di á Aarón tu hermano, que no en todo tiempo entre en el santuario del velo adentro, delante de la cubierta que está sobre el arca, para que no muera.",
+   "ntNote": "Teniendo libertad para entrar en el santuario por la sangre de Jesucristo, por el camino que él nos consagró nuevo y vivo, por el velo, esto es, por su carne.",
+   "confidenceNote": "Hebreos 9:8 interpreta la regla del día de la expiación descrita en 9:7 (solo el sumo sacerdote, solo una vez al año) como el Espíritu Santo mostrando que el camino aún no estaba abierto, y Hebreos 10:19–22 anuncia que el camino ya está abierto por la sangre de Jesús. Es un autor del Nuevo Testamento quien establece el vínculo, así que es Explícito. El velo mismo y su rasgadura ya están en el mapa en la entrada de los querubines y el velo; esta entrada añade la regla del día de la expiación que Hebreos interpreta.",
+   "notes": [
+    "Cuando Jesús murió, el velo del templo se rompió en dos, de alto á bajo (Mateo 27:51). Hebreos 6:19–20 habla de una esperanza que entra hasta dentro del velo, donde entró por nosotros como precursor Jesús.",
+    "La Confesión de 1689 enseña que antes de la encarnación el beneficio de la redención de Cristo fue comunicado a los elegidos en todas las edades por medio de las promesas, tipos y sacrificios en que él fue revelado (LBCF 8.6). Los israelitas creyentes que estaban fuera del velo fueron salvos por el mismo Cristo a quien ahora nos acercamos abiertamente."
+   ],
+   "quotes": [
+    "“Y Jehová dijo á Moisés: Di á Aarón tu hermano, que no en todo tiempo entre en el santuario del velo adentro, delante de la cubierta que está sobre el arca, para que no muera: porque yo apareceré en la nube sobre la cubierta.”",
+    "“Dando en esto á entender el Espíritu Santo, que aun no estaba descubierto el camino para el santuario, entre tanto que el primer tabernáculo estuviese en pie.”",
+    "“Así que, hermanos, teniendo libertad para entrar en el santuario por la sangre de Jesucristo, Por el camino que él nos consagró nuevo y vivo, por el velo, esto es, por su carne.”"
+   ]
+  },
+  "linen-garments-of-the-high-priest": {
+   "title": "Aarón deja sus vestiduras de gloria por lino sencillo para hacer la expiación, figura del Hijo que “se anonadó á sí mismo”",
+   "mapLabel": "Vestiduras de lino para la obra",
+   "summary": "Todos los demás días el sumo sacerdote vestía ropas hechas “para honra y hermosura” (Éxodo 28:2). En este día se las quita: “La túnica santa de lino se vestirá, y sobre su carne tendrá pañetes de lino, y ceñiráse el cinto de lino; y con la mitra de lino se cubrirá: son las santas vestiduras: con ellas, después de lavar su carne con agua, se ha de vestir.” Cuando termina la expiación dentro, se desnuda “las vestimentas de lino, que había vestido para entrar en el santuario”, las deja allí, se lava, se pone sus vestidos y sale (Levítico 16:23–24). Muchos lectores ven en esto una figura del Hijo, que “se anonadó á sí mismo, tomando forma de siervo” (Filipenses 2:7) para hacer la obra de la expiación, y después fue ensalzado (Filipenses 2:9).",
+   "leadsToChrist": "El sumo sacerdote tenía que lavarse y vestirse de ropas santas para presentarse ante Dios por el pueblo. Cristo no necesita tal lavamiento: “tal pontífice nos convenía: santo, inocente, limpio, apartado de los pecadores, y hecho más sublime que los cielos” (Hebreos 7:26).",
+   "otNote": "La túnica santa de lino se vestirá, y sobre su carne tendrá pañetes de lino, y ceñiráse el cinto de lino; y con la mitra de lino se cubrirá: son las santas vestiduras.",
+   "ntNote": "Sin embargo, se anonadó á sí mismo, tomando forma de siervo, hecho semejante á los hombres.",
+   "confidenceNote": "Ningún texto del Nuevo Testamento habla de las vestiduras de lino de Aarón, y los lectores difieren sobre su significado: humildad, el vestido de un siervo, o sencilla pureza delante de Dios. La figura de humillación y exaltación encaja con Filipenses 2, pero se toma del patrón del capítulo, no de una cita, así que es Sugerente. No se presenta como un tipo.",
+   "notes": [
+    "Hombres vestidos de lino aparecen como siervos de Dios en Ezequiel 9:2 y Daniel 10:5, y en Apocalipsis 19:8 el lino fino son las justificaciones de los santos. Estos textos muestran por qué el significado del lino se lee de más de una manera."
+   ],
+   "quotes": [
+    "“La túnica santa de lino se vestirá, y sobre su carne tendrá pañetes de lino, y ceñiráse el cinto de lino; y con la mitra de lino se cubrirá: son las santas vestiduras: con ellas, después de lavar su carne con agua, se ha de vestir.”",
+    "“Después vendrá Aarón al tabernáculo del testimonio, y se desnudará las vestimentas de lino, que había vestido para entrar en el santuario, y pondrálas allí.”",
+    "“Sin embargo, se anonadó á sí mismo, tomando forma de siervo, hecho semejante á los hombres.”"
+   ]
+  },
+  "cloud-of-incense-over-the-mercy-seat": {
+   "title": "Una nube de perfume cubre la cubierta “y no morirá”, y Cristo vive “siempre para interceder”",
+   "mapLabel": "Perfume sobre la cubierta",
+   "summary": "Antes de llevar sangre adentro, Aarón llena el Lugar Santísimo de perfume: “tomará el incensario lleno de brasas de fuego, del altar de delante de Jehová, y sus puños llenos del perfume aromático molido, y meterálo del velo adentro: y pondrá el perfume sobre el fuego delante de Jehová, y la nube del perfume cubrirá la cubierta que está sobre el testimonio, y no morirá.” En otros lugares la Escritura une el perfume con la oración: “Sea enderezada mi oración delante de ti como un perfume” (Salmo 141:2), y en el Apocalipsis “el humo del incienso subió… delante de Dios, con las oraciones de los santos.” El sumo sacerdote solo podía estar en la presencia de Dios bajo la nube del perfume; los creyentes se allegan a Dios por Cristo, que vive “siempre para interceder por ellos.”",
+   "leadsToChrist": "La nube del perfume guardaba con vida al sumo sacerdote en la presencia de Dios. La posición del creyente descansa en un Sacerdote vivo: “viviendo siempre para interceder por ellos” (Hebreos 7:25).",
+   "otNote": "Y la nube del perfume cubrirá la cubierta que está sobre el testimonio, y no morirá.",
+   "ntNote": "Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos.",
+   "confidenceNote": "Ningún autor del Nuevo Testamento une el perfume de Levítico 16:12–13 con la intercesión de Cristo. Apocalipsis 8:3–4 muestra a un ángel ofreciendo incienso con las oraciones de los santos, no a Cristo, y el Salmo 141:2 compara la oración con el perfume. La línea del perfume a la intercesión es una lectura justa de cómo la Escritura usa el perfume, pero no la traza un texto del Nuevo Testamento, así que es Sugerente.",
+   "notes": [
+    "La Confesión de 1689 enseña que Cristo aplica la redención a todos aquellos para quienes la obtuvo, intercediendo por ellos (LBCF 8.8)."
+   ],
+   "quotes": [
+    "“Y pondrá el perfume sobre el fuego delante de Jehová, y la nube del perfume cubrirá la cubierta que está sobre el testimonio, y no morirá.”",
+    "“Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos.”",
+    "“Y el humo del incienso subió de la mano del ángel delante de Dios, con las oraciones de los santos.”"
+   ]
+  },
+  "holy-place-cleansed-heavenly-things-purified": {
+   "title": "Expiación por el santuario mismo, y “las mismas cosas celestiales” purificadas con mejores sacrificios",
+   "mapLabel": "El santuario purificado",
+   "summary": "La sangre del día de la expiación no solo limpia al pueblo, sino también el lugar donde Dios habita en medio de ellos: “Y limpiará el santuario, de las inmundicias de los hijos de Israel, y de sus rebeliones, y de todos sus pecados: de la misma manera hará también al tabernáculo del testimonio, el cual reside entre ellos en medio de sus inmundicias.” Luego, en el altar, “esparcirá sobre él de la sangre con su dedo siete veces, y lo limpiará, y lo santificará de las inmundicias de los hijos de Israel.” Un Dios santo que habitaba en medio de un pueblo inmundo necesitaba un lugar de encuentro purificado. Hebreos dice: “Fué, pues, necesario que las figuras de las cosas celestiales fuesen purificadas con estas cosas; empero las mismas cosas celestiales con mejores sacrificios que éstos.”",
+   "otNote": "Y limpiará el santuario, de las inmundicias de los hijos de Israel, y de sus rebeliones, y de todos sus pecados.",
+   "ntNote": "Fué, pues, necesario que las figuras de las cosas celestiales fuesen purificadas con estas cosas; empero las mismas cosas celestiales con mejores sacrificios que éstos.",
+   "confidenceNote": "Hebreos 9:23 habla de las figuras terrenales purificadas con estas cosas. Los versículos anteriores (Hebreos 9:18–22) recuerdan la aspersión al comienzo del pacto (Éxodo 24) y la del tabernáculo y sus vasos, y Hebreos 9:25 vuelve a la entrada anual, así que la purificación de Levítico 16:16–19 está claramente a la vista, pero no se cita. Es una lectura Fuerte.",
+   "notes": [
+    "Los intérpretes difieren sobre qué significa que las cosas celestiales sean purificadas. Muchos lectores reformados entienden que la sangre de Cristo abre la presencia de Dios a los pecadores sin contaminarla, no que el cielo mismo fuera inmundo."
+   ],
+   "quotes": [
+    "“Y limpiará el santuario, de las inmundicias de los hijos de Israel, y de sus rebeliones, y de todos sus pecados: de la misma manera hará también al tabernáculo del testimonio, el cual reside entre ellos en medio de sus inmundicias.”",
+    "“Y esparcirá sobre él de la sangre con su dedo siete veces, y lo limpiará, y lo santificará de las inmundicias de los hijos de Israel.”",
+    "“Fué, pues, necesario que las figuras de las cosas celestiales fuesen purificadas con estas cosas; empero las mismas cosas celestiales con mejores sacrificios que éstos.”"
+   ]
+  },
+  "two-goats-one-sin-offering": {
+   "title": "Dos machos cabríos para una sola expiación: uno degollado para Jehová, otro enviado vivo, y el único sacrificio de Cristo",
+   "mapLabel": "Dos machos cabríos, una ofrenda",
+   "summary": "Aarón toma de la congregación “dos machos de cabrío para expiación” y echa suertes sobre ellos, “la una suerte por Jehová, y la otra suerte por Azazel.” El macho cabrío de Jehová es degollado, y su sangre se lleva del velo adentro, y la esparce “sobre la cubierta y delante de la cubierta.” El otro se presenta “vivo delante de Jehová, para hacer la reconciliación sobre él, para enviarlo á Azazel al desierto” (Levítico 16:10). Los dos juntos forman una sola ofrenda y muestran la expiación desde dos lados: el castigo del pecado cumplido en la muerte delante de Dios, y el pecado mismo llevado lejos del pueblo. Ambos se encuentran en Cristo, “al cual Dios ha propuesto en propiciación por la fe en su sangre” (Romanos 3:25), “el Cordero de Dios, que quita el pecado del mundo” (Juan 1:29).",
+   "otNote": "Y de la congregación de los hijos de Israel tomará dos machos de cabrío para expiación, y un carnero para holocausto.",
+   "ntNote": "Al cual Dios ha propuesto en propiciación por la fe en su sangre.",
+   "confidenceNote": "Hebreos 9:12–13 y 10:4 hablan de la sangre de los machos cabríos de este día, y Romanos 3:25 usa la palabra griega que el Antiguo Testamento griego y Hebreos 9:5 usan para la cubierta del arca. Ningún autor del Nuevo Testamento explica el par de machos cabríos, así que leerlos como dos lados de una sola expiación es una lectura Fuerte, no Explícita. La cubierta misma ya está en el mapa en la entrada de la cubierta y la propiciación.",
+   "notes": [
+    "También en la purificación del leproso hay dos animales para un solo rito: una avecilla es muerta y la otra soltada (Levítico 14:4–7, en la entrada de las dos avecillas).",
+    "La Confesión de 1689 enseña que Cristo, por el sacrificio de sí mismo en la sangre de su cruz, sufriendo en lugar de ellos la pena que les correspondía, hizo una satisfacción propia, real y plena a la justicia de Dios por todos los que son justificados (LBCF 11.3)."
+   ],
+   "quotes": [
+    "“Y echará suertes Aarón sobre los dos machos de cabrío; la una suerte por Jehová, y la otra suerte por Azazel.”",
+    "“Después degollará en expiación el macho cabrío, que era del pueblo, y meterá la sangre de él del velo adentro; y hará de su sangre como hizo de la sangre del becerro, y esparcirá sobre la cubierta y delante de la cubierta.”",
+    "“Al cual Dios ha propuesto en propiciación por la fe en su sangre.”",
+    "“Y él es la propiciación por nuestros pecados: y no solamente por los nuestros, sino también por los de todo el mundo.”"
+   ]
+  },
+  "scapegoat-bears-iniquities-away": {
+   "title": "El macho cabrío vivo “llevará sobre sí todas las iniquidades de ellos á tierra inhabitada”, y Jehová “cargó en él el pecado de todos nosotros”",
+   "mapLabel": "El macho cabrío lleva los pecados",
+   "summary": "“Y pondrá Aarón ambas manos suyas sobre la cabeza del macho cabrío vivo, y confesará sobre él todas las iniquidades de los hijos de Israel, y todas sus rebeliones, y todos sus pecados, poniéndolos así sobre la cabeza del macho cabrío, y lo enviará al desierto por mano de un hombre destinado para esto. Y aquel macho cabrío llevará sobre sí todas las iniquidades de ellos á tierra inhabitada.” Isaías usa el mismo lenguaje del Siervo: “Jehová cargó en él el pecado de todos nosotros”, y “él llevará las iniquidades de ellos.” Cristo “fué ofrecido una vez para agotar los pecados de muchos” (Hebreos 9:28), y lo que él lleva, lo quita: “Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones” (Salmo 103:12).",
+   "otNote": "Y aquel macho cabrío llevará sobre sí todas las iniquidades de ellos á tierra inhabitada: y dejará ir el macho cabrío por el desierto.",
+   "ntNote": "Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.",
+   "confidenceNote": "Ningún autor del Nuevo Testamento nombra al macho cabrío de Azazel. Levítico 16:22 e Isaías 53:11–12 comparten el lenguaje de llevar la iniquidad, y Hebreos 9:28 y 1 Pedro 2:24 aplican a Cristo el llevar el pecado, en un capítulo enmarcado por el día de la expiación (Hebreos 9:25). El quitar de Juan 1:29 encaja con el macho cabrío, aunque Juan puede tener a la vista Isaías 53 o el cordero de la Pascua. Es una lectura Fuerte.",
+   "notes": [
+    "El significado de Azazel (Levítico 16:8, 10, 26) es incierto. Se ha leído como el nombre de un lugar remoto, como el nombre de un demonio del desierto, o, en la tradición más antigua detrás de la palabra chivo expiatorio, como el macho cabrío que se va. En cualquier lectura el macho cabrío no es una ofrenda a Azazel: se presenta vivo delante de Jehová (16:10), y solo el macho cabrío de Jehová es degollado como expiación. Lo que el texto enseña es la remoción: los pecados se van lejos del campamento y no vuelven.",
+    "La Confesión de 1689 enseña que el Señor Jesús sufrió el castigo que nos correspondía, el que nosotros debíamos haber llevado y padecido, siendo hecho pecado y maldición por nosotros (LBCF 8.4)."
+   ],
+   "quotes": [
+    "“Y pondrá Aarón ambas manos suyas sobre la cabeza del macho cabrío vivo, y confesará sobre él todas las iniquidades de los hijos de Israel, y todas sus rebeliones, y todos sus pecados, poniéndolos así sobre la cabeza del macho cabrío, y lo enviará al desierto por mano de un hombre destinado para esto.”",
+    "“Y aquel macho cabrío llevará sobre sí todas las iniquidades de ellos á tierra inhabitada: y dejará ir el macho cabrío por el desierto.”",
+    "“Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino: mas Jehová cargó en él el pecado de todos nosotros.”",
+    "“Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones.”"
+   ]
+  },
+  "no-one-in-the-tent-while-he-makes-atonement": {
+   "title": "“Ningún hombre estará en el tabernáculo” mientras el sumo sacerdote hace la reconciliación, y Cristo, dejado solo, hizo la purgación de los pecados",
+   "mapLabel": "Solo en el tabernáculo",
+   "summary": "“Y ningún hombre estará en el tabernáculo del testimonio cuando él entrare á hacer la reconciliación en el santuario, hasta que él salga, y haya hecho la reconciliación por sí, y por su casa, y por toda la congregación de Israel.” El pueblo al que el sumo sacerdote representaba no podía ayudarle; la obra de adentro era solo suya. En la cruz también Jesús fue dejado solo: “dejándole todos sus discípulos, huyeron” (Marcos 14:50). Hebreos dice del Hijo que, “habiendo hecho la purgación de nuestros pecados”, “se sentó á la diestra de la Majestad en las alturas.” La salvación de su pueblo descansa en lo que él hizo, sin parte de ellos.",
+   "leadsToChrist": "La obra de la expiación no necesitó ayudante ni necesita añadidura: “Porque con una sola ofrenda hizo perfectos para siempre á los santificados” (Hebreos 10:14).",
+   "otNote": "Y ningún hombre estará en el tabernáculo del testimonio cuando él entrare á hacer la reconciliación en el santuario, hasta que él salga.",
+   "ntNote": "Habiendo hecho la purgación de nuestros pecados por sí mismo, se sentó á la diestra de la Majestad en las alturas.",
+   "confidenceNote": "Ningún texto del Nuevo Testamento cita Levítico 16:17. La figura de una obra hecha a solas encaja con los Evangelios y Hebreos, pero se toma de la escena, así que es Sugerente. Isaías 63:3, “He pisado yo solo el lagar”, se une a menudo con este pasaje, pero describe juicio sobre las naciones, no expiación, así que no se usa como apoyo. La Reina-Valera lee en Hebreos 1:3 “por sí mismo”, de una variante textual que la ESV en inglés no sigue; no se apoya el argumento en esas palabras.",
+   "notes": [
+    "Aarón todavía tenía que hacer la reconciliación por sí y por su casa (16:17). Cristo no necesitaba ninguna por sí mismo (Hebreos 7:26–27)."
+   ],
+   "quotes": [
+    "“Y ningún hombre estará en el tabernáculo del testimonio cuando él entrare á hacer la reconciliación en el santuario, hasta que él salga, y haya hecho la reconciliación por sí, y por su casa, y por toda la congregación de Israel.”",
+    "“Entonces dejándole todos sus discípulos, huyeron.”",
+    "“El cual siendo el resplandor de su gloria, y la misma imagen de su sustancia, y sustentando todas las cosas con la palabra de su potencia, habiendo hecho la purgación de nuestros pecados por sí mismo, se sentó á la diestra de la Majestad en las alturas.”"
+   ]
+  },
+  "day-of-atonement-bodies-burned-outside-the-camp": {
+   "title": "El becerro y el macho cabrío cuya sangre entró en el santuario son quemados fuera del real, y Jesús “padeció fuera de la puerta”",
+   "mapLabel": "Fuera del real (día de la expiación)",
+   "summary": "Cuando termina la expiación adentro, los cuerpos de las dos ofrendas por el pecado son sacados: “Y sacará fuera del real el becerro del pecado, y el macho cabrío de la culpa, la sangre de los cuales fué metida para hacer la expiación en el santuario; y quemarán en el fuego sus pellejos, y sus carnes, y su estiércol.” La sangre entró en el lugar más cercano a Dios; los cuerpos fueron al lugar de los inmundos. Hebreos nombra esta regla: “Porque los cuerpos de aquellos animales, la sangre de los cuales es metida por el pecado en el santuario por el pontífice, son quemados fuera del real. Por lo cual también Jesús, para santificar al pueblo por su propia sangre, padeció fuera de la puerta. Salgamos pues á él fuera del real, llevando su vituperio.”",
+   "otNote": "Y sacará fuera del real el becerro del pecado, y el macho cabrío de la culpa, la sangre de los cuales fué metida para hacer la expiación en el santuario.",
+   "ntNote": "Porque los cuerpos de aquellos animales, la sangre de los cuales es metida por el pecado en el santuario por el pontífice, son quemados fuera del real.",
+   "confidenceNote": "Hebreos 13:11 habla de animales cuya sangre es metida en el santuario por el pontífice, lo que encaja más de cerca con Levítico 16:27, el único día en que el sumo sacerdote mismo llevaba la sangre al Lugar Santísimo, y pone a Jesús padeciendo fuera de la puerta a su lado. La misma regla para las ofrendas por el pecado ordinarias ya está en el mapa en la entrada de Levítico 4; esta entrada es el caso del día de la expiación.",
+   "notes": [
+    "Juan cuenta que Jesús, llevando su cruz, salió al lugar que se dice de la Calavera (Juan 19:17), fuera de la ciudad."
+   ],
+   "quotes": [
+    "“Y sacará fuera del real el becerro del pecado, y el macho cabrío de la culpa, la sangre de los cuales fué metida para hacer la expiación en el santuario; y quemarán en el fuego sus pellejos, y sus carnes, y su estiércol.”",
+    "“Porque los cuerpos de aquellos animales, la sangre de los cuales es metida por el pecado en el santuario por el pontífice, son quemados fuera del real.”",
+    "“Salgamos pues á él fuera del real, llevando su vituperio.”"
+   ]
+  },
+  "year-by-year-a-reminder-of-sins": {
+   "title": "“Una vez en el año… estatuto perpetuo”, y los sacrificios en que “cada año se hace conmemoración de los pecados” hasta la única ofrenda de Cristo",
+   "mapLabel": "Cada año, y luego una vez para siempre",
+   "summary": "El día de la expiación nunca fue para hacerse una sola vez: “esto tendréis por estatuto perpetuo: En el mes séptimo, á los diez del mes” el pueblo lo guardaría, “para expiar á los hijos de Israel de todos sus pecados una vez en el año.” Hebreos saca la lección de la repetición anual: la ley “nunca puede, por los mismos sacrificios que ofrecen continuamente cada año, hacer perfectos á los que se allegan.” “Empero en estos sacrificios cada año se hace conmemoración de los pecados. Porque la sangre de los toros y de los machos cabríos no puede quitar los pecados.” La ofrenda de Cristo no se repite: “habiendo ofrecido por los pecados un solo sacrificio para siempre, está sentado á la diestra de Dios”, porque “con una sola ofrenda hizo perfectos para siempre á los santificados.”",
+   "otNote": "Y esto tendréis por estatuto perpetuo, para expiar á los hijos de Israel de todos sus pecados una vez en el año.",
+   "ntNote": "Empero en estos sacrificios cada año se hace conmemoración de los pecados.",
+   "confidenceNote": "Hebreos 10:1–3 habla de los mismos sacrificios ofrecidos cada año y de una conmemoración de los pecados cada año, y Hebreos 9:7 y 9:25 ya han nombrado el sacrificio anual como la entrada del sumo sacerdote en el día de la expiación. Un autor del Nuevo Testamento establece el vínculo, así que es Explícito. Los corderos diarios de Éxodo 29, que Hebreos 10:11 pone junto al servicio diario de los sacerdotes, están en el mapa por separado.",
+   "notes": [
+    "Hebreos 9:26 añade que si la ofrenda de Cristo fuera como la anual, fuera necesario que hubiera padecido muchas veces desde el principio del mundo: mas ahora una vez en la consumación de los siglos, para deshacimiento del pecado se presentó por el sacrificio de sí mismo.",
+    "La Confesión de 1689 enseña que las leyes ceremoniales prefiguraban a Cristo, sus gracias, acciones, sufrimientos y beneficios, y fueron dadas solo hasta el tiempo de la reforma (LBCF 19.3, que cita Hebreos 10:1)."
+   ],
+   "quotes": [
+    "“Y esto tendréis por estatuto perpetuo, para expiar á los hijos de Israel de todos sus pecados una vez en el año.”",
+    "“Empero en estos sacrificios cada año se hace conmemoración de los pecados.”",
+    "“Porque la sangre de los toros y de los machos cabríos no puede quitar los pecados.”",
+    "“Porque con una sola ofrenda hizo perfectos para siempre á los santificados.”"
+   ]
+  },
+  "sabbath-of-solemn-rest-afflict-yourselves": {
+   "title": "“Sábado de reposo es para vosotros, y afligiréis vuestras almas”, y el reposo en una expiación terminada",
+   "mapLabel": "Humillados y en reposo",
+   "summary": "El día de la expiación unía la humillación con el reposo: “En el mes séptimo, á los diez del mes, afligiréis vuestras almas, y ninguna obra haréis, ni el natural ni el extranjero que peregrina entre vosotros. Porque en este día se os reconciliará para limpiaros; y seréis limpios de todos vuestros pecados delante de Jehová. Sábado de reposo es para vosotros, y afligiréis vuestras almas.” El pueblo no trabajaba para hacer la expiación; se humillaba y reposaba mientras el sumo sacerdote la hacía por ellos. Así el evangelio llama a los pecadores a volverse del pecado con tristeza según Dios y a reposar en lo que Cristo ha hecho: “queda un reposo para el pueblo de Dios. Porque el que ha entrado en su reposo, también él ha reposado de sus obras, como Dios de las suyas.”",
+   "leadsToChrist": "El pueblo reposaba mientras otro hacía la expiación por ellos. Jesús llama: “Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar” (Mateo 11:28).",
+   "otNote": "Sábado de reposo es para vosotros, y afligiréis vuestras almas, por estatuto perpetuo.",
+   "ntNote": "Porque el que ha entrado en su reposo, también él ha reposado de sus obras, como Dios de las suyas.",
+   "confidenceNote": "Hebreos 4 construye su reposo sabático a partir de Génesis 2 y el Salmo 95, no de Levítico 16, y Hechos 27:9 menciona el ayuno solo como una fecha del año. Unir la humillación y el reposo de este día con el arrepentimiento y el reposo en Cristo es una aplicación apropiada, no una cita, así que es Sugerente.",
+   "notes": [
+    "Afligir el alma se entendía como ayunar y humillarse (Salmo 35:13, afligí con ayuno mi alma), y por eso Lucas puede llamar a este día simplemente el ayuno (Hechos 27:9).",
+    "El reposo mandado era para el natural y el extranjero que peregrinaba entre ellos (16:29): el forastero que vivía en Israel participaba del día de la expiación."
+   ],
+   "quotes": [
+    "“Porque en este día se os reconciliará para limpiaros; y seréis limpios de todos vuestros pecados delante de Jehová.”",
+    "“Sábado de reposo es para vosotros, y afligiréis vuestras almas, por estatuto perpetuo.”",
+    "“Porque el que ha entrado en su reposo, también él ha reposado de sus obras, como Dios de las suyas.”"
+   ]
+  },
+  "high-priest-comes-out-christ-appears-a-second-time": {
+   "title": "El sumo sacerdote sale del santuario hacia el pueblo que espera, y Cristo “la segunda vez… será visto de los que le esperan para salud”",
+   "mapLabel": "Él saldrá otra vez",
+   "summary": "Mientras Aarón estaba del velo adentro, el pueblo esperaba afuera; él hacía la reconciliación “hasta que él salga” (Levítico 16:17). Entonces “lavará luego su carne con agua en el lugar del santuario, y después de ponerse sus vestidos saldrá, y hará su holocausto, y el holocausto del pueblo, y hará la reconciliación por sí y por el pueblo.” Hebreos, justo después de nombrar al sumo sacerdote que entra en el santuario cada año, habla de Cristo en tres pasos: “una vez en la consumación de los siglos, para deshacimiento del pecado se presentó por el sacrificio de sí mismo”; entró “en el mismo cielo para presentarse ahora por nosotros en la presencia de Dios”; y “Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.”",
+   "otNote": "Lavará luego su carne con agua en el lugar del santuario, y después de ponerse sus vestidos saldrá, y hará su holocausto, y el holocausto del pueblo, y hará la reconciliación por sí y por el pueblo.",
+   "ntNote": "Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.",
+   "confidenceNote": "Hebreos 9:24–28 está enmarcado por el día de la expiación (la entrada anual en 9:25), y su orden de ofrenda, entrada en la presencia de Dios y nueva aparición sigue el orden de ese día. Hebreos no menciona que el sumo sacerdote salga, así que el vínculo es una lectura Fuerte, no Explícita.",
+   "notes": [
+    "La Confesión de 1689 confiesa que Cristo subió al cielo, y allí está sentado a la diestra de su Padre intercediendo, y volverá para juzgar a los hombres y a los ángeles al fin del mundo (LBCF 8.4)."
+   ],
+   "quotes": [
+    "“Lavará luego su carne con agua en el lugar del santuario, y después de ponerse sus vestidos saldrá, y hará su holocausto, y el holocausto del pueblo, y hará la reconciliación por sí y por el pueblo.”",
+    "“Porque no entró Cristo en el santuario hecho de mano, figura del verdadero, sino en el mismo cielo para presentarse ahora por nosotros en la presencia de Dios.”",
+    "“Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.”"
+   ]
   }
  },
  "_src": {
-  "about": "ddac5287ee",
+  "about": "004ce36aa7",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "941489cf58",
+  "structure": "b9dbb32b1b",
   "patterns": {
    "word-creation": "579f8f44b3",
    "light-darkness": "8a501f1e17",
@@ -5043,7 +5253,19 @@
    "leper-outside-the-camp-touched": "10f24aba7f",
    "show-yourself-to-the-priest": "dd91ac8a57",
    "two-birds-one-killed-one-set-free": "527e093737",
-   "woman-with-discharge-touches-his-garment": "60f5466a0d"
+   "woman-with-discharge-touches-his-garment": "60f5466a0d",
+   "high-priest-enters-once-a-year-with-blood": "3b7b45d68d",
+   "way-into-the-holy-places-not-yet-opened": "439a4c8fb7",
+   "linen-garments-of-the-high-priest": "8cc01f7ba5",
+   "cloud-of-incense-over-the-mercy-seat": "58c0382ec2",
+   "holy-place-cleansed-heavenly-things-purified": "8d07024425",
+   "two-goats-one-sin-offering": "ae2b7d94d6",
+   "scapegoat-bears-iniquities-away": "2a25d16b0f",
+   "no-one-in-the-tent-while-he-makes-atonement": "5ef1f884b8",
+   "day-of-atonement-bodies-burned-outside-the-camp": "9ca5b11965",
+   "year-by-year-a-reminder-of-sins": "c65322bdaa",
+   "sabbath-of-solemn-rest-afflict-yourselves": "06f02e392b",
+   "high-priest-comes-out-christ-appears-a-second-time": "590108580e"
   }
  }
 }

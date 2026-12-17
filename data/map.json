@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "December 16, 2026",
+  "asOf": "December 17, 2026",
   "asOfNote": "",
-  "coverage": "Genesis 1–50; Exodus 1–40; Leviticus 1–15",
+  "coverage": "Genesis 1–50; Exodus 1–40; Leviticus 1–16",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -133,7 +133,8 @@
     "leviticus-offerings": "The offerings: burnt, grain, peace & sin (Lev 1–4)",
     "leviticus-guilt-thanksgiving": "The confession, the guilt offering & the thanksgiving (Lev 5–7)",
     "leviticus-ordination-glory": "The priests ordained, the glory appears & Nadab and Abihu (Lev 8–10)",
-    "leviticus-clean-unclean": "Clean and unclean: food, skin disease & discharges (Lev 11–15)"
+    "leviticus-clean-unclean": "Clean and unclean: food, skin disease & discharges (Lev 11–15)",
+    "leviticus-atonement": "The Day of Atonement (Lev 16)"
   },
   "confidence": {
     "explicit": {
@@ -8508,7 +8509,7 @@
       "id": "aaron-offers-for-himself-and-the-people",
       "title": "Aaron offers the sin offering for himself and then for the people, and Christ, who “has no need… to offer sacrifices… first for his own sins”",
       "summary": "On the eighth day, when the priests begin their service, Moses tells Aaron, “Draw near to the altar and offer your sin offering and your burnt offering and make atonement for yourself and for the people, and bring the offering of the people and make atonement for them, as the Lord has commanded.” So “Aaron drew near to the altar and killed the calf of the sin offering, which was for himself,” and then presented the people’s offering. Hebrews says of every high priest, “he is obligated to offer sacrifice for his own sins just as he does for those of the people,” but of Christ: “He has no need, like those high priests, to offer sacrifices daily, first for his own sins and then for those of the people, since he did this once for all when he offered up himself.”",
-      "otRefs": "Lev 9:2, 7–8, 15; 16:6",
+      "otRefs": "Lev 9:2, 7–8, 15; 16:6, 11",
       "otNote": "Draw near to the altar and offer your sin offering and your burnt offering and make atonement for yourself and for the people, and bring the offering of the people and make atonement for them, as the Lord has commanded.",
       "ntRefs": "Heb 5:1–3; Heb 7:26–28; Heb 9:7",
       "ntNote": "He has no need, like those high priests, to offer sacrifices daily, first for his own sins and then for those of the people, since he did this once for all when he offered up himself.",
@@ -8872,6 +8873,478 @@
         {
           "text": "And he said to her, “Daughter, your faith has made you well; go in peace, and be healed of your disease.”",
           "cite": "Mark 5:34"
+        }
+      ]
+    },
+    {
+      "id": "high-priest-enters-once-a-year-with-blood",
+      "title": "The high priest enters the Most Holy Place once a year with blood, and Christ “entered once for all into the holy places… by means of his own blood”",
+      "summary": "On the Day of Atonement Aaron passes the veil, but only on God’s terms: “in this way Aaron shall come into the Holy Place: with a bull from the herd for a sin offering and a ram for a burnt offering,” and inside he sprinkles the blood of the bull and of the people’s goat on the mercy seat (Leviticus 16:3, 14–15). “And this shall be a statute forever for you, that atonement may be made for the people of Israel once in the year because of all their sins.” Hebrews describes this very day: “into the second only the high priest goes, and he but once a year, and not without taking blood, which he offers for himself and for the unintentional sins of the people.” Then it sets Christ beside it: “he entered once for all into the holy places, not by means of the blood of goats and calves but by means of his own blood, thus securing an eternal redemption.”",
+      "otRefs": "Lev 16:2–3, 14–15, 34",
+      "otNote": "And this shall be a statute forever for you, that atonement may be made for the people of Israel once in the year because of all their sins.",
+      "ntRefs": "Heb 9:7, 11–12, 24–26",
+      "ntNote": "He entered once for all into the holy places, not by means of the blood of goats and calves but by means of his own blood, thus securing an eternal redemption.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 9:7 describes the Day of Atonement of Leviticus 16 (the high priest alone, once a year, not without blood, for himself and for the people), and Hebrews 9:11–12 and 9:24–26 set Christ’s entry by his own blood beside it. An NT author makes this link directly, so this is Explicit. Aaron’s offering for himself is already mapped at “Aaron offers the sin offering for himself and then for the people”; this entry is the yearly entry itself.",
+      "threads": [
+        "priest-king",
+        "sacrifice"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 377,
+      "mapLabel": "Once a year, not without blood",
+      "otShort": "Lev 16:2, 34",
+      "ntShort": "Heb 9:7, 12",
+      "notes": [
+        "Hebrews 9:24 says where Christ went: “not into holy places made with hands, which are copies of the true things, but into heaven itself, now to appear in the presence of God on our behalf.”",
+        "The 1689 Confession teaches that the Lord Jesus, by his perfect obedience and the sacrifice of himself, once offered up to God through the eternal Spirit, fully satisfied the justice of God (LBCF 8.5)."
+      ],
+      "quotes": [
+        {
+          "text": "And this shall be a statute forever for you, that atonement may be made for the people of Israel once in the year because of all their sins.",
+          "cite": "Leviticus 16:34"
+        },
+        {
+          "text": "but into the second only the high priest goes, and he but once a year, and not without taking blood, which he offers for himself and for the unintentional sins of the people.",
+          "cite": "Hebrews 9:7"
+        },
+        {
+          "text": "he entered once for all into the holy places, not by means of the blood of goats and calves but by means of his own blood, thus securing an eternal redemption.",
+          "cite": "Hebrews 9:12"
+        }
+      ]
+    },
+    {
+      "id": "way-into-the-holy-places-not-yet-opened",
+      "title": "“Not to come at any time… inside the veil,” and the new and living way Jesus opened through the curtain",
+      "summary": "The chapter opens “after the death of the two sons of Aaron, when they drew near before the LORD and died,” with a warning: “Tell Aaron your brother not to come at any time into the Holy Place inside the veil, before the mercy seat that is on the ark, so that he may not die.” One man, on one day, with blood, could pass the veil; no one else could follow him (Leviticus 16:17). Hebrews reads the restriction as a lesson from God: “By this the Holy Spirit indicates that the way into the holy places is not yet opened as long as the first section is still standing.” Now all who belong to Christ are called in: “since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh… let us draw near with a true heart in full assurance of faith.”",
+      "otRefs": "Lev 16:1–2, 17",
+      "otNote": "Tell Aaron your brother not to come at any time into the Holy Place inside the veil, before the mercy seat that is on the ark, so that he may not die.",
+      "ntRefs": "Heb 9:8; 10:19–22; Matt 27:51",
+      "ntNote": "Since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 9:8 interprets the Day of Atonement rule just described in 9:7 (only the high priest, only once a year) as the Holy Spirit showing that the way in was not yet open, and Hebrews 10:19–22 announces that the way is now open by Jesus’ blood. That is an NT author making the link, so this is Explicit. The veil itself and its tearing are mapped at “Cherubim, the veil, and access”; this entry adds the Day of Atonement rule that Hebrews interprets.",
+      "threads": [
+        "eden"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 378,
+      "mapLabel": "The way in now opened",
+      "otShort": "Lev 16:2",
+      "ntShort": "Heb 9:8; 10:19–20",
+      "notes": [
+        "At Jesus’ death “the curtain of the temple was torn in two, from top to bottom” (Matthew 27:51). Hebrews 6:19–20 speaks of a hope “that enters into the inner place behind the curtain, where Jesus has gone as a forerunner on our behalf.”",
+        "The 1689 Confession teaches that before the incarnation the benefit of Christ’s redemption was given to the elect in every age through the promises, types, and sacrifices in which he was revealed (LBCF 8.6). Believing Israelites who stood outside the veil were saved by the same Christ whom we now approach openly."
+      ],
+      "quotes": [
+        {
+          "text": "and the LORD said to Moses, “Tell Aaron your brother not to come at any time into the Holy Place inside the veil, before the mercy seat that is on the ark, so that he may not die. For I will appear in the cloud over the mercy seat.",
+          "cite": "Leviticus 16:2"
+        },
+        {
+          "text": "By this the Holy Spirit indicates that the way into the holy places is not yet opened as long as the first section is still standing",
+          "cite": "Hebrews 9:8"
+        },
+        {
+          "text": "Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh,",
+          "cite": "Hebrews 10:19–20"
+        }
+      ]
+    },
+    {
+      "id": "linen-garments-of-the-high-priest",
+      "title": "Aaron lays aside his garments of glory for plain linen to make atonement, a picture of the Son who “emptied himself”",
+      "summary": "On every other day the high priest wore garments made “for glory and for beauty” (Exodus 28:2). On this day he puts them off: “He shall put on the holy linen coat and shall have the linen undergarment on his body, and he shall tie the linen sash around his waist, and wear the linen turban; these are the holy garments. He shall bathe his body in water and then put them on.” When the atonement inside is finished, he takes off “the linen garments that he put on when he went into the Holy Place” and leaves them there, bathes, puts on his garments, and comes out (Leviticus 16:23–24). Many readers see in this a picture of the Son, who “emptied himself, by taking the form of a servant” (Philippians 2:7) to do the work of atonement, and was afterward exalted (Philippians 2:9).",
+      "leadsToChrist": "The high priest had to wash and put on holy garments to stand before God for the people. Christ needs no such washing: “it was indeed fitting that we should have such a high priest, holy, innocent, unstained, separated from sinners, and exalted above the heavens” (Hebrews 7:26).",
+      "otRefs": "Lev 16:4, 23–24; Exod 28:2",
+      "otNote": "He shall put on the holy linen coat and shall have the linen undergarment on his body, and he shall tie the linen sash around his waist, and wear the linen turban; these are the holy garments.",
+      "ntRefs": "Phil 2:6–9; Heb 7:26",
+      "ntNote": "But emptied himself, by taking the form of a servant, being born in the likeness of men.",
+      "confidence": "suggestive",
+      "confidenceNote": "No New Testament text speaks of Aaron’s linen garments, and readers differ on what the plain linen means: humility, the dress of a servant, or simple purity before God. The picture of humiliation and exaltation fits Philippians 2, but it is drawn from the pattern of the chapter, not from a citation, so this is Suggestive. It is not claimed as a type.",
+      "threads": [
+        "garments",
+        "priest-king"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 379,
+      "mapLabel": "Linen garments for the work",
+      "otShort": "Lev 16:4, 23",
+      "ntShort": "Phil 2:7",
+      "notes": [
+        "Men “clothed in linen” appear as God’s servants in Ezekiel 9:2 and Daniel 10:5, and in Revelation 19:8 “the fine linen is the righteous deeds of the saints.” These texts show why the meaning of the linen is read in more than one way."
+      ],
+      "quotes": [
+        {
+          "text": "He shall put on the holy linen coat and shall have the linen undergarment on his body, and he shall tie the linen sash around his waist, and wear the linen turban; these are the holy garments. He shall bathe his body in water and then put them on.",
+          "cite": "Leviticus 16:4"
+        },
+        {
+          "text": "Then Aaron shall come into the tent of meeting and shall take off the linen garments that he put on when he went into the Holy Place and shall leave them there.",
+          "cite": "Leviticus 16:23"
+        },
+        {
+          "text": "but emptied himself, by taking the form of a servant, being born in the likeness of men.",
+          "cite": "Philippians 2:7"
+        }
+      ]
+    },
+    {
+      "id": "cloud-of-incense-over-the-mercy-seat",
+      "title": "A cloud of incense covers the mercy seat “so that he does not die,” and Christ “always lives to make intercession”",
+      "summary": "Before any blood is carried inside, Aaron fills the Most Holy Place with incense: “he shall take a censer full of coals of fire from the altar before the LORD, and two handfuls of sweet incense beaten small, and he shall bring it inside the veil and put the incense on the fire before the LORD, that the cloud of the incense may cover the mercy seat that is over the testimony, so that he does not die.” Scripture elsewhere joins incense with prayer: “Let my prayer be counted as incense before you” (Psalm 141:2), and in Revelation “the smoke of the incense, with the prayers of the saints, rose before God.” The high priest could stand in God’s presence only under the cloud of incense; believers draw near to God through Christ, who “always lives to make intercession for them.”",
+      "leadsToChrist": "The cloud of incense kept the high priest alive in God’s presence. The believer’s standing rests on a living Priest: “he always lives to make intercession for them” (Hebrews 7:25).",
+      "otRefs": "Lev 16:12–13",
+      "otNote": "That the cloud of the incense may cover the mercy seat that is over the testimony, so that he does not die.",
+      "ntRefs": "Heb 7:25; Rev 8:3–4; Ps 141:2",
+      "ntNote": "Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.",
+      "confidence": "suggestive",
+      "confidenceNote": "No New Testament author ties the incense of Leviticus 16:12–13 to Christ’s intercession. Revelation 8:3–4 shows an angel offering incense with the prayers of the saints, not Christ, and Psalm 141:2 compares prayer to incense. The line from incense to intercession is a fair reading of how Scripture uses incense, but it is not drawn by a New Testament text, so this is Suggestive.",
+      "threads": [
+        "priest-king"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 380,
+      "mapLabel": "Incense over the mercy seat",
+      "otShort": "Lev 16:12–13",
+      "ntShort": "Heb 7:25",
+      "notes": [
+        "The 1689 Confession teaches that Christ applies redemption to all for whom he obtained it, “making intercession for them” (LBCF 8.8)."
+      ],
+      "quotes": [
+        {
+          "text": "and put the incense on the fire before the LORD, that the cloud of the incense may cover the mercy seat that is over the testimony, so that he does not die.",
+          "cite": "Leviticus 16:13"
+        },
+        {
+          "text": "Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.",
+          "cite": "Hebrews 7:25"
+        },
+        {
+          "text": "and the smoke of the incense, with the prayers of the saints, rose before God from the hand of the angel.",
+          "cite": "Revelation 8:4"
+        }
+      ]
+    },
+    {
+      "id": "holy-place-cleansed-heavenly-things-purified",
+      "title": "Atonement for the Holy Place itself, and “the heavenly things themselves” purified with better sacrifices",
+      "summary": "The blood of the Day of Atonement cleanses not only the people but the place where God dwells among them: “Thus he shall make atonement for the Holy Place, because of the uncleannesses of the people of Israel and because of their transgressions, all their sins. And so he shall do for the tent of meeting, which dwells with them in the midst of their uncleannesses.” Then at the altar “he shall sprinkle some of the blood on it with his finger seven times, and cleanse it and consecrate it from the uncleannesses of the people of Israel.” A holy God living among an unclean people needed a cleansed meeting place. Hebrews says, “Thus it was necessary for the copies of the heavenly things to be purified with these rites, but the heavenly things themselves with better sacrifices than these.”",
+      "otRefs": "Lev 16:16–20, 33",
+      "otNote": "Thus he shall make atonement for the Holy Place, because of the uncleannesses of the people of Israel and because of their transgressions, all their sins.",
+      "ntRefs": "Heb 9:23–24",
+      "ntNote": "Thus it was necessary for the copies of the heavenly things to be purified with these rites, but the heavenly things themselves with better sacrifices than these.",
+      "confidence": "strong",
+      "confidenceNote": "Hebrews 9:23 speaks of the earthly copies being purified “with these rites.” The verses just before (Hebrews 9:18–22) recall the sprinkling at the covenant’s beginning (Exodus 24) and of the tent and its vessels, and Hebrews 9:25 returns to the yearly entry, so the Day of Atonement cleansing of Leviticus 16:16–19 is clearly in view, but it is not quoted. This is a Strong reading.",
+      "threads": [
+        "eden",
+        "sacrifice"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 381,
+      "mapLabel": "The sanctuary cleansed",
+      "otShort": "Lev 16:16, 19",
+      "ntShort": "Heb 9:23",
+      "notes": [
+        "Interpreters differ on what it means for “the heavenly things” to be purified. Many Reformed readers take it to mean that Christ’s blood opens God’s presence to sinners without defiling it, not that heaven itself was unclean."
+      ],
+      "quotes": [
+        {
+          "text": "Thus he shall make atonement for the Holy Place, because of the uncleannesses of the people of Israel and because of their transgressions, all their sins. And so he shall do for the tent of meeting, which dwells with them in the midst of their uncleannesses.",
+          "cite": "Leviticus 16:16"
+        },
+        {
+          "text": "And he shall sprinkle some of the blood on it with his finger seven times, and cleanse it and consecrate it from the uncleannesses of the people of Israel.",
+          "cite": "Leviticus 16:19"
+        },
+        {
+          "text": "Thus it was necessary for the copies of the heavenly things to be purified with these rites, but the heavenly things themselves with better sacrifices than these.",
+          "cite": "Hebrews 9:23"
+        }
+      ]
+    },
+    {
+      "id": "two-goats-one-sin-offering",
+      "title": "Two goats for one sin offering: one slain for the LORD, one sent away alive, and the one sacrifice of Christ",
+      "summary": "Aaron takes from the congregation “two male goats for a sin offering” and casts lots over them, “one lot for the LORD and the other lot for Azazel.” The goat for the LORD is killed, and its blood is brought inside the veil, “sprinkling it over the mercy seat and in front of the mercy seat.” The other is “presented alive before the LORD to make atonement over it, that it may be sent away into the wilderness” (Leviticus 16:10). The two goats together make one offering and show atonement from two sides: sin’s penalty met in death before God, and sin itself carried away from the people. Both meet in Christ, “whom God put forward as a propitiation by his blood” (Romans 3:25), “the Lamb of God, who takes away the sin of the world!” (John 1:29).",
+      "otRefs": "Lev 16:5, 7–10, 15",
+      "otNote": "And he shall take from the congregation of the people of Israel two male goats for a sin offering, and one ram for a burnt offering.",
+      "ntRefs": "Rom 3:25; Heb 9:12–14; 1 John 2:2; John 1:29",
+      "ntNote": "Whom God put forward as a propitiation by his blood, to be received by faith.",
+      "confidence": "strong",
+      "confidenceNote": "Hebrews 9:12–13 and 10:4 speak of “the blood of goats” from this day, and Romans 3:25 uses the Greek word that the Greek Old Testament and Hebrews 9:5 use for the mercy seat. No New Testament author explains the pair of goats, so reading them as two sides of one atonement is a Strong reading, not Explicit. The mercy seat itself is mapped at “The mercy seat, and Christ put forward as a propitiation.”",
+      "threads": [
+        "sacrifice",
+        "justification"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 382,
+      "mapLabel": "Two goats, one offering",
+      "otShort": "Lev 16:5, 8",
+      "ntShort": "Rom 3:25; John 1:29",
+      "notes": [
+        "Two animals for one rite also appear at the cleansing of the leper, where one bird is killed and the other set free (Leviticus 14:4–7, mapped at “Two birds for the cleansed leper”).",
+        "The 1689 Confession teaches that Christ, by the sacrifice of himself in the blood of his cross, undergoing in their stead the penalty due to them, made a proper, real, and full satisfaction to God’s justice for all who are justified (LBCF 11.3)."
+      ],
+      "quotes": [
+        {
+          "text": "And Aaron shall cast lots over the two goats, one lot for the LORD and the other lot for Azazel.",
+          "cite": "Leviticus 16:8"
+        },
+        {
+          "text": "Then he shall kill the goat of the sin offering that is for the people and bring its blood inside the veil and do with its blood as he did with the blood of the bull, sprinkling it over the mercy seat and in front of the mercy seat.",
+          "cite": "Leviticus 16:15"
+        },
+        {
+          "text": "whom God put forward as a propitiation by his blood, to be received by faith.",
+          "cite": "Romans 3:25"
+        },
+        {
+          "text": "He is the propitiation for our sins, and not for ours only but also for the sins of the whole world.",
+          "cite": "1 John 2:2"
+        }
+      ]
+    },
+    {
+      "id": "scapegoat-bears-iniquities-away",
+      "title": "The live goat “shall bear all their iniquities on itself to a remote area,” and the LORD “has laid on him the iniquity of us all”",
+      "summary": "“Aaron shall lay both his hands on the head of the live goat, and confess over it all the iniquities of the people of Israel, and all their transgressions, all their sins. And he shall put them on the head of the goat and send it away into the wilderness by the hand of a man who is in readiness. The goat shall bear all their iniquities on itself to a remote area.” Isaiah uses the same language of the Servant: “the LORD has laid on him the iniquity of us all,” and “he shall bear their iniquities.” Christ was “offered once to bear the sins of many” (Hebrews 9:28), and what he bears he removes: “as far as the east is from the west, so far does he remove our transgressions from us” (Psalm 103:12).",
+      "otRefs": "Lev 16:10, 20–22",
+      "otNote": "The goat shall bear all their iniquities on itself to a remote area, and he shall let the goat go free in the wilderness.",
+      "ntRefs": "Isa 53:6, 11–12; Heb 9:28; 1 Pet 2:24; John 1:29; Ps 103:12",
+      "ntNote": "So Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him.",
+      "confidence": "strong",
+      "confidenceNote": "No New Testament author names the scapegoat. Leviticus 16:22 and Isaiah 53:11–12 share the language of bearing iniquity, and Hebrews 9:28 and 1 Peter 2:24 apply sin-bearing to Christ in a chapter framed by the Day of Atonement (Hebrews 9:25). John 1:29’s “takes away” fits the goat, though John may have Isaiah 53 or the Passover lamb in view. This is a Strong reading.",
+      "threads": [
+        "sacrifice",
+        "rejected-servant"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 383,
+      "mapLabel": "The goat bears sins away",
+      "otShort": "Lev 16:21–22",
+      "ntShort": "Isa 53:6; Heb 9:28",
+      "notes": [
+        "The meaning of “Azazel” (Leviticus 16:8, 10, 26) is uncertain. It has been read as the name of a remote place, as the name of a wilderness demon, or, in the older tradition behind the English word scapegoat, as the goat that departs. On any reading the goat is not an offering to Azazel: it is “presented alive before the LORD” (16:10), and only the goat for the LORD is slain as the sin offering. The point the text makes is removal: the sins go away from the camp and do not come back.",
+        "The 1689 Confession teaches that the Lord Jesus underwent the punishment due to us, which we should have borne and suffered, being made sin and a curse for us (LBCF 8.4)."
+      ],
+      "quotes": [
+        {
+          "text": "And Aaron shall lay both his hands on the head of the live goat, and confess over it all the iniquities of the people of Israel, and all their transgressions, all their sins. And he shall put them on the head of the goat and send it away into the wilderness by the hand of a man who is in readiness.",
+          "cite": "Leviticus 16:21"
+        },
+        {
+          "text": "The goat shall bear all their iniquities on itself to a remote area, and he shall let the goat go free in the wilderness.",
+          "cite": "Leviticus 16:22"
+        },
+        {
+          "text": "All we like sheep have gone astray; we have turned—every one—to his own way; and the LORD has laid on him the iniquity of us all.",
+          "cite": "Isaiah 53:6"
+        },
+        {
+          "text": "as far as the east is from the west, so far does he remove our transgressions from us.",
+          "cite": "Psalm 103:12"
+        }
+      ]
+    },
+    {
+      "id": "no-one-in-the-tent-while-he-makes-atonement",
+      "title": "“No one may be in the tent of meeting” while the high priest makes atonement, and Christ, left alone, made purification for sins",
+      "summary": "“No one may be in the tent of meeting from the time he enters to make atonement in the Holy Place until he comes out and has made atonement for himself and for his house and for all the assembly of Israel.” The people the high priest represented could not help him; the work inside was his alone. At the cross Jesus was left alone as well: “they all left him and fled” (Mark 14:50). Hebrews says of the Son that “after making purification for sins, he sat down at the right hand of the Majesty on high.” The salvation of his people rests on what he did, with no share from them.",
+      "leadsToChrist": "The work of atonement needed no helper and needs no addition: “For by a single offering he has perfected for all time those who are being sanctified” (Hebrews 10:14).",
+      "otRefs": "Lev 16:17",
+      "otNote": "No one may be in the tent of meeting from the time he enters to make atonement in the Holy Place until he comes out and has made atonement for himself and for his house and for all the assembly of Israel.",
+      "ntRefs": "Mark 14:50; Heb 1:3; Heb 10:14",
+      "ntNote": "After making purification for sins, he sat down at the right hand of the Majesty on high.",
+      "confidence": "suggestive",
+      "confidenceNote": "No New Testament text cites Leviticus 16:17. The picture of a work done alone fits the Gospels and Hebrews, but it is drawn from the scene, so this is Suggestive. Isaiah 63:3, “I have trodden the winepress alone,” is often linked here, but it describes judgment on the nations, not atonement, so it is not used as support. Older English Bibles read Hebrews 1:3 as “by himself purged our sins,” from a textual variant the ESV does not follow.",
+      "threads": [
+        "priest-king"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 384,
+      "mapLabel": "Alone in the tent",
+      "otShort": "Lev 16:17",
+      "ntShort": "Heb 1:3",
+      "notes": [
+        "Aaron still had to make atonement “for himself and for his house” (16:17). Christ needed none for himself (Hebrews 7:26–27)."
+      ],
+      "quotes": [
+        {
+          "text": "No one may be in the tent of meeting from the time he enters to make atonement in the Holy Place until he comes out and has made atonement for himself and for his house and for all the assembly of Israel.",
+          "cite": "Leviticus 16:17"
+        },
+        {
+          "text": "And they all left him and fled.",
+          "cite": "Mark 14:50"
+        },
+        {
+          "text": "He is the radiance of the glory of God and the exact imprint of his nature, and he upholds the universe by the word of his power. After making purification for sins, he sat down at the right hand of the Majesty on high,",
+          "cite": "Hebrews 1:3"
+        }
+      ]
+    },
+    {
+      "id": "day-of-atonement-bodies-burned-outside-the-camp",
+      "title": "The bull and goat whose blood went into the Holy Place are burned outside the camp, and Jesus “suffered outside the gate”",
+      "summary": "When the atonement inside is finished, the bodies of the two sin offerings are taken out: “And the bull for the sin offering and the goat for the sin offering, whose blood was brought in to make atonement in the Holy Place, shall be carried outside the camp. Their skin and their flesh and their dung shall be burned up with fire.” The blood went into the nearest place to God; the bodies went to the place of the unclean. Hebrews names this rule: “For the bodies of those animals whose blood is brought into the holy places by the high priest as a sacrifice for sin are burned outside the camp. So Jesus also suffered outside the gate in order to sanctify the people through his own blood. Therefore let us go to him outside the camp and bear the reproach he endured.”",
+      "otRefs": "Lev 16:27–28",
+      "otNote": "And the bull for the sin offering and the goat for the sin offering, whose blood was brought in to make atonement in the Holy Place, shall be carried outside the camp.",
+      "ntRefs": "Heb 13:11–13; John 19:17",
+      "ntNote": "For the bodies of those animals whose blood is brought into the holy places by the high priest as a sacrifice for sin are burned outside the camp.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 13:11 speaks of animals “whose blood is brought into the holy places by the high priest,” which fits Leviticus 16:27 most closely, the one day the high priest himself carried the blood into the Most Holy Place, and sets Jesus suffering “outside the gate” beside them. The same rule for ordinary sin offerings is already mapped at “The sin offering burned outside the camp” (Leviticus 4). The reviewer may prefer to add Leviticus 16:27 to that entry instead of keeping two.",
+      "threads": [
+        "sacrifice"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 385,
+      "mapLabel": "Outside the camp (Day of Atonement)",
+      "otShort": "Lev 16:27",
+      "ntShort": "Heb 13:11–13",
+      "notes": [
+        "John records that Jesus “went out, bearing his own cross, to the place called The Place of a Skull” (John 19:17), outside the city."
+      ],
+      "quotes": [
+        {
+          "text": "And the bull for the sin offering and the goat for the sin offering, whose blood was brought in to make atonement in the Holy Place, shall be carried outside the camp. Their skin and their flesh and their dung shall be burned up with fire.",
+          "cite": "Leviticus 16:27"
+        },
+        {
+          "text": "For the bodies of those animals whose blood is brought into the holy places by the high priest as a sacrifice for sin are burned outside the camp.",
+          "cite": "Hebrews 13:11"
+        },
+        {
+          "text": "Therefore let us go to him outside the camp and bear the reproach he endured.",
+          "cite": "Hebrews 13:13"
+        }
+      ]
+    },
+    {
+      "id": "year-by-year-a-reminder-of-sins",
+      "title": "“Once in the year… a statute forever,” and the sacrifices that were “a reminder of sins every year” until Christ’s single offering",
+      "summary": "The Day of Atonement was never meant to be done once: “it shall be a statute to you forever that in the seventh month, on the tenth day of the month” the people would gather for it, “that atonement may be made for the people of Israel once in the year because of all their sins.” Hebrews draws the lesson from the yearly repetition: the law “can never, by the same sacrifices that are continually offered every year, make perfect those who draw near.” “But in these sacrifices there is a reminder of sins every year. For it is impossible for the blood of bulls and goats to take away sins.” Christ’s offering is not repeated: “when Christ had offered for all time a single sacrifice for sins, he sat down at the right hand of God,” for “by a single offering he has perfected for all time those who are being sanctified.”",
+      "otRefs": "Lev 16:29, 34",
+      "otNote": "And this shall be a statute forever for you, that atonement may be made for the people of Israel once in the year because of all their sins.",
+      "ntRefs": "Heb 10:1–4, 10–14; Heb 9:25–26",
+      "ntNote": "But in these sacrifices there is a reminder of sins every year.",
+      "confidence": "explicit",
+      "confidenceNote": "Hebrews 10:1–3 speaks of the same sacrifices “offered every year” and a reminder of sins “every year,” and Hebrews 9:7 and 9:25 have already named the yearly sacrifice as the high priest’s entry on the Day of Atonement. An NT author makes the link, so this is Explicit. The daily lambs of Exodus 29, which Hebrews 10:11 sets beside the priests’ daily service, are mapped separately.",
+      "threads": [
+        "sacrifice"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 386,
+      "mapLabel": "Every year, then once for all",
+      "otShort": "Lev 16:34",
+      "ntShort": "Heb 10:3, 12",
+      "notes": [
+        "Hebrews 9:26 adds that if Christ’s offering were like the yearly one, “he would have had to suffer repeatedly since the foundation of the world. But as it is, he has appeared once for all at the end of the ages to put away sin by the sacrifice of himself.”",
+        "The 1689 Confession teaches that the ceremonial laws prefigured Christ, his graces, actions, sufferings, and benefits, and were appointed only until the time of reformation (LBCF 19.3, citing Hebrews 10:1)."
+      ],
+      "quotes": [
+        {
+          "text": "And this shall be a statute forever for you, that atonement may be made for the people of Israel once in the year because of all their sins.",
+          "cite": "Leviticus 16:34"
+        },
+        {
+          "text": "But in these sacrifices there is a reminder of sins every year.",
+          "cite": "Hebrews 10:3"
+        },
+        {
+          "text": "For it is impossible for the blood of bulls and goats to take away sins.",
+          "cite": "Hebrews 10:4"
+        },
+        {
+          "text": "For by a single offering he has perfected for all time those who are being sanctified.",
+          "cite": "Hebrews 10:14"
+        }
+      ]
+    },
+    {
+      "id": "sabbath-of-solemn-rest-afflict-yourselves",
+      "title": "“A Sabbath of solemn rest… you shall afflict yourselves,” and rest in a finished atonement",
+      "summary": "The Day of Atonement joined humbling with rest: “in the seventh month, on the tenth day of the month, you shall afflict yourselves and shall do no work, either the native or the stranger who sojourns among you. For on this day shall atonement be made for you to cleanse you. You shall be clean before the LORD from all your sins. It is a Sabbath of solemn rest to you, and you shall afflict yourselves.” The people did not work to make atonement; they humbled themselves and rested while the high priest did it for them. So the gospel calls sinners to turn from sin with godly grief and to rest in what Christ has done: “there remains a Sabbath rest for the people of God, for whoever has entered God’s rest has also rested from his works as God did from his.”",
+      "leadsToChrist": "The people rested while another made atonement for them. Jesus calls, “Come to me, all who labor and are heavy laden, and I will give you rest” (Matthew 11:28).",
+      "otRefs": "Lev 16:29–31; Lev 23:27–32",
+      "otNote": "It is a Sabbath of solemn rest to you, and you shall afflict yourselves; it is a statute forever.",
+      "ntRefs": "Heb 4:9–10; Matt 11:28; 2 Cor 7:10; Acts 27:9",
+      "ntNote": "For whoever has entered God’s rest has also rested from his works as God did from his.",
+      "confidence": "suggestive",
+      "confidenceNote": "Hebrews 4 builds its Sabbath rest from Genesis 2 and Psalm 95, not from Leviticus 16, and Acts 27:9 mentions “the Fast” only as a date in the year. Joining the day’s humbling and rest to repentance and resting in Christ is a fitting application, not a citation, so this is Suggestive.",
+      "threads": [
+        "sabbath",
+        "justification"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 387,
+      "mapLabel": "Humbled and at rest",
+      "otShort": "Lev 16:29–31",
+      "ntShort": "Heb 4:9–10",
+      "notes": [
+        "“Afflict yourselves” was understood as fasting and humbling oneself (Psalm 35:13, “I afflicted myself with fasting”), which is why Luke can call the day simply “the Fast” (Acts 27:9).",
+        "The rest commanded was for “the native or the stranger who sojourns among you” (16:29): the outsider living among Israel shared the day of atonement."
+      ],
+      "quotes": [
+        {
+          "text": "For on this day shall atonement be made for you to cleanse you. You shall be clean before the LORD from all your sins.",
+          "cite": "Leviticus 16:30"
+        },
+        {
+          "text": "It is a Sabbath of solemn rest to you, and you shall afflict yourselves; it is a statute forever.",
+          "cite": "Leviticus 16:31"
+        },
+        {
+          "text": "for whoever has entered God’s rest has also rested from his works as God did from his.",
+          "cite": "Hebrews 4:10"
+        }
+      ]
+    },
+    {
+      "id": "high-priest-comes-out-christ-appears-a-second-time",
+      "title": "The high priest comes out of the sanctuary to the waiting people, and Christ “will appear a second time… to save those who are eagerly waiting for him”",
+      "summary": "While Aaron was inside the veil, the people waited outside; he made atonement “until he comes out” (Leviticus 16:17). Then “he shall bathe his body in water in a holy place and put on his garments and come out and offer his burnt offering and the burnt offering of the people and make atonement for himself and for the people.” Hebrews, right after naming the high priest who “enters the holy places every year,” speaks of Christ in three steps: “he has appeared once for all at the end of the ages to put away sin by the sacrifice of himself”; he has entered “into heaven itself, now to appear in the presence of God on our behalf”; and “Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him.”",
+      "otRefs": "Lev 16:17, 23–24",
+      "otNote": "And he shall bathe his body in water in a holy place and put on his garments and come out and offer his burnt offering and the burnt offering of the people and make atonement for himself and for the people.",
+      "ntRefs": "Heb 9:24–28",
+      "ntNote": "So Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him.",
+      "confidence": "strong",
+      "confidenceNote": "Hebrews 9:24–28 is framed by the Day of Atonement (the yearly entry in 9:25), and its pattern of offering, entering God’s presence, and appearing again follows the day’s order. Hebrews does not mention the high priest coming out, so the link is a Strong reading, not Explicit.",
+      "threads": [
+        "priest-king"
+      ],
+      "era": "leviticus-atonement",
+      "canon": "Leviticus 16",
+      "order": 388,
+      "mapLabel": "He will come out again",
+      "otShort": "Lev 16:24",
+      "ntShort": "Heb 9:28",
+      "notes": [
+        "The 1689 Confession confesses that Christ ascended into heaven, “and there sitteth at the right hand of his Father making intercession, and shall return to judge men and angels at the end of the world” (LBCF 8.4)."
+      ],
+      "quotes": [
+        {
+          "text": "And he shall bathe his body in water in a holy place and put on his garments and come out and offer his burnt offering and the burnt offering of the people and make atonement for himself and for the people.",
+          "cite": "Leviticus 16:24"
+        },
+        {
+          "text": "For Christ has entered, not into holy places made with hands, which are copies of the true things, but into heaven itself, now to appear in the presence of God on our behalf.",
+          "cite": "Hebrews 9:24"
+        },
+        {
+          "text": "so Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him.",
+          "cite": "Hebrews 9:28"
         }
       ]
     }
@@ -10050,6 +10523,22 @@
     {
       "from": "two-birds-one-killed-one-set-free",
       "to": "woman-with-discharge-touches-his-garment"
+    },
+    {
+      "from": "aaron-offers-for-himself-and-the-people",
+      "to": "high-priest-enters-once-a-year-with-blood"
+    },
+    {
+      "from": "mercy-seat-propitiation",
+      "to": "two-goats-one-sin-offering"
+    },
+    {
+      "from": "sin-offering-burned-outside-the-camp",
+      "to": "day-of-atonement-bodies-burned-outside-the-camp"
+    },
+    {
+      "from": "two-goats-one-sin-offering",
+      "to": "scapegoat-bears-iniquities-away"
     }
   ],
   "overviewNodes": [
@@ -10247,6 +10736,11 @@
       "id": "ov-leviticus-clean",
       "label": "Clean and unclean: food, skin disease & discharges",
       "detail": "Lev 11–15; 1 Pet 1:16; Col 2:17; Mark 1:41; Matt 8:4; Heb 9:14; Mark 5:34"
+    },
+    {
+      "id": "ov-leviticus-atonement",
+      "label": "The Day of Atonement",
+      "detail": "Lev 16; Heb 9:7–8, 12; 10:3, 14; 13:11–12; Rom 3:25"
     }
   ],
   "overviewEdges": [
@@ -10449,9 +10943,14 @@
       "from": "ov-leviticus-ordination",
       "to": "ov-leviticus-clean",
       "label": "leviticus"
+    },
+    {
+      "from": "ov-leviticus-clean",
+      "to": "ov-leviticus-atonement",
+      "label": "leviticus"
     }
   ],
-  "patternCount": 237,
+  "patternCount": 249,
   "overviewClusters": {
     "ov-word": [
       "word-creation",
@@ -10767,6 +11266,20 @@
       "show-yourself-to-the-priest",
       "two-birds-one-killed-one-set-free",
       "woman-with-discharge-touches-his-garment"
+    ],
+    "ov-leviticus-atonement": [
+      "high-priest-enters-once-a-year-with-blood",
+      "way-into-the-holy-places-not-yet-opened",
+      "linen-garments-of-the-high-priest",
+      "cloud-of-incense-over-the-mercy-seat",
+      "holy-place-cleansed-heavenly-things-purified",
+      "two-goats-one-sin-offering",
+      "scapegoat-bears-iniquities-away",
+      "no-one-in-the-tent-while-he-makes-atonement",
+      "day-of-atonement-bodies-burned-outside-the-camp",
+      "year-by-year-a-reminder-of-sins",
+      "sabbath-of-solemn-rest-afflict-yourselves",
+      "high-priest-comes-out-christ-appears-a-second-time"
     ]
   }
 }
