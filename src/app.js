@@ -678,7 +678,11 @@
     }
     flow.innerHTML = f;
 
-    // Highway: an orthogonal gold path that runs only through the gaps between cards.
+    // Highway: an orthogonal gold path that runs only through the gaps between cards and
+    // visits every era of the thread in canonical order. Each era is left and entered through
+    // ports chosen from its neighbours in the thread: along the row it uses the side that faces
+    // the neighbouring era (right to left on reversed snake rows, left to right otherwise);
+    // down to a later row it leaves through the bottom and arrives through the top.
     const orth = (pts) => {
       const out = [];
       pts.forEach((p) => {
@@ -686,11 +690,14 @@
         if (q && Math.abs(q[0] - p[0]) < 0.5 && Math.abs(q[1] - p[1]) < 0.5) return;
         out.push(p);
       });
-      // drop collinear middle points
+      // drop collinear middle points, but keep a reversal (where the line touches a card and
+      // turns back), so an era is never cut off by shortcutting past its port
       const slim = out.filter((p, i) => {
         if (i === 0 || i === out.length - 1) return true;
         const a = out[i - 1], b = out[i + 1];
-        return !((Math.abs(a[0] - p[0]) < 0.5 && Math.abs(b[0] - p[0]) < 0.5) || (Math.abs(a[1] - p[1]) < 0.5 && Math.abs(b[1] - p[1]) < 0.5));
+        if (Math.abs(a[0] - p[0]) < 0.5 && Math.abs(b[0] - p[0]) < 0.5) return (p[1] - a[1]) * (b[1] - p[1]) < 0;
+        if (Math.abs(a[1] - p[1]) < 0.5 && Math.abs(b[1] - p[1]) < 0.5) return (p[0] - a[0]) * (b[0] - p[0]) < 0;
+        return true;
       });
       return slim;
     };
@@ -700,6 +707,10 @@
       let d = "M" + p[0][0] + "," + p[0][1];
       for (let i = 1; i < p.length - 1; i++) {
         const a = p[i - 1], c = p[i], b = p[i + 1];
+        // a reversal (the line reaches a port and turns back) is drawn right up to the port
+        const reversal = (Math.abs(a[0] - c[0]) < 0.5 && Math.abs(b[0] - c[0]) < 0.5 && (c[1] - a[1]) * (b[1] - c[1]) < 0) ||
+          (Math.abs(a[1] - c[1]) < 0.5 && Math.abs(b[1] - c[1]) < 0.5 && (c[0] - a[0]) * (b[0] - c[0]) < 0);
+        if (reversal) { d += " L" + c[0] + "," + c[1]; continue; }
         const r1 = Math.min(10, Math.hypot(c[0] - a[0], c[1] - a[1]) / 2);
         const r2 = Math.min(10, Math.hypot(b[0] - c[0], b[1] - c[1]) / 2);
         const u1 = [c[0] - Math.sign(c[0] - a[0]) * r1, c[1] - Math.sign(c[1] - a[1]) * r1];
@@ -716,38 +727,74 @@
       const hits = cards.map((c, i) => i).filter((i) => cards[i].classList.contains("is-match"));
       const pts = [];
       const stops = [];
+      // Two eras on one row with another card between them are joined underneath the row.
+      const blockedBetween = (j, i) => {
+        const a = boxes[j], b = boxes[i];
+        return rows[rowOf[j]].cards.some((m) => m !== i && m !== j &&
+          boxes[m].l < Math.max(a.r, b.r) && boxes[m].r > Math.min(a.l, b.l) && between(a.cx, b.cx, boxes[m].cx));
+      };
+      // Port of era k (index in hits) on the side of its neighbour n (index in hits), or null.
+      const portFor = (k, n) => {
+        if (n < 0 || n >= hits.length) return null;
+        const i = hits[k], j = hits[n], b = boxes[i], o = boxes[j];
+        if (rowOf[i] === rowOf[j]) {
+          if (blockedBetween(i, j)) return [b.cx, b.b, "bottom"];
+          return o.cx > b.cx ? [b.r, b.cy, "right"] : [b.l, b.cy, "left"];
+        }
+        return rowOf[j] > rowOf[i] ? [b.cx, b.b, "bottom"] : [b.cx, b.t, "top"];
+      };
+      // A vertical channel that is clear of every card between y0 and y1 (below the lane under
+      // the row of a and above the lane over the row of b), preferring one near both eras.
+      const clearChannel = (y0, y1, a, b) => {
+        const xs = [];
+        const inSpan = boxes.filter((bx) => bx.b > y0 && bx.t < y1);
+        const edges = [...new Set(inSpan.map((bx) => Math.round(bx.l)))].sort((p, q) => p - q);
+        edges.forEach((l) => {
+          const lefts = inSpan.filter((bx) => bx.r <= l + 1).map((bx) => bx.r);
+          xs.push(lefts.length ? (Math.max(...lefts) + l) / 2 : Math.max(3, l - 12));
+        });
+        const rights = inSpan.map((bx) => bx.r);
+        if (rights.length) xs.push(Math.min(W - 3, Math.max(...rights) + 12));
+        const clear = xs.filter((x) => !inSpan.some((bx) => x > bx.l - 2 && x < bx.r + 2));
+        const pool = clear.length ? clear : [Math.max(3, Math.min(...boxes.map((bx) => bx.l)) - 12)];
+        pool.sort((p, q) => (Math.abs(p - a.cx) + Math.abs(p - b.cx)) - (Math.abs(q - a.cx) + Math.abs(q - b.cx)));
+        return pool[0];
+      };
       hits.forEach((i, k) => {
         const b = boxes[i];
-        if (k === 0) return;
-        const j = hits[k - 1], a = boxes[j];
-        const ra = rowOf[j], rb = rowOf[i];
-        if (ra === rb) {
-          const blocked = rows[ra].cards.some((m) => m !== i && m !== j && Math.abs(boxes[m].cy - a.cy) < 6 &&
-            boxes[m].l < Math.max(a.r, b.r) && boxes[m].r > Math.min(a.l, b.l) && between(a.cx, b.cx, boxes[m].cx));
-          if (!blocked) {
-            const fwd = b.l >= a.r;
-            const x1 = fwd ? a.r : a.l, x2 = fwd ? b.l : b.r;
-            if (k === 1) pts.push([x1, a.cy]);
-            else pts.push([x1, a.cy]);
-            pts.push([x2, b.cy]);
-            stops.push([x1, a.cy], [x2, b.cy]);
+        const entry = portFor(k, k - 1), exit = portFor(k, k + 1);
+        if (k > 0) {
+          const j = hits[k - 1], a = boxes[j];
+          const ra = rowOf[j], rb = rowOf[i];
+          const out = portFor(k - 1, k);
+          if (k === 1) pts.push([out[0], out[1]]);
+          if (ra === rb) {
+            if (out[2] !== "bottom") {
+              pts.push([entry[0], entry[1]]);
+            } else {
+              const lane = laneBelow(ra);
+              pts.push([out[0], out[1]], [a.cx, lane], [b.cx, lane], [entry[0], entry[1]]);
+            }
           } else {
             const lane = laneBelow(ra);
-            if (k === 1) pts.push([a.cx, a.b]);
-            pts.push([a.cx, a.b], [a.cx, lane], [b.cx, lane], [b.cx, b.b]);
-            stops.push([a.cx, a.b], [b.cx, b.b]);
+            pts.push([a.cx, a.b], [a.cx, lane]);
+            if (rb === ra + 1) {
+              pts.push([b.cx, lane]);
+            } else {
+              const top = laneAbove(rb);
+              const gx = clearChannel(lane, top, a, b);
+              pts.push([gx, lane], [gx, top], [b.cx, top]);
+            }
+            pts.push([b.cx, b.t]);
           }
-          return;
+          stops.push([out[0], out[1]], [entry[0], entry[1]]);
         }
-        // Down to the lane under a's row, then to a channel beside b, down (or up) that channel
-        // to b's row, then sideways into b's side.
-        const lane = laneBelow(ra);
-        const side = b.cx >= a.cx ? "left" : "right";
-        let ch = channel(i, side);
-        // If b has a neighbour on that side that is itself a match in b's row, the other side is fine too.
-        if (k === 1) pts.push([a.cx, a.b]);
-        pts.push([a.cx, a.b], [a.cx, lane], [ch, lane], [ch, b.cy], [side === "left" ? b.l : b.r, b.cy]);
-        stops.push([a.cx, a.b], [side === "left" ? b.l : b.r, b.cy]);
+        // Passing through this era from its entry port to its exit port (hidden behind the card).
+        if (entry && exit && (Math.abs(entry[0] - exit[0]) > 0.5 || Math.abs(entry[1] - exit[1]) > 0.5)) {
+          pts.push([entry[0], entry[1]], [exit[0], exit[1]]);
+        } else if (entry && exit) {
+          pts.push([entry[0], entry[1]]);
+        }
       });
       if (hits.length === 1) {
         const b = boxes[hits[0]];
