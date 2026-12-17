@@ -811,14 +811,19 @@
   "word-creation": {
    "title": "Ordet og skabelsen",
    "mapLabel": "Ordet og skabelsen",
-   "summary": "Johannes åbner sit evangelium med de første ord i Første Mosebog, så vi læser selve skabelsen som Kristi værk. Alle ting er blevet til ved ham.",
+   "summary": "Johannes åbner sit evangelium med de første ord i Første Mosebog, så vi læser selve skabelsen som Kristi værk. Alle ting er blevet til ved ham. Ordet, som var hos Gud i begyndelsen, er den, ved hvem himlen og jorden blev skabt, og i ham består alle ting (Kolossenserbrevet 1:17).",
    "otNote": "»I Begyndelsen«.",
    "ntNote": "Alle ting er blevet til ved ham.",
    "confidenceNote": "Det Nye Testamentes forfattere selv drager denne forbindelse.",
-   "notes": [],
+   "notes": [
+    "Johannesevangeliet 1:1 gentager bevidst 1 Mosebog 1:1, og Johannesevangeliet 1:3 tilføjer, at uden ham blev intet til af det, som er blevet til. Sønnen er ikke en del af skabningen, men dens Skaber.",
+    "Bekendelsen fra 1689 bekender, at Gud Fader, Søn og Helligånd skabte verden af intet til åbenbarelse af sin herlighed (LBCF 4.1)."
+   ],
    "quotes": [
     "I Begyndelsen",
-    "Alle Ting ere blevne til ved det"
+    "Alle Ting ere blevne til ved det",
+    "»thi i ham bleve alle Ting skabte i Himlene og paa Jorden, de synlige og de usynlige, være sig Troner eller Herredømmer eller Magter eller Myndigheder. Alle Ting ere skabte ved ham og til ham;«",
+    "»hvem han har sat til Arving af alle Ting, ved hvem han ogsaa har skabt Verden;«"
    ]
   },
   "light-darkness": {
@@ -828,35 +833,49 @@
    "otNote": "Gud sagde: Der blive Lys.",
    "ntNote": "Den nye skabelse genspejler den første skabelse.",
    "confidenceNote": "Johannes og Paulus drager denne forbindelse.",
-   "notes": [],
+   "notes": [
+    "Lyset kommer på den første dag, før solen og månen bliver skabt på den fjerde (1 Mosebog 1:14–16): lyset er først Guds ord og gerning, ikke et himmellegeme. Johannes tager den orden op, når han siger, at i Ordet var liv, og livet var menneskenes lys (Johannesevangeliet 1:4), og Åbenbaringen slutter med en stad, der ikke behøver sol, for Guds herlighed oplyser den, og dens lys er Lammet (Johannes’ Åbenbaring 21:23).",
+    "Paulus drager forbindelsen i 2 Korinterbrev 4:6: den Gud, som sagde, at lys skulle skinne frem af mørke, har ladet det skinne i vore hjerter, så kundskaben om Guds herlighed i Jesu Kristi ansigt kunne stråle frem. Den nye skabelse i den troendes hjerte genlyder af den første dag."
+   ],
    "quotes": [
     "Og Lyset skinner i Mørket, og Mørket begreb det ikke.",
-    "Gud, som sagde: „Af Mørke skal Lys skinne frem,‟ han har ladet det skinne i vore Hjerter … paa Kristi Aasyn"
+    "Gud, som sagde: „Af Mørke skal Lys skinne frem,‟ han har ladet det skinne i vore Hjerter … paa Kristi Aasyn",
+    "»Og Gud sagde: Der vorde Lys; og der blev Lys.«"
    ]
   },
   "sabbath-rest": {
    "title": "Sabbatshvilen",
    "mapLabel": "Sabbatshvilen",
-   "summary": "Guds hvile på den syvende dag peger frem mod den hvile, Kristus giver, og som ifølge Hebræerbrevet 4 stadig er i vente for Guds folk.",
+   "summary": "Guds hvile på den syvende dag peger frem mod den hvile, Kristus giver, og som ifølge Hebræerbrevet 4 stadig er i vente for Guds folk. Gud hvilede ikke, fordi han var træt; han hvilede, fordi hans gerning var fuldendt, og han velsignede den syvende dag og helligede den.",
    "otNote": "Gud hvilede på den syvende dag og helligede den.",
    "ntNote": "Der er endnu en sabbatshvile tilbage for Guds folk.",
    "confidenceNote": "Hebræerbrevet 4 drager denne forbindelse.",
    "notes": [
-    "Matthæusevangeliet 11:28 er også i spil: den hvile, Kristus giver."
+    "Matthæusevangeliet 11:28 er også i spil: den hvile, Kristus giver.",
+    "Hebræerbrevet 4 læser Salme 95 og 1 Mosebog 2:2 sammen. Israel kom ind i Kana’an under Josva, men senere talte Gud om en anden dag, så den hvile, Josva gav, var ikke den endelige (Hebræerbrevet 4:8). Ind i den hvile går man ved tro (Hebræerbrevet 4:3).",
+    "Bekendelsen fra 1689 lærer, at Gud har fastsat én dag ud af syv som sabbat: fra skabelsen ugens sidste dag og fra Kristi opstandelse ugens første dag, Herrens dag (LBCF 22.7)."
    ],
-   "quotes": []
+   "quotes": [
+    "»Og Gud velsignede den syrende Dag og helligede den; thi paa den hvilede han fra al sin Gerning, som Gud skabte og gjorde.«",
+    "»Altsaa er der en Sabbatshvile tilbage for Guds Folk.«"
+   ]
   },
   "adam-type": {
    "title": "Adam som forbillede på Kristus",
    "mapLabel": "Adam, forbilledet",
-   "summary": "Paulus kalder Adam et forbillede på ham, som skulle komme, og kalder Kristus den sidste Adam.",
+   "summary": "Paulus kalder Adam et forbillede på ham, som skulle komme, og kalder Kristus den sidste Adam. Som én overtrædelse førte til fordømmelse, således fører én retfærdig gerning til retfærdiggørelse til liv (Romerbrevet 5:18).",
    "otNote": "Adam, det første menneske.",
    "ntNote": "Adam er et forbillede på ham, som skulle komme; Kristus er den sidste Adam.",
    "confidenceNote": "Paulus udtaler selv forbilledet med rene ord.",
-   "notes": [],
+   "notes": [
+    "Adam blev skabt i Guds billede og fik herredømme over jorden (1 Mosebog 1:26–28). Hebræerbrevet 2:5–9 læser Salme 8 sådan, at det, der gik tabt i Adam, opfyldes i Jesus, kronet med herlighed og ære på grund af dødens lidelse.",
+    "Bekendelsen fra 1689 lærer, at Adam stod som menneskeslægtens rod og repræsentant, så at skylden for hans synd tilregnes alle hans efterkommere (LBCF 6.3)."
+   ],
    "quotes": [
     "Adam, »et Forbillede paa den, der skulde komme«.",
-    "Kristus, »den sidste Adam«."
+    "Kristus, »den sidste Adam«.",
+    "»Thi ligesom ved det ene Menneskes Ulydighed de mange bleve til Syndere, saa skulle ogsaa ved den enes Lydighed de mange blive til retfærdige.«",
+    "»Thi ligesom alle dø i Adam, saaledes skulle ogsaa alle levendegøres i Kristus.«"
    ]
   },
   "marriage-mystery": {
@@ -866,32 +885,49 @@
    "otNote": "Bruden formes af den sovende Adams side.",
    "ntNote": "Ægteskabet er en hemmelighed om Kristus og menigheden.",
    "confidenceNote": "Paulus drager denne forbindelse.",
-   "notes": [],
+   "notes": [
+    "Paulus citerer 1 Mosebog 2:24 i Efeserbrevet 5:31 og siger derefter, at denne hemmelighed er stor, og at han taler om Kristus og menigheden (Efeserbrevet 5:32). Ægteskabet blev fra begyndelsen skabt til at afspejle en større forening.",
+    "Bekendelsen fra 1689 taler om kirken som Kristi brud og legeme, samlet til ét under ham som hoved (LBCF 26.1).",
+    "Jesus grunder også ægteskabet på 1 Mosebog 2 (Matthæusevangeliet 19:4–6). Adam modtager sin brud efter en dyb søvn; Kristus, den sidste Adam, giver sig selv hen i døden for at hellige sin menighed og fremstille den for sig selv (Efeserbrevet 5:25–27)."
+   ],
    "quotes": [
-    "Denne Hemmelighed er stor — jeg sigter nemlig til Kristus og til Menigheden."
+    "Denne Hemmelighed er stor — jeg sigter nemlig til Kristus og til Menigheden.",
+    "»Derfor skal Manden forlade sin Fader og sin Moder og blive fast hos sin Hustru, og de skulle være til eet Kød.«",
+    "»I Mænd! elsker eders Hustruer, ligesom ogsaa Kristus elskede Menigheden og hengav sig selv for den,«",
+    "»Da sagde Adam: Denne Gang er det Ben af mine Ben og Kød af mit Kød; denne skal kaldes Mandinde, thi denne er tagen af Manden.«"
    ]
   },
   "bride-side": {
    "title": "Bruden fra den gennemborede side",
    "mapLabel": "Bruden fra siden",
-   "summary": "Augustin og andre så menigheden født af den sovende Kristi gennemborede side, ligesom Eva blev taget af Adams side.",
+   "summary": "Augustin og andre så menigheden født af den sovende Kristi gennemborede side, ligesom Eva blev taget af Adams side. Johannes beretter, at der kom blod og vand ud af Jesu side, efter at han var død, og han understreger, at hans vidnesbyrd som øjenvidne er sandt (Johannesevangeliet 19:35).",
    "otNote": "Bruden fra den sovende Adams side.",
    "ntNote": "Blod og vand fra Kristi gennemborede side.",
    "confidenceNote": "En kirkefaderlig læsning, for eksempel hos Augustin. Smuk, men ikke udtrykt i teksten.",
    "notes": [
-    "Antydet; en smuk kirkefaderlig læsning, som teksten ikke selv udtaler."
+    "Antydet; en smuk kirkefaderlig læsning, som teksten ikke selv udtaler.",
+    "1 Mosebog 2:21 siger, at Gud HERREN lod en dyb søvn falde på mennesket og tog et af hans ribben; det hebraiske ord kan også betyde side. Paralellen til Kristus, der sov i døden, drages af kirkefædrene, ikke af Johannes, så den forbliver en antydning.",
+    "Det, Det Nye Testamente siger klart, er, at Kristus elskede menigheden og gav sig selv hen for den (Efeserbrevet 5:25), hvilket er kortlagt i opslaget om ægteskabet ved siden af dette."
    ],
-   "quotes": []
+   "quotes": [
+    "»Og Gud Herren byggede af det Ribben, som han havde taget af Mennesket, en Mandinde og ledte hende til Adam.«",
+    "»Men en af Stridsmændene stak ham i Siden med et Spyd, og straks flød der Blod og Vand ud.«"
+   ]
   },
   "tree-of-life": {
    "title": "Livets træ",
    "mapLabel": "Livets træ",
-   "summary": "Adgangen til livets træ går tabt efter faldet og genoprettes til sidst i Johannes’ Åbenbaring.",
+   "summary": "Adgangen til livets træ går tabt efter faldet og genoprettes til sidst i Johannes’ Åbenbaring. Efter faldet blev vejen til træet bevogtet af keruber og et flammende sværd. I det nye Jerusalem står det ved floden med livets vand, og dets blade er til lægedom for folkeslagene (Johannes’ Åbenbaring 22:1–2).",
    "otNote": "Livets træ i haven, derefter spærret efter faldet.",
    "ntNote": "Livets træ bliver genoprettet.",
    "confidenceNote": "Johannes’ Åbenbaring 2:7 og 22:2, 14 genopretter udtrykkeligt livets træ, og Kristus giver det: »Den, som sejrer, ham vil jeg give at æde af Livets Træ, som er i Guds Paradis« (Johannes’ Åbenbaring 2:7). Ingen nytestamentlig forfatter kalder Kristus selve træet.",
-   "notes": [],
-   "quotes": []
+   "notes": [
+    "Ordsprogenes Bog bruger livets træ som billede på visdom og retfærdighed (Ordsprogene 3:18; 11:30), men selve træet i haven vender først tilbage i Åbenbaringen, hvor retten til det gives dem, der tvætter deres klæder (Johannes’ Åbenbaring 22:14)."
+   ],
+   "quotes": [
+    "»Og han drev Mennesket ud og satte Keruber Østen for Edens Have med et blinkende Sværd, som vendte sig hid og did, til at vogte Vejen til Livsens Træ.«",
+    "»Salige ere de, som tvætte deres Klædebon, for at de kunne faa Adgang til Livets Træ og gaa ind igennem Portene i Staden.«"
+   ]
   },
   "proto-seed": {
    "title": "Protoevangeliet: det ene Afkom",
@@ -902,10 +938,12 @@
    "confidenceNote": "Galaterbrevet 3:16 citerer 1 Mosebog 22:18, ikke 1 Mosebog 3:15. Romerbrevet 16:20, Hebræerbrevet 2:14 og 1 Johannesbrev 3:8 hentyder til 1 Mosebog 3:15, men citerer det ikke, så dette er en stærk læsning og ikke et udtrykkeligt citat.",
    "notes": [
     "Den reformerte tradition kalder det protoevangeliet, det første evangelium.",
-    "Bekendelsen fra 1689 behandler det som den første åbenbaring af nådepagten (LBCF 7.3)."
+    "Bekendelsen fra 1689 behandler det som den første åbenbaring af nådepagten (LBCF 7.3).",
+    "Evas ord ved Kains fødsel, da hun siger, at hun har fået en mand ved HERRENS hjælp (1 Mosebog 4:1), tyder på, at løftet blev hørt som håbet om et barn, der skulle komme."
    ],
    "quotes": [
-    "Og jeg vil sætte Fjendskab imellem dig og imellem Kvinden og imellem din Sæd og imellem hendes Sæd; den skal sønderknuse dit Hoved, men du skal sønderknuse hans Hæl."
+    "Og jeg vil sætte Fjendskab imellem dig og imellem Kvinden og imellem din Sæd og imellem hendes Sæd; den skal sønderknuse dit Hoved, men du skal sønderknuse hans Hæl.",
+    "»Men Abraham og hans Sæd bleve Forjættelserne tilsagte; der siges ikke: „Og Sædene‟, som om mange, men som om een: „Og din Sæd‟, hvilken er Kristus.«"
    ]
   },
   "heel-head": {
@@ -916,10 +954,14 @@
    "ntNote": "Gennem døden tilintetgjorde Kristus djævelen.",
    "confidenceNote": "En stærk reformert læsning af korset i 1 Mosebog 3:15. NT-teksterne nævner sejren, men citerer ikke netop dette vers med ord.",
    "notes": [
-    "Se også 1 Johannesbrev 3:8 og Kolossenserbrevet 2:15."
+    "Se også 1 Johannesbrev 3:8 og Kolossenserbrevet 2:15.",
+    "I 1 Mosebog 3:15 bruges det samme hebraiske verbum om begge slag, men stedet er forskelligt: en såret hæl kan læges, et knust hoved er slangens ende. 1 Johannesbrev 3:8 siger, at Guds Søn blev åbenbaret for at nedbryde Djævelens gerninger.",
+    "Hebræerbrevet 2:14–15 forklarer slaget mod hovedet: ved døden gjorde Kristus den magtesløs, som havde dødens vælde, og udfriede alle dem, som af frygt for døden var i trældom hele livet."
    ],
    "quotes": [
-    "Kristus gjorde »ved Døden … den magtesløs, som har Dødens Vælde, det er Djævelen«."
+    "Kristus gjorde »ved Døden … den magtesløs, som har Dødens Vælde, det er Djævelen«.",
+    "»Og jeg vil sætte Fjendskab imellem dig og imellem Kvinden og imellem din Sæd og imellem hendes Sæd; den skal sønderknuse dit Hoved, men du skal sønderknuse hans Hæl.«",
+    "»efter at have afvæbnet Magterne og Myndighederne, stillede han dem aabenlyst til Skue, da han i ham førte dem i Sejrstog.«"
    ]
   },
   "seed-of-woman": {
@@ -930,22 +972,31 @@
    "ntNote": "Født af en kvinde; ofte knyttet til jomfrufødslen.",
    "confidenceNote": "En stærk reformert læsning: den baptistiske London-bekendelse af 1689 taler om løftet om frelse »ved kvindens afkom« (7.3), og Galaterbrevet 4:4 siger, at Gud udsendte sin Søn, »født af en Kvinde«.",
    "notes": [
-    "Forbindelsen til jomfrufødslen er udbredt, skønt nogle reformerte forfattere, som Calvin, læser kvindens afkom mere bredt og er forsigtige med at presse den."
+    "Forbindelsen til jomfrufødslen er udbredt, skønt nogle reformerte forfattere, som Calvin, læser kvindens afkom mere bredt og er forsigtige med at presse den.",
+    "Efter at have hørt løftet kaldte Adam sin hustru Eva, fordi hun blev mor til alle levende (1 Mosebog 3:20): et troens ord, talt under dødsdommen.",
+    "Galaterbrevet 4:4 siger, at Gud udsendte sin Søn, født af en kvinde, født under loven; selve jomfrufødslen fortælles i Matthæusevangeliet 1:18–25 og Lukasevangeliet 1:26–38."
    ],
-   "quotes": []
+   "quotes": [
+    "»Og jeg vil sætte Fjendskab imellem dig og imellem Kvinden og imellem din Sæd og imellem hendes Sæd; den skal sønderknuse dit Hoved, men du skal sønderknuse hans Hæl.«",
+    "»Men da Tidens Fylde kom, udsendte Gud sin Søn, født af en Kvinde, født under Loven,«"
+   ]
   },
   "satan-crushed": {
    "title": "Satan knust til sidst",
    "mapLabel": "Satan knust",
-   "summary": "Skriften ender, hvor den begyndte: Fredens Gud skal snart knuse Satan under de helliges fødder, og den gamle slange bliver endelig kastet ned.",
+   "summary": "Skriften ender, hvor den begyndte: Fredens Gud skal snart knuse Satan under de helliges fødder, og den gamle slange bliver endelig kastet ned. Krigen, der blev forkyndt i Eden, vindes på korset (Kolossenserbrevet 2:15) og ender ved Kristi genkomst.",
    "otNote": "Slangens hoved skal knuses.",
    "ntNote": "Den første forjættelses fuldbyrdelse.",
    "confidenceNote": "Romerbrevet og Johannes’ Åbenbaring gør afslutningen udtrykkelig.",
    "notes": [
-    "Johannes’ Åbenbaring 12:9 og 20:10 viser den gamle slange endelig kastet ned."
+    "Johannes’ Åbenbaring 12:9 og 20:10 viser den gamle slange endelig kastet ned.",
+    "Romerbrevet 16:20 lover, at fredens Gud snart skal knuse Satan under de troendes fødder: menigheden får del i sit hoveds sejr. Johannes’ Åbenbaring 12:9 nævner den gamle slange, som kaldes Djævelen og Satan, og binder dermed historiens slutning sammen med 1 Mosebog 3.",
+    "Hebræerbrevet 2:14 siger, at Kristus fik del i kød og blod, for at han ved døden kunne gøre den magtesløs, som havde dødens vælde, det er Djævelen. Den knusning, der blev lovet i 1 Mosebog 3:15, blev fuldbragt på korset og skal fuldendes ved enden (Johannes’ Åbenbaring 20:10)."
    ],
    "quotes": [
-    "Fredens Gud »skal hastelig knuse Satan under eders Fødder«."
+    "Fredens Gud »skal hastelig knuse Satan under eders Fødder«.",
+    "»Og Djævelen, som forførte dem, blev kastet i Ild- og Svovlsøen, hvor ogsaa Dyret og den falske Profet var; og de skulle pines Dag og Nat i Evighedernes Evigheder.«",
+    "»Og jeg vil sætte Fjendskab imellem dig og imellem Kvinden og imellem din Sæd og imellem hendes Sæd; den skal sønderknuse dit Hoved, men du skal sønderknuse hans Hæl.«"
    ]
   },
   "seed-line": {
@@ -958,11 +1009,13 @@
    "ntNote": "Kain var af den onde. De senere forbindelser til Abraham og Juda er fulgt i deres egne mønstre.",
    "confidenceNote": "Kains identifikation er udtrykkelig i 1 Johannesbrev 3:12. Selve linjen er den fortællende tråd under løftet.",
    "notes": [
-    "Linjen fortsætter gennem Noa, Sem, Abraham, Isak, Jakob og Juda og tages op igen i senere mønstre på dette kort."
+    "Linjen fortsætter gennem Noa, Sem, Abraham, Isak, Jakob og Juda og tages op igen i senere mønstre på dette kort.",
+    "Lukas fører slægtstavlen baglæns fra Jesus til Adam, Guds søn (Lukasevangeliet 3:38), så løftet, der blev givet i Eden, når sit mål i Guds Søn selv."
    ],
    "quotes": [
     "Kain, »der var af den onde«.",
-    "»en anden Sæd«, Seth."
+    "»en anden Sæd«, Seth.",
+    "»Enos's Søn, Seths Søn, Adams Søn, Guds Søn.«"
    ]
   },
   "garments-christ": {
@@ -973,48 +1026,66 @@
    "ntNote": "Iklædt Kristus og hans retfærdighed; bruden klædt i fint linned.",
    "confidenceNote": "En stærk reformert læsning af klædemotivet, udfoldet i begge testamenter.",
    "notes": [
-    "Se også Zakarias 3:3–5, Filipperbrevet 3:9, Johannes’ Åbenbaring 3:18 og 19:8."
+    "Se også Zakarias 3:3–5, Filipperbrevet 3:9, Johannes’ Åbenbaring 3:18 og 19:8.",
+    "Bælterne var deres eget værk; kjortlerne af skind var Guds. Paulus regner sin egen retfærdighed for tab for at findes i Kristus, ikke med sin egen retfærdighed af loven, men med den, som fås ved troen på Kristus (Filipperbrevet 3:9)."
    ],
    "quotes": [
     "»Han iførte mig Frelsens Klædebon.«",
-    "»Ifører eder den Herre Jesus Kristus.«"
+    "»Ifører eder den Herre Jesus Kristus.«",
+    "»Da oplodes begges Øjne, og de kendte, at de vare nøgne, og de hæftede Figenblade sammen og gjorde sig Bælter.«",
+    "»Og Gud Herren gjorde Adam og hans Hustru Kjortler af Skind og iførte dem.«"
    ]
   },
   "skins-sacrifice": {
    "title": "Skind og stedfortrædelse",
    "mapLabel": "Skind, stedfortrædelse",
-   "summary": "Teksten siger ikke, at et dyr døde, men skindene antyder det, hvilket gør dette til det første fingerpeg om, at et liv gives for at dække synd.",
+   "summary": "Teksten siger ikke, at et dyr døde, men skindene antyder det, hvilket gør dette til det første fingerpeg om, at et liv gives for at dække synd. Her handler Gud selv: han laver klæderne og klæder dem.",
    "otNote": "Herren Gud gjorde skindklæder og klædte dem.",
    "ntNote": "Intet vers i Det Nye Testamente er anført her. Slutningen peger mod et stedfortrædende offer.",
    "confidenceNote": "En stærk slutning. Teksten siger ikke, at et dyr døde.",
    "notes": [
-    "Stærk slutning, ikke en kendsgerning, som teksten angiver, og endnu ikke knyttet til en bestemt NT-henvisning på dette kort."
+    "Stærk slutning, ikke en kendsgerning, som teksten angiver, og endnu ikke knyttet til en bestemt NT-henvisning på dette kort.",
+    "Det første omtalte dyreoffer følger kort efter, da Abel bringer af de førstefødte af sin hjord og af deres fedme (1 Mosebog 4:4). Hebræerbrevet 9:22 udtrykker det princip, loven senere udfolder: uden blods udgydelse sker der ikke forladelse.",
+    "At synden dækkes ved Guds forsyn og ikke ved menneskers anstrengelse, er den tråd, der løber herfra til Guds Lam, som bærer verdens synd (Johannesevangeliet 1:29)."
    ],
-   "quotes": []
+   "quotes": [
+    "»Og Gud Herren gjorde Adam og hans Hustru Kjortler af Skind og iførte dem.«",
+    "»Og næsten alt bliver efter Loven renset med Blod, og uden Blods Udgydelse sker der ikke Forladelse.«"
+   ]
   },
   "curse-bearing": {
    "title": "Kristus blev en forbandelse for os",
    "mapLabel": "Forbandelsen båret",
-   "summary": "Torne og sved kendetegner forbandelsen over jorden. Hovedpointen er udtrykkelig: Kristus blev en forbandelse for os.",
+   "summary": "Torne og sved kendetegner forbandelsen over jorden. Hovedpointen er udtrykkelig: Kristus blev en forbandelse for os. Jorden er forbandet for Adams skyld, og han skal æde af den med møje, til han vender tilbage til støvet.",
    "otNote": "Torne, sved og den forbandede jord.",
    "ntNote": "Kristus blev en forbandelse for os.",
    "confidenceNote": "Galaterbrevet 3:13 citerer udtrykkeligt 5 Mosebog 21:23, lovens forbandelse. At forbinde, at Kristus blev en forbandelse for os, med forbandelsen over jorden i 1 Mosebog 3:17–19 er en stærk læsning, ikke et udtrykkeligt citat af 1 Mosebog 3.",
-   "notes": [],
+   "notes": [
+    "Bekendelsen fra 1689 siger, at Herren Jesus led den straf, som tilkom os, idet han blev gjort til synd og en forbandelse for os (LBCF 8.4).",
+    "Paulus skriver, at skabningen selv skal frigøres fra forkrænkelighedens trældom (Romerbrevet 8:21), så forbandelsen over jorden er ikke det sidste ord."
+   ],
    "quotes": [
-    "Han blev »en Forbandelse for os«."
+    "Han blev »en Forbandelse for os«.",
+    "»Og den skal bære dig Torn og Tidsel, og du skal æde Urter paa Marken.«",
+    "»Og der skal intet bandlyst være mere; og Guds og Lammets Trone skal være i den, og hans Tjenere skulle tjene ham,«"
    ]
   },
   "thorns-sweat": {
    "title": "Tornekrone, sved i en have",
    "mapLabel": "Torne og sved",
-   "summary": "Kristus bærer en tornekrone og sveder dråber som blod i en have. Billedet er antydet; selve forbandelsesbæringen behandles i det forrige mønster.",
+   "summary": "Kristus bærer en tornekrone og sveder dråber som blod i en have. Billedet er antydet; selve forbandelsesbæringen behandles i det forrige mønster. Begge billeder hører til lidelseshistorien: torne flettet til en krone af soldaterne og sveden i Getsemane.",
    "otNote": "Torne og forbandelsens sved.",
    "ntNote": "En tornekrone; sved som bloddråber i en have.",
    "confidenceNote": "Billedet af torne og sved er antydet.",
    "notes": [
-    "Antydet billedsprog, holdt adskilt fra den udtrykkelige forbandelsesbæring i Galaterbrevet 3:13."
+    "Antydet billedsprog, holdt adskilt fra den udtrykkelige forbandelsesbæring i Galaterbrevet 3:13.",
+    "Lukasevangeliet 22:43–44 mangler i nogle tidlige håndskrifter, som ESV bemærker. Verset siger, at hans sved blev som store bloddråber, en sammenligning og ikke en påstand om, at han svedte blod.",
+    "Tornekronen var spot (Matthæusevangeliet 27:29). Mange læsere ser i den Kongen kronet med selve tegnet på den forbandelse, han kom for at bære, selv om evangelierne ikke drager den linje."
    ],
-   "quotes": []
+   "quotes": [
+    "»Og den skal bære dig Torn og Tidsel, og du skal æde Urter paa Marken.«",
+    "»Og da han var i Dødsangest, bad han heftigere; men hans Sved blev som Blodsdraaber, der faldt ned paa Jorden.«"
+   ]
   },
   "cherubim-veil": {
    "title": "Keruberne, forhænget og adgangen",
@@ -1023,9 +1094,13 @@
    "otNote": "Keruber ved Edens østlige indgang, over nådestolen og i forhænget.",
    "ntNote": "Forhænget flænges ved Kristi død; en ny og levende vej gennem hans kød.",
    "confidenceNote": "En stærk reformert læsning af Eden, tabernaklet og det sønderrevne forhæng.",
-   "notes": [],
+   "notes": [
+    "Både Salomos tempel og templet i Ezekiels syn har udskårne keruber (1 Kongebog 6:29; Ezekiel 41:18), så Israels gudstjeneste bevarede mindet om den bevogtede vej til Eden. Hebræerbrevet 10:19–20 siger, at de troende nu har frimodighed til at gå ind i helligdommen ved Jesu blod."
+   ],
    "quotes": [
-    "»Som han indviede os som en ny og levende Vej igennem Forhænget, det er hans Kød.«"
+    "»Som han indviede os som en ny og levende Vej igennem Forhænget, det er hans Kød.«",
+    "»Og han drev Mennesket ud og satte Keruber Østen for Edens Have med et blinkende Sværd, som vendte sig hid og did, til at vogte Vejen til Livsens Træ.«",
+    "»Og du skal gøre et Forhæng af blaat uldent og Purpur og Skarlagen og hvidt tvundet Linned; du skal gøre Keruber med kunstigt Arbejde paa det.«"
    ]
   },
   "abel-blood": {
@@ -1037,10 +1112,13 @@
    "ntNote": "Et bedre ord end Abels blod; Abel, den retfærdige martyr.",
    "confidenceNote": "Hebræerbrevet og Matthæusevangeliet drager disse forbindelser.",
    "notes": [
-    "Hebræerbrevet 11:4: Abels offer blev modtaget i tro. Matthæusevangeliet 23:35: Abel, den retfærdige martyr."
+    "Hebræerbrevet 11:4: Abels offer blev modtaget i tro. Matthæusevangeliet 23:35: Abel, den retfærdige martyr.",
+    "Jesus nævner Abel som den første retfærdige martyr, fra den retfærdige Abels blod til Zakarias (Matthæusevangeliet 23:35)."
    ],
    "quotes": [
-    "Bestænkelsens Blod, »som taler bedre end Abel«."
+    "Bestænkelsens Blod, »som taler bedre end Abel«.",
+    "»Og han sagde: Hvad har du gjort? din Broders Blods Røst raaber til mig af Jorden.«",
+    "»Ved Tro ofrede Abel Gud et bedre Offer end Kain, og ved den fik han det Vidnesbyrd, at han var retfærdig, idet Gud bevidnede sit Velbehag i hans Gaver; og ved den taler han endnu efter sin Død.«"
    ]
   },
   "enoch-taken": {
@@ -1051,37 +1129,49 @@
    "otNote": "Enok vandrede med Gud, og han var ikke mere, for Gud tog ham.",
    "ntNote": "Taget bort, for at han ikke skulle se døden, fordi han behagede Gud ved tro.",
    "confidenceNote": "Hebræerbrevet 11:5 drager denne forbindelse.",
-   "notes": [],
+   "notes": [
+    "Enok er den syvende fra Adam (Judas’ Brev 14). 1 Mosebog 5:22 siger, at han vandrede med Gud i tre hundrede år, mens han opfostrede sin familie: hans vandring var trofasthed i det almindelige liv, ikke en flugt fra det."
+   ],
    "quotes": [
     "Og Enok vandrede med Gud, og han var ikke mere; thi Gud tog ham.",
-    "Han blev »borttagen, for at han ikke skulde se Døden«."
+    "Han blev »borttagen, for at han ikke skulde se Døden«.",
+    "»Og Enok vandrede med Gud, efter at han havde avlet Methusela, tre Hundrede Aar og avlede Sønner og Døtre.«"
    ]
   },
   "enoch-prophecy": {
    "title": "Enoks profeti om Herrens komme",
    "mapLabel": "Enoks profeti",
-   "summary": "Judasbrevet optegner Enoks profeti om Herrens komme med titusinder af hans hellige.",
+   "summary": "Judasbrevet optegner Enoks profeti om Herrens komme med titusinder af hans hellige. Enok, den syvende fra Adam, advarede om dommen over de ugudelige længe før syndfloden.",
    "leadsToChrist": "Enok er en profet om Herrens komme, ikke et forbillede på Kristus. Judas peger sine læsere hen til den samme Herre (Judasbrevet 21): »forventende vor Herres Jesu Kristi Barmhjertighed til evigt Liv«.",
    "otNote": "Enok, den syvende fra Adam, som vandrede med Gud.",
    "ntNote": "Herren kom med titusinder af sine hellige.",
    "confidenceNote": "Judasbrevet drager denne forbindelse.",
-   "notes": [],
+   "notes": [
+    "Judas’ ord svarer til et afsnit i den bog, der kaldes 1 Enoks Bog, et jødisk skrift uden for kanon. Judas citerer det, fordi ordene er sande, ikke for at gøre hele bogen til Skrift, ligesom Paulus citerer græske digtere (Apostlenes Gerninger 17:28; Titusbrevet 1:12).",
+    "Den komme, Judas beskriver, er Herrens genkomst til dom (Judas’ Brev 14–15; Matthæusevangeliet 25:31).",
+    "Judas kalder Enok den syvende fra Adam (Judas 14), så forventningen om, at Herren kommer for at dømme, blev udtalt allerede i de første slægtled, længe før syndfloden."
+   ],
    "quotes": [
-    "»Se, Herren kom med sine hellige Titusinder.«"
+    "»Se, Herren kom med sine hellige Titusinder.«",
+    "»Og Enok vandrede med Gud, og han var ikke mere; thi Gud tog ham.«"
    ]
   },
   "enoch-caught-up": {
    "title": "Enok og de bortrykkede hellige",
    "mapLabel": "Hellige bortrykket",
-   "summary": "At se Enok som et billede på de hellige, der rykkes op ved Kristi genkomst, er en udbredt, men antydet læsning.",
+   "summary": "At se Enok som et billede på de hellige, der rykkes op ved Kristi genkomst, er en udbredt, men antydet læsning. Enok blev taget bort uden at dø; ved Kristi genkomst skal de levende hellige forvandles og bortrykkes for at møde ham.",
    "leadsToChrist": "Billedet gælder de hellige, ikke Kristus. Det leder til ham, fordi de rykkes op for at møde Herren i luften (1 Thessalonikerbrev 4:17): »bortrykkes tillige med dem i Skyer til at møde Herren i Luften; og saa skulle vi altid være sammen med Herren«.",
    "otNote": "Enok blev taget bort; han så ikke døden.",
    "ntNote": "De hellige rykkes op ved Kristi genkomst.",
    "confidenceNote": "En udbredt læsning, kaldt antydet.",
    "notes": [
-    "Udbredt, men antydet; ikke en forbindelse, NT-forfatteren drager til Enok."
+    "Udbredt, men antydet; ikke en forbindelse, NT-forfatteren drager til Enok.",
+    "Forskellen betyder noget: Enok blev taget bort før enhver opstandelse, mens Paulus siger, at de døde i Kristus skal opstå først, og de levende bortrykkes sammen med dem (1 Thessalonikerbrev 4:16–17). Kristus er førstegrøden for begge (1 Korinterbrev 15:20–23)."
    ],
-   "quotes": []
+   "quotes": [
+    "»derefter skulle vi levende, som blive tilbage, bortrykkes tillige med dem i Skyer til at møde Herren i Luften; og saa skulle vi altid være sammen med Herren.«",
+    "»Og Enok vandrede med Gud, og han var ikke mere; thi Gud tog ham.«"
+   ]
   },
   "noah-name": {
    "title": "Noas navn: lindring fra forbandelsen",
@@ -1092,10 +1182,13 @@
    "ntNote": "Hvile i Kristus; intet er længere forbandet.",
    "confidenceNote": "En stærk tematisk forbindelse. Det Nye Testamente citerer ikke 1 Mosebog 5:29.",
    "notes": [
-    "Stærk tematisk forbindelse, ikke en NT-henvisning til dette vers."
+    "Stærk tematisk forbindelse, ikke en NT-henvisning til dette vers.",
+    "ESV bemærker, at navnet Noa lyder som det hebraiske ord for hvile, og Lemek knytter det til forbandelsen over jorden i 1 Mosebog 3:17."
    ],
    "quotes": [
-    "Denne skal trøste os i vor Kummer og vore Hænders Arbejde paa Jorden, hvilken Herren har forbandet."
+    "Denne skal trøste os i vor Kummer og vore Hænders Arbejde paa Jorden, hvilken Herren har forbandet.",
+    "»Kommer hid til mig alle, som lide Møje og ere besværede, og jeg vil give eder Hvile.«",
+    "»Og der skal intet bandlyst være mere; og Guds og Lammets Trone skal være i den, og hans Tjenere skulle tjene ham,«"
    ]
   },
   "ark-baptism": {
@@ -1106,22 +1199,31 @@
    "otNote": "Noa og de otte, der blev frelst i arken gennem vand.",
    "ntNote": "Dåben svarer hertil, ved Jesu Kristi opstandelse.",
    "confidenceNote": "Peter drager selv denne parallel udtrykkeligt.",
-   "notes": [],
+   "notes": [
+    "1 Mosebog 6:18 er første gang, Bibelen bruger ordet pagt: Gud opretter sin pagt med Noa før syndfloden, og arken er det middel, hvormed han holder den.",
+    "Bekendelsen fra 1689 kalder dåben et tegn på den troendes samfund med Kristus i hans død og opstandelse og på at være indpodet i ham (LBCF 29.1).",
+    "Peter siger, at dåben frelser, ikke som fjernelse af kødets urenhed, men som en god samvittigheds pagt med Gud, ved Jesu Kristi opstandelse (1 Petersbrev 3:21). Den frelsende kraft ligger i den opstandne Kristus, ikke i vandet."
+   ],
    "quotes": [
-    "Otte Sjæle »bleve frelste igennem Vand«, og »hvilket nu ogsaa frelser eder i sit Modbillede som Daab … ved Jesu Kristi Opstandelse«."
+    "Otte Sjæle »bleve frelste igennem Vand«, og »hvilket nu ogsaa frelser eder i sit Modbillede som Daab … ved Jesu Kristi Opstandelse«.",
+    "»Men med dig opretter jeg min Pagt; og du skal gaa i Arken, du og dine Sønner og din Hustru og dine Sønners Hustruer med dig.«"
    ]
   },
   "days-of-noah": {
    "title": "Noas dage",
    "mapLabel": "Noas dage",
-   "summary": "Jesus siger, at hans komme skal være som i Noas dage.",
+   "summary": "Jesus siger, at hans komme skal være som i Noas dage. Folk åd, drak og giftede sig og vidste intet, før syndfloden kom og rev dem alle bort; således skal Menneskesønnens komme være.",
    "leadsToChrist": "Ikke et forbillede på Kristus, men en advarsel, som Jesus selv henter fra Noas dage, og han gør den til et kald til at være rede (Matthæusevangeliet 24:44): »Derfor vorder ogsaa I rede; thi Menneskesønnen kommer i den Time, som I ikke mene«.",
    "otNote": "Syndflodens dage.",
    "ntNote": "Menneskesønnens komme skal være som i Noas dage.",
    "confidenceNote": "Jesus drager selv denne forbindelse.",
-   "notes": [],
+   "notes": [
+    "Bekendelsen fra 1689 lærer, at Kristus vil have dommens dag holdt skjult, så at mennesker altid må våge, fordi de ikke ved, i hvilken time Herren kommer (LBCF 32.3)."
+   ],
    "quotes": [
-    "Og ligesom Noas Dage vare, saaledes skal Menneskesønnens Tilkommelse være."
+    "Og ligesom Noas Dage vare, saaledes skal Menneskesønnens Tilkommelse være.",
+    "»Og Herren saa, at Menneskets Ondskab var stor paa Jorden, og at alt hans Hjertes Tankers Paafund var ikkun ondt hver Dag.«",
+    "»De spiste, drak, toge til Ægte, bleve bortgiftede indtil den Dag, da Noa gik ind i Arken, og Syndfloden kom og ødelagde alle.«"
    ]
   },
   "noah-herald": {
@@ -1133,36 +1235,48 @@
    "ntNote": "Retfærdighedens prædiker; han byggede arken ved tro.",
    "confidenceNote": "Peter og Hebræerbrevet drager denne forbindelse.",
    "notes": [
-    "Hebræerbrevet 11:7: ved tro byggede Noa arken."
+    "Hebræerbrevet 11:7: ved tro byggede Noa arken.",
+    "1 Petersbrev 3:20 siger, at Guds tålmodighed ventede i Noas dage, mens arken blev bygget. Hebræerbrevet 11:7 tilføjer, at Noa ved sin tro fordømte verden og blev arving til den retfærdighed, som er af tro: hans lydighed var frugten af, at han troede Guds advarsel.",
+    "Peter stiller Noa ved siden af Lot (2 Petersbrev 2:5–9) for at vise, at Herren ved at udfri gudfrygtige af fristelse, men at bevogte uretfærdige til dommens dag for at straffes."
    ],
    "quotes": [
-    "Noa, »Retfærdighedens Prædiker«."
+    "Noa, »Retfærdighedens Prædiker«.",
+    "»Og Noa gjorde det, efter alt det, som Gud havde befalet ham, saaledes gjorde han.«",
+    "»Ved Tro var det, at Noa, advaret af Gud om det, som endnu ikke saas, i Gudsfrygt indrettede en Ark til Frelse for sit Hus; ved den domfældte han Verden og blev Arving til Retfærdigheden ifølge Tro.«"
    ]
   },
   "pitch-atonement": {
    "title": "Tjære og forsoning",
    "mapLabel": "Tjære og forsoning",
-   "summary": "Tjæren, der dækker arken, kommer af samme hebraiske rod som forsoning, kaphar / kopher. Arken er dækket, og dommen rammer den, ikke dem indeni.",
+   "summary": "Tjæren, der dækker arken, kommer af samme hebraiske rod som forsoning, kaphar / kopher. Arken er dækket, og dommen rammer den, ikke dem indeni. Arken blev beget indvendig og udvendig, og de, der var inde i den, blev bevaret gennem dommens vande.",
    "otNote": "Arken er dækket med tjære.",
    "ntNote": "En forbindelse på ordniveau til forsoning, ikke en henvisning i Det Nye Testamente.",
    "confidenceNote": "Antydet: samme hebraiske rod som forsoning, ikke en NT-henvisning.",
    "notes": [
-    "Antydet ordspil på den hebraiske rod. Værd at kende, men ikke en forbindelse, en forfatter i Det Nye Testamente drager."
+    "Antydet ordspil på den hebraiske rod. Værd at kende, men ikke en forbindelse, en forfatter i Det Nye Testamente drager.",
+    "Navneordet for beg (kopher) og verbet bestryge i 1 Mosebog 6:14 har samme rod som kipper, det ord, 3 Mosebog bruger om at skaffe forsoning (3 Mosebog 17:11). Den samme rod kan også betyde løsepenge (2 Mosebog 30:12). En fælles rod beviser ikke et forbillede, så dette forbliver en antydning."
    ],
-   "quotes": []
+   "quotes": [
+    "»Gør dig en Ark af Gofertræ; gør Rum i Arken, og beg den inden og udentil med Beg.«",
+    "»Thi Kødets Sjæl er i Blodet, og jeg har givet eder det paa Alteret, til at gøre Forligelse for eders Sjæle; thi Blodet er det, som skal gøre Forligelse ved Sjælen.«"
+   ]
   },
   "one-door": {
    "title": "Arkens ene dør",
    "mapLabel": "Én dør",
-   "summary": "Arken har kun én dør. Det giver genlyd af Kristi ord: Jeg er døren.",
+   "summary": "Arken har kun én dør. Det giver genlyd af Kristi ord: Jeg er døren. Noa, hans familie og dyrene gik ind gennem den ene dør, og HERREN lukkede efter ham. Da vandet steg, var der ingen anden vej ind i arken.",
    "otNote": "Arken har én dør.",
    "ntNote": "Jeg er døren.",
    "confidenceNote": "Et antydet ekko på ord- og opbygningsniveau.",
    "notes": [
-    "Antydet, ikke en henvisning i Det Nye Testamente til arkens dør."
+    "Antydet, ikke en henvisning i Det Nye Testamente til arkens dør.",
+    "Jesus siger, at han er døren, og at den, der går ind gennem ham, skal frelses (Johannesevangeliet 10:9). Arkens dør er et passende billede, men Jesus taler om fårefolden, ikke om Noa.",
+    "Det var HERREN, ikke Noa, der lukkede døren (1 Mosebog 7:16), og den samme Gud kom Noa i hu og førte arken gennem syndfloden (1 Mosebog 8:1). De indeståendes sikkerhed var Guds bevarelse fra først til sidst."
    ],
    "quotes": [
-    "»Jeg er Døren«."
+    "»Jeg er Døren«.",
+    "»Du skal gøre et Vindue paa Arken, og oventil skal du fuldkomme den til en Alen, og Arkens Dør skal du sætte paa dens Side; du skal gøre den med et nederste, et mellemste og et tredje Loft.«",
+    "»Og de, som kom, kom Han og Hun af alle Haande Kød, ligesom Gud havde budet ham; og Herren lukkede til efter ham.«"
    ]
   },
   "flood-new-creation": {
@@ -1173,36 +1287,46 @@
    "ntNote": "En stærk typologisk læsning af syndfloden som en ny skabelse. Ingen enkelt NT-henvisning er anført her for selve denne parallel.",
    "confidenceNote": "En stærk typologisk parallel, herunder Noa som en ny Adam i 1 Mosebog 9:1.",
    "notes": [
-    "Dåbsparallellen i 1 Petersbrev 3:20–21 står ved siden af denne læsning om ny skabelse, i sit eget mønster."
+    "Dåbsparallellen i 1 Petersbrev 3:20–21 står ved siden af denne læsning om ny skabelse, i sit eget mønster.",
+    "1 Mosebog 8:1 siger, at Gud lod en vind fare over jorden, og vandet sank; det hebraiske ord for vind er det samme som Ånd i 1 Mosebog 1:2, hvor Ånden svævede over vandene. Peter sætter syndfloden ved siden af den nye himmel og den nye jord, som vi venter, hvor retfærdighed bor (2 Petersbrev 3:6–13)."
    ],
    "quotes": [
-    "»Vorder frugtbare og mangfoldige, og opfylder Jorden!«"
+    "»Vorder frugtbare og mangfoldige, og opfylder Jorden!«",
+    "»Og Jorden var øde og tom, og der var Mørke oven over Afgrunden, og Guds Aand svævede oven over Vandene.«",
+    "»hvorved den daværende Verden gik til Grunde i en Vandflod.«"
    ]
   },
   "dove-spirit": {
    "title": "Duen og Ånden",
    "mapLabel": "Duen og Ånden",
-   "summary": "En due bringer et olivenblad tilbage. Ved Jesu dåb daler Ånden ned som en due, lige efter at han er steget op af vandet. Forbindelsen er antydet og passer godt med Peters dåbsforbindelse.",
+   "summary": "En due bringer et olivenblad tilbage. Ved Jesu dåb daler Ånden ned som en due, lige efter at han er steget op af vandet. Forbindelsen er antydet og passer godt med Peters dåbsforbindelse. Duen fandt først intet hvilested, vendte så tilbage med olivenbladet og kom til sidst slet ikke tilbage, fordi jorden var klar.",
    "otNote": "Duen vender tilbage med et olivenblad.",
    "ntNote": "Ånden daler ned som en due ved Jesu dåb.",
    "confidenceNote": "Antydet, men den passer godt ved siden af den udtrykkelige dåbstypologi.",
-   "notes": [],
+   "notes": [
+    "Alle fire evangelier fortæller, at Ånden dalede ned som en due ved Jesu dåb (Matthæusevangeliet 3:16; Markusevangeliet 1:10; Lukasevangeliet 3:22; Johannesevangeliet 1:32). Ingen af dem nævner Noa, så forbindelsen er et billede, ikke et citat. Olivenbladet er længe blevet læst som et tegn på fred efter dommen."
+   ],
    "quotes": [
-    "Ånden daler ned »som en Due«."
+    "Ånden daler ned »som en Due«.",
+    "»Og han udlod en Due fra sig for at se, om Vandet var sunket fra Jordens Overflade.«",
+    "»Og den Due kom til ham ved Aftens Tid, og se, den havde et afbrudt Olieblad i sin Mund; da fornam Noa, at Vandet var sunket paa Jorden.«"
    ]
   },
   "noah-aroma": {
    "title": "En behagelig duft",
    "mapLabel": "Behagelig duft",
-   "summary": "Noas offer er en behagelig duft for Herren. Paulus bruger det samme offersprog om Kristus, som gav sig selv hen som en vellugtende gave og et offer til Gud.",
+   "summary": "Noas offer er en behagelig duft for Herren. Paulus bruger det samme offersprog om Kristus, som gav sig selv hen som en vellugtende gave og et offer til Gud. Noa bygger et alter og ofrer brændofre af alle rene dyr og rene fugle, og HERREN lover aldrig mere at forbande jorden for menneskets skyld.",
    "otNote": "Herren duftede den behagelige duft.",
    "ntNote": "Kristus gav sig selv hen, en vellugtende gave og et offer til Gud.",
    "confidenceNote": "En stærk forbindelse gennem det fælles offersprog. Paulus citerer ikke dette vers.",
    "notes": [
-    "1 Mosebog 8:21: en behagelig duft for Herren."
+    "1 Mosebog 8:21: en behagelig duft for Herren.",
+    "Udtrykket en liflig lugt bliver det faste omkvæd ved ofrene i 3 Mosebog (3 Mosebog 1:9). Paulus anvender det på Kristus, som gav sig selv for os som en gave og et offer for Gud til en vellugt (Efeserbrevet 5:2)."
    ],
    "quotes": [
-    "Kristus »gav sig selv hen for os som en Gave og et Slagtoffer, Gud til en velbehagelig Lugt«."
+    "Kristus »gav sig selv hen for os som en Gave og et Slagtoffer, Gud til en velbehagelig Lugt«.",
+    "»Og Noa byggede Herren et Alter og tog af alle Haande rent Kvæg og af alle Haande rene Fugle og ofrede Brændoffer paa Alteret.«",
+    "»Og Herren lugtede den behagelige Lugt; da sagde Herren i sit Hjerte: Jeg vil ikke mere herefter forbande Jorden for Menneskets Skyld, thi Menneskets Hjertes Tanke er ond fra hans Ungdom; og jeg vil ikke mere slaa alt, hvad der lever, saaledes som jeg har gjort.«"
    ]
   },
   "rainbow-covenant": {
@@ -1216,21 +1340,26 @@
    "notes": [
     "Johannes’ Åbenbaring 4:3: en regnbue rundt om tronen. 2 Petersbrev 3:6–9: den næste dom sker med ild, holdt tilbage af Guds langmodighed."
    ],
-   "quotes": []
+   "quotes": [
+    "»Jeg har sat min Bue i Skyen, og den skal være til en Pagtes Tegn imellem mig og imellem Jorden.«",
+    "»og den siddende var at se til ligesom Jaspissten og Sarder, og der var en Regnbue omkring Tronen, at se til ligesom Smaragd.«"
+   ]
   },
   "shem-blessing": {
    "title": "Lovet være Sems Gud",
    "mapLabel": "Sems Gud",
-   "summary": "Afkomslinjen indsnævres: lovet være Herren, Sems Gud.",
+   "summary": "Afkomslinjen indsnævres: lovet være Herren, Sems Gud. Noa velsigner ikke Sem selv, men HERREN, Sems Gud, og udpeger dermed Sems slægt som den, Gud vil virke igennem.",
    "leadsToChrist": "Ikke et billede på Kristus, men et trin i den linje, der leder til ham. Lukas’ slægtsregister over Jesus går gennem Sem (Lukasevangeliet 3:36): »Arfaksads Søn, Sems Søn, Noas Søn«.",
    "otNote": "Velsignelsen er knyttet til Sems Gud.",
    "ntNote": "Linjen løber videre mod Abraham og Kristus. Ingen NT-henvisning er anført her endnu.",
    "confidenceNote": "En stærk læsning af den indsnævrede afkomslinje. Ingen NT-henvisning er endnu anført i dette mønster.",
    "notes": [
-    "Løfterne til Abraham og Juda, som allerede er på dette kort, fortsætter den samme linje."
+    "Løfterne til Abraham og Juda, som allerede er på dette kort, fortsætter den samme linje.",
+    "1 Mosebog 11:10–26 følger Sems slægt ti slægtled frem til Abram, og Lukasevangeliet 3:36 nævner Sem i Jesu slægtstavle. Løftet indsnævres fra hele menneskeheden til Sem, til Abram og til sidst til ét afkom, Kristus (Galaterbrevet 3:16)."
    ],
    "quotes": [
-    "»Lovet være Herren, Sems Gud.«"
+    "»Lovet være Herren, Sems Gud.«",
+    "»Disse ere Sems Slægter. Sem var hundrede Aar gammel og avlede Arfaksad, to Aar efter Floden.«"
    ]
   },
   "ark-rest-nisan": {
@@ -1241,10 +1370,13 @@
    "ntNote": "En kalenderslutning mod opstandelsesdagen, ikke en henvisning i Det Nye Testamente.",
    "confidenceNote": "Spekulativt. Det afhænger af kalenderantagelser, som teksten ikke afgør.",
    "notes": [
-    "Kaldt spekulativt: det afhænger af at læse denne dato gennem kalendernulstillingen efter udvandringen som 17. nisan, dagen for Kristi opstandelse."
+    "Kaldt spekulativt: det afhænger af at læse denne dato gennem kalendernulstillingen efter udvandringen som 17. nisan, dagen for Kristi opstandelse.",
+    "Evangelierne daterer opstandelsen til ugens første dag efter påsken (Matthæusevangeliet 28:1; Johannesevangeliet 19:31), ikke ud fra en kalenderdato knyttet til 1 Mosebog 8, og derfor forbliver dette spekulativt.",
+    "Hvad man end mener om datoen, er arken, der kommer til hvile efter dommens vande, et passende billede på den hvile, der gives, når dommen er overstået."
    ],
    "quotes": [
-    "Arken hvilede »i den syvende Maaned, paa den syttende Dag i Maaneden«."
+    "Arken hvilede »i den syvende Maaned, paa den syttende Dag i Maaneden«.",
+    "»Denne Maaned skal være eder Maanedernes Begyndelse, den skal være eder den første iblandt Maanederne i Aaret.«"
    ]
   },
   "table-of-nations": {
@@ -1272,9 +1404,14 @@
    "ntNote": "Jesu slægtsregister løber tilbage gennem Abraham til Sem.",
    "confidenceNote": "Lukas medtager denne linje i Jesu slægtsregister.",
    "notes": [
-    "Lukasevangeliet 3:36 nævner også Kenan mellem Arpaksad og Sela, efter det græske Gamle Testamente. Den masoretiske tekst i 1 Mosebog 11:12–13 går fra Arpaksad til Sela. Den typologiske pointe står fast: Jesu slægtsregister løber gennem denne linje fra Sem til Abraham."
+    "Lukasevangeliet 3:36 nævner også Kenan mellem Arpaksad og Sela, efter det græske Gamle Testamente. Den masoretiske tekst i 1 Mosebog 11:12–13 går fra Arpaksad til Sela. Den typologiske pointe står fast: Jesu slægtsregister løber gennem denne linje fra Sem til Abraham.",
+    "1 Mosebog er bygget op omkring sådanne lister, der hver indledes med ordene dette er slægtebogen for (1 Mosebog 11:10, 27). De viser, at Gud holder sit ord gennem almindelige fødsler og lange år.",
+    "Lukas fører Jesu slægt tilbage gennem Abraham, Tara og Sem helt til Adam (Lukasevangeliet 3:34–38) og viser, at den lovede Søn kom for hele den menneskeslægt, der nedstammer fra Adam."
    ],
-   "quotes": []
+   "quotes": [
+    "»Og Thara levede halvfjerdsindstyve Aar og avlede Abram, Nakor og Haran.«",
+    "»Jakobs Søn, Isaks Søn, Abrahams Søn, Tharas Søn, Nakors Søn,«"
+   ]
   },
   "babel-pentecost": {
    "title": "Babel og pinsen",
@@ -1285,7 +1422,8 @@
    "ntNote": "Jøder fra alle folk under himlen hører på deres eget sprog Guds store gerninger.",
    "confidenceNote": "En klassisk reformert læsning af pinsen som omvendelsen af Babel. Apostlenes Gerninger 2 citerer ikke 1 Mosebog 11.",
    "notes": [
-    "Stærk typologisk parallel, ikke en NT-henvisning til 1 Mosebog 11."
+    "Stærk typologisk parallel, ikke en NT-henvisning til 1 Mosebog 11.",
+    "Babel var ét folk, der søgte at holde sammen ved egen kraft; pinsen samler ved Ånden folk fra mange folkeslag til ét (Apostlenes Gerninger 2:5–11). Åbenbaringen viser enden: en skare af alle folkeslag, stammer, folk og tungemål foran tronen (Johannes’ Åbenbaring 7:9)."
    ],
    "quotes": [
     "Herren »blandede der al Jordens Tungemaal, og Herren adspredte dem derfra over al Jordens Kreds«.",
@@ -1301,7 +1439,8 @@
    "ntNote": "Gud har skænket Kristus det navn, som er over alle navne, og hver tunge skal bekende, at Jesus Kristus er Herre.",
    "confidenceNote": "Modsætningen mellem 1 Mosebog 11:4 og 12:2 ligger i selve fortællingen. Filipperbrevet 2 er en stærk tematisk opfyldelse, ikke en henvisning til Babel.",
    "notes": [
-    "»Hver tunge«, der bekender dette Navn (Filipperbrevet 2:11), passer godt ved siden af pinsens mange tungemål."
+    "»Hver tunge«, der bekender dette Navn (Filipperbrevet 2:11), passer godt ved siden af pinsens mange tungemål.",
+    "1 Mosebog 12:2 er Guds direkte svar på Babel: han vil velsigne Abram og gøre hans navn stort. Det, Babel greb efter ved egen gerning, giver Gud ved løfte."
    ],
    "quotes": [
     "»Lader os gøre os et Navn.«",
@@ -1318,11 +1457,13 @@
    "confidenceNote": "Paulus drager udtrykkeligt denne forbindelse og citerer løftet.",
    "notes": [
     "Bekendelsen fra 1689 behandler nådepagten som yderligere åbenbaret i løftet til Abraham (LBCF 7.3).",
-    "Den senere »afkoms«-form af det samme løfte er allerede på dette kort ved 1 Mosebog 22:18."
+    "Den senere »afkoms«-form af det samme løfte er allerede på dette kort ved 1 Mosebog 22:18.",
+    "Abram blev kaldet ud af en familie, der dyrkede andre guder (Josva 24:2). Løftet begynder med Guds nåde, ikke med Abrams fortjeneste."
    ],
    "quotes": [
     "»Og i dig skulle alle Slægter paa Jorden velsignes.«",
-    "Skriften »forkyndte den forud Abraham det Evangelium: „I dig skulle alle Folkeslagene velsignes‟«."
+    "Skriften »forkyndte den forud Abraham det Evangelium: „I dig skulle alle Folkeslagene velsignes‟«.",
+    "»saa at de, som ere af Tro, velsignes sammen med den troende Abraham.«"
    ]
   },
   "abram-faith-city": {
@@ -1366,11 +1507,13 @@
    "ntNote": "Kristus er ypperstepræst for evigt efter Melkisedeks vis.",
    "confidenceNote": "Salme 110 og Hebræerbrevet gør dette forbillede udtrykkeligt.",
    "notes": [
-    "Bekendelsen fra 1689 bekender Kristus som profet, præst og konge (LBCF 8). Melkisedek er det store gammeltestamentlige forbillede på denne forening af præst og konge."
+    "Bekendelsen fra 1689 bekender Kristus som profet, præst og konge (LBCF 8). Melkisedek er det store gammeltestamentlige forbillede på denne forening af præst og konge.",
+    "Melkisedek optræder i tre vers i 1 Mosebog, én gang i Salme 110 og derefter udførligt i Hebræerbrevet 5–7. Hebræerbrevet bygger sit argument både på det, 1 Mosebog siger, og på det, den forbigår i tavshed."
    ],
    "quotes": [
     "»Og Melkisedek, Kongen af Salem, bragte Brød og Vin, og han var den højeste Guds Præst.«",
-    "»Herren svor, og det skal ikke angre ham: „Du er Præst evindelig efter Melkisedeks Vis.‟«"
+    "»Herren svor, og det skal ikke angre ham: „Du er Præst evindelig efter Melkisedeks Vis.‟«",
+    "»hvor Jesus som Forløber gik ind for os, idet han efter Melkisedeks Vis blev Ypperstepræst til evig Tid.«"
    ]
   },
   "king-righteousness-peace": {
@@ -1381,22 +1524,31 @@
    "ntNote": "Retfærdigheds konge og freds konge; Kristus vor retfærdighed og vor fred.",
    "confidenceNote": "Hebræerbrevet 7:2 gør navnet og titlen udtrykkelige. Paulus nævner Kristus som vor retfærdighed og vor fred.",
    "notes": [
-    "Se også 1 Korinterbrev 1:30 og Efeserbrevet 2:14."
+    "Se også 1 Korinterbrev 1:30 og Efeserbrevet 2:14.",
+    "Hebræerbrevet 7:2 giver betydningen af begge navne: først, når det udlægges, retfærdigheds konge, dernæst også Salems konge, det er freds konge. I Kristus mødes retfærdighed og fred (Salme 85:11; Romerbrevet 5:1)."
    ],
    "quotes": [
-    "Han er, »naar hans Navn udlægges, først Retfærdigheds Konge, dernæst ogsaa Salems Konge, det er: Freds Konge«."
+    "Han er, »naar hans Navn udlægges, først Retfærdigheds Konge, dernæst ogsaa Salems Konge, det er: Freds Konge«.",
+    "»Og Melkisedek, Kongen af Salem, bragte Brød og Vin, og han var den højeste Guds Præst.«",
+    "»Thi han er vor Fred, han, som gjorde begge til eet og nedbrød Gærdets Skillevæg,«",
+    "»Men ud af ham ere I i Kristus Jesus, som blev os Visdom fra Gud, baade Retfærdighed og Helliggørelse og Forløsning;«"
    ]
   },
   "greater-than-levi": {
    "title": "Større end Abraham og Levi",
    "mapLabel": "Større end Levi",
-   "summary": "Abram gav Melkisedek tiende af alt, og Melkisedek velsignede Abram, ham der havde løfterne. Hebræerbrevet argumenterer for, at den ringere velsignes af den ypperligere, og at Levi, som endnu var i Abrahams lænd, betalte tiende gennem ham. Kristi præstedømme er derfor større end det levitiske præstedømme.",
+   "summary": "Abram gav Melkisedek tiende af alt, og Melkisedek velsignede Abram, ham der havde løfterne. Hebræerbrevet argumenterer for, at den ringere velsignes af den ypperligere, og at Levi, som endnu var i Abrahams lænd, betalte tiende gennem ham. Kristi præstedømme er derfor større end det levitiske præstedømme. Abraham, stamfaderen til præsteslægten, bøjede sig for at modtage velsignelsen fra en større præst.",
    "otNote": "Melkisedek velsignede Abram, og Abram gav ham tiende af alt.",
    "ntNote": "Den ringere velsignes af den ypperligere; Levi betalte tiende gennem Abraham.",
    "confidenceNote": "Hebræerbrevet 7 gør dette argument udtrykkeligt.",
-   "notes": [],
+   "notes": [
+    "Argumentet har betydning, fordi loven gav præstedømmet til Levi. Hvis Melkisedeks orden er større, kan en præst efter den orden bringe den fuldkommenhed, som det levitiske præstedømme ikke kunne (Hebræerbrevet 7:11).",
+    "Hebræerbrevet 7:7 udtaler princippet: uden al modsigelse er det den ringere, som velsignes af den ypperligere. At Abraham modtog Melkisedeks velsignelse, stiller Melkisedek, og præsten efter hans orden, over Abraham og alle hans efterkommere."
+   ],
    "quotes": [
-    "»Men uden al Modsigelse er det den ringere, som velsignes af den ypperligere.«"
+    "»Men uden al Modsigelse er det den ringere, som velsignes af den ypperligere.«",
+    "»og velsignet være den højeste Gud, som gav dine Fjender i din Haand; og Abram gav ham Tiende af alt.«",
+    "»Ja, saa at sige, har endog Levi, som tager Tiende, igennem Abraham givet Tiende;«"
    ]
   },
   "priest-forever": {
@@ -1406,24 +1558,30 @@
    "otNote": "Intet slægtsregister er givet; eden gælder en præst for evigt.",
    "ntNote": "Lig Guds Søn bliver han præst for bestandig; Kristus lever altid til at gå i forbøn.",
    "confidenceNote": "Hebræerbrevet 7 gør denne læsning udtrykkelig og forbinder 1 Mosebog 14 med Salme 110:4.",
-   "notes": [],
+   "notes": [
+    "Bekendelsen fra 1689 lærer, at embederne som profet, præst og konge tilhører Kristus alene og ikke kan overdrages til nogen anden, hverken helt eller delvis (LBCF 8.9)."
+   ],
    "quotes": [
     "»Uden Fader, uden Moder, uden Slægtregister, uden Dages Begyndelse og uden Livs Ende, men gjort lig med Guds Søn, han forbliver Præst for bestandig.«",
-    "»Hvorfor han ogsaa kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gaa i Forbøn for dem.«"
+    "»Hvorfor han ogsaa kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gaa i Forbøn for dem.«",
+    "»Herren svor, og det skal ikke angre ham: „Du er Præst evindelig efter Melkisedeks Vis.‟«",
+    "»men denne har et uforgængeligt Præstedømme, fordi han bliver til evig Tid,«"
    ]
   },
   "bread-and-wine": {
    "title": "Brød og vin",
    "mapLabel": "Brød og vin",
-   "summary": "Melkisedek bragte brød og vin, da han mødte Abram. Mange har set en forudskygning af nadveren. Hebræerbrevet nævner aldrig brødet og vinen, så forbindelsen er ærligt mærket antydet.",
+   "summary": "Melkisedek bragte brød og vin, da han mødte Abram. Mange har set en forudskygning af nadveren. Hebræerbrevet nævner aldrig brødet og vinen, så forbindelsen er ærligt mærket antydet. Derefter velsigner Melkisedek Abram ved den højeste Gud, som ejer himmel og jord (1 Mosebog 14:19).",
    "otNote": "Melkisedek bragte brød og vin.",
    "ntNote": "Jesus tog brødet og bægeret og gav dem som sit legeme og sit pagtens blod. Hebræerbrevet drager ikke denne forbindelse.",
    "confidenceNote": "En historisk kristen læsning, også hos nogle reformerte forfattere, men ikke en, Det Nye Testamente drager. Hebræerbrevet tier om brødet og vinen.",
    "notes": [
-    "Antydet, ikke en NT-henvisning til Melkisedeks brød og vin."
+    "Antydet, ikke en NT-henvisning til Melkisedeks brød og vin.",
+    "Brød og vin var også almindelig forplejning til trætte soldater, der vendte hjem fra kamp, og det er måske alt, hvad 1 Mosebog mener (sammenlign 2 Samuelsbog 17:27–29). At læse måltidet som et billede på Herrens nadver er gammelt, men Det Nye Testamente drager ikke forbindelsen, så den forbliver en antydning."
    ],
    "quotes": [
-    "Melkisedek »bragte Brød og Vin«."
+    "Melkisedek »bragte Brød og Vin«.",
+    "»Thi saa ofte, som I æde dette Brød og drikke Kalken, forkynde I Herrens Død, indtil han kommer.«"
    ]
   },
   "salem-zion": {
@@ -1435,7 +1593,9 @@
    "ntNote": "I er komne til Zions bjerg og til det himmelske Jerusalem; konge af Salem, det er: freds konge.",
    "confidenceNote": "Salme 76:3 sidestiller Salem med Zion. Hebræerbrevet 12:22 nævner det himmelske Zion, men citerer ikke 1 Mosebog 14 for den sidestilling.",
    "notes": [
-    "Salme 76:2 i de engelske bibler er vers 3 i den danske bibel."
+    "Salme 76:2 i de engelske bibler er vers 3 i den danske bibel.",
+    "Salme 76:3 sætter de to navne parallelt: hans hytte er i Salem og hans bolig på Zion. Hebræerbrevet 7:2 læser Salem som fred, og Hebræerbrevet 12:22 stiller det himmelske Zion frem for de troende som den stad, de allerede er kommet til.",
+    "Jerusalems navn gives til sidst til den nye skabnings stad, den hellige stad, det nye Jerusalem, der kommer ned fra himmelen fra Gud (Johannes’ Åbenbaring 21:2)."
    ],
    "quotes": [
     {
@@ -1505,11 +1665,13 @@
    "ntNote": "Stefanus genfortæller løftet; Moses og Elias taler om den udgang, Jesus skulle fuldbyrde i Jerusalem.",
    "confidenceNote": "Apostlenes Gerninger 7:6–7 genfortæller udtrykkeligt denne profeti om udvandringen. At læse udvandringen som et mønster for Kristi større befrielse (Lukasevangeliet 9:31) er en stærk læsning, ikke et citat af 1 Mosebog 15.",
    "notes": [
-    "ESV’s fodnote til Lukasevangeliet 9:31 giver det græske ord: exodus. Selve udvandringen følges, når studiet når til 2 Mosebog."
+    "ESV’s fodnote til Lukasevangeliet 9:31 giver det græske ord: exodus. Selve udvandringen følges, når studiet når til 2 Mosebog.",
+    "1 Mosebog 15:16 giver grunden til den lange ventetid: amoriternes misgerning var endnu ikke fuld. Guds tid i udgangen af Ægypten var både tålmodig og retfærdig."
    ],
    "quotes": [
     "»Og derefter skulle de udgaa med meget Gods.«",
-    "Moses og Elias »talte om hans Udgang, som han skulde fuldbyrde i Jerusalem«."
+    "Moses og Elias »talte om hans Udgang, som han skulde fuldbyrde i Jerusalem«.",
+    "»Og det Folk, for hvilket de skulle trælle, vil jeg dømme, sagde Gud; og derefter skulle de drage ud og tjene mig paa dette Sted.‟«"
    ]
   },
   "hagar-sarah": {
@@ -1521,7 +1683,8 @@
    "ntNote": "Abraham havde to sønner, én med trælkvinden og én med den frie; I er som Isak forjættelsens børn.",
    "confidenceNote": "Paulus gør denne læsning udtrykkelig i Galaterbrevet 4.",
    "notes": [
-    "Paulus siger, at dette »har en billedlig Betydning« (Gal 4:24). Galaterbrevet 4:30 citerer 1 Mosebog 21:10, som studiet når til senere."
+    "Paulus siger, at dette »har en billedlig Betydning« (Gal 4:24). Galaterbrevet 4:30 citerer 1 Mosebog 21:10, som studiet når til senere.",
+    "Bekendelsen fra 1689 lærer, at nådepagten først blev åbenbaret i 1 Mosebog 3:15 og fuldt afsløret i Det Nye Testamente, en baptistisk læsning tæt på Paulus’ to pagter her (LBCF 7.3)."
    ],
    "quotes": [
     "»Men Tjenestekvindens Søn er avlet efter Kødet, den frie Kvindes ved Forjættelsen.«",
@@ -1556,7 +1719,8 @@
    ],
    "quotes": [
     "»Og du skal kalde hans Navn Ismael, fordi Herren har hørt din Modgang.«",
-    "»Og du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder.«"
+    "»Og du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder.«",
+    "»Og se, du skal undfange og føde en Søn, og du skal kalde hans Navn Jesus.«"
    ]
   },
   "father-of-many": {
@@ -1568,11 +1732,13 @@
    "ntNote": "Fader til os alle; de, som er af tro, er Abrahams børn.",
    "confidenceNote": "Romerbrevet 4:17 citerer 1 Mosebog 17:5.",
    "notes": [
-    "ESV bemærker, at Abram betyder ophøjet fader, og Abraham betyder en mængdes fader."
+    "ESV bemærker, at Abram betyder ophøjet fader, og Abraham betyder en mængdes fader.",
+    "Romerbrevet 4:17 tilføjer, at Abraham troede på Gud, som gør de døde levende og kalder det, som ikke er, som om det var."
    ],
    "quotes": [
     "»Men dit Navn skal være Abraham; thi jeg har gjort dig til mange Folks Fader.«",
-    "Som der er skrevet: »Jeg har sat dig til mange Folkeslags Fader.«"
+    "Som der er skrevet: »Jeg har sat dig til mange Folkeslags Fader.«",
+    "»Erkender altsaa, at de, som ere af Tro, disse ere Abrahams Børn.«"
    ]
   },
   "kings-from-you": {
@@ -1584,11 +1750,13 @@
    "ntNote": "Jesus Kristus, Davids søn, Abrahams søn.",
    "confidenceNote": "Matthæusevangeliet 1:1 knytter Jesus til både Abraham og David. 1 Mosebog 17:6 citeres ikke, men kongeløftet til Abrahams slægt er en stærk forbindelse.",
    "notes": [
-    "Kongeslægten følges videre ved Judas scepter (1 Mos 49:10), som allerede er på dette kort."
+    "Kongeslægten følges videre ved Judas scepter (1 Mos 49:10), som allerede er på dette kort.",
+    "Sara, ikke kun Abraham, nævnes som kongers mor (1 Mosebog 17:16), så løftet går gennem løftets søn, Isak, og ikke gennem Ismael."
    ],
    "quotes": [
     "»Og Konger skulle udgaa af dig.«",
-    "»Jesu Kristi, Davids Søns, Abrahams Søns, Slægtebog.«"
+    "»Jesu Kristi, Davids Søns, Abrahams Søns, Slægtebog.«",
+    "»Og jeg vil velsigne hende, og af hende vil jeg ogsaa give dig en Søn; og jeg vil velsigne hende, og hun skal vorde til Folkefærd, Folks Konger skulle vorde af hende.«"
    ]
   },
   "god-to-offspring": {
@@ -1599,11 +1767,13 @@
    "ntNote": "Afkommet, som er Kristus; Gud selv skal være hos dem og være deres Gud.",
    "confidenceNote": "Galaterbrevet 3:16 læser løfterne til Abraham og hans afkom som opfyldt i Kristus. Johannes’ Åbenbaring 21:3 genlyder pagtsløftet, men citerer ikke 1 Mosebog 17.",
    "notes": [
-    "Bekendelsen fra 1689 forstår nådepagten som åbenbaret skridt for skridt indtil dens fulde åbenbarelse i Det Nye Testamente (LBCF 7.3). Reformerte baptister forstår nådepagtens afkom som dem, der hører Kristus til ved tro (Gal 3:29)."
+    "Bekendelsen fra 1689 forstår nådepagten som åbenbaret skridt for skridt indtil dens fulde åbenbarelse i Det Nye Testamente (LBCF 7.3). Reformerte baptister forstår nådepagtens afkom som dem, der hører Kristus til ved tro (Gal 3:29).",
+    "De samme pagtsord genlyder gennem hele Skriften: Gud vil være deres Gud, og de skal være hans folk (Jeremias 31:33; 2 Korinterbrev 6:16)."
    ],
    "quotes": [
     "»Til at være en Gud for dig og dit Afkom efter dig.«",
-    "»Og Gud selv skal være hos dem og være deres Gud.«"
+    "»Og Gud selv skal være hos dem og være deres Gud.«",
+    "»Men naar I høre Kristus til, da ere I jo Abrahams Sæd, Arvinger ifølge Forjættelse.«"
    ]
   },
   "circumcision-heart": {
@@ -1630,11 +1800,14 @@
    "ntNote": "Da otte dage var fuldkommede, så han skulle omskæres, blev hans navn kaldt Jesus.",
    "confidenceNote": "Lukasevangeliet 2:21 fortæller om Jesu omskærelse på den ottende dag. Forbindelsen mellem den ottende dag og opstandelsen på ugens første dag er en traditionel læsning, som Skriften ikke siger.",
    "notes": [
-    "Forbindelsen mellem den ottende dag og den nye skabning er en slutning og er mærket som antydet."
+    "Forbindelsen mellem den ottende dag og den nye skabning er en slutning og er mærket som antydet.",
+    "Kolossenserbrevet 2:11 taler om en omskærelse, som ikke er gjort med hænder, ved afklædningen af kødets legeme, i Kristus."
    ],
    "quotes": [
     "»Og hvert Drengebarn, som er otte Dage gammelt, skal omskæres af eder.«",
-    "»Og da otte Dage vare fuldkommede, saa han skulde omskæres, da blev hans Navn kaldt Jesus.«"
+    "»Og da otte Dage vare fuldkommede, saa han skulde omskæres, da blev hans Navn kaldt Jesus.«",
+    "»Men da Tidens Fylde kom, udsendte Gud sin Søn, født af en Kvinde, født under Loven,«",
+    "»Men efter Sabbaten, da det gryede ad den første Dag i Ugen, kom Maria Magdalene og den anden Maria for at se til Graven.«"
    ]
   },
   "isaac-promise": {
@@ -1708,7 +1881,8 @@
    "ntNote": "Han lever altid til at gå i forbøn for dem; Kristus går i forbøn for os; vi har en talsmand hos Faderen.",
    "confidenceNote": "Kristi forbøn er udtrykkelig i Det Nye Testamente. At læse Abrahams forbøn som en skygge af den er en stærk og almindelig læsning, men Det Nye Testamente citerer ikke 1 Mosebog 18 eller 20 her.",
    "notes": [
-    "Skyggen rækker ikke helt: Abraham beder som en, der er »Støv og Aske« (1 Mos 18:27), og ti retfærdige findes ikke. Kristus går i forbøn som »Jesus Kristus, den retfærdige«, hvis eget offer er grundlaget for hans bøn (1 Johannesbrev 2:1–2)."
+    "Skyggen rækker ikke helt: Abraham beder som en, der er »Støv og Aske« (1 Mos 18:27), og ti retfærdige findes ikke. Kristus går i forbøn som »Jesus Kristus, den retfærdige«, hvis eget offer er grundlaget for hans bøn (1 Johannesbrev 2:1–2).",
+    "Bekendelsen fra 1689 lærer, at Kristus visselig anvender forløsningen på alle, for hvem han har vundet den, idet han går i forbøn for dem (LBCF 8.8)."
    ],
    "quotes": [
     "»Men Abraham blev endnu staaende for Herrens Aasyn.«",
@@ -1724,7 +1898,8 @@
    "ntNote": "Faderen har givet Sønnen hele dommen; han vil dømme jorderige med retfærdighed ved en mand, som han har beskikket dertil.",
    "confidenceNote": "Det Nye Testamente nævner udtrykkeligt Kristus som den beskikkede Dommer. Det citerer ikke 1 Mosebog 18:25; at se den ganske jords Dommer i ham er en stærk læsning, især hvis Herren, som står hos Abraham, er Sønnen.",
    "notes": [
-    "Dommeren gør ret, og korset viser, hvordan han også kan frelse: Gud kan »være retfærdig og retfærdiggøre den, som er af Tro paa Jesus« (Rom 3:26)."
+    "Dommeren gør ret, og korset viser, hvordan han også kan frelse: Gud kan »være retfærdig og retfærdiggøre den, som er af Tro paa Jesus« (Rom 3:26).",
+    "Bekendelsen fra 1689 bekender, at Gud har fastsat en dag, på hvilken han vil dømme verden med retfærdighed ved Jesus Kristus, som Faderen har givet al magt og dom (LBCF 32.1)."
    ],
    "quotes": [
     "»Den, som dømmer den ganske Jord, skulde han ikke gøre Ret?«",
@@ -1740,7 +1915,8 @@
    "ntNote": "Ved den enes lydighed skal de mange blive til retfærdige; en retfærdig for uretfærdige.",
    "confidenceNote": "En kontrast, som mange prædikanter drager af teksten. Det Nye Testamente citerer ikke 1 Mosebog 18 for den.",
    "notes": [
-    "Esajas 53:11 forudsiger den retfærdige Tjener: »naar han kendes, skal min retfærdige Tjener retfærdiggøre de mange«."
+    "Esajas 53:11 forudsiger den retfærdige Tjener: »naar han kendes, skal min retfærdige Tjener retfærdiggøre de mange«.",
+    "Abraham beder om, at de mange må skånes for nogle få retfærdiges skyld. Evangeliet går videre: ved den enes lydighed bliver de mange retfærdige (Romerbrevet 5:19), og Kristus led, en retfærdig for uretfærdige, for at føre os til Gud (1 Petersbrev 3:18)."
    ],
    "quotes": [
     "»Jeg vil ikke ødelægge den for de tis Skyld.«",
@@ -1788,10 +1964,13 @@
    "otNote": "Frels dit liv; se ikke bag dig; hun så sig tilbage og blev en saltstøtte.",
    "ntNote": "Kommer Lots hustru i hu; ingen, som lægger sin hånd på ploven og ser tilbage, er vel skikket for Guds rige.",
    "confidenceNote": "Jesus peger selv på Lots hustru i Lukasevangeliet 17:32. Lukasevangeliet 9:62 er et beslægtet ord, som ikke nævner hende.",
-   "notes": [],
+   "notes": [
+    "Jesus giver advarslen med få ord, kom Lots hustru i hu (Lukasevangeliet 17:32), og lader den følge af kaldet til at miste sit liv for at beholde det (Lukasevangeliet 17:33). Hun havde forladt Sodoma med fødderne, men ikke med hjertet."
+   ],
    "quotes": [
     "»Da saa hans Hustru om bag ham og blev en Saltstøtte.«",
-    "»Kommer Loths Hustru i Hu!«"
+    "»Kommer Loths Hustru i Hu!«",
+    "»Den, som søger at bjærge sit Liv, skal miste det; og den, som mister det, skal beholde Livet.«"
    ]
   },
   "more-bearable-sodom": {
@@ -1805,7 +1984,9 @@
    "notes": [],
    "quotes": [
     "»Dersom de kraftige Gerninger, som ere skete i dig, vare skete i Sodoma, da var den bleven staaende indtil denne Dag.«",
-    "»Det skal gaa Sodomas Land taaleligere paa Dommens Dag end dig.«"
+    "»Det skal gaa Sodomas Land taaleligere paa Dommens Dag end dig.«",
+    "»Herren lod regne over Sodoma og over Gomorra Svovl og Ild, fra Herren af Himmelen.«",
+    "»Sandelig, siger jeg eder, det skal gaa Sodomas og Gomorras Land taaleligere paa Dommens Dag end den By.«"
    ]
   },
   "moab-ammon-line": {
@@ -1848,10 +2029,13 @@
    "ntNote": "Evangeliet forkyndt på forhånd for Abraham; Afkommet, som er Kristus.",
    "confidenceNote": "Paulus gør begge forbindelser udtrykkelige.",
    "notes": [
-    "»I dig«-formen af løftet optræder første gang i 1 Mosebog 12:3 (se Abrams kaldelse). Dette mønster beholder den senere »afkoms«-form i 1 Mosebog 22:18, som Paulus læser som det ene Afkom."
+    "»I dig«-formen af løftet optræder første gang i 1 Mosebog 12:3 (se Abrams kaldelse). Dette mønster beholder den senere »afkoms«-form i 1 Mosebog 22:18, som Paulus læser som det ene Afkom.",
+    "1 Mosebog 22:18 slutter med, at det er, fordi Abraham adlød Guds røst. Abrahams lydighed er frugten af den tro, som allerede var regnet ham til retfærdighed (1 Mosebog 15:6); selve velsignelsen kommer til folkeslagene gennem afkommet, Kristus."
    ],
    "quotes": [
-    "»Og udi din Sæd skulle alle Folk paa Jorden velsignes, fordi du lød min Røst.«"
+    "»Og udi din Sæd skulle alle Folk paa Jorden velsignes, fordi du lød min Røst.«",
+    "»Men Abraham og hans Sæd bleve Forjættelserne tilsagte; der siges ikke: „Og Sædene‟, som om mange, men som om een: „Og din Sæd‟, hvilken er Kristus.«",
+    "»Men da Skriften forudsaa, at det er af Tro, at Gud retfærdiggør Hedningerne, forkyndte den forud Abraham det Evangelium: „I dig skulle alle Folkeslagene velsignes‟,«"
    ]
   },
   "judah-scepter": {
@@ -1915,7 +2099,9 @@
    ],
    "quotes": [
     "»Gud har hørt Drengens Røst, der hvor han er.«",
-    "»Om nogen tørster, han komme til mig og drikke!«"
+    "»Om nogen tørster, han komme til mig og drikke!«",
+    "»Og Gud oplod hendes Øjne, at hun saa en Vandbrønd, saa gik hun og fyldte Flasken med Vand og gav Drengen at drikke.«",
+    "»Men den, som drikker af det Vand, som jeg giver ham, skal til evig Tid ikke tørste; men det Vand, som jeg giver ham, skal blive i ham en Kilde af Vand, som fremvælder til et evigt Liv.‟«"
    ]
   },
   "only-son-loved": {
@@ -1925,10 +2111,14 @@
    "otNote": "Tag din søn, din eneste, Isak, som du har kær.",
    "ntNote": "Han gav sin enbårne Søn; Abraham ofrede sin enbårne; du er min elskede Søn.",
    "confidenceNote": "Hebræerbrevet 11:17 siger, at Abraham ofrede sin enbårne. At læse Faderens hengivelse af Sønnen som opfyldelsen er en stærk og dybt rodfæstet læsning; Det Nye Testamente citerer ikke 1 Mosebog 22:2 i Johannes 3:16 eller Markus 1:11.",
-   "notes": [],
+   "notes": [
+    "1 Mosebog 22:2 er første gang, Bibelen bruger ordet elske, og det siges om en far og hans eneste søn på vej til offeret."
+   ],
    "quotes": [
     "»Tag nu din Søn, din eneste, som du har kær, Isak«",
-    "»Thi saaledes elskede Gud Verden, at han gav sin Søn den enbaarne«"
+    "»Thi saaledes elskede Gud Verden, at han gav sin Søn den enbaarne«",
+    "»og der kom en Røst fra Himlene: „Du er min Søn, den elskede, i dig har jeg Velbehag.‟«",
+    "»Ved Tro har Abraham ofret Isak, da han blev prøvet, ja, den enbaarne ofrede han, som havde modtaget Forjættelserne,«"
    ]
   },
   "third-day-received-back": {
@@ -1942,7 +2132,9 @@
     "Den udtrykkelige forbindelse er Hebræerbrevet 11:19 (opstandelsen som billede); detaljen om den tredje dag er kun antydet."
    ],
    "quotes": [
-    "»Thi han betænkte, at Gud var mægtig endog til at oprejse fra de døde, hvorfra han jo ogsaa lignelsesvis fik ham tilbage.«"
+    "»Thi han betænkte, at Gud var mægtig endog til at oprejse fra de døde, hvorfra han jo ogsaa lignelsesvis fik ham tilbage.«",
+    "»Paa den tredje Dag, da opløftede Abraham sine Øjne og saa Stedet langt borte.«",
+    "»Da sagde Abraham til sine Drenge: Bliver I her med Asenet, og jeg og Drengen vi ville gaa derhen, og vi ville tilbede og komme til eder igen.«"
    ]
   },
   "isaac-carries-wood": {
@@ -1952,7 +2144,10 @@
    "otNote": "Abraham tog veddet til brændofferet og lagde det på Isak, sin søn.",
    "ntNote": "Han bar selv sit kors og gik ud til det såkaldte Hovedskalsted.",
    "confidenceNote": "En stærk reformert læsning: Matthew Henry, John Gill og John Trapp læser alle Isak, der bærer veddet, som et forbillede på Kristus, der bærer sit eget kors (Joh 19:17).",
-   "notes": [],
+   "notes": [
+    "Isak var gammel nok til at bære et læs brænde op ad et bjerg, så han gik villigt med, og teksten siger to gange, at de gik begge sammen (1 Mosebog 22:6, 8).",
+    "Tidlige kristne forfattere som Meliton af Sardes drog sammenligningen med Kristus, der bar korset, men det forbliver en læsning af fortællingen, ikke et nytestamentligt citat."
+   ],
    "quotes": [
     "»Og Abraham tog Veddet til Brændofferet og lagde paa Isak, sin Søn«",
     "»Og han bar selv sit Kors og gik ud til det saakaldte „Hovedskalsted‟«"
@@ -1965,10 +2160,13 @@
    "otNote": "Gud skal selv udse sig lammet til brændofferet, min søn.",
    "ntNote": "Se, Guds Lam, som bærer verdens synd; Kristi dyrebare blod som af et lam uden lyde og plet.",
    "confidenceNote": "En stærk og længe vedtagen reformert læsning. Det Nye Testamente kalder Jesus Lammet, men citerer ikke 1 Mosebog 22:8.",
-   "notes": [],
+   "notes": [
+    "I selve begivenheden gav Gud en vædder (1 Mosebog 22:13). Abrahams ord om, at Gud selv ville udse sig lammet, ventede på et fyldigere svar, som blev givet, da Johannes sagde: Se det Guds Lam, som bærer verdens synd (Johannesevangeliet 1:29)."
+   ],
    "quotes": [
     "»Gud skal selv udse sig Lammet til Brændofferet, min Søn«",
-    "»Se det Guds Lam, som bærer Verdens Synd!«"
+    "»Se det Guds Lam, som bærer Verdens Synd!«",
+    "»men med Kristi dyrebare Blod som et lydeløst og uplettet Lams,«"
    ]
   },
   "ram-in-his-place": {
@@ -1979,11 +2177,13 @@
    "ntNote": "Han, som ikke sparede sin egen Søn, men gav ham hen for os alle; for at give sit liv som en løsesum for mange.",
    "confidenceNote": "Romerbrevet 8:32 ekkoer ordene i 1 Mosebog 22:16 og læses bredt som en hentydning, selv om Paulus ikke anfører det som et formelt citat.",
    "notes": [
-    "Isak blev skånet, fordi en stedfortræder døde; for Kristus var der ingen."
+    "Isak blev skånet, fordi en stedfortræder døde; for Kristus var der ingen.",
+    "Stedfortrædelsen er scenens kerne: vædderen ofres som brændoffer i stedet for hans søn (1 Mosebog 22:13)."
    ],
    "quotes": [
     "»Og Abraham gik og tog Vædderen og ofrede den til Brændoffer i sin Søns Sted.«",
-    "»Han, som jo ikke sparede sin egen Søn, men gav ham hen for os alle, hvorledes skulde han ikke ogsaa med ham skænke os alle Ting?«"
+    "»Han, som jo ikke sparede sin egen Søn, men gav ham hen for os alle, hvorledes skulde han ikke ogsaa med ham skænke os alle Ting?«",
+    "»thi ogsaa Menneskesønnen er ikke kommen for at lade sig tjene, men for at tjene og give sit Liv til en Genløsning for mange.‟«"
    ]
   },
   "mount-of-the-lord": {
@@ -1993,10 +2193,13 @@
    "otNote": "Herren skal se; på Herrens bjerg skal ses.",
    "ntNote": "Også Jesus led uden for porten for at hellige folket ved sit eget blod.",
    "confidenceNote": "Det Gamle Testamente knytter selv Moria til templet. Skridtet til Golgata er en slutning: Evangelierne nævner Golgata, men siger ikke, hvor det lå.",
-   "notes": [],
+   "notes": [
+    "1 Mosebog nævner Morijas land og et af bjergene der (1 Mosebog 22:2); 2 Krønikebog 3:1 er det eneste andet sted, navnet forekommer. Golgata lå uden for bymuren, så forbindelsen gælder egnen, ikke det nøjagtige sted."
+   ],
    "quotes": [
     "»Paa Herrens Bjerg skal ses.«",
-    "»Derfor led ogsaa Jesus uden for Porten, for at han kunde hellige Folket ved sit eget Blod.«"
+    "»Derfor led ogsaa Jesus uden for Porten, for at han kunde hellige Folket ved sit eget Blod.«",
+    "»Og Salomo begyndte at bygge Herrens Hus i Jerusalem paa Moria Bjerg, hvor han havde aabenbaret sig for David, hans Fader, paa det Sted, jsom David havde beredt paa Ornans, Jebusitens, Tærskeplads.«"
    ]
   },
   "faith-shown-offering": {
@@ -2028,7 +2231,8 @@
    ],
    "quotes": [
     "»Jeg har svoret ved mig, siger Herren«",
-    "»Thi da Gud gav Abraham Forjættelsen, svor han ved sig selv, fordi han ingen større havde at sværge ved«"
+    "»Thi da Gud gav Abraham Forjættelsen, svor han ved sig selv, fordi han ingen større havde at sværge ved«",
+    "»Derfor, da Gud ydermere vilde vise Forjættelsens Arvinger sit Raads Uforanderlighed, føjede han en Ed dertil,«"
    ]
   },
   "stranger-grave": {
@@ -2071,7 +2275,8 @@
    "ntNote": "Ham, som I ikke har set og dog elsker; skønt I nu ikke ser ham, tror I på ham.",
    "confidenceNote": "Et passende billede på tro, men Det Nye Testamente henter det ikke fra 1 Mosebog 24.",
    "notes": [
-    "Salme 45:10–11, salmen om kongens bryllup, kalder bruden til at glemme sin faders hus for kongens skyld."
+    "Salme 45:10–11, salmen om kongens bryllup, kalder bruden til at glemme sin faders hus for kongens skyld.",
+    "Tjeneren sendes af faderen for at finde en brud til sønnen og giver hende smykker af sølv og guld og klæder (1 Mosebog 24:53). Nogle læsere ser Åndens gerning i tjeneren, men teksten nævner ham ikke ved navn, så læsningen forbliver en antydning."
    ],
    "quotes": [
     "»Vil du fare med denne Mand? og hun sagde: Jeg vil fare«",
@@ -2086,11 +2291,13 @@
    "ntNote": "Faderen elsker Sønnen og har givet alle ting i hans hånd; arving til alle ting.",
    "confidenceNote": "Ordlyden ligner, men ingen forfatter i Det Nye Testamente citerer 1 Mosebog 24 eller 25 for det.",
    "notes": [
-    "Sammenlign Galaterbrevet 4:30: trælkvindens søn skal ikke arve med den frie kvindes søn."
+    "Sammenlign Galaterbrevet 4:30: trælkvindens søn skal ikke arve med den frie kvindes søn.",
+    "Romerbrevet 8:17 siger, at de troende er Guds arvinger og Kristi medarvinger og får del i det, der tilhører Sønnen."
    ],
    "quotes": [
     "»Og Abraham gav Isak alt det, han ejede«",
-    "»Faderen elsker Sønnen og har givet alle Ting i hans Haand«"
+    "»Faderen elsker Sønnen og har givet alle Ting i hans Haand«",
+    "»hvem han har sat til Arving af alle Ting, ved hvem han ogsaa har skabt Verden;«"
    ]
   },
   "older-serves-younger": {
@@ -2118,11 +2325,14 @@
    "ntNote": "En vanhellig som Esau, der for én ret mad solgte sin førstefødselsret; siden blev han forkastet.",
    "confidenceNote": "Hebræerbrevet 12:16–17 nævner denne begivenhed direkte. Det er et advarende mønster snarere end et billede på Kristus.",
    "notes": [
-    "Få vers senere siger Hebræerbrevet, at de troende er kommet til de førstefødtes forsamling, som er indskrevne i himlene (Hebr 12:23)."
+    "Få vers senere siger Hebræerbrevet, at de troende er kommet til de førstefødtes forsamling, som er indskrevne i himlene (Hebr 12:23).",
+    "Førstefødselsretten gav en dobbelt del af arven (5 Mosebog 21:17) og i Isaks familie også pagtsløftets linje. Esau byttede det usete og lovede bort for det, der mættede med det samme.",
+    "Hebræerbrevet bruger Esau som en advarsel til menigheden, ikke som et forbillede på Kristus: det, han byttede bort for ét måltid, kunne han ikke siden genvinde."
    ],
    "quotes": [
     "»og Esau foragtede Førstefødselen«",
-    "»en vanhellig som Esau, der for een Ret Mad solgte sin Førstefødselsret«"
+    "»en vanhellig som Esau, der for een Ret Mad solgte sin Førstefødselsret«",
+    "»Thi I vide, at han ogsaa siden, da han ønskede at arve Velsignelsen, blev forkastet (thi han fandt ikke Rum for Omvendelse), omendskønt han begærede den med Taarer.«"
    ]
   },
   "oath-renewed-isaac": {
@@ -2152,7 +2362,9 @@
    "notes": [],
    "quotes": [
     "»frygt ikke, thi jeg er med dig«",
-    "»Og se, jeg er med eder alle Dage indtil Verdens Ende«"
+    "»Og se, jeg er med eder alle Dage indtil Verdens Ende«",
+    "»Vær en Udlænding i dette Land, og jeg vil være med dig og velsigne dig; thi dig og din Sæd vil jeg give alle disse Lande og stadfæste den Ed, som jeg har svoret Abraham, din Fader.«",
+    "»„Se, Jomfruen skal blive frugtsommelig og føde en Søn, og man skal kalde hans Navn Immanuel‟, hvilket er udlagt: Gud med os.«"
    ]
   },
   "wells-room": {
@@ -2163,7 +2375,9 @@
    "ntNote": "Det vand, som jeg giver ham, skal blive i ham en kilde af vand, som fremvælder til et evigt liv.",
    "confidenceNote": "Et passende billede på det levende vand, men Det Nye Testamente forbinder ikke 1 Mosebog 26 med Kristus.",
    "notes": [
-    "En pendant til den brønd, Gud viste Hagar i 1 Mosebog 21."
+    "En pendant til den brønd, Gud viste Hagar i 1 Mosebog 21.",
+    "Isaks stridigheder om brøndene ender med, at HERREN åbenbarer sig for ham i Be’ersheba og siger, at han ikke skal frygte, for han er med ham (1 Mosebog 26:24).",
+    "Rehobot betyder vide steder eller rum. Isak opkalder brønden efter det, HERREN har gjort: nu har HERREN gjort rum for os, og vi skal være frugtbare i landet (1 Mosebog 26:22)."
    ],
    "quotes": [
     "»thi nu har Herren gjort Rum for os, og vi ere voksede i Landet«",
@@ -2786,7 +3000,8 @@
    "ntNote": "Have I da ikke læst i Mose Bog i Stedet om Tornebusken? Han er ikke dødes, men levendes Gud. Abrahams og Isaks og Jakobs Gud har herliggjort sin Tjener Jesus.",
    "confidenceNote": "Jesus citerer 2 Mosebog 3:6 direkte og nævner »Stedet om Tornebusken« (Markusevangeliet 12:26; Lukasevangeliet 20:37). Det er en forbindelse fra tekststed til tekststed om opstandelsen, ikke et forbillede på Kristus.",
    "notes": [
-    "Gud »tænkte paa sin Pagt med Abraham, med Isak og med Jakob« (2 Mosebog 2:24), før han talte fra tornebusken. Navnet knytter udgangen til løfterne i 1 Mosebog."
+    "Gud »tænkte paa sin Pagt med Abraham, med Isak og med Jakob« (2 Mosebog 2:24), før han talte fra tornebusken. Navnet knytter udgangen til løfterne i 1 Mosebog.",
+    "Bekendelsen fra 1689 bekender, at de døde på den yderste dag skal oprejses med de selvsamme legemer, igen forenet med deres sjæle for evigt (LBCF 31.2)."
    ],
    "quotes": [
     "»Jeg er din Faders Gud, Abrahams Gud, Isaks Gud og Jakobs Gud.«",
@@ -2835,7 +3050,8 @@
    "confidenceNote": "Hebræerbrevet 3:1–6 sammenligner Jesus direkte med Moses, og Peter og Stefanus anvender Moses’ ord om »en Profet … ligesom mig« på Jesus (Apostlenes Gerninger 3:22; 7:37). Sammenligningen er udtrykkelig; 2 Mosebog 3–4 er der, hvor Moses første gang udsendes.",
    "notes": [
     "Løftet om en profet som Moses, med Guds ord i sin mund, kommer senere (5 Mosebog 18:15–18), men mønstret begynder her: »jeg skal være med din Mund, og lære dig, hvad du skal tale« (2 Mosebog 4:12).",
-    "Moses er den ringere i sammenligningen: han siger »send nu, hvem du vil sende« (2 Mosebog 4:13). Kristus siger: »jeg er kommen ned fra Himmelen, ikke for at gøre min Villie, men hans Villie, som sendte mig« (Johannesevangeliet 6:38). Den modsætning er noteret, ikke kortlagt for sig."
+    "Moses er den ringere i sammenligningen: han siger »send nu, hvem du vil sende« (2 Mosebog 4:13). Kristus siger: »jeg er kommen ned fra Himmelen, ikke for at gøre min Villie, men hans Villie, som sendte mig« (Johannesevangeliet 6:38). Den modsætning er noteret, ikke kortlagt for sig.",
+    "Bekendelsen fra 1689 lærer, at mæglerembedet som kirkens profet, præst og konge tilhører Kristus alene (LBCF 8.9)."
    ],
    "quotes": [
     "»Saa gak nu og jeg vil sende dig til Farao, og udfør mit Folk, Israels Børn, af Ægypten.«",
@@ -3063,7 +3279,8 @@
    "confidenceNote": "Paulus siger det lige ud: »vort Paaskelam er slagtet, nemlig Kristus« (1 Korinterbrev 5:7). ESV henviser fra 2 Mosebog 12:11 og 12:15 til 1 Korinterbrev 5:7 og fra 2 Mosebog 12:8 til 1 Korinterbrev 5:8; Peters »lydeløst og uplettet« ekkoer 2 Mosebog 12:5.",
    "notes": [
     "Dette er et andet lam end det, Gud sørger for på Moria (1 Mosebog 22:8): dér træder lammet i Isaks sted, og her stryges lammets blod på dørstolperne i hvert hus. Begge er kortlagt.",
-    "Påskemåltidet spises med usyret brød, og det trækker Paulus også frem: menigheden skal holde højtid »med Renheds og Sandheds usyrede Brød« (1 Korinterbrev 5:8)."
+    "Påskemåltidet spises med usyret brød, og det trækker Paulus også frem: menigheden skal holde højtid »med Renheds og Sandheds usyrede Brød« (1 Korinterbrev 5:8).",
+    "Bekendelsen fra 1689 lærer, at Kristus ved sin fuldkomne lydighed og ved offeret af sig selv, ofret én gang til Gud, fuldt ud har fyldestgjort Guds retfærdighed (LBCF 8.5)."
    ],
    "quotes": [
     "»Og Blodet skal være eder til et Tegn paa Husene, i hvilke I ere, og jeg vil se Blodet og gaa eder forbi; og der skal ingen Plage være iblandt eder til Fordærvelse, naar jeg slaar Ægyptens Land.«",
@@ -3114,7 +3331,8 @@
    "confidenceNote": "Paulus siger det selv: fædrene »bleve alle døbte til Moses i Skyen og i Havet« (1 Korintherbrev 10:2), og »disse Ting skete som Forbilleder for os« (10:6, 11). ESV henviser fra 1 Korintherbrev 10:1 til 2 Mosebog 13:21 og 14:22. Paulus’ pointe er en advarsel til menigheden; skridtet fra havet til den kristne dåb gøres tydeligt i Romerbrevet 6:3, så denne post er en forbindelse fra skriftsted til skriftsted og ikke en påstand om, at havet er et forbillede på Kristus selv.",
    "notes": [
     "Paulus siger videre, at israelitterne »drak af en aandelig Klippe, som fulgte med; men Klippen var Kristus« (1 Korintherbrev 10:4). Det peger på vandet fra klippen (2 Mosebog 17:6), så det hører til en senere runde og er ikke tegnet her.",
-    "Peter stiller ligeledes syndflodens vand ved siden af dåben (1 Petersbrev 3:20–21); det er tegnet tidligere sammen med arken."
+    "Peter stiller ligeledes syndflodens vand ved siden af dåben (1 Petersbrev 3:20–21); det er tegnet tidligere sammen med arken.",
+    "Bekendelsen fra 1689 kalder dåben et tegn på samfund med Kristus i hans død og opstandelse og på at være indpodet i ham (LBCF 29.1)."
    ],
    "quotes": [
     "»Og Israels Børn gik midt igennem Havet paa det tørre; og Vandet var dem en Mur paa deres højre og paa deres venstre Side.«",
@@ -3213,7 +3431,8 @@
    "confidenceNote": "Jesus stiller selv mannaen ved siden af sig selv: »ikke Moses har givet eder Brødet fra Himmelen, men min Fader giver eder det sande Brød fra Himmelen … Jeg er Livets Brød« (Johannesevangeliet 6:32, 35). ESV henviser fra 2 Mosebog 16:4 til Johannesevangeliet 6:31–32 og til 1 Korintherbrev 10:3, hvor Paulus kalder mannaen »aandelig Mad«.",
    "notes": [
     "Skarens citat i Johannesevangeliet 6:31 angives i ESV som hentet fra Nehemias 9:15, med Salme 78:24 som endnu en henvisning; selve beretningen er 2 Mosebog 16.",
-    "Mannaen kom »hver Morgen« og kunne ikke gemmes (2 Mosebog 16:19–21); livets brød modtages ved at komme og tro (Johannesevangeliet 6:35)."
+    "Mannaen kom »hver Morgen« og kunne ikke gemmes (2 Mosebog 16:19–21); livets brød modtages ved at komme og tro (Johannesevangeliet 6:35).",
+    "Bekendelsen fra 1689 lærer, at de, der værdigt modtager Herrens nadver, indvortes ved tro nærer sig af den korsfæstede Kristus og alle hans døds goder (LBCF 30.7)."
    ],
    "quotes": [
     "»Da sagde Herren til Mose: Se, jeg vil lade regne Brød ned fra Himmelen til eder, at Folket maa gaa ud og sanke, hvad der hører til, Dag for Dag, at jeg kan forsøge det, om det vil vandre i min Lov eller ej.«",
@@ -3380,7 +3599,8 @@
    "ntNote": "Ær din Fader og Moder, dette er jo det første Bud med Forjættelse,",
    "confidenceNote": "Paulus citerer det: »Ær din Fader og Moder, dette er jo det første Bud med Forjættelse« (Efeserbrevet 6:2), og ESV markerer 2 Mosebog 20:12 som citeret dér. Det er et udtrykkeligt citat af buddet, ikke en påstand om, at buddet er et forbillede; Lukasevangeliet 2:51 er den linje, der fører det til Kristus.",
    "notes": [
-    "2 Mosebog 21:15 og 21:17 sætter dødsstraf for at slå eller forbande sin far eller mor; ESV markerer 2 Mosebog 21:17 som citeret i Matthæusevangeliet 15:4 og Markusevangeliet 7:10, hvor Jesus bruger det mod dem, der sætter Guds bud til side for en overlevering."
+    "2 Mosebog 21:15 og 21:17 sætter dødsstraf for at slå eller forbande sin far eller mor; ESV markerer 2 Mosebog 21:17 som citeret i Matthæusevangeliet 15:4 og Markusevangeliet 7:10, hvor Jesus bruger det mod dem, der sætter Guds bud til side for en overlevering.",
+    "Bekendelsen fra 1689 lærer, at moralloven binder alle mennesker for evigt, og at Kristus i evangeliet ikke opløser denne forpligtelse, men styrker den meget (LBCF 19.5)."
    ],
    "quotes": [
     "»Ær din Fader og din Moder, paa det dine Dage kunne forlænges i Landet, som Herren din Gud giver dig.«",
@@ -3396,7 +3616,8 @@
    "ntNote": "Hvad skulle vi da sige? er Loven Synd? Det være langt fra! Men jeg kendte ikke Synden uden ved Loven; thi jeg kendte jo ikke Begæringen, hvis ikke Loven sagde: Du maa ikke begære.",
    "confidenceNote": "Paulus citerer det: »hvis ikke Loven sagde: Du maa ikke begære« (Romerbrevet 7:7), og ESV markerer 2 Mosebog 20:17 som citeret i Romerbrevet 7:7 og 13:9. Det er et udtrykkeligt citat af buddet og af, hvad det gør, ikke en påstand om, at buddet er et forbillede.",
    "notes": [
-    "ESV henviser også fra 2 Mosebog 20:17 til Matthæusevangeliet 5:28 og Lukasevangeliet 12:15, hvor Jesus når ind til hjertet bag budene; det hører til den større post »De ti ord fuldkommet«."
+    "ESV henviser også fra 2 Mosebog 20:17 til Matthæusevangeliet 5:28 og Lukasevangeliet 12:15, hvor Jesus når ind til hjertet bag budene; det hører til den større post »De ti ord fuldkommet«.",
+    "Bekendelsen fra 1689 lærer, at de troende ikke er under loven som gerningspagt, men at loven stadig viser dem deres hjerters og livs syndige urenhed og driver dem til Kristus (LBCF 19.6)."
    ],
    "quotes": [
     "»Du skal ikke begære din Næstes Hus. Du skal ikke begære din Næstes Hustru eller hans Svend eller hans Pige eller hans Okse eller hans Asen eller noget, som hører din Næste til.«",
@@ -3574,7 +3795,8 @@
    "confidenceNote": "Hebræerbrevet 9:20 citerer Moses (ESV markerer det »citeret fra 2 Mos 24:8«), og Jesus bruger Moses’ ord ved den sidste nadver: »mit Blod, Pagtens« (Matthæusevangeliet 26:28; Markusevangeliet 14:24; ESV henviser fra begge til 2 Mosebog 24:8). Det er et udtrykkeligt citat af 2 Mosebog 24:8, og den første pagts blod peger på Kristi blod.",
    "notes": [
     "Hebræerbrevet siger også: »uden Blods Udgydelse sker der ikke Forladelse« (Hebræerbrevet 9:22).",
-    "ESV opfører også Hebræerbrevet 13:20 og 1 Petersbrev 1:2 som henvisninger: »en evig Pagts Blod« og »Bestænkelse med Jesu Kristi Blod«."
+    "ESV opfører også Hebræerbrevet 13:20 og 1 Petersbrev 1:2 som henvisninger: »en evig Pagts Blod« og »Bestænkelse med Jesu Kristi Blod«.",
+    "Bekendelsen fra 1689 lærer, at Herren Jesus indstiftede sin nadver den nat, han blev forrådt, til ihukommelse af sit offer (LBCF 30.1), og at nådepagten er fuldt åbenbaret i Det Nye Testamente (LBCF 7.3)."
    ],
    "quotes": [
     "»Da tog Mose Blodet og stænkede paa Folket og sagde: Se, det er den Pagts Blod, som Herren har gjort med eder over alle disse Ord.«",
@@ -3641,7 +3863,8 @@
    "confidenceNote": "Hebræerbrevet 8:5 citerer befalingen og kalder den jordiske tjeneste »en Afbildning og Skygge af det himmelske«; ESV markerer Hebræerbrevet 8:5 som citeret fra 2 Mosebog 25:40 og 2 Mosebog 25:40 som citeret i Hebræerbrevet 8:5. Stefanus minder også om, at Moses fik besked på at gøre teltet »efter det Forbillede, som han havde set« (Apostlenes Gerninger 7:44). Hebræerbrevet nævner selv Kristus som tjener ved »det sande Tabernakel« (Hebræerbrevet 8:2).",
    "notes": [
     "Befalingen gentages for selve tabernaklet (2 Mosebog 26:30) og for kobberalteret (2 Mosebog 27:8).",
-    "Paulus skriver om højtider, nymåner og sabbater: »hvilke ere en Skygge af de Ting, som skulde komme, men Legemet er Kristi« (Kolossenserbrevet 2:17); ESV henviser derfra til Hebræerbrevet 8:5."
+    "Paulus skriver om højtider, nymåner og sabbater: »hvilke ere en Skygge af de Ting, som skulde komme, men Legemet er Kristi« (Kolossenserbrevet 2:17); ESV henviser derfra til Hebræerbrevet 8:5.",
+    "Bekendelsen fra 1689 lærer, at de ceremonielle love forud afbildede Kristus, hans nåde, gerninger, lidelser og goder, og at de nu er ophævet (LBCF 19.3)."
    ],
    "quotes": [
     "»Og se til og gør det efter Forbilledet dertil, hvilket blev vist dig paa Bjerget.«",
@@ -3658,7 +3881,8 @@
    "confidenceNote": "Hebræerbrevet 9:5 nævner »Naadestolen« (græsk hilastērion) og henviser til 2 Mosebog 25:17–22 (ESV’s krydshenvisninger). Samme græske ord bruges om Kristus i Romerbrevet 3:25, »Sonemiddel«, og det er det ord, Det Gamle Testamente på græsk bruger om nådestolen. Paulus siger ikke »nådestol« med rene ord, og ESV oversætter Romerbrevet 3:25 med »propitiation« (sonemiddel), så forbindelsen er en Stærk læsning og ikke et udtrykkeligt citat. Keruberne over nådestolen og det sønderrevne forhæng er allerede tegnet ved »Keruber, forhænget og adgangen«.",
    "notes": [
     "ESV’s fodnote ved 2 Mosebog 25:17 giver »eller dække« for »nådestol«.",
-    "Johannes skriver: »han er en Forsoning for vore Synder« (1 Johannesbrev 2:2), og at Gud »elskede os og sendte sin Søn til en Forsoning for vore Synder« (1 Johannesbrev 4:10), med et beslægtet ord (hilasmos)."
+    "Johannes skriver: »han er en Forsoning for vore Synder« (1 Johannesbrev 2:2), og at Gud »elskede os og sendte sin Søn til en Forsoning for vore Synder« (1 Johannesbrev 4:10), med et beslægtet ord (hilasmos).",
+    "Bekendelsen fra 1689 lærer, at Kristus ved sin lydighed og død fuldt ud betalte de retfærdiggjortes gæld og gjorde en egentlig, virkelig og fuld fyldestgørelse for Guds retfærdighed (LBCF 11.3)."
    ],
    "quotes": [
     "»Og der vil jeg komme til dig og tale med dig oven fra Naadestolen, imellem de to Keruber, som ere paa Vidnesbyrdets Ark, alt det, jeg vil byde dig angaaende Israels Børn.«",
@@ -3774,7 +3998,8 @@
    "ntNote": "Og ingen tager sig selv den Ære, men han kaldes af Gud, ligesom jo ogsaa Aron.",
    "confidenceNote": "Hebræerbrevet 5:4 nævner Arons kald, og ESV henviser fra Hebræerbrevet 5:4 og 2 Mosebog 28:1 til hinanden. Hebræerbrevet stiller så Kristus ved siden af Aron som den, Gud har indsat (Hebræerbrevet 5:5–6), og viser samtidig, at Kristi præstedømme er af en anden og større orden, Melkisedeks.",
    "notes": [
-    "Hebræerbrevet siger også, at Kristus måtte blive sine brødre lig i alle ting, »for at han kunde blive barmhjertig og en trofast Ypperstepræst for Gud til at sone Folkets Synder« (Hebræerbrevet 2:17)."
+    "Hebræerbrevet siger også, at Kristus måtte blive sine brødre lig i alle ting, »for at han kunde blive barmhjertig og en trofast Ypperstepræst for Gud til at sone Folkets Synder« (Hebræerbrevet 2:17).",
+    "Bekendelsen fra 1689 lærer, at Gud udvalgte og indsatte Herren Jesus til at være mægler mellem Gud og mennesker, profet, præst og konge (LBCF 8.1)."
    ],
    "quotes": [
     "»Og du skal lade din Broder Aron komme frem til dig og hans Sønner med ham, midt ud af Israels Børn, til at gøre Præstetjeneste for mig, Aron og Arons Sønner, Nadab og Abihu, Eleasar og Ithamar.«",
@@ -3841,7 +4066,8 @@
    "confidenceNote": "Hebræerbrevet 10:11 taler om præsternes daglige ofre, og ESV henviser fra 2 Mosebog 29:38 til Hebræerbrevet 10:11 og fra Hebræerbrevet 10:11 til 4 Mosebog 28:3, hvor de daglige lam befales igen. Hebræerbrevet citerer ikke 2 Mosebog 29, men stiller de gentagne daglige ofre ved siden af Kristi ene offer, så det er en Stærk læsning.",
    "notes": [
     "Løftet, der følger efter det daglige offer, »jeg vil bo midt iblandt Israels Børn og være deres Gud« (2 Mosebog 29:45), gentager 2 Mosebog 25:8 og er dækket ved »De skulle gøre mig en Helligdom, og jeg vil bo iblandt dem«.",
-    "Påskelammet og lammet på Moria er tegnet for sig (»Vort påskelam« og »Gud skal udse sig et Lam«)."
+    "Påskelammet og lammet på Moria er tegnet for sig (»Vort påskelam« og »Gud skal udse sig et Lam«).",
+    "Bekendelsen fra 1689 lærer, at Herrens nadver ikke er et offer, men en ihukommelse af det ene offer, Kristus bragte af sig selv på korset, én gang for alle (LBCF 30.2)."
    ],
    "quotes": [
     "»Og dette er det, som du skal bringe paa Alteret: Hver Dag to Lam, aargamle, bestandig.«",
@@ -3908,7 +4134,8 @@
    "confidenceNote": "Titlerne Messias og Kristus betyder »den Salvede« (Johannesevangeliet 1:41), og Jesus gør krav på Esajas’ ord, »han salvede mig«, som opfyldt i ham selv (Lukasevangeliet 4:18–21). Præsternes salvelse er Det Gamle Testamentes mønster for salvelse til hellig tjeneste, men intet nytestamentligt skriftsted citerer 2 Mosebog 30:22–33 om Kristus, så det er en Stærk læsning.",
    "notes": [
     "Også om de troende siges det, at de er salvede: »Men den, som befæster os tillige med eder i Kristus og som salvede os, er Gud« (2 Korintherbrev 1:21; jf. 1 Johannesbrev 2:20).",
-    "Salme 133 sammenligner brødre, der bor i enighed, med »den kostelige Olie paa Hovedet, som flød ned paa Skægget, paa Arons Skæg« (Salme 133:2)."
+    "Salme 133 sammenligner brødre, der bor i enighed, med »den kostelige Olie paa Hovedet, som flød ned paa Skægget, paa Arons Skæg« (Salme 133:2).",
+    "Bekendelsen fra 1689 lærer, at Herren Jesus blev helliget og salvet med Helligånden over al måde for at udruste ham til mæglerembedet (LBCF 8.3)."
    ],
    "quotes": [
     "»Og du skal lave det til en hellig Salveolie, en Salveblanding efter Salvekogerens Kunst; det skal være en hellig Salveolie.«",
@@ -3958,7 +4185,8 @@
    "ntNote": "idet det ligger klart for Dagen, at I ere et Kristi Brev, udfærdiget af os, indskrevet ikke med Blæk, men med den levende Guds Aand, ikke paa Stentavler, men paa Hjerters Kødtavler.",
    "confidenceNote": "ESV henviser fra 2 Mosebog 31:18 til 2 Korintherbrev 3:3, hvor Paulus stiller »Stentavler« over for »Hjerters Kødtavler«, den gamle pagt over for den nye; Hebræerbrevet 8:8–10 citerer Jeremias’ løfte om loven skrevet i hjerterne. Det Nye Testamente laver selv denne forbindelse. Det er en pagtsmodsætning, ikke et forbillede på Kristus.",
    "notes": [
-    "»Guds Finger« dukkede først op i tryllekunstnernes ord om myggeplagen (2 Mosebog 8:19), tegnet tidligere på kortet."
+    "»Guds Finger« dukkede først op i tryllekunstnernes ord om myggeplagen (2 Mosebog 8:19), tegnet tidligere på kortet.",
+    "Bekendelsen fra 1689 lærer, at den samme morallov blev givet af Gud på Sinaj bjerg i ti bud og skrevet på to tavler (LBCF 19.2)."
    ],
    "quotes": [
     "»Og han gav Mose, der han havde endt at tale med ham paa Sinai Bjerg, to Vidnesbyrdets Tavler, Stentavler, skrevne med Guds Finger.«",
@@ -4025,7 +4253,8 @@
    "ntNote": "Altsaa staar det ikke til den, som vil, ej heller til den, som løber, men til Gud, som er barmhjertig.",
    "confidenceNote": "Paulus citerer 2 Mosebog 33:19 i Romerbrevet 9:15, og ESV henviser mellem de to. Det er et udtrykkeligt citat om Guds frie barmhjertighed, ikke et forbillede på Kristus.",
    "notes": [
-    "Romerbrevet 9 begynder med Paulus’ genlyd af Moses’ bøn i 2 Mosebog 32:32 (Romerbrevet 9:3) og citerer så Herrens svar til Moses i 2 Mosebog 33:19 (Romerbrevet 9:15)."
+    "Romerbrevet 9 begynder med Paulus’ genlyd af Moses’ bøn i 2 Mosebog 32:32 (Romerbrevet 9:3) og citerer så Herrens svar til Moses i 2 Mosebog 33:19 (Romerbrevet 9:15).",
+    "Bekendelsen fra 1689 lærer, at Gud udvalgte sine udvalgte af sin blotte, frie nåde og kærlighed, ikke fordi han forudså tro eller gode gerninger hos dem (LBCF 3.5)."
    ],
    "quotes": [
     "»Og han sagde: Jeg vil lade al min Godhed drage forbi for dit Ansigt, og jeg vil ved Navn udraabe: Herren! for dit Ansigt; og jeg vil være den naadig, hvem jeg er naadig, og forbarme mig over den, hvem jeg forbarmer mig over.«",
@@ -4160,7 +4389,8 @@
    "confidenceNote": "Ingen nytestamentlig tekst citerer 2 Mosebog 40:34–35, men Johannes’ Åbenbaring 15:8, hvor templet fyldes »med Røg fra Guds Herlighed og fra hans Kraft«, og hvor »ingen kunde gaa ind«, gentager det tydeligt (ESV henviser fra 2 Mosebog 40:34 dertil, i klammer), og Johannes’ »tog Bolig iblandt os« og »vi saa hans Herlighed« (Johannesevangeliet 1:14) bruger teltets egne ord. At læse tabernaklet som en pegepind mod Kristus er den reformerte læsning, så det er Stærk. Posten gentager ikke den tidligere forbindelse ved 2 Mosebog 25:8, men tilføjer herlighedens komme.",
    "notes": [
     "Den samme herlighed fyldte Salomons tempel: »fyldte Skyen Herrens Hus, saa at Præsterne ikke kunde staa at gøre Tjeneste for Skyen; thi Herrens Herlighed fyldte Herrens Hus« (1 Kongebog 8:10–11).",
-    "At Mose ikke kunne gå ind, passer med Hebræerbrevet 9:8: »Vejen til Helligdommen endnu ikke er bleven aabenbar, saa længe det forreste Telt endnu staar«."
+    "At Mose ikke kunne gå ind, passer med Hebræerbrevet 9:8: »Vejen til Helligdommen endnu ikke er bleven aabenbar, saa længe det forreste Telt endnu staar«.",
+    "Bekendelsen fra 1689 bekender, at den evige Søn, af samme væsen som Faderen, påtog sig menneskets natur, da tidens fylde kom (LBCF 8.2)."
    ],
    "quotes": [
     "»Da skjulte Skyen Forsamlingens Paulun, og Herrens Herlighed fyldte Tabernaklet. Og Mose kunde ikke gaa ind i Forsamlingens Paulun, thi Skyen hvilede over det, og Herrens Herlighed fyldte Tabernaklet.«",
@@ -4194,7 +4424,8 @@
    "confidenceNote": "Paulus citerer ikke 3 Mosebog 1, men beskriver Kristi offer af sig selv med ofrenes sprog, »en Gave og et Slagtoffer, Gud til en velbehagelig Lugt« (Efeserbrevet 5:2), og ESV henviser fra den vending til 1 Mosebog 8:21. Hebræerbrevet 10:6, 8 nævner »Brændofre og Syndofre« og stiller dem ved siden af ofringen af Kristi legeme een gang for alle (Hebræerbrevet 10:10). Det hele brændoffer, helt overgivet til Gud, er en stærk læsning af Kristi offer, ikke et udtrykkeligt citat.",
    "notes": [
     "Brændofret kunne være en ung okse, et faar eller en ged, eller for de fattige »Turtelduer eller Dueunger« (3 Mosebog 1:14); senere bragte Maria og Josef »et Par Turtelduer eller to unge Duer« (Lukasevangeliet 2:24).",
-    "Herren talte disse love til Moses »fra Forsamlingens Paulun« (3 Mosebog 1:1), som herligheden havde fyldt ved slutningen af 2 Mosebog (2 Mosebog 40:34–35)."
+    "Herren talte disse love til Moses »fra Forsamlingens Paulun« (3 Mosebog 1:1), som herligheden havde fyldt ved slutningen af 2 Mosebog (2 Mosebog 40:34–35).",
+    "Bekendelsen fra 1689 lærer, at Kristus ved offeret af sig selv, ofret til Gud én gang ved den evige Ånd, fuldt ud har fyldestgjort Guds retfærdighed (LBCF 8.5)."
    ],
    "quotes": [
     "»Men dets Indvolde og dets Skanker skal man to i Vand, og Præsten skal gøre et Røgoffer af det alt sammen paa Alteret; det er et Brændoffer, et Ildoffer, en sød Lugt for Herren.«",
@@ -4322,7 +4553,8 @@
    "ntNote": "Derfor led ogsaa Jesus uden for Porten, for at han kunde hellige Folket ved sit eget Blod.",
    "confidenceNote": "Hebræerbrevet 13:11 beskriver de syndofre, hvis blod bæres ind i helligdommen, og hvis kroppe opbrændes uden for lejren, hvilket netop er reglen i 3 Mosebog 4:11–12, 21 og 6:30, og stiller Jesus, som led »uden for Porten«, ved siden af dem (Hebræerbrevet 13:12). ESV henviser fra 3 Mosebog 4:12 og 6:30 til Hebræerbrevet 13:11. Indgangen om kobberalteret (2 Mosebog 27) og teltet uden for lejren (2 Mosebog 33:7–11) berører Hebræerbrevet 13:11–13; denne indgang er den lov, de vers beskriver.",
    "notes": [
-    "»Men hvert Syndoffer, af hvis Blod der bliver baaret ind i Forsamlingens Paulun, til at gøre Forligelse i Helligdommen, det skal ikke ædes, det skal opbrændes med Ild« (3 Mosebog 6:30)."
+    "»Men hvert Syndoffer, af hvis Blod der bliver baaret ind i Forsamlingens Paulun, til at gøre Forligelse i Helligdommen, det skal ikke ædes, det skal opbrændes med Ild« (3 Mosebog 6:30).",
+    "Bekendelsen fra 1689 lærer, at Herren Jesus med største villighed påtog sig sit embede, blev gjort til synd og forbandelse for os og blev korsfæstet og døde (LBCF 8.4)."
    ],
    "quotes": [
     "»ja, den hele Tyr skal han bringe uden for Lejren, til et rent Sted, der hvor Asken udslaas, og han skal brænde den paa Veddet i Ilden; den skal opbrændes der, hvor Asken udslaas.«",
@@ -4487,7 +4719,8 @@
    "ntNote": "men efter den hellige, som kaldte eder, skulle ogsaa I vorde hellige i al eders Vandel; thi der er skrevet: „I skulle være hellige, thi jeg er hellig.“",
    "confidenceNote": "Peter citerer 3 Mosebog ordret (»thi der er skrevet«), saa forbindelsen er Udtrykkelig. Den forbinder et skriftsted med et andet: den hellighed, Gud bød det folk, han førte ud af Ægypten, er den hellighed, han kalder menigheden til, nu grundet i Kristi blod. Det er ikke et forbillede paa Kristus.",
    "notes": [
-    "Det samme bud kommer igen senere i 3 Mosebog: »I skulle være hellige; thi jeg Herren eders Gud er hellig« (3 Mosebog 19:2; se ogsaa 20:7, 26)."
+    "Det samme bud kommer igen senere i 3 Mosebog: »I skulle være hellige; thi jeg Herren eders Gud er hellig« (3 Mosebog 19:2; se ogsaa 20:7, 26).",
+    "Bekendelsen fra 1689 lærer, at de, der er forenet med Kristus, yderligere helliges, virkeligt og personligt, ved kraften af hans død og opstandelse, ved hans ord og Ånd, som bor i dem (LBCF 13.1)."
    ],
    "quotes": [
     "»og I skulle være hellige, thi jeg er hellig.«",
@@ -4585,98 +4818,98 @@
   "summary": "1842baf56d",
   "structure": "941489cf58",
   "patterns": {
-   "word-creation": "dc818d8d62",
-   "light-darkness": "cf14f093aa",
-   "sabbath-rest": "0ad572e3d4",
-   "adam-type": "5ca4eb313f",
-   "marriage-mystery": "a76a7c8b84",
-   "bride-side": "5848265d85",
-   "tree-of-life": "ccd4607f7c",
-   "proto-seed": "295e3a74dd",
-   "heel-head": "21c14799cc",
-   "seed-of-woman": "46bde7cebf",
-   "satan-crushed": "39c36cf143",
-   "garments-christ": "50fea649a2",
-   "skins-sacrifice": "2854a516f1",
-   "curse-bearing": "fcb5f092c8",
-   "thorns-sweat": "7aa84428d1",
-   "cherubim-veil": "b14c095362",
-   "seed-line": "3ca0588d77",
-   "abel-blood": "20378b9ae8",
-   "enoch-taken": "c7495548de",
-   "enoch-prophecy": "fd8b8f0050",
-   "enoch-caught-up": "b83f4784aa",
-   "noah-name": "ae8b7706d5",
-   "ark-baptism": "37196374fa",
-   "days-of-noah": "ddca197a3e",
-   "noah-herald": "ae6af37092",
-   "pitch-atonement": "767d741187",
-   "one-door": "e98364c1f6",
-   "flood-new-creation": "1aff46c715",
-   "ark-rest-nisan": "f861e18490",
-   "dove-spirit": "183a4b968c",
-   "noah-aroma": "53ced1318a",
-   "rainbow-covenant": "2e20ef3cc7",
-   "shem-blessing": "7ff9ce632f",
+   "word-creation": "579f8f44b3",
+   "light-darkness": "8a501f1e17",
+   "sabbath-rest": "d74f5be884",
+   "adam-type": "9f325ab9be",
+   "marriage-mystery": "59a59e8812",
+   "bride-side": "28db74d3eb",
+   "tree-of-life": "653e7d468e",
+   "proto-seed": "113e5c266b",
+   "heel-head": "e4e1a7b73b",
+   "seed-of-woman": "54a80cf2b1",
+   "satan-crushed": "df235d60c1",
+   "garments-christ": "5407c03a7b",
+   "skins-sacrifice": "a10cc20010",
+   "curse-bearing": "33a0f245eb",
+   "thorns-sweat": "db8b5f062c",
+   "cherubim-veil": "d37d2da845",
+   "seed-line": "65f315fd7e",
+   "abel-blood": "d3d0e3fe84",
+   "enoch-taken": "9c593a2c4f",
+   "enoch-prophecy": "08fe65c243",
+   "enoch-caught-up": "5262e07f0d",
+   "noah-name": "8fbaf4eb00",
+   "ark-baptism": "f2225a1fba",
+   "days-of-noah": "dc03a7e376",
+   "noah-herald": "05cd598197",
+   "pitch-atonement": "21476e162a",
+   "one-door": "a068610a62",
+   "flood-new-creation": "f5ecc8b7d3",
+   "ark-rest-nisan": "d7bed7abba",
+   "dove-spirit": "fcc3570e5b",
+   "noah-aroma": "6961315f2c",
+   "rainbow-covenant": "f71ab40c78",
+   "shem-blessing": "f49b8300c6",
    "table-of-nations": "67ac243ce1",
-   "shem-abram-line": "9bd9e3cc11",
-   "babel-pentecost": "8360a87a67",
-   "babel-name": "4127b3f122",
-   "abram-gospel": "36a0f538df",
+   "shem-abram-line": "fb99da4e5a",
+   "babel-pentecost": "e356b48e23",
+   "babel-name": "5a14488b42",
+   "abram-gospel": "2d3adb5350",
    "abram-faith-city": "909748846d",
    "land-better-country": "2a53303228",
-   "melchizedek-priest": "9bc9e9f61e",
-   "king-righteousness-peace": "5baa8946f0",
-   "greater-than-levi": "f72d078775",
-   "priest-forever": "106241fe56",
-   "bread-and-wine": "8749c22dec",
-   "salem-zion": "41569c1a4f",
+   "melchizedek-priest": "21282a7106",
+   "king-righteousness-peace": "d2f35f7453",
+   "greater-than-levi": "879c976e47",
+   "priest-forever": "3f53b00032",
+   "bread-and-wine": "e08b39a4ad",
+   "salem-zion": "3322a0c49e",
    "stars-offspring": "9735b543dc",
    "faith-counted": "5c32265551",
    "covenant-pieces": "95806b362a",
-   "exodus-foretold": "5c202a0793",
-   "hagar-sarah": "7ec67ffce4",
+   "exodus-foretold": "eee4516b8b",
+   "hagar-sarah": "740a2777d9",
    "angel-of-the-lord": "4e162c03c7",
-   "named-before-birth": "b7d364f72b",
-   "father-of-many": "32668ef053",
-   "kings-from-you": "46b5d24891",
-   "god-to-offspring": "42deaca1ae",
+   "named-before-birth": "ecf4fdf6ec",
+   "father-of-many": "9ed95365df",
+   "kings-from-you": "bc94f7273e",
+   "god-to-offspring": "a5f556ed91",
    "circumcision-heart": "fb78267e9d",
-   "eighth-day": "95c25c9c90",
+   "eighth-day": "ab9d2a534f",
    "isaac-promise": "fdceef9c79",
    "lord-at-mamre": "aa0468b43b",
    "nothing-too-hard": "62fcc4a0a9",
    "friend-of-god": "8a182c5164",
-   "abraham-intercedes": "a95d9a8a66",
-   "judge-of-all-earth": "6a4d1944e7",
-   "for-the-righteous": "bebce38ff1",
+   "abraham-intercedes": "f302d74314",
+   "judge-of-all-earth": "c985f6aa12",
+   "for-the-righteous": "32edc014cb",
    "days-of-lot": "975b4c3746",
    "lot-rescued": "da9bb586b8",
-   "lots-wife": "f4be808dd0",
-   "more-bearable-sodom": "18c5195d71",
+   "lots-wife": "2f385dd061",
+   "more-bearable-sodom": "7b60031cbd",
    "moab-ammon-line": "cf9328dc60",
    "promised-mother-guarded": "4187dcf655",
    "born-by-promise": "585e5b8020",
    "cast-out-slave-woman": "d22f7fcdee",
-   "well-in-wilderness": "c25e638fe2",
-   "only-son-loved": "db9a5d8e40",
-   "third-day-received-back": "928f9ecc3f",
-   "isaac-carries-wood": "acbc9f46de",
-   "lamb-provided": "b235c48dc2",
-   "ram-in-his-place": "8c5bd11b54",
-   "mount-of-the-lord": "7783b80806",
+   "well-in-wilderness": "0d5da3111a",
+   "only-son-loved": "cdf208d0d4",
+   "third-day-received-back": "42aeb0fa9c",
+   "isaac-carries-wood": "47fb43fc39",
+   "lamb-provided": "48a6464642",
+   "ram-in-his-place": "143769ecdd",
+   "mount-of-the-lord": "bab7b72cd8",
    "faith-shown-offering": "eedd8ec052",
-   "oath-by-himself": "d62766b898",
-   "abrahamic-seed": "1fc9e305ae",
+   "oath-by-himself": "08b8aab270",
+   "abrahamic-seed": "1d26bc653d",
    "stranger-grave": "b7f9b90bd1",
    "bride-for-the-son": "2ccafa7bf7",
-   "i-will-go": "621c6b213d",
-   "heir-of-all": "40b4b26216",
+   "i-will-go": "d0818ee949",
+   "heir-of-all": "9c5b3ca329",
    "older-serves-younger": "e5fb5ef076",
-   "birthright-despised": "87b40ec96a",
+   "birthright-despised": "5892cc1e93",
    "oath-renewed-isaac": "d077759e4d",
-   "with-you": "06a4734e29",
-   "wells-room": "18b70ae6dc",
+   "with-you": "c3de6043bd",
+   "wells-room": "44ea8c8ccb",
    "isaac-blesses-jacob": "3c5477ecb3",
    "esau-seeks-blessing": "dbf52e8be5",
    "jacobs-ladder": "172a79fab9",
@@ -4714,10 +4947,10 @@
    "pharaoh-decree-child-spared": "1ec631a8e1",
    "moses-hidden-by-faith": "236468caee",
    "moses-rejected-ruler-redeemer": "e6a0745eff",
-   "god-of-the-living": "2552cc42d9",
+   "god-of-the-living": "5e9dcc3692",
    "angel-in-the-bush": "74dd2a17f1",
    "i-am-who-i-am": "718a5b2ee3",
-   "moses-servant-christ-son": "bc44679a8a",
+   "moses-servant-christ-son": "9cea9b4b8b",
    "israel-my-firstborn-son": "899efa8a88",
    "signs-that-they-may-believe": "ac38406289",
    "i-will-redeem-you": "a2a31d8fc6",
@@ -4730,16 +4963,16 @@
    "darkness-light-for-israel": "263b6deecb",
    "moses-left-egypt-unafraid": "26527b0931",
    "egypt-israel-distinction": "29467e2953",
-   "christ-our-passover-lamb": "73f781fc57",
+   "christ-our-passover-lamb": "edea27f5ee",
    "not-a-bone-broken": "6ed7761514",
    "firstborn-holy-to-the-lord": "1cbdfeaa9d",
-   "baptized-into-moses": "684d9d6e54",
+   "baptized-into-moses": "974d8891dc",
    "crossed-red-sea-by-faith": "9eea3e6d3e",
    "song-of-moses-song-of-lamb": "e84f8e520b",
    "my-salvation-sing": "f0aca0d429",
    "lord-man-of-war": "6d316230c3",
    "lord-will-reign-forever": "883269f7fe",
-   "bread-from-heaven": "cf32c85a14",
+   "bread-from-heaven": "28f9a5138a",
    "gathered-much-nothing-left-over": "e74c0702e3",
    "daily-bread": "323ddce4da",
    "hidden-manna-jar": "4c7ddec220",
@@ -4749,8 +4982,8 @@
    "kingdom-of-priests": "6c64328cfc",
    "sinai-and-zion": "85b0bdd1a0",
    "ten-words-fulfilled": "503c0a83df",
-   "honor-father-and-mother": "59bec5bd43",
-   "you-shall-not-covet": "321e0bd902",
+   "honor-father-and-mother": "5fbdba9933",
+   "you-shall-not-covet": "a2b83c48b8",
    "name-remembered-i-will-come": "43cf1437e3",
    "servant-who-loves-his-master": "7ed7290f82",
    "eye-for-eye": "1b584c0cbc",
@@ -4761,34 +4994,34 @@
    "firstfruits-brought-to-the-lord": "9d80466f2a",
    "angel-my-name-is-in-him": "36d05923c3",
    "we-will-do-the-better-covenant": "6a7653a7ff",
-   "blood-of-the-covenant": "b78e34b17a",
+   "blood-of-the-covenant": "a96ec70c7d",
    "saw-god-ate-and-drank": "36996c6402",
    "cloud-glory-six-days": "39c1401254",
    "sanctuary-dwell-in-their-midst": "fafd1b3dd1",
-   "pattern-shown-on-the-mountain": "080aca36e6",
-   "mercy-seat-propitiation": "fc8eba2241",
+   "pattern-shown-on-the-mountain": "e4d25f1248",
+   "mercy-seat-propitiation": "c96b3c45cd",
    "throne-of-grace": "568ad0d65e",
    "bread-of-the-presence": "d22a3d5206",
    "golden-lampstand-light": "ab7304d289",
    "veil-most-holy-place": "5c7493bf66",
    "bronze-altar-outside-the-gate": "1b57468aef",
    "gate-of-the-court-the-door": "49212bae4f",
-   "called-by-god-as-aaron": "74a7d5930e",
+   "called-by-god-as-aaron": "a23ca84149",
    "names-on-shoulders-and-heart": "026ac71238",
    "holy-to-the-lord-bears-guilt": "78c4c14c8b",
    "consecration-i-consecrate-myself": "67b6fe0fb3",
-   "daily-lambs-single-offering": "78de7eed5b",
+   "daily-lambs-single-offering": "bfb1f9c730",
    "altar-of-incense-prayers": "1ff8a1b96b",
    "ransom-for-his-life": "629d760268",
    "bronze-basin-washed": "6c5a5d84c7",
-   "holy-anointing-oil-christ": "60a35538d6",
+   "holy-anointing-oil-christ": "67f93f830f",
    "bezalel-filled-with-the-spirit": "a48ec76e0c",
    "sabbath-sign-lord-sanctifies": "4c3cf05297",
-   "tablets-of-stone-tablets-of-hearts": "1d0bcfeb34",
+   "tablets-of-stone-tablets-of-hearts": "935849634f",
    "golden-calf-sat-down-to-eat": "3e662a7704",
    "moses-blot-me-out": "709f291a85",
    "tent-outside-the-camp": "a16e82a871",
-   "mercy-on-whom-i-will": "41d93d057c",
+   "mercy-on-whom-i-will": "f8283a94f0",
    "show-me-your-glory-grace-and-truth": "a1feae7fa3",
    "moses-face-shone-veil": "8ff6438b35",
    "freewill-offerings-willing-hearts": "099b0a86d9",
@@ -4796,9 +5029,9 @@
    "as-the-lord-commanded-moses-finished": "db4aff80df",
    "aaron-perpetual-priesthood": "af1968782d",
    "tabernacle-raised-first-day-first-month": "957d8649cf",
-   "glory-fills-tabernacle-moses-cannot-enter": "31e5ec6410",
+   "glory-fills-tabernacle-moses-cannot-enter": "0cb5b1f94c",
    "cloud-fire-guides-all-journeys": "41b6b08920",
-   "burnt-offering-pleasing-aroma": "9234360af3",
+   "burnt-offering-pleasing-aroma": "496d39e138",
    "lay-his-hand-accepted-for-him": "6c26b667dc",
    "blood-thrown-against-the-altar": "e9d6c14700",
    "grain-offering-no-leaven": "01680aab51",
@@ -4806,7 +5039,7 @@
    "anointed-priest-offers-for-himself": "d169a0b76a",
    "sent-for-sin-sin-offering": "80131524aa",
    "sin-offering-blood-before-the-veil": "0c3007dd62",
-   "sin-offering-burned-outside-the-camp": "08bc77e375",
+   "sin-offering-burned-outside-the-camp": "31cc134763",
    "confesses-the-sin-faithful-to-forgive": "78f602fd02",
    "sin-offering-for-the-poor": "c8642b36b0",
    "guilt-offering-servant-offering-for-guilt": "12fa695bbf",
@@ -4816,7 +5049,7 @@
    "aaron-blesses-glory-appears": "a2127e1df9",
    "fire-consumes-burnt-offering-accepted": "326c111bbf",
    "nadab-abihu-unauthorized-fire": "4887dbc5c7",
-   "be-holy-for-i-am-holy": "2ac78646ec",
+   "be-holy-for-i-am-holy": "5e81732d2b",
    "clean-unclean-foods-shadow-of-christ": "4da42e141e",
    "leper-outside-the-camp-touched": "10f24aba7f",
    "show-yourself-to-the-priest": "dd91ac8a57",

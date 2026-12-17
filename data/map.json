@@ -156,7 +156,7 @@
     {
       "id": "word-creation",
       "title": "Word & creation",
-      "summary": "John opens his Gospel with the first words of Genesis, so we read creation itself as Christ’s work. All things were made through Him.",
+      "summary": "John opens his Gospel with the first words of Genesis, so we read creation itself as Christ’s work. All things were made through Him. The Word who was with God in the beginning is the one through whom the heavens and the earth were made, and in him all things hold together (Colossians 1:17).",
       "otRefs": "Gen 1:1",
       "otNote": "“In the beginning.”",
       "ntRefs": "John 1:1–3; Col 1:16; Heb 1:2",
@@ -180,9 +180,20 @@
         {
           "text": "All things were made through him.",
           "cite": "John 1:3"
+        },
+        {
+          "text": "For by him all things were created, in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities—all things were created through him and for him.",
+          "cite": "Colossians 1:16"
+        },
+        {
+          "text": "but in these last days he has spoken to us by his Son, whom he appointed the heir of all things, through whom also he created the world.",
+          "cite": "Hebrews 1:2"
         }
       ],
-      "notes": []
+      "notes": [
+        "John 1:1 deliberately echoes Genesis 1:1, and John 1:3 adds that “without him was not any thing made that was made.” The Son is not part of creation but its maker.",
+        "The 1689 Confession confesses that God the Father, Son, and Holy Spirit created the world out of nothing for the manifestation of his glory (LBCF 4.1)."
+      ]
     },
     {
       "id": "light-darkness",
@@ -211,14 +222,21 @@
         {
           "text": "The God who said “Let light shine out of darkness” has shone in our hearts “in the face of Jesus Christ.”",
           "cite": "2 Corinthians 4:6"
+        },
+        {
+          "text": "And God said, “Let there be light,” and there was light.",
+          "cite": "Genesis 1:3"
         }
       ],
-      "notes": []
+      "notes": [
+        "Light comes on the first day, before the sun and moon are made on the fourth (Genesis 1:14–16): light is first God’s word and work, not a heavenly body. John takes up that order when he says, “In him was life, and the life was the light of men” (John 1:4), and Revelation ends with a city that needs no sun, “for the glory of God gives it light, and its lamp is the Lamb” (Revelation 21:23).",
+        "Paul draws the link in 2 Corinthians 4:6: the God who said, “Let light shine out of darkness,” has shone in our hearts to give the light of the knowledge of the glory of God in the face of Jesus Christ. The new creation in a believer’s heart echoes the first day."
+      ]
     },
     {
       "id": "sabbath-rest",
       "title": "Sabbath rest",
-      "summary": "God’s seventh-day rest points to the rest Christ gives, which Hebrews 4 says still remains for the people of God.",
+      "summary": "God’s seventh-day rest points to the rest Christ gives, which Hebrews 4 says still remains for the people of God. God did not rest because he was weary; he rested because his work was finished, and he blessed the seventh day and made it holy.",
       "otRefs": "Gen 2:2–3",
       "otNote": "God rested on the seventh day and made it holy.",
       "ntRefs": "Heb 4:1–11; Matt 11:28",
@@ -234,15 +252,26 @@
       "mapLabel": "Sabbath rest",
       "otShort": "Gen 2:2–3",
       "ntShort": "Heb 4:1–11",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "So God blessed the seventh day and made it holy, because on it God rested from all his work that he had done in creation.",
+          "cite": "Genesis 2:3"
+        },
+        {
+          "text": "So then, there remains a Sabbath rest for the people of God,",
+          "cite": "Hebrews 4:9"
+        }
+      ],
       "notes": [
-        "Matthew 11:28 is also in view: the rest Christ gives."
+        "Matthew 11:28 is also in view: the rest Christ gives.",
+        "Hebrews 4 reads Psalm 95 and Genesis 2:2 together. Israel entered Canaan under Joshua, yet God later spoke of another day, so the rest Joshua gave was not the final one (Hebrews 4:8). That rest is entered by faith (Hebrews 4:3).",
+        "The 1689 Confession teaches that God appointed one day in seven as a Sabbath, from creation the last day of the week and from Christ’s resurrection the first day, the Lord’s Day (LBCF 22.7)."
       ]
     },
     {
       "id": "adam-type",
       "title": "Adam as type of Christ",
-      "summary": "Paul names Adam a type of the One who was to come, and calls Christ the last Adam.",
+      "summary": "Paul names Adam a type of the One who was to come, and calls Christ the last Adam. As one trespass led to condemnation, so one act of righteousness leads to justification and life (Romans 5:18).",
       "otRefs": "Genesis 1–3 (Adam)",
       "otNote": "Adam, the first man.",
       "ntRefs": "Rom 5:12–21; 1 Cor 15:22, 45–49",
@@ -266,9 +295,20 @@
         {
           "text": "Christ, “the last Adam.”",
           "cite": "1 Corinthians 15:45"
+        },
+        {
+          "text": "For as by the one man’s disobedience the many were made sinners, so by the one man’s obedience the many will be made righteous.",
+          "cite": "Romans 5:19"
+        },
+        {
+          "text": "For as in Adam all die, so also in Christ shall all be made alive.",
+          "cite": "1 Corinthians 15:22"
         }
       ],
-      "notes": []
+      "notes": [
+        "Adam was made in God’s image and given dominion over the earth (Genesis 1:26–28). Hebrews 2:5–9 reads Psalm 8 to say that what was lost in Adam is fulfilled in Jesus, crowned with glory and honor because of the suffering of death.",
+        "The 1689 Confession teaches that Adam stood as the root and representative of mankind, so that the guilt of his sin is imputed to all his posterity (LBCF 6.3)."
+      ]
     },
     {
       "id": "marriage-mystery",
@@ -294,14 +334,30 @@
         {
           "text": "This mystery “refers to Christ and the church.”",
           "cite": "Ephesians 5:32"
+        },
+        {
+          "text": "Therefore a man shall leave his father and his mother and hold fast to his wife, and they shall become one flesh.",
+          "cite": "Genesis 2:24"
+        },
+        {
+          "text": "Husbands, love your wives, as Christ loved the church and gave himself up for her,",
+          "cite": "Ephesians 5:25"
+        },
+        {
+          "text": "Then the man said, “This at last is bone of my bones and flesh of my flesh; she shall be called Woman, because she was taken out of Man.”",
+          "cite": "Genesis 2:23"
         }
       ],
-      "notes": []
+      "notes": [
+        "Paul quotes Genesis 2:24 in Ephesians 5:31 and then says, “This mystery is profound, and I am saying that it refers to Christ and the church” (Ephesians 5:32). Marriage was made from the beginning to picture a greater union.",
+        "The 1689 Confession speaks of the church as the spouse and body of Christ, gathered into one under him as head (LBCF 26.1).",
+        "Jesus also grounds marriage in Genesis 2 (Matthew 19:4–6). Adam receives his bride after a deep sleep; Christ, the last Adam, gives himself up in death to sanctify his church and present her to himself (Ephesians 5:25–27)."
+      ]
     },
     {
       "id": "bride-side",
       "title": "Bride from the pierced side",
-      "summary": "Augustine and others saw the church born from the pierced side of the sleeping Christ, as Eve was taken from Adam’s side.",
+      "summary": "Augustine and others saw the church born from the pierced side of the sleeping Christ, as Eve was taken from Adam’s side. John records that blood and water came from Jesus’ side after he died, and he insists on the eyewitness truth of it (John 19:35).",
       "otRefs": "Gen 2:21–24",
       "otNote": "The bride from the side of the sleeping Adam.",
       "ntRefs": "John 19:34",
@@ -318,15 +374,26 @@
       "mapLabel": "Bride from the side",
       "otShort": "Gen 2:21–24",
       "ntShort": "Jn 19:34",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "And the rib that the LORD God had taken from the man he made into a woman and brought her to the man.",
+          "cite": "Genesis 2:22"
+        },
+        {
+          "text": "But one of the soldiers pierced his side with a spear, and at once there came out blood and water.",
+          "cite": "John 19:34"
+        }
+      ],
       "notes": [
-        "Suggestive; a beautiful patristic reading, not one the text spells out."
+        "Suggestive; a beautiful patristic reading, not one the text spells out.",
+        "Genesis 2:21 says the LORD God caused a deep sleep to fall on the man and took one of his ribs; the Hebrew word can also mean “side.” The parallel with Christ asleep in death is drawn by church fathers, not by John, so it stays suggestive.",
+        "What the New Testament says plainly is that Christ loved the church and gave himself up for her (Ephesians 5:25), which is mapped in the marriage entry beside this one."
       ]
     },
     {
       "id": "tree-of-life",
       "title": "Tree of life",
-      "summary": "Access to the tree of life is lost after the fall and restored in the end, in the book of Revelation.",
+      "summary": "Access to the tree of life is lost after the fall and restored in the end, in the book of Revelation. After the fall the way to the tree was guarded by cherubim and a flaming sword. In the new Jerusalem it stands beside the river of the water of life, and its leaves are for the healing of the nations (Revelation 22:1–2).",
       "otRefs": "Gen 2:9; 3:22–24",
       "otNote": "The tree of life in the garden, then barred after the fall.",
       "ntRefs": "Rev 2:7; 22:2, 14",
@@ -342,8 +409,19 @@
       "mapLabel": "Tree of life",
       "otShort": "Gen 2:9; 3:22–24",
       "ntShort": "Rev 2:7; 22:2, 14",
-      "quotes": [],
-      "notes": []
+      "quotes": [
+        {
+          "text": "He drove out the man, and at the east of the garden of Eden he placed the cherubim and a flaming sword that turned every way to guard the way to the tree of life.",
+          "cite": "Genesis 3:24"
+        },
+        {
+          "text": "Blessed are those who wash their robes, so that they may have the right to the tree of life and that they may enter the city by the gates.",
+          "cite": "Revelation 22:14"
+        }
+      ],
+      "notes": [
+        "Proverbs uses “tree of life” as a picture of wisdom and righteousness (Proverbs 3:18; 11:30), but the garden tree itself returns only in Revelation, where the right to it is given to those who wash their robes (Revelation 22:14)."
+      ]
     },
     {
       "id": "proto-seed",
@@ -368,11 +446,16 @@
         {
           "text": "I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel.",
           "cite": "Genesis 3:15"
+        },
+        {
+          "text": "Now the promises were made to Abraham and to his offspring. It does not say, “And to offsprings,” referring to many, but referring to one, “And to your offspring,” who is Christ.",
+          "cite": "Galatians 3:16"
         }
       ],
       "notes": [
         "The Reformed tradition calls this the protoevangelium, the first gospel.",
-        "The 1689 Confession treats it as the first revelation of the covenant of grace (LBCF 7.3)."
+        "The 1689 Confession treats it as the first revelation of the covenant of grace (LBCF 7.3).",
+        "Eve’s words at Cain’s birth, “I have gotten a man with the help of the LORD” (Genesis 4:1), suggest the promise was heard as the hope of a coming child."
       ]
     },
     {
@@ -398,10 +481,20 @@
         {
           "text": "Christ “through death” destroyed “the one who has the power of death, that is, the devil.”",
           "cite": "Hebrews 2:14"
+        },
+        {
+          "text": "I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel.",
+          "cite": "Genesis 3:15"
+        },
+        {
+          "text": "He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him.",
+          "cite": "Colossians 2:15"
         }
       ],
       "notes": [
-        "See also 1 John 3:8 and Colossians 2:15."
+        "See also 1 John 3:8 and Colossians 2:15.",
+        "The same Hebrew verb is used for both blows in Genesis 3:15 (ESV “bruise”), but the places differ: a wounded heel can heal, a crushed head is the end of the serpent. First John 3:8 says the Son of God appeared “to destroy the works of the devil.”",
+        "Hebrews 2:14–15 explains the head blow: through death Christ destroyed the one who has the power of death and delivered all those who through fear of death were subject to lifelong slavery."
       ]
     },
     {
@@ -423,15 +516,26 @@
       "mapLabel": "Seed of the woman",
       "otShort": "Gen 3:15",
       "ntShort": "Gal 4:4",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel.",
+          "cite": "Genesis 3:15"
+        },
+        {
+          "text": "But when the fullness of time had come, God sent forth his Son, born of woman, born under the law,",
+          "cite": "Galatians 4:4"
+        }
+      ],
       "notes": [
-        "The link to the virgin birth is widely held, though some Reformed writers, such as Calvin, read the woman's seed more broadly and are cautious about pressing it."
+        "The link to the virgin birth is widely held, though some Reformed writers, such as Calvin, read the woman's seed more broadly and are cautious about pressing it.",
+        "After hearing the promise, Adam named his wife Eve, “because she was the mother of all living” (Genesis 3:20): a word of faith spoken under the sentence of death.",
+        "Galatians 4:4 says God sent forth his Son, born of woman, born under the law; the virgin birth itself is told in Matthew 1:18–25 and Luke 1:26–38."
       ]
     },
     {
       "id": "satan-crushed",
       "title": "Satan crushed at the end",
-      "summary": "Scripture ends where it began: the God of peace will soon crush Satan under the saints’ feet, and the ancient serpent is finally thrown down.",
+      "summary": "Scripture ends where it began: the God of peace will soon crush Satan under the saints’ feet, and the ancient serpent is finally thrown down. The war announced in Eden is won at the cross (Colossians 2:15) and ends at Christ’s return.",
       "otRefs": "Gen 3:15",
       "otNote": "The head of the serpent will be bruised.",
       "ntRefs": "Rom 16:20; Rev 12:9; 20:10",
@@ -451,10 +555,20 @@
         {
           "text": "The God of peace “will soon crush Satan under your feet.”",
           "cite": "Romans 16:20"
+        },
+        {
+          "text": "and the devil who had deceived them was thrown into the lake of fire and sulfur where the beast and the false prophet were, and they will be tormented day and night forever and ever.",
+          "cite": "Revelation 20:10"
+        },
+        {
+          "text": "I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel.",
+          "cite": "Genesis 3:15"
         }
       ],
       "notes": [
-        "Revelation 12:9 and 20:10 show the ancient serpent finally thrown down."
+        "Revelation 12:9 and 20:10 show the ancient serpent finally thrown down.",
+        "Romans 16:20 promises that “the God of peace will soon crush Satan under your feet”: the church shares in the victory of its head. Revelation 12:9 names “that ancient serpent, who is called the devil and Satan,” tying the end of the story back to Genesis 3.",
+        "Hebrews 2:14 says Christ shared our flesh and blood so that through death he might destroy the one who has the power of death, that is, the devil. The crushing promised in Genesis 3:15 was accomplished at the cross and will be completed at the end (Revelation 20:10)."
       ]
     },
     {
@@ -484,16 +598,25 @@
         {
           "text": "“Put on Christ.”",
           "cite": "Galatians 3:27; Romans 13:14"
+        },
+        {
+          "text": "Then the eyes of both were opened, and they knew that they were naked. And they sewed fig leaves together and made themselves loincloths.",
+          "cite": "Genesis 3:7"
+        },
+        {
+          "text": "And the LORD God made for Adam and for his wife garments of skins and clothed them.",
+          "cite": "Genesis 3:21"
         }
       ],
       "notes": [
-        "See also Zechariah 3:3–5, Philippians 3:9, Revelation 3:18, and Revelation 19:8."
+        "See also Zechariah 3:3–5, Philippians 3:9, Revelation 3:18, and Revelation 19:8.",
+        "The loincloths were their own work; the garments of skins were God’s. Paul counts his own righteousness as loss in order to be found in Christ, “not having a righteousness of my own that comes from the law, but that which comes through faith in Christ” (Philippians 3:9)."
       ]
     },
     {
       "id": "skins-sacrifice",
       "title": "Skins and substitution",
-      "summary": "The text does not say an animal died, but skins imply it, which makes this the first hint that a life is given to cover sin.",
+      "summary": "The text does not say an animal died, but skins imply it, which makes this the first hint that a life is given to cover sin. God himself acts here: he makes the garments and clothes them.",
       "otRefs": "Gen 3:21",
       "otNote": "The LORD God made garments of skin and clothed them.",
       "ntRefs": "",
@@ -510,15 +633,26 @@
       "mapLabel": "Skins, substitution",
       "otShort": "Gen 3:21",
       "ntShort": "Inference",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "And the LORD God made for Adam and for his wife garments of skins and clothed them.",
+          "cite": "Genesis 3:21"
+        },
+        {
+          "text": "Indeed, under the law almost everything is purified with blood, and without the shedding of blood there is no forgiveness of sins.",
+          "cite": "Hebrews 9:22"
+        }
+      ],
       "notes": [
-        "Strong inference, not a stated fact of the text, and not yet joined to a specific NT citation on this map."
+        "Strong inference, not a stated fact of the text, and not yet joined to a specific NT citation on this map.",
+        "The first recorded animal offering follows soon after, when Abel brings “of the firstborn of his flock and of their fat portions” (Genesis 4:4). Hebrews 9:22 states the principle the law later spells out: without the shedding of blood there is no forgiveness of sins.",
+        "Covering sin by God’s provision rather than human effort is the thread that runs from here to the Lamb of God who takes away the sin of the world (John 1:29)."
       ]
     },
     {
       "id": "curse-bearing",
       "title": "Christ became a curse for us",
-      "summary": "Thorns and sweat mark the curse on the ground. The core point is explicit: Christ became a curse for us.",
+      "summary": "Thorns and sweat mark the curse on the ground. The core point is explicit: Christ became a curse for us. The ground is cursed because of Adam, and he will eat of it in pain until he returns to the dust.",
       "otRefs": "Gen 3:17–19",
       "otNote": "Thorns, sweat, and the cursed ground.",
       "ntRefs": "Gal 3:13",
@@ -538,14 +672,25 @@
         {
           "text": "He “became a curse for us.”",
           "cite": "Galatians 3:13"
+        },
+        {
+          "text": "thorns and thistles it shall bring forth for you; and you shall eat the plants of the field.",
+          "cite": "Genesis 3:18"
+        },
+        {
+          "text": "No longer will there be anything accursed, but the throne of God and of the Lamb will be in it, and his servants will worship him.",
+          "cite": "Revelation 22:3"
         }
       ],
-      "notes": []
+      "notes": [
+        "The 1689 Confession says the Lord Jesus underwent the punishment due to us, “being made sin and a curse for us” (LBCF 8.4).",
+        "Paul writes that creation itself “will be set free from its bondage to corruption” (Romans 8:21), so the curse on the ground is not the last word."
+      ]
     },
     {
       "id": "thorns-sweat",
       "title": "Crown of thorns, sweat in a garden",
-      "summary": "Christ wears a crown of thorns and sweats drops like blood in a garden. The imagery is suggestive; the curse-bearing itself is treated in the previous pattern.",
+      "summary": "Christ wears a crown of thorns and sweats drops like blood in a garden. The imagery is suggestive; the curse-bearing itself is treated in the previous pattern. Both images belong to the passion: thorns twisted into a crown by soldiers, and sweat in Gethsemane.",
       "otRefs": "Gen 3:17–19",
       "otNote": "Thorns and the sweat of the curse.",
       "ntRefs": "Matt 27:29; Luke 22:44",
@@ -561,9 +706,20 @@
       "mapLabel": "Thorns and sweat",
       "otShort": "Gen 3:17–19",
       "ntShort": "Mt 27:29; Lk 22:44",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "thorns and thistles it shall bring forth for you; and you shall eat the plants of the field.",
+          "cite": "Genesis 3:18"
+        },
+        {
+          "text": "And being in agony he prayed more earnestly; and his sweat became like great drops of blood falling down to the ground.",
+          "cite": "Luke 22:44"
+        }
+      ],
       "notes": [
-        "Suggestive imagery, kept distinct from the explicit curse-bearing in Galatians 3:13."
+        "Suggestive imagery, kept distinct from the explicit curse-bearing in Galatians 3:13.",
+        "Luke 22:43–44 is missing from some early manuscripts, as the ESV notes. The verse says his sweat became like great drops of blood, a comparison rather than a claim that he sweat blood.",
+        "The crown of thorns was mockery (Matthew 27:29). Many readers see in it the King crowned with the very sign of the curse he came to bear, though the Gospels do not draw that line."
       ]
     },
     {
@@ -589,9 +745,19 @@
         {
           "text": "The new and living way “through his flesh.”",
           "cite": "Hebrews 10:20"
+        },
+        {
+          "text": "He drove out the man, and at the east of the garden of Eden he placed the cherubim and a flaming sword that turned every way to guard the way to the tree of life.",
+          "cite": "Genesis 3:24"
+        },
+        {
+          "text": "And you shall make a veil of blue and purple and scarlet yarns and fine twined linen. It shall be made with cherubim skillfully worked into it.",
+          "cite": "Exodus 26:31"
         }
       ],
-      "notes": []
+      "notes": [
+        "Solomon’s temple and Ezekiel’s visionary temple both carry carved cherubim (1 Kings 6:29; Ezekiel 41:18), so Israel’s worship kept the memory of Eden’s guarded way. Hebrews 10:19–20 says believers now have confidence to enter the holy places by the blood of Jesus."
+      ]
     },
     {
       "id": "seed-line",
@@ -621,10 +787,15 @@
         {
           "text": "“Another offspring,” Seth.",
           "cite": "Genesis 4:25"
+        },
+        {
+          "text": "the son of Enos, the son of Seth, the son of Adam, the son of God.",
+          "cite": "Luke 3:38"
         }
       ],
       "notes": [
-        "The line continues through Noah, Shem, Abraham, Isaac, Jacob, and Judah, taken up again in later patterns on this map."
+        "The line continues through Noah, Shem, Abraham, Isaac, Jacob, and Judah, taken up again in later patterns on this map.",
+        "Luke runs the genealogy backward from Jesus to “Adam, the son of God” (Luke 3:38), so the promise given in Eden reaches its goal in the Son of God himself."
       ]
     },
     {
@@ -652,10 +823,19 @@
         {
           "text": "Blood that speaks a better word than the blood of Abel.",
           "cite": "Hebrews 12:24"
+        },
+        {
+          "text": "And the LORD said, “What have you done? The voice of your brother’s blood is crying to me from the ground.",
+          "cite": "Genesis 4:10"
+        },
+        {
+          "text": "By faith Abel offered to God a more acceptable sacrifice than Cain, through which he was commended as righteous",
+          "cite": "Hebrews 11:4"
         }
       ],
       "notes": [
-        "Hebrews 11:4: Abel’s offering was accepted by faith. Matthew 23:35: Abel the righteous martyr."
+        "Hebrews 11:4: Abel’s offering was accepted by faith. Matthew 23:35: Abel the righteous martyr.",
+        "Jesus names Abel as the first righteous martyr, from “the blood of righteous Abel” to Zechariah (Matthew 23:35)."
       ]
     },
     {
@@ -686,14 +866,20 @@
         {
           "text": "He was taken “so that he should not see death.”",
           "cite": "Hebrews 11:5"
+        },
+        {
+          "text": "Enoch walked with God after he fathered Methuselah 300 years and had other sons and daughters.",
+          "cite": "Genesis 5:22"
         }
       ],
-      "notes": []
+      "notes": [
+        "Enoch is “the seventh from Adam” (Jude 14). Genesis 5:22 says he walked with God for three hundred years while raising a family: his walk was faithfulness in ordinary life, not withdrawal from it."
+      ]
     },
     {
       "id": "enoch-prophecy",
       "title": "Enoch’s prophecy of the Lord’s coming",
-      "summary": "Jude records Enoch’s prophecy of the Lord’s coming with ten thousands of His holy ones.",
+      "summary": "Jude records Enoch’s prophecy of the Lord’s coming with ten thousands of His holy ones. Enoch, the seventh from Adam, warned of judgment on the ungodly long before the flood.",
       "leadsToChrist": "Enoch is a prophet of the Lord’s coming, not a type of Christ. Jude sends his readers to the same Lord, “waiting for the mercy of our Lord Jesus Christ that leads to eternal life” (Jude 21).",
       "otRefs": "Gen 5:21–24",
       "otNote": "Enoch, seventh from Adam, who walked with God.",
@@ -714,14 +900,22 @@
         {
           "text": "“The Lord came with ten thousands of his holy ones.”",
           "cite": "Jude 14–15"
+        },
+        {
+          "text": "Enoch walked with God, and he was not, for God took him.",
+          "cite": "Genesis 5:24"
         }
       ],
-      "notes": []
+      "notes": [
+        "Jude’s words match a passage in the book known as 1 Enoch, a Jewish writing outside the canon. Jude quotes it because these words are true, not to make the whole book Scripture, much as Paul quotes Greek poets (Acts 17:28; Titus 1:12).",
+        "The coming Jude describes is the Lord’s return to judge (Jude 14–15; Matthew 25:31).",
+        "Jude calls Enoch “the seventh from Adam” (Jude 14), so the expectation of the Lord coming to judge was voiced in the earliest generations, long before the flood."
+      ]
     },
     {
       "id": "enoch-caught-up",
       "title": "Enoch and the saints caught up",
-      "summary": "Seeing Enoch as a picture of the saints caught up at Christ’s return is a common but suggestive reading.",
+      "summary": "Seeing Enoch as a picture of the saints caught up at Christ’s return is a common but suggestive reading. Enoch was taken without dying; at Christ’s return the living saints will be changed and caught up to meet him.",
       "leadsToChrist": "The picture is of the saints, not of Christ. It leads to him because they are caught up “to meet the Lord in the air, and so we will always be with the Lord” (1 Thessalonians 4:17).",
       "otRefs": "Gen 5:21–24",
       "otNote": "Enoch was taken; he did not see death.",
@@ -738,9 +932,19 @@
       "mapLabel": "Saints caught up",
       "otShort": "Gen 5:24",
       "ntShort": "1 Thess 4:17",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "Then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air, and so we will always be with the Lord.",
+          "cite": "1 Thessalonians 4:17"
+        },
+        {
+          "text": "Enoch walked with God, and he was not, for God took him.",
+          "cite": "Genesis 5:24"
+        }
+      ],
       "notes": [
-        "Common, but suggestive; not a link the NT author draws to Enoch."
+        "Common, but suggestive; not a link the NT author draws to Enoch.",
+        "The difference matters: Enoch was taken before any resurrection, while Paul says the dead in Christ rise first and the living are caught up with them (1 Thessalonians 4:16–17). Christ is the firstfruits of both (1 Corinthians 15:20–23)."
       ]
     },
     {
@@ -768,10 +972,19 @@
         {
           "text": "“This one shall bring us relief from… the ground that the LORD has cursed.”",
           "cite": "Genesis 5:29"
+        },
+        {
+          "text": "Come to me, all who labor and are heavy laden, and I will give you rest.",
+          "cite": "Matthew 11:28"
+        },
+        {
+          "text": "No longer will there be anything accursed, but the throne of God and of the Lamb will be in it, and his servants will worship him.",
+          "cite": "Revelation 22:3"
         }
       ],
       "notes": [
-        "Strong thematic link, not a New Testament citation of this verse."
+        "Strong thematic link, not a New Testament citation of this verse.",
+        "The ESV notes that the name Noah sounds like the Hebrew word for rest, and Lamech ties it to the curse on the ground in Genesis 3:17."
       ]
     },
     {
@@ -797,14 +1010,22 @@
         {
           "text": "Eight people “were brought safely through water,” and “baptism, which corresponds to this, now saves you… through the resurrection of Jesus Christ.”",
           "cite": "1 Peter 3:20–21"
+        },
+        {
+          "text": "But I will establish my covenant with you, and you shall come into the ark, you, your sons, your wife, and your sons’ wives with you.",
+          "cite": "Genesis 6:18"
         }
       ],
-      "notes": []
+      "notes": [
+        "Genesis 6:18 is the first use of the word “covenant” in the Bible: God sets his covenant with Noah before the flood, and the ark is how he keeps it.",
+        "The 1689 Confession calls baptism a sign of the believer’s fellowship with Christ in his death and resurrection and of being engrafted into him (LBCF 29.1).",
+        "Peter says baptism saves “not as a removal of dirt from the body but as an appeal to God for a good conscience, through the resurrection of Jesus Christ” (1 Peter 3:21). The saving power lies in the risen Christ, not in the water."
+      ]
     },
     {
       "id": "days-of-noah",
       "title": "The days of Noah",
-      "summary": "Jesus says His coming will be as were the days of Noah.",
+      "summary": "Jesus says His coming will be as were the days of Noah. People were eating, drinking and marrying, and did not know until the flood came and swept them all away; so will be the coming of the Son of Man.",
       "leadsToChrist": "Not a type of Christ, but a warning Jesus himself draws from Noah’s day, and he turns it into a call to be ready: “the Son of Man is coming at an hour you do not expect” (Matthew 24:44).",
       "otRefs": "Gen 6–8",
       "otNote": "The days of the flood.",
@@ -826,9 +1047,19 @@
         {
           "text": "His coming will be “as were the days of Noah.”",
           "cite": "Matthew 24:37–39"
+        },
+        {
+          "text": "The LORD saw that the wickedness of man was great in the earth, and that every intention of the thoughts of his heart was only evil continually.",
+          "cite": "Genesis 6:5"
+        },
+        {
+          "text": "They were eating and drinking and marrying and being given in marriage, until the day when Noah entered the ark, and the flood came and destroyed them all.",
+          "cite": "Luke 17:27"
         }
       ],
-      "notes": []
+      "notes": [
+        "The 1689 Confession teaches that Christ would have the day of judgment kept unknown, so that people may be always watchful, because they know not at what hour the Lord will come (LBCF 32.3)."
+      ]
     },
     {
       "id": "noah-herald",
@@ -854,16 +1085,26 @@
         {
           "text": "Noah was “a herald of righteousness.”",
           "cite": "2 Peter 2:5"
+        },
+        {
+          "text": "Noah did this; he did all that God commanded him.",
+          "cite": "Genesis 6:22"
+        },
+        {
+          "text": "By faith Noah, being warned by God concerning events as yet unseen, in reverent fear constructed an ark for the saving of his household.",
+          "cite": "Hebrews 11:7"
         }
       ],
       "notes": [
-        "Hebrews 11:7: by faith Noah constructed the ark."
+        "Hebrews 11:7: by faith Noah constructed the ark.",
+        "First Peter 3:20 says God’s patience waited in the days of Noah while the ark was being prepared. Hebrews 11:7 adds that by his faith Noah condemned the world and became an heir of the righteousness that comes by faith: his obedience was the fruit of believing God’s warning.",
+        "Peter sets Noah beside Lot (2 Peter 2:5–9) to show that “the Lord knows how to rescue the godly from trials, and to keep the unrighteous under punishment until the day of judgment.”"
       ]
     },
     {
       "id": "pitch-atonement",
       "title": "Pitch and atonement",
-      "summary": "The pitch that covers the ark comes from the same Hebrew root as atonement, kaphar / kopher. The ark is covered, and judgment falls on it, not on those inside.",
+      "summary": "The pitch that covers the ark comes from the same Hebrew root as atonement, kaphar / kopher. The ark is covered, and judgment falls on it, not on those inside. The ark was covered inside and out, and those inside were kept safe through the waters of judgment.",
       "otRefs": "Gen 6:14",
       "otNote": "The ark is covered with pitch.",
       "ntRefs": "",
@@ -880,15 +1121,25 @@
       "mapLabel": "Pitch and atonement",
       "otShort": "Gen 6:14",
       "ntShort": "kaphar / kopher",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "Make yourself an ark of gopher wood. Make rooms in the ark, and cover it inside and out with pitch.",
+          "cite": "Genesis 6:14"
+        },
+        {
+          "text": "For the life of the flesh is in the blood, and I have given it for you on the altar to make atonement for your souls, for it is the blood that makes atonement by the life.",
+          "cite": "Leviticus 17:11"
+        }
+      ],
       "notes": [
-        "Suggestive wordplay on the Hebrew root. Worth knowing, not a link a New Testament author draws."
+        "Suggestive wordplay on the Hebrew root. Worth knowing, not a link a New Testament author draws.",
+        "The noun for “pitch” (kopher) and the verb “cover” in Genesis 6:14 share a root with kipper, the word Leviticus uses for making atonement (Leviticus 17:11). The same root can also mean a ransom price (Exodus 30:12). Shared roots do not prove a type, so this stays a suggestive observation."
       ]
     },
     {
       "id": "one-door",
       "title": "The one door of the ark",
-      "summary": "The ark has a single door. That echoes Christ’s word, I am the door.",
+      "summary": "The ark has a single door. That echoes Christ’s word, I am the door. Noah, his family, and the animals went in through that one door, and the LORD shut him in. When the waters rose there was no other way into the ark.",
       "otRefs": "Gen 6:16",
       "otNote": "The ark has one door.",
       "ntRefs": "John 10:9",
@@ -908,10 +1159,20 @@
         {
           "text": "“I am the door.”",
           "cite": "John 10:9"
+        },
+        {
+          "text": "Make a roof for the ark, and finish it to a cubit above, and set the door of the ark in its side. Make it with lower, second, and third decks.",
+          "cite": "Genesis 6:16"
+        },
+        {
+          "text": "And those that entered, male and female of all flesh, went in as God had commanded him. And the LORD shut him in.",
+          "cite": "Genesis 7:16"
         }
       ],
       "notes": [
-        "Suggestive, not a New Testament citation of the ark’s door."
+        "Suggestive, not a New Testament citation of the ark’s door.",
+        "Jesus says, “I am the door. If anyone enters by me, he will be saved” (John 10:9). The ark’s door is a fitting picture, but Jesus is speaking of the sheepfold, not of Noah.",
+        "It was the LORD, not Noah, who shut the door (Genesis 7:16), and the same God remembered Noah and brought the ark through the flood (Genesis 8:1). The safety of those inside was God’s keeping from first to last."
       ]
     },
     {
@@ -938,10 +1199,19 @@
         {
           "text": "“Be fruitful and multiply.”",
           "cite": "Genesis 9:1"
+        },
+        {
+          "text": "The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters.",
+          "cite": "Genesis 1:2"
+        },
+        {
+          "text": "and that by means of these the world that then existed was deluged with water and perished.",
+          "cite": "2 Peter 3:6"
         }
       ],
       "notes": [
-        "The baptism correspondence in 1 Peter 3:20–21 sits beside this new-creation reading, in its own pattern."
+        "The baptism correspondence in 1 Peter 3:20–21 sits beside this new-creation reading, in its own pattern.",
+        "Genesis 8:1 says God made a wind blow over the earth and the waters subsided; the Hebrew word for wind is the same as Spirit in Genesis 1:2, where the Spirit hovered over the waters. Peter sets the flood beside the new heavens and new earth to come, in which righteousness dwells (2 Peter 3:6–13)."
       ]
     },
     {
@@ -967,16 +1237,22 @@
         {
           "text": "The ark rested “in the seventh month, on the seventeenth day.”",
           "cite": "Genesis 8:4"
+        },
+        {
+          "text": "This month shall be for you the beginning of months. It shall be the first month of the year for you.",
+          "cite": "Exodus 12:2"
         }
       ],
       "notes": [
-        "Labeled speculative: it depends on reading this date through the later Exodus calendar reset as Nisan 17, the day of Christ’s resurrection."
+        "Labeled speculative: it depends on reading this date through the later Exodus calendar reset as Nisan 17, the day of Christ’s resurrection.",
+        "The Gospels date the resurrection to the first day of the week after the Passover (Matthew 28:1; John 19:31), not by a calendar date linked to Genesis 8, which is why this stays speculative.",
+        "Whatever one makes of the date, the ark coming to rest after the waters of judgment is a fitting picture of rest given once judgment has passed."
       ]
     },
     {
       "id": "dove-spirit",
       "title": "The dove and the Spirit",
-      "summary": "A dove brings back an olive leaf. At Jesus’ baptism the Spirit descends like a dove, right after He comes up out of the water. The link is suggestive, and it fits Peter’s baptism connection well.",
+      "summary": "A dove brings back an olive leaf. At Jesus’ baptism the Spirit descends like a dove, right after He comes up out of the water. The link is suggestive, and it fits Peter’s baptism connection well. The dove found no rest at first, then returned with the olive leaf, and finally did not return at all, because the earth was ready.",
       "otRefs": "Gen 8:11",
       "otNote": "The dove returns with an olive leaf.",
       "ntRefs": "Matt 3:16",
@@ -997,14 +1273,24 @@
         {
           "text": "The Spirit descends “like a dove.”",
           "cite": "Matthew 3:16"
+        },
+        {
+          "text": "Then he sent forth a dove from him, to see if the waters had subsided from the face of the ground.",
+          "cite": "Genesis 8:8"
+        },
+        {
+          "text": "And the dove came back to him in the evening, and behold, in her mouth was a freshly plucked olive leaf. So Noah knew that the waters had subsided from the earth.",
+          "cite": "Genesis 8:11"
         }
       ],
-      "notes": []
+      "notes": [
+        "All four Gospels record the Spirit descending like a dove at Jesus’ baptism (Matthew 3:16; Mark 1:10; Luke 3:22; John 1:32). None of them mention Noah, so the link is a picture, not a citation. The olive leaf has long been read as a sign of peace after judgment."
+      ]
     },
     {
       "id": "noah-aroma",
       "title": "A pleasing aroma",
-      "summary": "Noah’s offering is a pleasing aroma to the LORD. Paul uses that same sacrificial language of Christ, who gave Himself up as a fragrant offering and sacrifice to God.",
+      "summary": "Noah’s offering is a pleasing aroma to the LORD. Paul uses that same sacrificial language of Christ, who gave Himself up as a fragrant offering and sacrifice to God. Noah builds an altar and offers burnt offerings of every clean animal and bird, and the LORD promises never again to curse the ground because of man.",
       "otRefs": "Gen 8:21",
       "otNote": "The LORD smelled the pleasing aroma.",
       "ntRefs": "Eph 5:2",
@@ -1024,10 +1310,19 @@
         {
           "text": "Christ “gave himself up for us, a fragrant offering and sacrifice to God.”",
           "cite": "Ephesians 5:2"
+        },
+        {
+          "text": "Then Noah built an altar to the LORD and took some of every clean animal and some of every clean bird and offered burnt offerings on the altar.",
+          "cite": "Genesis 8:20"
+        },
+        {
+          "text": "And when the LORD smelled the pleasing aroma, the LORD said in his heart, “I will never again curse the ground because of man …”",
+          "cite": "Genesis 8:21"
         }
       ],
       "notes": [
-        "Genesis 8:21: a “pleasing aroma” to the LORD."
+        "Genesis 8:21: a “pleasing aroma” to the LORD.",
+        "The phrase “pleasing aroma” becomes the regular refrain of the offerings in Leviticus (Leviticus 1:9). Paul applies it to Christ, who “gave himself up for us, a fragrant offering and sacrifice to God” (Ephesians 5:2)."
       ]
     },
     {
@@ -1050,7 +1345,16 @@
       "mapLabel": "Rainbow covenant",
       "otShort": "Gen 9:8–17",
       "ntShort": "Rev 4:3; 2 Pet 3:6–9",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.",
+          "cite": "Genesis 9:13"
+        },
+        {
+          "text": "And he who sat there had the appearance of jasper and carnelian, and around the throne was a rainbow that had the appearance of an emerald.",
+          "cite": "Revelation 4:3"
+        }
+      ],
       "notes": [
         "Revelation 4:3: a rainbow around the throne. 2 Peter 3:6–9: the next judgment is by fire, held back by God’s patience."
       ]
@@ -1058,7 +1362,7 @@
     {
       "id": "shem-blessing",
       "title": "Blessed be the God of Shem",
-      "summary": "The seed line narrows: blessed be the LORD, the God of Shem.",
+      "summary": "The seed line narrows: blessed be the LORD, the God of Shem. Noah blesses not Shem himself but the LORD, the God of Shem, marking Shem’s line as the one through which God will work.",
       "leadsToChrist": "Not a picture of Christ, but a step in the line that leads to him. Luke’s genealogy of Jesus runs through “the son of Arphaxad, the son of Shem, the son of Noah” (Luke 3:36).",
       "otRefs": "Gen 9:26",
       "otNote": "The blessing is tied to the God of Shem.",
@@ -1079,10 +1383,15 @@
         {
           "text": "“Blessed be the LORD, the God of Shem.”",
           "cite": "Genesis 9:26"
+        },
+        {
+          "text": "These are the generations of Shem. When Shem was 100 years old, he fathered Arpachshad two years after the flood.",
+          "cite": "Genesis 11:10"
         }
       ],
       "notes": [
-        "The Abrahamic and Judah promises, already on this map, continue the same line."
+        "The Abrahamic and Judah promises, already on this map, continue the same line.",
+        "Genesis 11:10–26 follows Shem’s line ten generations to Abram, and Luke 3:36 names Shem in the genealogy of Jesus. The promise narrows from all humanity, to Shem, to Abram, and finally to one offspring, Christ (Galatians 3:16)."
       ]
     },
     {
@@ -1139,9 +1448,20 @@
       "mapLabel": "Shem to Abram",
       "otShort": "Gen 11:10–26",
       "ntShort": "Lk 3:34–36",
-      "quotes": [],
+      "quotes": [
+        {
+          "text": "When Terah had lived 70 years, he fathered Abram, Nahor, and Haran.",
+          "cite": "Genesis 11:26"
+        },
+        {
+          "text": "the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor,",
+          "cite": "Luke 3:34"
+        }
+      ],
       "notes": [
-        "Luke 3:36 also names Cainan between Arphaxad and Shelah, following the Greek Old Testament. The Masoretic text of Genesis 11:12–13 moves from Arpachshad to Shelah. The typological point stands: Jesus’ genealogy runs through this Shem-to-Abraham line."
+        "Luke 3:36 also names Cainan between Arphaxad and Shelah, following the Greek Old Testament. The Masoretic text of Genesis 11:12–13 moves from Arpachshad to Shelah. The typological point stands: Jesus’ genealogy runs through this Shem-to-Abraham line.",
+        "Genesis is built around such lists, each introduced by “These are the generations of…” (Genesis 11:10, 27). They show God keeping his word through ordinary births and long years.",
+        "Luke traces Jesus’ line back through Abraham, Terah, and Shem all the way to Adam (Luke 3:34–38), showing that the promised Son came for the whole human race descended from Adam."
       ]
     },
     {
@@ -1175,7 +1495,8 @@
         }
       ],
       "notes": [
-        "Strong typological parallel, not a New Testament citation of Genesis 11."
+        "Strong typological parallel, not a New Testament citation of Genesis 11.",
+        "Babel was one people seeking to stay together by its own strength; Pentecost gathers people from many nations into one by the Spirit (Acts 2:5–11). Revelation shows the end: a multitude “from every nation, from all tribes and peoples and languages” before the throne (Revelation 7:9)."
       ]
     },
     {
@@ -1213,7 +1534,8 @@
         }
       ],
       "notes": [
-        "“Every tongue” confessing that Name (Phil 2:11) sits well beside the many tongues of Pentecost."
+        "“Every tongue” confessing that Name (Phil 2:11) sits well beside the many tongues of Pentecost.",
+        "Genesis 12:2 is God’s direct answer to Babel: “I will bless you and make your name great.” What Babel grasped for by its own work, God gives by promise."
       ]
     },
     {
@@ -1243,11 +1565,16 @@
         {
           "text": "The Scripture “preached the gospel beforehand to Abraham, saying, ‘In you shall all the nations be blessed.’”",
           "cite": "Galatians 3:8"
+        },
+        {
+          "text": "So then, those who are of faith are blessed along with Abraham, the man of faith.",
+          "cite": "Galatians 3:9"
         }
       ],
       "notes": [
         "The 1689 Confession treats the covenant of grace as further revealed in the promise to Abraham (LBCF 7.3).",
-        "The later “offspring” form of the same promise is already on this map at Genesis 22:18."
+        "The later “offspring” form of the same promise is already on this map at Genesis 22:18.",
+        "Abram was called from a family that served other gods (Joshua 24:2). The promise begins with God’s grace, not with Abram’s merit."
       ]
     },
     {
@@ -1349,10 +1676,15 @@
         {
           "text": "“The LORD has sworn and will not change his mind, ‘You are a priest forever after the order of Melchizedek.’”",
           "cite": "Psalm 110:4"
+        },
+        {
+          "text": "where Jesus has gone as a forerunner on our behalf, having become a high priest forever after the order of Melchizedek.",
+          "cite": "Hebrews 6:20"
         }
       ],
       "notes": [
-        "The 1689 Confession confesses Christ as prophet, priest, and king (LBCF 8). Melchizedek is the great Old Testament type of that priest-king union."
+        "The 1689 Confession confesses Christ as prophet, priest, and king (LBCF 8). Melchizedek is the great Old Testament type of that priest-king union.",
+        "Melchizedek appears in three verses of Genesis, once in Psalm 110, and then at length in Hebrews 5–7. Hebrews builds its argument on both what Genesis says and what it leaves unsaid."
       ]
     },
     {
@@ -1378,16 +1710,29 @@
         {
           "text": "He is first, “by translation of his name, king of righteousness, and then he is also king of Salem, that is, king of peace.”",
           "cite": "Hebrews 7:2"
+        },
+        {
+          "text": "And Melchizedek king of Salem brought out bread and wine. (He was priest of God Most High.)",
+          "cite": "Genesis 14:18"
+        },
+        {
+          "text": "For he himself is our peace, who has made us both one and has broken down in his flesh the dividing wall of hostility",
+          "cite": "Ephesians 2:14"
+        },
+        {
+          "text": "And because of him you are in Christ Jesus, who became to us wisdom from God, righteousness and sanctification and redemption,",
+          "cite": "1 Corinthians 1:30"
         }
       ],
       "notes": [
-        "See also 1 Corinthians 1:30 and Ephesians 2:14."
+        "See also 1 Corinthians 1:30 and Ephesians 2:14.",
+        "Hebrews 7:2 gives the meaning of both names: “He is first, by translation of his name, king of righteousness, and then he is also king of Salem, that is, king of peace.” In Christ righteousness and peace meet (Psalm 85:10; Romans 5:1)."
       ]
     },
     {
       "id": "greater-than-levi",
       "title": "Greater than Abraham and Levi",
-      "summary": "Abram gave Melchizedek a tenth of everything, and Melchizedek blessed Abram, the one who had the promises. Hebrews argues that the inferior is blessed by the superior, and that Levi, still in Abraham’s loins, paid tithes through him. Christ’s priesthood is therefore greater than the Levitical priesthood.",
+      "summary": "Abram gave Melchizedek a tenth of everything, and Melchizedek blessed Abram, the one who had the promises. Hebrews argues that the inferior is blessed by the superior, and that Levi, still in Abraham’s loins, paid tithes through him. Christ’s priesthood is therefore greater than the Levitical priesthood. Abraham, the ancestor of the priestly tribe, bowed to receive the blessing of a greater priest.",
       "otRefs": "Gen 14:19–20",
       "otNote": "Melchizedek blessed Abram, and Abram gave him a tenth of everything.",
       "ntRefs": "Heb 7:4–10",
@@ -1407,9 +1752,20 @@
         {
           "text": "“It is beyond dispute that the inferior is blessed by the superior.”",
           "cite": "Hebrews 7:7"
+        },
+        {
+          "text": "and blessed be God Most High, who has delivered your enemies into your hand!” And Abram gave him a tenth of everything.",
+          "cite": "Genesis 14:20"
+        },
+        {
+          "text": "One might even say that Levi himself, who receives tithes, paid tithes through Abraham,",
+          "cite": "Hebrews 7:9"
         }
       ],
-      "notes": []
+      "notes": [
+        "The argument matters because the law gave the priesthood to Levi. If Melchizedek’s order is greater, a priest after that order can bring the perfection the Levitical priesthood could not (Hebrews 7:11).",
+        "Hebrews 7:7 states the principle: “It is beyond dispute that the inferior is blessed by the superior.” Abraham receiving Melchizedek’s blessing places Melchizedek, and the priest after his order, above Abraham and all his descendants."
+      ]
     },
     {
       "id": "priest-forever",
@@ -1438,14 +1794,24 @@
         {
           "text": "“He is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.”",
           "cite": "Hebrews 7:25"
+        },
+        {
+          "text": "The LORD has sworn and will not change his mind, “You are a priest forever after the order of Melchizedek.”",
+          "cite": "Psalm 110:4"
+        },
+        {
+          "text": "but he holds his priesthood permanently, because he continues forever.",
+          "cite": "Hebrews 7:24"
         }
       ],
-      "notes": []
+      "notes": [
+        "The 1689 Confession teaches that the offices of prophet, priest, and king belong to Christ alone and cannot be transferred to anyone else, in whole or in part (LBCF 8.9)."
+      ]
     },
     {
       "id": "bread-and-wine",
       "title": "Bread and wine",
-      "summary": "Melchizedek brought out bread and wine when he met Abram. Many have seen a foreshadowing of the Lord’s Supper. Hebrews never mentions the bread and wine, so the link is labeled honestly as suggestive.",
+      "summary": "Melchizedek brought out bread and wine when he met Abram. Many have seen a foreshadowing of the Lord’s Supper. Hebrews never mentions the bread and wine, so the link is labeled honestly as suggestive. Melchizedek then blesses Abram by God Most High, Possessor of heaven and earth (Genesis 14:19).",
       "otRefs": "Gen 14:18",
       "otNote": "Melchizedek brought out bread and wine.",
       "ntRefs": "Matt 26:26–28",
@@ -1466,10 +1832,15 @@
         {
           "text": "Melchizedek “brought out bread and wine.”",
           "cite": "Genesis 14:18"
+        },
+        {
+          "text": "For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes.",
+          "cite": "1 Corinthians 11:26"
         }
       ],
       "notes": [
-        "Suggestive, not a New Testament citation of Melchizedek’s bread and wine."
+        "Suggestive, not a New Testament citation of Melchizedek’s bread and wine.",
+        "Bread and wine were also ordinary provision for weary soldiers returning from battle, which may be all Genesis intends (compare 2 Samuel 17:27–29). Reading the meal as a picture of the Lord’s Supper is ancient, but the New Testament does not make the link, so it remains suggestive."
       ]
     },
     {
@@ -1502,7 +1873,10 @@
           "cite": "Hebrews 12:22"
         }
       ],
-      "notes": []
+      "notes": [
+        "Psalm 76:2 sets the two names in parallel: “His abode has been established in Salem, his dwelling place in Zion.” Hebrews 7:2 reads Salem as “peace,” and Hebrews 12:22 sets the heavenly Zion before believers as the city they have already come to.",
+        "Jerusalem’s name is finally given to the city of the new creation, “the holy city, new Jerusalem, coming down out of heaven from God” (Revelation 21:2)."
+      ]
     },
     {
       "id": "stars-offspring",
@@ -1638,10 +2012,15 @@
         {
           "text": "Moses and Elijah “spoke of his departure, which he was about to accomplish at Jerusalem.”",
           "cite": "Luke 9:31"
+        },
+        {
+          "text": "‘But I will judge the nation that they serve,’ said God, ‘and after that they shall come out and worship me in this place.’",
+          "cite": "Acts 7:7"
         }
       ],
       "notes": [
-        "The ESV footnote to Luke 9:31 gives the Greek word: exodus. The exodus itself will be traced when the study reaches Exodus."
+        "The ESV footnote to Luke 9:31 gives the Greek word: exodus. The exodus itself will be traced when the study reaches Exodus.",
+        "Genesis 15:16 gives the reason for the long wait: “the iniquity of the Amorites is not yet complete.” God’s timing in the exodus was both patient and just."
       ],
       "era": "abraham-covenant"
     },
@@ -1676,7 +2055,8 @@
         }
       ],
       "notes": [
-        "Paul says this “may be interpreted allegorically” (Gal 4:24). Galatians 4:30 quotes Genesis 21:10, which the study will reach later."
+        "Paul says this “may be interpreted allegorically” (Gal 4:24). Galatians 4:30 quotes Genesis 21:10, which the study will reach later.",
+        "The 1689 Confession teaches that the covenant of grace was first revealed in Genesis 3:15 and brought to full discovery in the New Testament, a Baptist reading close to Paul’s two covenants here (LBCF 7.3)."
       ],
       "era": "abraham-covenant"
     },
@@ -1740,6 +2120,10 @@
         {
           "text": "“You shall call his name Jesus, for he will save his people from their sins.”",
           "cite": "Matthew 1:21"
+        },
+        {
+          "text": "And behold, you will conceive in your womb and bear a son, and you shall call his name Jesus.",
+          "cite": "Luke 1:31"
         }
       ],
       "notes": [
@@ -1774,10 +2158,15 @@
         {
           "text": "As it is written, “I have made you the father of many nations.”",
           "cite": "Romans 4:17"
+        },
+        {
+          "text": "Know then that it is those of faith who are the sons of Abraham.",
+          "cite": "Galatians 3:7"
         }
       ],
       "notes": [
-        "The ESV notes that Abram means exalted father and Abraham means father of a multitude."
+        "The ESV notes that Abram means exalted father and Abraham means father of a multitude.",
+        "Romans 4:17 adds that Abraham believed in God, “who gives life to the dead and calls into existence the things that do not exist.”"
       ],
       "era": "abraham-covenant"
     },
@@ -1808,10 +2197,15 @@
         {
           "text": "“The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.”",
           "cite": "Matthew 1:1"
+        },
+        {
+          "text": "I will bless her, and moreover, I will give you a son by her. I will bless her, and she shall become nations; kings of peoples shall come from her.",
+          "cite": "Genesis 17:16"
         }
       ],
       "notes": [
-        "The royal line is traced further at Judah’s scepter (Gen 49:10), already on this map."
+        "The royal line is traced further at Judah’s scepter (Gen 49:10), already on this map.",
+        "Sarah, not only Abraham, is named as the mother of kings (Genesis 17:16), so the promise runs through the child of promise, Isaac, and not through Ishmael."
       ],
       "era": "abraham-covenant"
     },
@@ -1841,10 +2235,15 @@
         {
           "text": "“God himself will be with them as their God.”",
           "cite": "Revelation 21:3"
+        },
+        {
+          "text": "And if you are Christ’s, then you are Abraham’s offspring, heirs according to promise.",
+          "cite": "Galatians 3:29"
         }
       ],
       "notes": [
-        "The 1689 Confession reads the covenant of grace as revealed by farther steps until its full discovery in the New Testament (LBCF 7.3). Reformed Baptists read the offspring of the covenant of grace as those who are Christ’s by faith (Gal 3:29)."
+        "The 1689 Confession reads the covenant of grace as revealed by farther steps until its full discovery in the New Testament (LBCF 7.3). Reformed Baptists read the offspring of the covenant of grace as those who are Christ’s by faith (Gal 3:29).",
+        "The same covenant words echo through Scripture: “I will be their God, and they shall be my people” (Jeremiah 31:33; 2 Corinthians 6:16)."
       ],
       "era": "abraham-covenant"
     },
@@ -1910,10 +2309,19 @@
         {
           "text": "“At the end of eight days, when he was circumcised, he was called Jesus.”",
           "cite": "Luke 2:21"
+        },
+        {
+          "text": "But when the fullness of time had come, God sent forth his Son, born of woman, born under the law,",
+          "cite": "Galatians 4:4"
+        },
+        {
+          "text": "Now after the Sabbath, toward the dawn of the first day of the week, Mary Magdalene and the other Mary went to see the tomb.",
+          "cite": "Matthew 28:1"
         }
       ],
       "notes": [
-        "The eighth-day and new-creation link is an inference, labeled suggestive."
+        "The eighth-day and new-creation link is an inference, labeled suggestive.",
+        "Colossians 2:11 speaks of a circumcision made without hands, by putting off the body of the flesh, in Christ."
       ],
       "era": "abraham-covenant"
     },
@@ -2082,7 +2490,8 @@
         }
       ],
       "notes": [
-        "The shadow falls short: Abraham pleads as one who is “but dust and ashes” (Gen 18:27), and ten righteous are not found. Christ intercedes as “Jesus Christ the righteous,” whose own sacrifice is the ground of His plea (1 John 2:1–2)."
+        "The shadow falls short: Abraham pleads as one who is “but dust and ashes” (Gen 18:27), and ten righteous are not found. Christ intercedes as “Jesus Christ the righteous,” whose own sacrifice is the ground of His plea (1 John 2:1–2).",
+        "The 1689 Confession teaches that Christ certainly applies redemption to all for whom he obtained it, making intercession for them (LBCF 8.8)."
       ],
       "era": "mamre-sodom"
     },
@@ -2116,7 +2525,8 @@
         }
       ],
       "notes": [
-        "The Judge does what is just, and the cross shows how He can also save: God is “just and the justifier of the one who has faith in Jesus” (Rom 3:26)."
+        "The Judge does what is just, and the cross shows how He can also save: God is “just and the justifier of the one who has faith in Jesus” (Rom 3:26).",
+        "The 1689 Confession confesses that God has appointed a day in which he will judge the world in righteousness by Jesus Christ, to whom the Father has given all power and judgment (LBCF 32.1)."
       ],
       "era": "mamre-sodom"
     },
@@ -2151,7 +2561,8 @@
         }
       ],
       "notes": [
-        "Isaiah 53:11 foretells the righteous Servant who will “make many to be accounted righteous.”"
+        "Isaiah 53:11 foretells the righteous Servant who will “make many to be accounted righteous.”",
+        "Abraham pleads for the many to be spared for the sake of a few righteous. The gospel goes further: one man’s obedience makes many righteous (Romans 5:19), and Christ suffered “the righteous for the unrighteous, that he might bring us to God” (1 Peter 3:18)."
       ],
       "era": "mamre-sodom"
     },
@@ -2253,9 +2664,15 @@
         {
           "text": "“Remember Lot’s wife.”",
           "cite": "Luke 17:32"
+        },
+        {
+          "text": "Whoever seeks to preserve his life will lose it, but whoever loses his life will keep it.",
+          "cite": "Luke 17:33"
         }
       ],
-      "notes": [],
+      "notes": [
+        "Jesus gives the warning in three words, “Remember Lot’s wife” (Luke 17:32), and follows it with the call to lose one’s life in order to keep it (Luke 17:33). She had left Sodom with her feet but not with her heart."
+      ],
       "era": "mamre-sodom"
     },
     {
@@ -2285,6 +2702,14 @@
         {
           "text": "“It will be more tolerable on the day of judgment for the land of Sodom than for you.”",
           "cite": "Matthew 11:24"
+        },
+        {
+          "text": "Then the LORD rained on Sodom and Gomorrah sulfur and fire from the LORD out of heaven.",
+          "cite": "Genesis 19:24"
+        },
+        {
+          "text": "Truly, I say to you, it will be more bearable on the day of judgment for the land of Sodom and Gomorrah than for that town.",
+          "cite": "Matthew 10:15"
         }
       ],
       "notes": [],
@@ -2456,6 +2881,14 @@
         {
           "text": "“If anyone thirsts, let him come to me and drink.”",
           "cite": "John 7:37"
+        },
+        {
+          "text": "Then God opened her eyes, and she saw a well of water. And she went and filled the skin with water and gave the boy a drink.",
+          "cite": "Genesis 21:19"
+        },
+        {
+          "text": "but whoever drinks of the water that I will give him will never be thirsty again. The water that I will give him will become in him a spring of water welling up to eternal life.",
+          "cite": "John 4:14"
         }
       ],
       "notes": [
@@ -2490,9 +2923,19 @@
         {
           "text": "“God so loved the world, that he gave his only Son.”",
           "cite": "John 3:16"
+        },
+        {
+          "text": "And a voice came from heaven, “You are my beloved Son; with you I am well pleased.”",
+          "cite": "Mark 1:11"
+        },
+        {
+          "text": "By faith Abraham, when he was tested, offered up Isaac, and he who had received the promises was in the act of offering up his only son,",
+          "cite": "Hebrews 11:17"
         }
       ],
-      "notes": []
+      "notes": [
+        "Genesis 22:2 is the first time the Bible uses the word “love,” and it is spoken of a father and his only son on the way to sacrifice."
+      ]
     },
     {
       "id": "third-day-received-back",
@@ -2518,6 +2961,14 @@
         {
           "text": "“He considered that God was able even to raise him from the dead, from which, figuratively speaking, he did receive him back.”",
           "cite": "Hebrews 11:19"
+        },
+        {
+          "text": "On the third day Abraham lifted up his eyes and saw the place from afar.",
+          "cite": "Genesis 22:4"
+        },
+        {
+          "text": "Then Abraham said to his young men, “Stay here with the donkey; I and the boy will go over there and worship and come again to you.”",
+          "cite": "Genesis 22:5"
         }
       ],
       "notes": [
@@ -2553,7 +3004,10 @@
           "cite": "John 19:17"
         }
       ],
-      "notes": []
+      "notes": [
+        "Isaac was old enough to carry a load of wood up a mountain, so he went willingly, and the text says twice that “they went both of them together” (Genesis 22:6, 8).",
+        "Early Christian writers such as Melito of Sardis drew the comparison with Christ carrying the cross, but it remains a reading of the narrative, not a New Testament citation."
+      ]
     },
     {
       "id": "lamb-provided",
@@ -2582,9 +3036,15 @@
         {
           "text": "“Behold, the Lamb of God, who takes away the sin of the world!”",
           "cite": "John 1:29"
+        },
+        {
+          "text": "but with the precious blood of Christ, like that of a lamb without blemish or spot.",
+          "cite": "1 Peter 1:19"
         }
       ],
-      "notes": []
+      "notes": [
+        "In the event itself God provided a ram (Genesis 22:13). Abraham’s words, “God will provide for himself the lamb,” waited for a fuller answer, given when John said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29)."
+      ]
     },
     {
       "id": "ram-in-his-place",
@@ -2613,10 +3073,15 @@
         {
           "text": "“He who did not spare his own Son but gave him up for us all, how will he not also with him graciously give us all things?”",
           "cite": "Romans 8:32"
+        },
+        {
+          "text": "For even the Son of Man came not to be served but to serve, and to give his life as a ransom for many.",
+          "cite": "Mark 10:45"
         }
       ],
       "notes": [
-        "Isaac was spared because a substitute died; for Christ there was none."
+        "Isaac was spared because a substitute died; for Christ there was none.",
+        "Substitution is the heart of the scene: the ram is offered as a burnt offering “instead of his son” (Genesis 22:13)."
       ]
     },
     {
@@ -2646,9 +3111,15 @@
         {
           "text": "“Jesus also suffered outside the gate in order to sanctify the people through his own blood.”",
           "cite": "Hebrews 13:12"
+        },
+        {
+          "text": "Then Solomon began to build the house of the LORD in Jerusalem on Mount Moriah",
+          "cite": "2 Chronicles 3:1"
         }
       ],
-      "notes": []
+      "notes": [
+        "Genesis names “the land of Moriah” and one of the mountains there (Genesis 22:2); 2 Chronicles 3:1 is the only other place the name occurs. Golgotha lay outside the city walls, so the link is to the region, not the exact spot."
+      ]
     },
     {
       "id": "faith-shown-offering",
@@ -2712,6 +3183,10 @@
         {
           "text": "“Since he had no one greater by whom to swear, he swore by himself.”",
           "cite": "Hebrews 6:13"
+        },
+        {
+          "text": "So when God desired to show more convincingly to the heirs of the promise the unchangeable character of his purpose, he guaranteed it with an oath,",
+          "cite": "Hebrews 6:17"
         }
       ],
       "notes": [
@@ -2742,10 +3217,19 @@
         {
           "text": "“In your offspring shall all the nations of the earth be blessed.”",
           "cite": "Genesis 22:18"
+        },
+        {
+          "text": "Now the promises were made to Abraham and to his offspring. It does not say, “And to offsprings,” referring to many, but referring to one, “And to your offspring,” who is Christ.",
+          "cite": "Galatians 3:16"
+        },
+        {
+          "text": "And the Scripture, foreseeing that God would justify the Gentiles by faith, preached the gospel beforehand to Abraham, saying, “In you shall all the nations be blessed.”",
+          "cite": "Galatians 3:8"
         }
       ],
       "notes": [
-        "The “in you” form of the promise appears first at Genesis 12:3 (see the call of Abram). This pattern keeps the later “offspring” form in Genesis 22:18, which Paul reads as the singular Seed."
+        "The “in you” form of the promise appears first at Genesis 12:3 (see the call of Abram). This pattern keeps the later “offspring” form in Genesis 22:18, which Paul reads as the singular Seed.",
+        "Genesis 22:18 ends with “because you have obeyed my voice.” Abraham’s obedience is the fruit of the faith already counted to him as righteousness (Genesis 15:6); the blessing itself comes to the nations through the offspring, Christ."
       ]
     },
     {
@@ -2846,7 +3330,8 @@
         }
       ],
       "notes": [
-        "Psalm 45:10–11, the royal wedding psalm, calls the bride to forget her father’s house for the king."
+        "Psalm 45:10–11, the royal wedding psalm, calls the bride to forget her father’s house for the king.",
+        "The servant is sent by the father to find a bride for the son and gives her gifts of silver, gold and garments (Genesis 24:53). Some readers see the Spirit’s work in the servant, but the text does not name him, so the reading stays suggestive."
       ]
     },
     {
@@ -2876,10 +3361,15 @@
         {
           "text": "“The Father loves the Son and has given all things into his hand.”",
           "cite": "John 3:35"
+        },
+        {
+          "text": "but in these last days he has spoken to us by his Son, whom he appointed the heir of all things, through whom also he created the world.",
+          "cite": "Hebrews 1:2"
         }
       ],
       "notes": [
-        "Compare Galatians 4:30: the son of the slave woman shall not inherit with the son of the free woman."
+        "Compare Galatians 4:30: the son of the slave woman shall not inherit with the son of the free woman.",
+        "Romans 8:17 says believers are “heirs of God and fellow heirs with Christ,” sharing in what belongs to the Son."
       ]
     },
     {
@@ -2945,10 +3435,16 @@
         {
           "text": "“Unholy like Esau, who sold his birthright for a single meal.”",
           "cite": "Hebrews 12:16"
+        },
+        {
+          "text": "For you know that afterward, when he desired to inherit the blessing, he was rejected, for he found no chance to repent, though he sought it with tears.",
+          "cite": "Hebrews 12:17"
         }
       ],
       "notes": [
-        "A few verses later Hebrews says believers have come to the assembly of the firstborn enrolled in heaven (Heb 12:23)."
+        "A few verses later Hebrews says believers have come to the assembly of the firstborn enrolled in heaven (Heb 12:23).",
+        "The firstborn’s birthright carried a double portion of the inheritance (Deuteronomy 21:17) and, in Isaac’s family, the line of the covenant promise. Esau traded what was unseen and promised for what satisfied at once.",
+        "Hebrews uses Esau as a warning to the church, not as a type of Christ: what he traded for one meal he could not later recover."
       ]
     },
     {
@@ -3013,6 +3509,14 @@
         {
           "text": "“Behold, I am with you always, to the end of the age.”",
           "cite": "Matthew 28:20"
+        },
+        {
+          "text": "Sojourn in this land, and I will be with you and will bless you, for to you and to your offspring I will give all these lands, and I will establish the oath that I swore to Abraham your father.",
+          "cite": "Genesis 26:3"
+        },
+        {
+          "text": "“Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel” (which means, God with us).",
+          "cite": "Matthew 1:23"
         }
       ],
       "notes": []
@@ -3047,7 +3551,9 @@
         }
       ],
       "notes": [
-        "A companion to the well God showed Hagar in Genesis 21."
+        "A companion to the well God showed Hagar in Genesis 21.",
+        "Isaac’s quarrels over wells end with the LORD appearing to him at Beersheba: “Fear not, for I am with you” (Genesis 26:24).",
+        "Rehoboth means “broad places” or “room.” Isaac names the well for what the LORD has done: “For now the LORD has made room for us, and we shall be fruitful in the land” (Genesis 26:22)."
       ]
     },
     {
@@ -4407,7 +4913,8 @@
       "otShort": "Exod 3:6",
       "ntShort": "Mark 12:26–27",
       "notes": [
-        "God “remembered his covenant with Abraham, with Isaac, and with Jacob” (Exod 2:24) before he spoke from the bush. The name ties the exodus to the promises of Genesis."
+        "God “remembered his covenant with Abraham, with Isaac, and with Jacob” (Exod 2:24) before he spoke from the bush. The name ties the exodus to the promises of Genesis.",
+        "The 1689 Confession confesses that at the last day the dead will be raised with the selfsame bodies, united again to their souls forever (LBCF 31.2)."
       ],
       "quotes": [
         {
@@ -4513,7 +5020,8 @@
       "ntShort": "Heb 3:1–6",
       "notes": [
         "The promise of a prophet like Moses, with God’s words in his mouth, comes later (Deut 18:15–18), but the pattern begins here: “I will be with your mouth and teach you what you shall speak” (Exod 4:12).",
-        "Moses is the lesser in the comparison: he says “please send someone else” (Exod 4:13). Christ says, “I have come down from heaven, not to do my own will but the will of him who sent me” (John 6:38). That contrast is noted, not mapped separately."
+        "Moses is the lesser in the comparison: he says “please send someone else” (Exod 4:13). Christ says, “I have come down from heaven, not to do my own will but the will of him who sent me” (John 6:38). That contrast is noted, not mapped separately.",
+        "The 1689 Confession teaches that the office of mediator, as prophet, priest, and king of the church, belongs to Christ alone (LBCF 8.9)."
       ],
       "quotes": [
         {
@@ -5005,7 +5513,8 @@
       "ntShort": "1 Cor 5:7",
       "notes": [
         "This is a different lamb from the one God provides on Moriah (Genesis 22:8): there the lamb stands in place of Isaac, and here the lamb’s blood is put on the doorposts of each house. Both are mapped.",
-        "The Passover meal is eaten with unleavened bread, and Paul draws that out as well: the church is to keep the feast “with the unleavened bread of sincerity and truth” (1 Corinthians 5:8)."
+        "The Passover meal is eaten with unleavened bread, and Paul draws that out as well: the church is to keep the feast “with the unleavened bread of sincerity and truth” (1 Corinthians 5:8).",
+        "The 1689 Confession teaches that by his perfect obedience and the sacrifice of himself, offered once to God, Christ fully satisfied the justice of God (LBCF 8.5)."
       ],
       "quotes": [
         {
@@ -5117,7 +5626,8 @@
       "ntShort": "1 Cor 10:2",
       "notes": [
         "Paul goes on to say that the Israelites “drank from the spiritual Rock that followed them, and the Rock was Christ” (1 Corinthians 10:4). That points to the water from the rock (Exodus 17:6), so it belongs to a later round and is not mapped here.",
-        "Peter likewise sets the waters of the flood beside baptism (1 Peter 3:20–21); that is mapped earlier with the ark."
+        "Peter likewise sets the waters of the flood beside baptism (1 Peter 3:20–21); that is mapped earlier with the ark.",
+        "The 1689 Confession calls baptism a sign of fellowship with Christ in his death and resurrection and of being engrafted into him (LBCF 29.1)."
       ],
       "quotes": [
         {
@@ -5326,7 +5836,8 @@
       "ntShort": "John 6:32–35",
       "notes": [
         "The crowd’s quotation in John 6:31 is marked in the ESV as cited from Nehemiah 9:15, with Psalm 78:24 as a further reference; the story itself is Exodus 16.",
-        "The manna came “morning by morning” and could not be stored up (Exodus 16:19–21); the bread of life is received by coming and believing (John 6:35)."
+        "The manna came “morning by morning” and could not be stored up (Exodus 16:19–21); the bread of life is received by coming and believing (John 6:35).",
+        "The 1689 Confession teaches that worthy receivers of the Lord’s Supper inwardly by faith feed on Christ crucified and all the benefits of his death (LBCF 30.7)."
       ],
       "quotes": [
         {
@@ -5683,7 +6194,8 @@
       "otShort": "Exod 20:12",
       "ntShort": "Eph 6:2",
       "notes": [
-        "Exodus 21:15 and 21:17 attach the penalty of death to striking or cursing a father or mother; the ESV marks Exodus 21:17 as cited in Matthew 15:4 and Mark 7:10, where Jesus uses it against setting aside the commandment of God for a tradition."
+        "Exodus 21:15 and 21:17 attach the penalty of death to striking or cursing a father or mother; the ESV marks Exodus 21:17 as cited in Matthew 15:4 and Mark 7:10, where Jesus uses it against setting aside the commandment of God for a tradition.",
+        "The 1689 Confession teaches that the moral law binds all people forever, and that Christ in the gospel does not dissolve this obligation but much strengthens it (LBCF 19.5)."
       ],
       "quotes": [
         {
@@ -5718,7 +6230,8 @@
       "otShort": "Exod 20:17",
       "ntShort": "Rom 7:7",
       "notes": [
-        "The ESV also cross-references Exodus 20:17 to Matthew 5:28 and Luke 12:15, where Jesus reaches the heart behind the commandments; that is part of the larger entry “The Ten Words fulfilled.”"
+        "The ESV also cross-references Exodus 20:17 to Matthew 5:28 and Luke 12:15, where Jesus reaches the heart behind the commandments; that is part of the larger entry “The Ten Words fulfilled.”",
+        "The 1689 Confession teaches that believers are not under the law as a covenant of works, yet the law still shows them the sinful pollution of their hearts and lives and drives them to Christ (LBCF 19.6)."
       ],
       "quotes": [
         {
@@ -6098,7 +6611,8 @@
       "ntShort": "Heb 9:20; Matt 26:28",
       "notes": [
         "Hebrews also says “without the shedding of blood there is no forgiveness of sins” (Hebrews 9:22).",
-        "The ESV also lists Hebrews 13:20 and 1 Peter 1:2 as references: “the blood of the eternal covenant” and “sprinkling with his blood.”"
+        "The ESV also lists Hebrews 13:20 and 1 Peter 1:2 as references: “the blood of the eternal covenant” and “sprinkling with his blood.”",
+        "The 1689 Confession teaches that the Lord Jesus instituted his Supper on the night he was betrayed, as a remembrance of his sacrifice (LBCF 30.1), and that the covenant of grace is fully revealed in the New Testament (LBCF 7.3)."
       ],
       "quotes": [
         {
@@ -6245,7 +6759,8 @@
       "ntShort": "Heb 8:5; 9:24",
       "notes": [
         "The command is repeated for the tabernacle itself (Exodus 26:30) and for the bronze altar (Exodus 27:8).",
-        "Paul writes of the festivals, new moons and Sabbaths, “These are a shadow of the things to come, but the substance belongs to Christ” (Colossians 2:17); the ESV cross-references it to Hebrews 8:5."
+        "Paul writes of the festivals, new moons and Sabbaths, “These are a shadow of the things to come, but the substance belongs to Christ” (Colossians 2:17); the ESV cross-references it to Hebrews 8:5.",
+        "The 1689 Confession teaches that the ceremonial laws prefigured Christ, his graces, actions, sufferings, and benefits, and are now abrogated (LBCF 19.3)."
       ],
       "quotes": [
         {
@@ -6284,7 +6799,8 @@
       "ntShort": "Rom 3:25; Heb 9:5",
       "notes": [
         "The ESV footnote on Exodus 25:17 gives “Or cover” for “mercy seat.”",
-        "John writes, “He is the propitiation for our sins” (1 John 2:2), and “he loved us and sent his Son to be the propitiation for our sins” (1 John 4:10), using a related word (hilasmos)."
+        "John writes, “He is the propitiation for our sins” (1 John 2:2), and “he loved us and sent his Son to be the propitiation for our sins” (1 John 4:10), using a related word (hilasmos).",
+        "The 1689 Confession teaches that Christ, by his obedience and death, fully discharged the debt of those who are justified and made a proper, real, and full satisfaction to God’s justice (LBCF 11.3)."
       ],
       "quotes": [
         {
@@ -6541,7 +7057,8 @@
       "otShort": "Exod 28:1",
       "ntShort": "Heb 5:4–6",
       "notes": [
-        "Hebrews also says Christ had to be made like his brothers “so that he might become a merciful and faithful high priest in the service of God, to make propitiation for the sins of the people” (Hebrews 2:17)."
+        "Hebrews also says Christ had to be made like his brothers “so that he might become a merciful and faithful high priest in the service of God, to make propitiation for the sins of the people” (Hebrews 2:17).",
+        "The 1689 Confession teaches that God chose and ordained the Lord Jesus to be the mediator between God and man, the prophet, priest, and king (LBCF 8.1)."
       ],
       "quotes": [
         {
@@ -6690,7 +7207,8 @@
       "ntShort": "Heb 10:11–14",
       "notes": [
         "The promise that follows the daily offering, “I will dwell among the people of Israel and will be their God” (Exodus 29:45), repeats Exodus 25:8 and is covered at “Let them make me a sanctuary, that I may dwell in their midst.”",
-        "The Passover lamb and the lamb of Moriah are mapped separately (“Christ, our Passover lamb” and “God will provide for himself the lamb”)."
+        "The Passover lamb and the lamb of Moriah are mapped separately (“Christ, our Passover lamb” and “God will provide for himself the lamb”).",
+        "The 1689 Confession teaches that the Lord’s Supper is no sacrifice, but a memorial of the one offering Christ made of himself on the cross, once for all (LBCF 30.2)."
       ],
       "quotes": [
         {
@@ -6838,7 +7356,8 @@
       "ntShort": "Luke 4:18; Acts 10:38",
       "notes": [
         "Believers too are said to be anointed: “it is God who establishes us with you in Christ, and has anointed us” (2 Corinthians 1:21; compare 1 John 2:20).",
-        "Psalm 133 compares brothers dwelling in unity to “the precious oil on the head, running down on the beard, on the beard of Aaron” (Psalm 133:2)."
+        "Psalm 133 compares brothers dwelling in unity to “the precious oil on the head, running down on the beard, on the beard of Aaron” (Psalm 133:2).",
+        "The 1689 Confession teaches that the Lord Jesus was sanctified and anointed with the Holy Spirit above measure, to fit him for the office of mediator (LBCF 8.3)."
       ],
       "quotes": [
         {
@@ -6948,7 +7467,8 @@
       "otShort": "Exod 31:18; 34:1",
       "ntShort": "2 Cor 3:3; Heb 8:10",
       "notes": [
-        "“The finger of God” first appeared in the magicians’ words about the plague of gnats (Exodus 8:19), traced earlier on the map."
+        "“The finger of God” first appeared in the magicians’ words about the plague of gnats (Exodus 8:19), traced earlier on the map.",
+        "The 1689 Confession teaches that the same moral law was delivered by God on Mount Sinai in ten commandments and written in two tables (LBCF 19.2)."
       ],
       "quotes": [
         {
@@ -7097,7 +7617,8 @@
       "otShort": "Exod 33:19",
       "ntShort": "Rom 9:15–16",
       "notes": [
-        "Romans 9 opens with Paul’s echo of Moses’ prayer in Exodus 32:32 (Romans 9:3) and then quotes the LORD’s answer to Moses in Exodus 33:19 (Romans 9:15)."
+        "Romans 9 opens with Paul’s echo of Moses’ prayer in Exodus 32:32 (Romans 9:3) and then quotes the LORD’s answer to Moses in Exodus 33:19 (Romans 9:15).",
+        "The 1689 Confession teaches that God chose his elect out of his mere free grace and love, not because he foresaw faith or good works in them (LBCF 3.5)."
       ],
       "quotes": [
         {
@@ -7406,7 +7927,8 @@
       "ntShort": "John 1:14; Col 2:9",
       "notes": [
         "The same glory filled Solomon’s temple: “a cloud filled the house of the Lord, so that the priests could not stand to minister because of the cloud, for the glory of the Lord filled the house of the Lord” (1 Kings 8:10–11).",
-        "That Moses could not enter fits Hebrews 9:8: “the way into the holy places is not yet opened as long as the first section is still standing.”"
+        "That Moses could not enter fits Hebrews 9:8: “the way into the holy places is not yet opened as long as the first section is still standing.”",
+        "The 1689 Confession confesses that the eternal Son, of one substance with the Father, took upon himself man’s nature when the fullness of time had come (LBCF 8.2)."
       ],
       "quotes": [
         {
@@ -7486,7 +8008,8 @@
       "ntShort": "Eph 5:2; Heb 10:6, 10",
       "notes": [
         "The burnt offering could be a bull, a sheep or goat, or, for the poor, “turtledoves or pigeons” (Leviticus 1:14); Mary and Joseph later brought “a pair of turtledoves, or two young pigeons” (Luke 2:24).",
-        "The LORD spoke these laws to Moses “from the tent of meeting” (Leviticus 1:1), which the glory had filled at the end of Exodus (Exodus 40:34–35)."
+        "The LORD spoke these laws to Moses “from the tent of meeting” (Leviticus 1:1), which the glory had filled at the end of Exodus (Exodus 40:34–35).",
+        "The 1689 Confession teaches that Christ, through the sacrifice of himself offered up to God once through the eternal Spirit, fully satisfied the justice of God (LBCF 8.5)."
       ],
       "quotes": [
         {
@@ -7778,7 +8301,8 @@
       "otShort": "Lev 4:11–12, 21",
       "ntShort": "Heb 13:11–12",
       "notes": [
-        "“No sin offering shall be eaten from which any blood is brought into the tent of meeting to make atonement in the Holy Place; it shall be burned up with fire” (Leviticus 6:30)."
+        "“No sin offering shall be eaten from which any blood is brought into the tent of meeting to make atonement in the Holy Place; it shall be burned up with fire” (Leviticus 6:30).",
+        "The 1689 Confession teaches that the Lord Jesus most willingly undertook his office, was made sin and a curse for us, and was crucified and died (LBCF 8.4)."
       ],
       "quotes": [
         {
@@ -8145,7 +8669,8 @@
       "otShort": "Lev 11:45",
       "ntShort": "1 Pet 1:16",
       "notes": [
-        "The same command comes again later in Leviticus: “You shall be holy, for I the Lord your God am holy” (Leviticus 19:2; see also 20:7, 26)."
+        "The same command comes again later in Leviticus: “You shall be holy, for I the Lord your God am holy” (Leviticus 19:2; see also 20:7, 26).",
+        "The 1689 Confession teaches that those united to Christ are further sanctified, really and personally, through the virtue of his death and resurrection, by his Word and Spirit dwelling in them (LBCF 13.1)."
       ],
       "quotes": [
         {
