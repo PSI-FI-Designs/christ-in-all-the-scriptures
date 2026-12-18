@@ -6,7 +6,8 @@ Sources of truth:
   about.md       — approved About text (do not overwrite)
 
 Writes index.html, styles.css, app.js, fonts/, og-v2.png (and language variants), favicon.svg,
-and (by default) preview.png. Does not publish or deploy.
+generated/boot-<lang>.js, generated/detail-<lang>.json, and (by default) preview.png.
+Does not publish or deploy. data/map.json is read only and is never rewritten.
 """
 
 from __future__ import annotations
@@ -150,6 +151,12 @@ def subset_font(src: Path, dest: Path, axes: dict, charset: str) -> None:
 
 
 def build_fonts(charset: str) -> None:
+    if not FONT_FRAUNCES.is_file() or not FONT_GEIST.is_file() or not FONT_FRAUNCES_IT.is_file():
+        existing = list(FONTS_DIR.glob("*.woff"))
+        if not existing:
+            raise SystemExit(f"Missing font sources ({FONT_FRAUNCES}) and no existing woff files")
+        print(f"  font sources not installed; keeping {len(existing)} existing woff files")
+        return
     FONTS_DIR.mkdir(parents=True, exist_ok=True)
     for old in FONTS_DIR.glob("*.woff"):
         old.unlink()
@@ -419,61 +426,16 @@ data: dict, about: dict, ctx: dict) -> str:
             )
         label = conf[p["confidence"]]["label"]
         arrow = f'{esc(p["otShort"])} → {esc(p["ntShort"])}' if p["ntShort"] else esc(p["otShort"])
-        quotes = []
-        for q in p["quotes"]:
-            quotes.append(
-                f'            <blockquote class="quote">{esc(q["text"])}'
-                f'<cite>{esc(q["cite"])}</cite></blockquote>'
-            )
-        notes = ""
-        if p["notes"]:
-            notes = f'            <p class="notes">{esc(" ".join(p["notes"]))}</p>'
-        leads = ""
-        if p.get("leadsToChrist"):  # only entries that are not true types carry this section
-            leads = (
-                '              <div class="leads">\n'
-                f'                <h4 class="leads-h">{u["p_leads"]}</h4>\n'
-                f'                <p>{esc(p["leadsToChrist"])}</p>\n'
-                '              </div>'
-            )
-        nt_refs = p["ntRefs"] or ui["p_no_nt"]
-        thread_names = "; ".join(
-            next((t["label"] for t in threads if t["id"] == tid), tid) for tid in p["threads"]
-        )
+        # Bodies (summary, notes, quotes) are not in the first HTML. app.js fills them from
+        # generated/detail-<lang>.json the first time a pattern is opened.
+        kind = "l" if p.get("leadsToChrist") else "t"
         catalog.append(
-            f'''          <details class="pattern" id="{esc(p["id"])}">
+            f'''          <details class="pattern" id="{esc(p["id"])}" data-kind="{kind}">
             <summary>
               <span class="pattern-title">{esc(p["title"])}</span>
               <span class="pattern-meta">{arrow}</span>
               {badge(p["confidence"], label)}
             </summary>
-            <div class="pattern-body">
-              <p class="summary">{esc(p["summary"])}</p>
-{leads}
-              <div class="props">
-                <div class="prop-label">{u["p_confidence"]}</div>
-                <div class="prop-val">{badge(p["confidence"], label)}</div>
-                <div class="prop-label">{u["p_why"]}</div>
-                <div class="prop-val">{esc(p["confidenceNote"])}</div>
-                <div class="prop-label">{u["p_ot"]}</div>
-                <div class="prop-val">{esc(p["otRefs"])}</div>
-                <div class="prop-label">{u["p_ot_note"]}</div>
-                <div class="prop-val">{esc(p["otNote"])}</div>
-                <div class="prop-label">{u["p_nt"]}</div>
-                <div class="prop-val">{esc(nt_refs)}</div>
-                <div class="prop-label">{u["p_nt_note"]}</div>
-                <div class="prop-val">{esc(p["ntNote"])}</div>
-                <div class="prop-label">{u["p_threads"]}</div>
-                <div class="prop-val">{esc(thread_names)}</div>
-                <div class="prop-label">{u["p_canon"]}</div>
-                <div class="prop-val">{esc(p["canon"])}</div>
-                <div class="prop-label">{u["p_era"]}</div>
-                <div class="prop-val">{esc(eras[p["era"]])}</div>
-              </div>
-{os.linesep.join(quotes)}
-{notes}
-            <p class="pattern-share"><a href="pattern/{esc(p["id"])}/" data-pl="{esc(p["id"])}">{u["share_pattern"]}</a></p>
-            </div>
           </details>'''
         )
     if current_canon is not None:
@@ -514,10 +476,7 @@ data: dict, about: dict, ctx: dict) -> str:
         f'          <option value="{i}">{esc(b["name"])}</option>' for i, b in enumerate(radial["books"])
     )
     add_map_index(data, load_map())
-    map_json = json.dumps(
-        {**data, "radial": radial, "ui": ctx["ui"]["js"], "lang": code, "booksEn": [b[0] for b in RING_BOOKS]},
-        ensure_ascii=False, separators=(",", ":"),
-    ).replace("</", "<\\/")
+    write_client_payload(data, radial, ctx, code)
 
     hero_svg = """
       <svg viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true">
@@ -675,18 +634,57 @@ data: dict, about: dict, ctx: dict) -> str:
           <button type="button" id="ring-mode-all" aria-pressed="false">{u["ring_mode_all"]}</button>
         </div>
       </div>
-      <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
-      <div class="ring-stage">
-      <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
-      <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span> <span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
+      <div class="view-line">
+        <div class="ring-scope">
+          <span class="scope-l" id="view-l">{u["view_label"]}</span>
+          <div class="seg" role="group" aria-labelledby="view-l">
+            <button type="button" id="view-wheel" aria-pressed="true">{u["view_wheel"]}</button>
+            <button type="button" id="view-list" aria-pressed="false">{u["view_list"]}</button>
+          </div>
+        </div>
+        <div class="line-filters">
+          <div class="lf-row" role="group" aria-labelledby="lf-strength">
+            <span class="scope-l" id="lf-strength">{u["filter_strength"]}</span>
+            <button type="button" data-str="explicit" aria-pressed="true">{esc(conf["explicit"]["label"])}</button>
+            <button type="button" data-str="strong" aria-pressed="true">{esc(conf["strong"]["label"])}</button>
+            <button type="button" data-str="suggestive" aria-pressed="true">{esc(conf["suggestive"]["label"])}</button>
+          </div>
+          <div class="lf-row" role="group" aria-labelledby="lf-kind">
+            <span class="scope-l" id="lf-kind">{u["filter_kind"]}</span>
+            <button type="button" data-kind="t" aria-pressed="true">{u["kind_type"]}</button>
+            <button type="button" data-kind="l" aria-pressed="true">{u["kind_leads"]}</button>
+          </div>
+        </div>
       </div>
-      <p class="legend ring-legend">
-        <span><i class="line l-ex"></i>{esc(conf["explicit"]["label"])}</span>
-        <span><i class="line l-st"></i>{esc(conf["strong"]["label"])}</span>
-        <span><i class="line l-su"></i>{esc(conf["suggestive"]["label"])}</span>
-      </p>
-      <div class="ring-detail" id="ring-detail" aria-live="polite"></div>
-      <div id="ring-list"></div>
+      <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
+      <div class="ring-layout" id="ring-layout">
+        <div class="ring-main">
+          <div class="ring-stage">
+            <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
+            <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span> <span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
+          </div>
+          <div id="book-list" class="book-list" hidden></div>
+          <p class="legend ring-legend">
+            <span><i class="line l-ex"></i>{esc(conf["explicit"]["label"])}</span>
+            <span><i class="line l-st"></i>{esc(conf["strong"]["label"])}</span>
+            <span><i class="line l-su"></i>{esc(conf["suggestive"]["label"])}</span>
+          </p>
+          <p class="legend ring-legend ring-kind-legend">
+            <span><i class="line l-type"></i>{u["kind_type"]}</span>
+            <span><i class="line l-leads"></i>{u["kind_leads"]}</span>
+          </p>
+        </div>
+        <button type="button" class="sheet-backdrop" id="sheet-backdrop" hidden aria-label="{u["sheet_close"]}"></button>
+        <aside id="book-panel" class="book-panel" hidden aria-labelledby="book-panel-h">
+          <button type="button" class="sheet-handle" id="book-panel-handle" aria-label="{u["sheet_close"]}"></button>
+          <div class="book-panel-bar">
+            <h3 id="book-panel-h"></h3>
+            <button type="button" class="btn" id="book-panel-close">{u["panel_close"]}</button>
+          </div>
+          <div class="ring-detail" id="ring-detail" aria-live="polite"></div>
+          <div id="ring-list"></div>
+        </aside>
+      </div>
     </section>
 
     <section class="wrap" id="how-to-read" aria-labelledby="how-to-read-h">
@@ -783,7 +781,7 @@ data: dict, about: dict, ctx: dict) -> str:
   </footer>
 
   <button type="button" class="back-top" id="back-top" hidden aria-label="{esc(u['back_top'])}" title="{esc(u['back_top'])}"><span class="back-top-text">{u["back_top"]}</span><span class="back-top-icon" aria-hidden="true">↑</span></button>
-  <script>window.MAP = {map_json};</script>
+  <script src="{pfx}generated/boot-{code}.js" defer></script>
   <script src="{pfx}app.js" defer></script>
   <script src="{pfx}radial.js" defer></script>
   <script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -792,6 +790,50 @@ data: dict, about: dict, ctx: dict) -> str:
 """
 
 
+
+
+# Pattern prose is not needed to draw the wheel, the filters, or the catalog titles.
+DETAIL_FIELDS = ("summary", "notes", "quotes", "confidenceNote", "otNote", "ntNote", "leadsToChrist")
+LABEL_KEYS = (
+    "p_confidence", "p_why", "p_ot", "p_ot_note", "p_nt", "p_nt_note",
+    "p_threads", "p_canon", "p_era", "p_leads", "p_no_nt", "share_pattern",
+)
+
+
+def write_client_payload(loc: dict, radial: dict, ctx: dict, code: str) -> None:
+    """Write the boot script (first load) and the lazy pattern-detail JSON.
+
+    data/map.json is never modified. These files are derivatives of the localized page data.
+    """
+    detail: dict = {}
+    slim = []
+    for p in loc["patterns"]:
+        extra = {k: p[k] for k in DETAIL_FIELDS if p.get(k)}
+        if extra:
+            detail[p["id"]] = extra
+        row = {k: v for k, v in p.items() if k not in DETAIL_FIELDS}
+        row["kind"] = "l" if p.get("leadsToChrist") else "t"
+        slim.append(row)
+    ui_html = ctx["ui"]["html"]
+    boot = {k: v for k, v in loc.items() if k not in ("patterns", "threads")}
+    boot["patterns"] = slim
+    boot["threads"] = [{k: v for k, v in t.items() if k != "traces"} for t in loc["threads"]]
+    boot["radial"] = radial
+    boot["ui"] = ctx["ui"]["js"]
+    boot["labels"] = {k: ui_html[k] for k in LABEL_KEYS if k in ui_html}
+    boot["lang"] = code
+    boot["booksEn"] = [b[0] for b in RING_BOOKS]
+    boot["detailUrl"] = f"generated/detail-{code}.json"
+    raw = json.dumps(boot, ensure_ascii=False, separators=(",", ":"))
+    raw = raw.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+    out = ROOT / "generated"
+    out.mkdir(parents=True, exist_ok=True)
+    boot_path = out / f"boot-{code}.js"
+    detail_path = out / f"detail-{code}.json"
+    boot_path.write_text("window.MAP=" + raw + ";\n", encoding="utf-8")
+    detail_path.write_text(json.dumps(detail, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"  wrote {boot_path.relative_to(ROOT)} ({boot_path.stat().st_size} bytes), "
+          f"{detail_path.name} ({detail_path.stat().st_size} bytes)")
 
 
 def add_map_index(loc: dict, data: dict) -> None:
@@ -973,6 +1015,8 @@ def write_service_worker() -> None:
     """sw.js at the site root (scope covers /, /es/, /da/). Versioned by a hash of the shipped files."""
     files = ["index.html", "es/index.html", "da/index.html", "styles.css", "app.js", "radial.js",
              "favicon.svg", "manifest.webmanifest", "es/manifest.webmanifest", "da/manifest.webmanifest"]
+    files += [f"generated/boot-{code}.js" for code in i18n.LANGS]
+    files += [f"generated/detail-{code}.json" for code in i18n.LANGS]
     files += sorted(f"fonts/{p.name}" for p in FONTS_DIR.glob("*.woff"))
     files += sorted(f"icons/{p.name}" for p in (ROOT / "icons").glob("*.png"))
     h = hashlib.sha1(SW_TEMPLATE.encode())
@@ -1270,10 +1314,49 @@ def serve_root() -> tuple[threading.Thread, int, http.server.HTTPServer]:
     return t, port, httpd
 
 
+def _esbuild() -> str | None:
+    for cand in ("esbuild", "/tmp/tools/node_modules/.bin/esbuild"):
+        if cand.startswith("/") and Path(cand).is_file():
+            return cand
+        found = shutil.which(cand)
+        if found:
+            return found
+    return None
+
+
+def minify_to(src: Path, dest: Path) -> None:
+    """Minify JS or CSS with esbuild when it is installed. Otherwise copy the source."""
+    exe = _esbuild()
+    if not exe:
+        shutil.copy2(src, dest)
+        print(f"  esbuild not on PATH; copied {src.name} without minify")
+        return
+    subprocess.check_call([exe, str(src), "--minify", f"--outfile={dest}", "--legal-comments=none"])
+    print(f"  minified {dest.name} ({dest.stat().st_size} bytes)")
+
+
+def minify_html(page: str) -> str:
+    """Collapse whitespace outside <script> blocks. Text nodes keep single spaces."""
+    parts: list[str] = []
+    idx = 0
+    for m in re.finditer(r"<script\b[^>]*>.*?</script>", page, flags=re.S | re.I):
+        parts.append(_squash_html(page[idx:m.start()]))
+        parts.append(m.group(0))
+        idx = m.end()
+    parts.append(_squash_html(page[idx:]))
+    return "".join(parts)
+
+
+def _squash_html(s: str) -> str:
+    s = re.sub(r"\s+", " ", s)
+    s = re.sub(r">\s+<", "><", s)
+    return s.strip()
+
+
 def copy_static() -> None:
-    shutil.copy2(SRC / "styles.css", ROOT / "styles.css")
-    shutil.copy2(SRC / "app.js", ROOT / "app.js")
-    shutil.copy2(SRC / "radial.js", ROOT / "radial.js")
+    minify_to(SRC / "styles.css", ROOT / "styles.css")
+    minify_to(SRC / "app.js", ROOT / "app.js")
+    minify_to(SRC / "radial.js", ROOT / "radial.js")
 
 
 def build(skip_preview: bool = False) -> None:
@@ -1321,7 +1404,7 @@ def build(skip_preview: bool = False) -> None:
         out_dir = ROOT / i18n.LANG_META[code]["path"]
         out_dir.mkdir(parents=True, exist_ok=True)
         html_out = out_dir / "index.html"
-        page_html = render_html(pg["data"], pg["about"], ctx)
+        page_html = minify_html(render_html(pg["data"], pg["about"], ctx))
         check_generated_text(page_html, code)
         html_out.write_text(page_html, encoding="utf-8")
         print(f"  wrote {html_out} ({html_out.stat().st_size} bytes)")
@@ -1338,10 +1421,13 @@ def build(skip_preview: bool = False) -> None:
     seo.write_sitemap(data, groups)
     seo.write_llms(data, extra=f"- [About, method and credits]({base}about/): what the map is, how patterns are chosen and sourced, coverage, how to cite and reuse, and credit to Chris Harrison and Christoph Römhild's Bible cross-reference chart (also {base}es/about/ and {base}da/about/).\n", patterns=True)
 
-    print("Rendering og images…")
-    for code in i18n.LANGS:
-        pg = pages[code]
-        make_og(pg["about"], pg["data"], pg["ui"]["html"], pg["radial"], og_card.og_filename(code))
+    if FONT_FRAUNCES.is_file():
+        print("Rendering og images…")
+        for code in i18n.LANGS:
+            pg = pages[code]
+            make_og(pg["about"], pg["data"], pg["ui"]["html"], pg["radial"], og_card.og_filename(code))
+    else:
+        print("  font sources not installed; keeping existing og images")
 
     if skip_preview:
         print("Skipping preview.png")

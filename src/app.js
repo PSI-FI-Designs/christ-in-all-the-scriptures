@@ -72,9 +72,9 @@
 
   function searchBlob(p) {
     return [
-      p.title, p.summary, p.otRefs, p.otNote, p.ntRefs, p.ntNote,
-      p.confidenceNote, MAP.confidence[p.confidence].label, p.canon,
-      p.mapLabel, p.notes.join(" "), p.leadsToChrist || "",
+      p.title, p.summary || "", p.otRefs, p.otNote || "", p.ntRefs, p.ntNote || "",
+      p.confidenceNote || "", MAP.confidence[p.confidence].label, p.canon,
+      p.mapLabel, (p.notes || []).join(" "), p.leadsToChrist || "",
       p.threads.map((id) => threadLabel(id)).join(" "),
     ].join(" ").toLowerCase();
   }
@@ -264,7 +264,7 @@
       nodes.push({
         id: p.id + "-nt",
         label: p.ntShort,
-        detail: p.ntRefs ? p.ntRefs : p.ntNote,
+        detail: p.ntRefs ? p.ntRefs : (p.ntNote || ""),
         conf: p.confidence,
         x: ntX,
         y,
@@ -410,6 +410,84 @@
     return s.length > n ? s.slice(0, n - 1) + "…" : s;
   }
 
+  let diagramArmed = false;
+
+  function patternBodyHtml(p) {
+    const L = MAP.labels || {};
+    const conf = MAP.confidence[p.confidence] || { label: p.confidence };
+    const badge = '<span class="badge badge-' + escapeXml(p.confidence) + '">' + escapeXml(conf.label) + "</span>";
+    const threadNames = (p.threads || []).map(threadLabel).join("; ");
+    const era = (MAP.eras && MAP.eras[p.era]) || p.era || "";
+    const nt = p.ntRefs || L.p_no_nt || "";
+    let leads = "";
+    if (p.leadsToChrist) {
+      leads = '<div class="leads"><h4 class="leads-h">' + escapeXml(L.p_leads || "") + "</h4><p>" +
+        escapeXml(p.leadsToChrist) + "</p></div>";
+    }
+    const quotes = (p.quotes || []).map((q) =>
+      '<blockquote class="quote">' + escapeXml(q.text || "") + "<cite>" + escapeXml(q.cite || "") + "</cite></blockquote>"
+    ).join("");
+    const notes = p.notes && p.notes.length ? '<p class="notes">' + escapeXml(p.notes.join(" ")) + "</p>" : "";
+    const row = (lab, val) => '<div class="prop-label">' + escapeXml(lab) + '</div><div class="prop-val">' + val + "</div>";
+    return '<p class="summary">' + escapeXml(p.summary || "") + "</p>" + leads + '<div class="props">' +
+      row(L.p_confidence || "", badge) +
+      row(L.p_why || "", escapeXml(p.confidenceNote || "")) +
+      row(L.p_ot || "", escapeXml(p.otRefs || "")) +
+      row(L.p_ot_note || "", escapeXml(p.otNote || "")) +
+      row(L.p_nt || "", escapeXml(nt)) +
+      row(L.p_nt_note || "", escapeXml(p.ntNote || "")) +
+      row(L.p_threads || "", escapeXml(threadNames)) +
+      row(L.p_canon || "", escapeXml(p.canon || "")) +
+      row(L.p_era || "", escapeXml(era)) +
+      "</div>" + quotes + notes +
+      '<p class="pattern-share"><a href="pattern/' + encodeURIComponent(p.id) + '/" data-pl="' + escapeXml(p.id) + '">' +
+      escapeXml(L.share_pattern || UI.share_pattern || "") + "</a></p>";
+  }
+
+  function fillPattern(el) {
+    if (!el || el.dataset.filled === "1") return;
+    const p = (typeof PATTERNS_BY_ID !== "undefined" && PATTERNS_BY_ID[el.id]) || MAP.patterns.find((x) => x.id === el.id);
+    if (!p || p.summary == null) {
+      if (window.DETAIL_ERROR && !el.querySelector(".pattern-body")) {
+        const d = document.createElement("div");
+        d.className = "pattern-body";
+        d.innerHTML = '<p class="summary">' + escapeXml(UI.detail_error || "") + "</p>";
+        el.appendChild(d);
+      }
+      return;
+    }
+    const body = document.createElement("div");
+    body.className = "pattern-body";
+    body.innerHTML = patternBodyHtml(p);
+    el.appendChild(body);
+    el.dataset.filled = "1";
+  }
+
+  let detailPromise = null;
+  function loadDetails() {
+    if (window.DETAIL_READY) return Promise.resolve();
+    if (detailPromise) return detailPromise;
+    const root = window.SITE_ROOT || "/";
+    const url = new URL(MAP.detailUrl || ("generated/detail-" + (MAP.lang || "en") + ".json"), location.origin + root).href;
+    detailPromise = fetch(url)
+      .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then((data) => {
+        MAP.patterns.forEach((p) => {
+          const d = data[p.id];
+          if (d) Object.assign(p, d);
+        });
+        window.DETAIL_READY = true;
+        document.querySelectorAll(".pattern[open]").forEach(fillPattern);
+        window.dispatchEvent(new Event("details:ready"));
+      })
+      .catch(() => {
+        detailPromise = null;
+        window.DETAIL_ERROR = true;
+        document.querySelectorAll(".pattern[open]").forEach(fillPattern);
+      });
+    return detailPromise;
+  }
+
   function applyCatalogFilter(items) {
     const ids = new Set(items.map((p) => p.id));
     let shown = 0;
@@ -445,10 +523,12 @@
       if (el.id === id) el.open = true;
       else if (scroll) el.open = false;
     });
-    if (scroll) {
-      const el = document.getElementById(id);
-      if (el) el.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
+    const opened = document.getElementById(id);
+    if (opened) {
+      if (p.summary == null) loadDetails().then(() => fillPattern(opened));
+      else fillPattern(opened);
     }
+    if (scroll && opened) opened.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
     draw();
   }
 
@@ -535,9 +615,7 @@
       ? '<span class="era-badge">' + escapeXml(fmt(UI.tl_in_thread || "{n} in {thread}", { n: inThread, thread: threadLabel(thread) })) + "</span>"
       : "";
     const meta = [range, countText(ps.length)].filter(Boolean).join(" \u00b7 ");
-    const aria = n.label + (range ? ", " + range : "") + ", " + countText(ps.length) +
-      (thread && inThread ? ", " + fmt(UI.tl_in_thread || "{n} in {thread}", { n: inThread, thread: threadLabel(thread) }) : "");
-    return '<button type="button" class="' + cls + '" data-era="' + escapeXml(n.id) + '" aria-label="' + escapeXml(aria) + '">' +
+    return '<button type="button" class="' + cls + '" data-era="' + escapeXml(n.id) + '">' +
       '<span class="era-title">' + escapeXml(n.label) + "</span>" +
       '<span class="era-meta">' + escapeXml(meta) + "</span>" +
       confBar(ps) + badge + "</button>";
@@ -1034,6 +1112,7 @@
     }
 
     if (!wrap) return;
+    if (!diagramArmed) return;
     if (timelineShown()) {
       wrap.classList.add("is-html");
       renderTimeline(wrap);
@@ -1092,7 +1171,12 @@
     const mapSel = $("#map-sel");
     const threadSel = $("#thread-sel");
     const confSel = $("#conf-sel");
-    if (q) q.addEventListener("input", () => { state.query = q.value; state.clusterId = null; draw(); });
+    if (q) q.addEventListener("input", () => {
+      state.query = q.value;
+      state.clusterId = null;
+      if (state.query.trim() && !window.DETAIL_READY) loadDetails().then(() => draw());
+      draw();
+    });
     if (mapSel) mapSel.addEventListener("change", () => { state.mapSel = mapSel.value; state.clusterId = null; draw(); });
     if (threadSel) threadSel.addEventListener("change", () => {
       state.threadSel = threadSel.value; state.clusterId = null;
@@ -1155,6 +1239,7 @@
           state.selectedId = el.id;
           state.picked = true;
           if (location.hash !== "#" + el.id || location.pathname !== ROOT_PATH) history.replaceState(null, "", MAP_URL.hashUrl(el.id));
+          if (!el.dataset.filled) loadDetails().then(() => fillPattern(el));
           draw();
         }
       });
@@ -1230,6 +1315,18 @@
       if (first) first.open = true;
       draw();
     }
+    // The map diagram and the pattern prose are not needed for the first paint of the wheel.
+    const arm = () => { diagramArmed = true; draw(); };
+    const diagram = document.getElementById("diagram");
+    if (diagram && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver((ents) => {
+        if (ents.some((e) => e.isIntersecting)) { io.disconnect(); arm(); }
+      }, { rootMargin: "240px" });
+      io.observe(diagram);
+    }
+    const later = () => { if (!diagramArmed) arm(); loadDetails(); };
+    if ("requestIdleCallback" in window) requestIdleCallback(later, { timeout: 1200 });
+    else setTimeout(later, 300);
   }
 
   // Privacy-friendly counts (GoatCounter). No-ops if the script is blocked, still loading, or offline.
@@ -1252,10 +1349,21 @@
 
   // ---- Installable app (PWA): service worker + "Get the app" button ----------------------
   function setupApp() {
-    const base = MAP.lang === "en" ? "" : "../";
+    // Resolve the worker URL now. A pinned pattern rewrites the address to /pattern/<id>/
+    // before the load event, and a relative "sw.js" would then 404 under that path.
+    const here = (window.MAP_URL && window.MAP_URL.root) || location.pathname.replace(/[^/]*$/, "");
+    const site = MAP.lang === "en" ? here : here.replace(/(?:es|da)\/$/, "");
+    window.SITE_ROOT = site;
+    // Freeze root-relative links (favicon, manifest) before the address bar moves.
+    document.querySelectorAll("link[href]").forEach((el) => {
+      const href = el.getAttribute("href");
+      if (!href || /^(?:[a-z]+:|\/\/|#)/i.test(href)) return;
+      try { el.href = new URL(href, location.href).href; } catch (e) {}
+    });
+    const swUrl = new URL("sw.js", location.origin + site).href;
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register(base + "sw.js", { scope: base || "./", updateViaCache: "none" })
+        navigator.serviceWorker.register(swUrl, { scope: site, updateViaCache: "none" })
           .then((reg) => { try { reg.update(); } catch (_) {} })
           .catch(() => {});
       });

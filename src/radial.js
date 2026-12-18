@@ -1,7 +1,8 @@
 /* Book ring: all 66 books on one wheel. The selected book sits in the bottom
    third with a tick per chapter; the other 65 share the top two thirds as plain
-   labeled slices. Curved lines join the selected book to the places in other
-   books where the map connects it to Christ, in both directions.
+   labeled slices. Connection lines are drawn on a devicePixelRatio-scaled canvas
+   (SVG stays the hit target and the labels, so the wheel stays sharp on HiDPI
+   screens). Dense books bundle lines that share a destination.
    Data: window.MAP.radial (derived at build time from the map's own references). */
 (function () {
   "use strict";
@@ -18,12 +19,20 @@
   const UI = MAP.ui || {};
   const fmt = (s, v) => String(s).replace(/\{(\w+)\}/g, (_, k) => (v && v[k] != null ? v[k] : "{" + k + "}"));
   const plural = (n, one, other) => fmt(n === 1 ? one : other, { n: n });
+  const COL = { explicit: "#4dffa0", strong: "#ffd23f", suggestive: "#c9d8ff" };
+  const SECTIONS = [
+    ["law", 0, 5, "sec_law"],
+    ["hist", 5, 17, "sec_hist"],
+    ["poet", 17, 22, "sec_poet"],
+    ["proph", 22, 39, "sec_proph"],
+    ["gosp", 39, 44, "sec_gosp"],
+    ["let", 44, 66, "sec_let"],
+  ];
 
-  // Layout, in degrees clockwise from 12 o'clock.
-  const SEL_START = 120, SEL_SPAN = 120;          // bottom third
-  const REST_START = 240, REST_SPAN = 240;         // top two thirds, 65 books
+  const SEL_START = 120, SEL_SPAN = 120;
+  const REST_START = 240, REST_SPAN = 240;
   const REST_EACH = REST_SPAN / (N - 1);
-  const LANDMARKS = new Set([0, 18, 22, 39, 42, 44, 65]); // Gen, Psa, Isa, Mat, Joh, Rom, Rev
+  const LANDMARKS = new Set([0, 18, 22, 39, 42, 44, 65]);
 
   const els = {
     prev: document.getElementById("ring-prev"),
@@ -34,11 +43,21 @@
     list: document.getElementById("ring-list"),
   };
 
-  const state = { sel: 0, pin: null, hover: null, mode: "match" };
-  let FILTER = window.MAP_FILTER || null;   // published by app.js: {ids, active, parts, onlyQuery}
+  const state = {
+    sel: 0, pin: null, hover: null, mode: "match",
+    view: "wheel", viewLocked: false, panel: false,
+    str: { explicit: true, strong: true, suggestive: true },
+    kind: { t: true, l: true },
+    noMatch: false, lineFilterEmpty: false,
+  };
+  let FILTER = window.MAP_FILTER || null;
   let curLines = [];
+  let navLock = false;
+  let wantPush = false;
+  let urlTimer = 0;
+  let lastUrl = location.pathname + location.search + location.hash;
+  let viewSize = 320;
 
-  // Canon sections colour the rim panes (the tabernacle colours).
   function secOf(b) {
     if (b <= 4) return "law";
     if (b <= 16) return "hist";
@@ -47,15 +66,11 @@
     if (b <= 43) return "gosp";
     return "let";
   }
-
   function esc(s) {
     return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
   const rad = (deg) => (deg * Math.PI) / 180;
   const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-
-  // ?ring=<book> accepts the book's own name or abbreviation and its English ones, so a link
-  // such as ?ring=Exodus (or Exod, or Exo) opens the same book on the Spanish and Danish pages.
   const norm = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
   function bookNames(b) { return [b.key, b.abbr, b.name, b.en].filter(Boolean).map(norm); }
   function bookFromParam(v) {
@@ -63,25 +78,40 @@
     if (!q) return null;
     const i = BOOKS.findIndex((b) => bookNames(b).includes(q));
     if (i >= 0) return i;
-    if (q.length >= 3) { // a clear start of one book's name, such as "Exod" or "1Sam"
+    if (q.length >= 3) {
       const hits = [];
       BOOKS.forEach((b, k) => { if (bookNames(b).some((n) => n.startsWith(q))) hits.push(k); });
       if (hits.length === 1) return hits[0];
     }
     return null;
   }
+  function patternFromLocation() {
+    const sp = new URLSearchParams(location.search);
+    let id = sp.get("pattern");
+    const m = location.pathname.match(/\/pattern\/([^/]+)\/?$/);
+    if (m) { try { id = decodeURIComponent(m[1]); } catch (e) { id = m[1]; } }
+    return id && PATTERNS[id] ? id : null;
+  }
 
-  // Lines touching the selected book, oriented so `self` is on the selected book.
   function linesFor(bi) {
     const out = [];
     RING.edges.forEach((e, k) => {
-      if (e.a.b === bi) out.push({ k, p: e.p, c: e.c, self: e.a, other: e.z });
-      else if (e.z.b === bi) out.push({ k, p: e.p, c: e.c, self: e.z, other: e.a });
+      const row = { k: k, p: e.p, c: e.c, kind: e.k || "t" };
+      if (e.a.b === bi) out.push(Object.assign({ self: e.a, other: e.z }, row));
+      else if (e.z.b === bi) out.push(Object.assign({ self: e.z, other: e.a }, row));
     });
     return out;
   }
-
   function mid(r) { return (r.f + r.t) / 2; }
+  function mapActive() { return !!(FILTER && FILTER.active) && state.mode === "match"; }
+  function strengthOff() { return Object.keys(state.str).some((k) => !state.str[k]); }
+  function kindOff() { return Object.keys(state.kind).some((k) => !state.kind[k]); }
+  function lineHidden(l, ids) {
+    if (state.str[l.c] === false) return true;
+    if (state.kind[l.kind || "t"] === false) return true;
+    if (mapActive() && ids && !ids.has(l.p)) return true;
+    return false;
+  }
 
   function drawRing() {
     const bi = state.sel;
@@ -89,16 +119,17 @@
     const lines = linesFor(bi);
     curLines = lines;
     const W = host.clientWidth || 320;
-    const size = Math.min(W - 8, 760);
-    const compact = size < 560;
+    const size = Math.min(Math.max(W - 8, 260), 760);
+    viewSize = size;
+    const phone = window.matchMedia("(max-width: 720px)").matches;
+    const compact = size < 560 || phone;
     host.classList.toggle("compact", compact);
-    const pad = compact ? 30 : 38;          // room for the book name under the ring
+    const pad = compact ? 28 : 38;
     const cx = size / 2, cy = size / 2;
     const rOut = size / 2 - pad;
-    const band = clamp(size * 0.055, 22, 40);
+    const band = clamp(size * 0.055, 20, 40);
     const rIn = rOut - band;
     const rEnd = rIn - 5;
-
     const pt = (deg, r) => [cx + r * Math.sin(rad(deg)), cy - r * Math.cos(rad(deg))];
     const f = (n) => n.toFixed(2);
     const arcPath = (a0, a1, r0, r1) => {
@@ -106,16 +137,11 @@
       const large = a1 - a0 > 180 ? 1 : 0;
       return `M${f(x0)},${f(y0)}A${r1},${r1} 0 ${large} 1 ${f(x1)},${f(y1)}L${f(x2)},${f(y2)}A${r0},${r0} 0 ${large} 0 ${f(x3)},${f(y3)}Z`;
     };
-
-    // Where each other book sits (top two thirds), in canonical order after the selected book.
     const slot = {};
     for (let k = 0; k < N - 1; k++) slot[(bi + 1 + k) % N] = REST_START + k * REST_EACH;
 
     const connected = new Set(lines.map((l) => l.other.b));
     const parts = [];
-
-    // Other 65 books: flat glass panes. Lit (jewel colour) when the map ties them to this book,
-    // dark glass otherwise. Labels sit inside the panes.
     const sliceW = rad(REST_EACH) * (rIn + band / 2);
     const labelSize = compact ? 8.6 : clamp(sliceW * 0.54, 8.5, 12.2);
     const rMidB = (rIn + rOut) / 2;
@@ -125,7 +151,7 @@
       const hot = connected.has(b);
       const sec = secOf(b);
       parts.push(
-        `<g class="slice-g" data-b="${b}" data-hot="${hot ? 1 : 0}" role="button" tabindex="-1" aria-label="${esc(BOOKS[b].name)}">` +
+        `<g class="slice-g" data-b="${b}" data-hot="${hot ? 1 : 0}" role="button" tabindex="-1" aria-label="${esc(BOOKS[b].abbr + " " + BOOKS[b].name)}">` +
         `<path class="slice sec-${sec}${hot ? " hot" : ""}" d="${arcPath(a0, a0 + REST_EACH, rIn, rOut)}"><title>${esc(BOOKS[b].name)}</title></path>`
       );
       if (!compact || hot || LANDMARKS.has(b)) {
@@ -140,20 +166,18 @@
       }
       parts.push("</g>");
     }
-
-    // Selected book: bottom third, a tick for every chapter.
     parts.push(`<path class="sel-glow" d="${arcPath(SEL_START, SEL_START + SEL_SPAN, rIn, rOut)}"/>`);
     parts.push(`<path class="slice sel" d="${arcPath(SEL_START, SEL_START + SEL_SPAN, rIn, rOut)}"><title>${esc(book.name)}</title></path>`);
-    const n = book.ch;
-    const chAngle = (c) => SEL_START + ((c - 0.5) / n) * SEL_SPAN;
+    const nCh = book.ch;
+    const chAngle = (c) => SEL_START + ((c - 0.5) / nCh) * SEL_SPAN;
     const rMid = rIn + band * 0.66;
-    const arcPer = rad(SEL_SPAN) * rMid / n;
+    const arcPer = rad(SEL_SPAN) * rMid / nCh;
     const minGap = compact ? 15 : 19;
     let step = 1;
     [1, 2, 5, 10, 20, 25, 50].some((s) => { step = s; return s * arcPer >= minGap; });
     const tickLen = band * 0.36;
     const numSize = compact ? 8.8 : 11;
-    for (let c = 1; c <= n; c++) {
+    for (let c = 1; c <= nCh; c++) {
       const a = chAngle(c);
       const [x0, y0] = pt(a, rIn), [x1, y1] = pt(a, rIn + tickLen);
       parts.push(`<line class="tick" x1="${f(x0)}" y1="${f(y0)}" x2="${f(x1)}" y2="${f(y1)}"/>`);
@@ -162,82 +186,167 @@
         parts.push(`<text class="tick-num" x="${f(tx)}" y="${f(ty)}" font-size="${numSize}" text-anchor="middle" dominant-baseline="central">${c}</text>`);
       }
     }
-    // Fine lead came at the outer and inner edge of the rim.
     parts.push(`<circle class="came" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut)}"/><circle class="came thin" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn)}"/>`);
-    // Book name just outside the gold band.
-    const [nx, ny] = pt(180, rOut + (compact ? 17 : 21));
+    const [nx, ny] = pt(180, rOut + (compact ? 16 : 21));
     parts.push(`<text class="sel-name" x="${f(nx)}" y="${f(ny)}" text-anchor="middle" dominant-baseline="central" font-size="${compact ? 12.5 : 15}">${esc(book.name)}</text>`);
 
-    // Lines (suggestive first so explicit ends up on top).
     const order = { suggestive: 0, strong: 1, explicit: 2 };
-    const sorted = lines.slice().sort((x, y) => order[x.c] - order[y.c]);
-    const lineSvg = [];
-    sorted.forEach((l) => {
-      const aSelf = chAngle(mid(l.self));
-      const oSlot = slot[l.other.b];
-      const oN = BOOKS[l.other.b].ch;
-      const inset = 0.4;
-      const oAngle = oSlot + inset + ((mid(l.other) - 0.5) / oN) * (REST_EACH - 2 * inset);
-      const P1 = pt(aSelf, rEnd), P2 = pt(oAngle, rEnd);
-      let d = Math.abs(aSelf - oAngle) % 360;
-      if (d > 180) d = 360 - d;
-      const k = 0.85 - 0.68 * (d / 180);
-      const c1 = [cx + (P1[0] - cx) * k, cy + (P1[1] - cy) * k];
-      const c2 = [cx + (P2[0] - cx) * k, cy + (P2[1] - cy) * k];
-      const path = `M${f(P1[0])},${f(P1[1])}C${f(c1[0])},${f(c1[1])} ${f(c2[0])},${f(c2[1])} ${f(P2[0])},${f(P2[1])}`;
-      // Short bands for chapter ranges (Gen 6-8): along the inner rim at each end.
+    const sorted = lines.slice().sort((x, y) => order[x.c] - order[y.c] || x.k - y.k);
+    const geos = lineGeometries(sorted, { pt, chAngle, slot, cx, cy, rEnd, nCh, f });
+    const lineSvg = geos.map((g) => {
+      const l = g.l;
       let bands = "";
       [[l.self, true], [l.other, false]].forEach(([r, isSelf]) => {
         if (r.t > r.f) {
           let a0, a1;
-          if (isSelf) { a0 = chAngle(r.f) - SEL_SPAN / n / 2; a1 = chAngle(r.t) + SEL_SPAN / n / 2; }
+          if (isSelf) { a0 = chAngle(r.f) - SEL_SPAN / nCh / 2; a1 = chAngle(r.t) + SEL_SPAN / nCh / 2; }
           else {
-            const base = oSlot + inset, w = REST_EACH - 2 * inset;
+            const oSlot = slot[l.other.b];
+            const oN = BOOKS[l.other.b].ch;
+            const base = oSlot + 0.4, w = REST_EACH - 0.8;
             a0 = base + ((r.f - 1) / oN) * w; a1 = base + (r.t / oN) * w;
           }
           bands += `<path class="band" d="${arcPath(a0, a1, rEnd - 1, rEnd + 1.6)}"/>`;
         }
       });
-      lineSvg.push(
-        `<g class="ln ${l.c}" data-p="${esc(l.p)}" data-o="${l.other.b}">` +
-        `<path class="ln-hit" d="${path}"/><path class="ln-case" d="${path}"/><path class="ln-vis" d="${path}"/>` +
-        bands +
-        `<circle class="dot" cx="${f(P1[0])}" cy="${f(P1[1])}" r="2"/><circle class="dot" cx="${f(P2[0])}" cy="${f(P2[1])}" r="2"/></g>`
-      );
+      return `<g class="ln ${l.c} kind-${l.kind}" data-p="${esc(l.p)}" data-o="${l.other.b}" data-c="${l.c}" data-kind="${l.kind}" data-d="${esc(g.d)}" data-x1="${f(g.P1[0])}" data-y1="${f(g.P1[1])}" data-x2="${f(g.P2[0])}" data-y2="${f(g.P2[1])}">` +
+        `<path class="ln-hit" d="${g.d}"/>` + bands + `</g>`;
     });
 
-    const summary = fmt(plural(lines.length, UI.sum_one, UI.sum_other), { book: book.name, chapters: plural(n, UI.chapters_one, UI.chapters_other) });
-    host.innerHTML =
-      `<svg viewBox="0 0 ${f(size)} ${f(size)}" width="${f(size)}" height="${f(size)}" role="img" aria-label="${esc(summary)}">` +
+    const summary = fmt(plural(lines.length, UI.sum_one, UI.sum_other), { book: book.name, chapters: plural(nCh, UI.chapters_one, UI.chapters_other) });
+    const svg = `<svg viewBox="0 0 ${f(size)} ${f(size)}" width="100%" role="img" aria-label="${esc(summary)}" shape-rendering="geometricPrecision">` +
       `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 12)}" stroke-width="22" stroke-opacity="0.025"/>` +
       `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 4)}" stroke-width="8" stroke-opacity="0.05"/>` +
       `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 3)}" stroke-width="5" stroke-opacity="0.08"/>` +
       `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 1.5)}" stroke-width="3" stroke-opacity="0.12"/>` +
       `<circle class="guide" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn)}"/>` +
       `<g class="lines">${lineSvg.join("")}</g>` +
-      parts.join("") +
-      `</svg>`;
-    // Lines were added before slices for z-order of text; move them above slices.
-    const svg = host.firstChild;
-    const linesG = svg.querySelector(".lines");
-    svg.appendChild(linesG);
-
+      parts.join("") + `</svg>`;
+    host.innerHTML = `<div class="ring-frame" data-size="${f(size)}" style="width:${f(size)}px">${svg}<canvas class="ring-lines" aria-hidden="true"></canvas></div>`;
+    const svgEl = host.querySelector("svg");
+    const linesG = svgEl.querySelector(".lines");
+    svgEl.appendChild(linesG);
     host.dataset.empty = lines.length ? "0" : "1";
     renderMeta(book, lines);
     renderList(lines);
+    renderBookList();
     applyFilter();
-    applyActive();
+    requestAnimationFrame(paintLines);
   }
 
+  // Pull control points of lines that share a destination book toward one trunk.
+  // Books with few lines keep the direct curve.
+  function lineGeometries(lines, g) {
+    const { pt, chAngle, slot, cx, cy, rEnd, nCh, f } = g;
+    const raw = lines.map((l) => {
+      const aSelf = chAngle(mid(l.self));
+      const oSlot = slot[l.other.b];
+      const oN = BOOKS[l.other.b].ch || 1;
+      const inset = 0.4;
+      const oAngle = oSlot + inset + ((mid(l.other) - 0.5) / oN) * (REST_EACH - 2 * inset);
+      return { l, aSelf, oAngle, P1: pt(aSelf, rEnd), P2: pt(oAngle, rEnd) };
+    });
+    const direct = (item) => {
+      let dlt = Math.abs(item.aSelf - item.oAngle) % 360;
+      if (dlt > 180) dlt = 360 - dlt;
+      const k = 0.85 - 0.68 * (dlt / 180);
+      return {
+        c1: [cx + (item.P1[0] - cx) * k, cy + (item.P1[1] - cy) * k],
+        c2: [cx + (item.P2[0] - cx) * k, cy + (item.P2[1] - cy) * k],
+      };
+    };
+    const groups = new Map();
+    raw.forEach((item) => {
+      const key = item.l.other.b;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(item);
+    });
+    const means = new Map();
+    groups.forEach((items, key) => {
+      let m1x = 0, m1y = 0, m2x = 0, m2y = 0;
+      items.forEach((item) => {
+        const c = direct(item);
+        m1x += c.c1[0]; m1y += c.c1[1]; m2x += c.c2[0]; m2y += c.c2[1];
+      });
+      const n = items.length;
+      means.set(key, { c1: [m1x / n, m1y / n], c2: [m2x / n, m2y / n], n: n });
+    });
+    const dense = lines.length >= 16;
+    return raw.map((item) => {
+      const c = direct(item);
+      let c1 = c.c1, c2 = c.c2;
+      const mean = means.get(item.l.other.b);
+      if (dense && mean && mean.n > 1) {
+        const beta = mean.n >= 6 ? 0.86 : mean.n >= 3 ? 0.72 : 0.4;
+        c1 = [c1[0] * (1 - beta) + mean.c1[0] * beta, c1[1] * (1 - beta) + mean.c1[1] * beta];
+        c2 = [c2[0] * (1 - beta) + mean.c2[0] * beta, c2[1] * (1 - beta) + mean.c2[1] * beta];
+      }
+      const d = `M${f(item.P1[0])},${f(item.P1[1])}C${f(c1[0])},${f(c1[1])} ${f(c2[0])},${f(c2[1])} ${f(item.P2[0])},${f(item.P2[1])}`;
+      return { l: item.l, d: d, P1: item.P1, P2: item.P2 };
+    });
+  }
 
-  // ---- Guard: the ring must never be left empty ---------------------------
-  // On some Android WebViews the wheel has vanished after a run of taps. Every rebuild is
-  // therefore checked, and re-checked on tap, filter change, scroll back into view and when
-  // the page returns to the foreground. If anything is missing it is simply rebuilt.
+  function paintLines() {
+    const frame = host.querySelector(".ring-frame");
+    const canvas = host.querySelector("canvas.ring-lines");
+    if (!frame || !canvas) return;
+    const dpr = Math.max(1, Math.min(window.devicePixelRatio || 1, 3));
+    const cssW = frame.clientWidth || viewSize;
+    const cssH = frame.clientHeight || cssW;
+    const vb = parseFloat(frame.dataset.size) || viewSize || cssW;
+    canvas.width = Math.max(1, Math.round(cssW * dpr));
+    canvas.height = Math.max(1, Math.round(cssH * dpr));
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+    ctx.setTransform(dpr * (cssW / vb), 0, 0, dpr * (cssH / vb), 0, 0);
+    ctx.clearRect(0, 0, vb, vb);
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    const nodes = Array.from(host.querySelectorAll(".ln"));
+    const active = state.hover || state.pin;
+    const strokeOne = (g, on) => {
+      const d = g.dataset.d;
+      if (!d || typeof Path2D === "undefined") return;
+      const c = g.dataset.c || "strong";
+      const kind = g.dataset.kind || "t";
+      const path = new Path2D(d);
+      const dim = !!active && !on;
+      ctx.globalAlpha = dim ? 0.1 : 0.9;
+      ctx.setLineDash([]);
+      ctx.lineWidth = on ? 5.2 : 2.6;
+      ctx.strokeStyle = "rgba(8,6,14,0.82)";
+      ctx.stroke(path);
+      let w = c === "explicit" ? 2.25 : c === "strong" ? 1.6 : 1.15;
+      if (on) w += 1.2;
+      ctx.lineWidth = w;
+      ctx.strokeStyle = COL[c] || "#fff6e6";
+      if (kind === "l") ctx.setLineDash(c === "suggestive" ? [1, 3.4] : [0.5, 2.6]);
+      else if (c === "suggestive") ctx.setLineDash([6, 3.6]);
+      else ctx.setLineDash([]);
+      ctx.stroke(path);
+      if (on) {
+        ctx.globalAlpha = 0.34;
+        ctx.setLineDash([]);
+        ctx.lineWidth = w + 4.5;
+        ctx.strokeStyle = COL[c];
+        ctx.stroke(path);
+      }
+      ctx.globalAlpha = dim ? 0.16 : 1;
+      ctx.setLineDash([]);
+      ctx.fillStyle = COL[c] || "#fff6e6";
+      const r = on ? 3.2 : 2;
+      ctx.beginPath(); ctx.arc(+g.dataset.x1, +g.dataset.y1, r, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(+g.dataset.x2, +g.dataset.y2, r, 0, Math.PI * 2); ctx.fill();
+      ctx.globalAlpha = 1;
+    };
+    nodes.forEach((g) => { if (!g.classList.contains("ghost") && g.dataset.p !== active) strokeOne(g, false); });
+    if (active) nodes.forEach((g) => { if (!g.classList.contains("ghost") && g.dataset.p === active) strokeOne(g, true); });
+  }
+
   let lastGood = 0;
   function ringIntact() {
     const svg = host.querySelector("svg");
-    if (!svg) return false;
+    if (!svg || !host.querySelector("canvas.ring-lines")) return false;
     const r = svg.getBoundingClientRect();
     if (host.clientWidth > 0 && (r.width < 40 || r.height < 40)) return false;
     if (svg.querySelectorAll(".slice-g").length !== N - 1) return false;
@@ -246,9 +355,18 @@
     return true;
   }
   function render() {
+    curLines = linesFor(state.sel);
+    if (!(state.sel >= 0 && state.sel < N)) state.sel = 0;
+    if (state.view === "list") {
+      host.dataset.empty = curLines.length ? "0" : "1";
+      renderBookList();
+      renderMeta(BOOKS[state.sel], curLines);
+      renderList(curLines);
+      applyFilter();
+      return;
+    }
     for (let attempt = 0; attempt < 3; attempt++) {
       try {
-        if (!(state.sel >= 0 && state.sel < N)) state.sel = 0;
         drawRing();
         if (ringIntact()) { lastGood = Date.now(); return; }
       } catch (err) {
@@ -256,37 +374,42 @@
         state.pin = null; state.hover = null;
       }
     }
-    // Last resort: plain text, never a blank box.
     host.innerHTML = '<p class="ring-empty">' + esc(BOOKS[state.sel].name) + "</p>";
   }
   function verify() {
+    if (state.view === "list") return;
     if (document.visibilityState === "hidden" || !host.isConnected) return;
     if (!ringIntact()) render();
   }
 
-  // ---- Map filter wiring: ghost lines (CSS class, no re-render) -----------
   function applyFilter() {
-    const F = FILTER;
-    const on = !!(F && F.active) && state.mode === "match";
-    const ids = new Set((F && F.ids) || []);
-    const shown = on ? curLines.filter((l) => ids.has(l.p)).length : curLines.length;
-    host.classList.toggle("filtered", on);
-    host.classList.toggle("few", on && shown <= 8);
-    // A pinned / hovered line that the filter just removed can no longer be active.
+    const ids = new Set((FILTER && FILTER.ids) || []);
+    const on = mapActive();
+    let shown = 0;
+    curLines.forEach((l) => { if (!lineHidden(l, ids)) shown += 1; });
+    host.classList.toggle("filtered", on || strengthOff() || kindOff());
+    host.classList.toggle("few", shown > 0 && shown <= 8);
     if (on && state.pin && !ids.has(state.pin)) state.pin = null;
     if (on && state.hover && !ids.has(state.hover)) state.hover = null;
-    state.noMatch = on && curLines.length > 0 && shown === 0;
-    const live = new Set();
+    if (state.pin && (state.str[patternConf(state.pin)] === false || state.kind[patternKind(state.pin)] === false)) state.pin = null;
+    state.noMatch = curLines.length > 0 && shown === 0;
+    state.lineFilterEmpty = state.noMatch && (strengthOff() || kindOff());
     host.querySelectorAll(".ln").forEach((g) => {
-      const ghost = on && !ids.has(g.dataset.p);
-      g.classList.toggle("ghost", ghost);
-      if (!ghost) live.add(parseInt(g.dataset.o, 10));
+      const hidden = state.str[g.dataset.c] === false || state.kind[g.dataset.kind || "t"] === false || (on && !ids.has(g.dataset.p));
+      g.classList.toggle("ghost", hidden);
     });
+    const live = new Set();
+    host.querySelectorAll(".ln:not(.ghost)").forEach((g) => live.add(parseInt(g.dataset.o, 10)));
     host.querySelectorAll(".slice-g").forEach((g) => {
-      g.classList.toggle("dim", on && g.dataset.hot === "1" && !live.has(parseInt(g.dataset.b, 10)));
+      g.classList.toggle("dim", (on || strengthOff() || kindOff()) && g.dataset.hot === "1" && !live.has(parseInt(g.dataset.b, 10)));
     });
-    if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => b.classList.toggle("ghost", on && !ids.has(b.dataset.p)));
+    if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => {
+      const p = PATTERNS[b.dataset.p];
+      const hidden = !p || state.str[p.confidence] === false || state.kind[p.kind || "t"] === false || (on && !ids.has(b.dataset.p));
+      b.classList.toggle("ghost", hidden);
+    });
     renderMeta(BOOKS[state.sel], curLines);
+    renderBookList();
     renderChip();
     renderNoMatch();
     const bm = document.getElementById("ring-mode-match"), ba = document.getElementById("ring-mode-all");
@@ -294,17 +417,20 @@
     if (ba) ba.setAttribute("aria-pressed", String(state.mode === "all"));
     applyActive();
   }
+  function patternConf(id) { const p = PATTERNS[id]; return p ? p.confidence : "strong"; }
+  function patternKind(id) { const p = PATTERNS[id]; return p ? (p.kind || "t") : "t"; }
 
-  // When the filter leaves this book with no lines, say so inside the wheel (short hint).
   function renderNoMatch() {
     const svg = host.querySelector("svg");
     if (!svg) return;
     const old = svg.querySelector(".ring-none-t");
     if (old) old.remove();
-    if (!state.noMatch || !UI.ring_none_match) return;
+    if (!state.noMatch) return;
+    const msg = state.lineFilterEmpty && UI.line_filters_none ? UI.line_filters_none : UI.ring_none_match;
+    if (!msg) return;
     const vb = svg.viewBox.baseVal, cx = vb.width / 2, cy = vb.height * 0.42;
-    const words = UI.ring_none_match.split(" ");
-    let cut = Math.ceil(words.length / 2);
+    const words = msg.split(" ");
+    const cut = Math.ceil(words.length / 2);
     const rows = [words.slice(0, cut).join(" "), words.slice(cut).join(" ")];
     const fs = host.classList.contains("compact") ? 13 : 16;
     const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
@@ -322,34 +448,33 @@
   function renderChip() {
     const chip = document.getElementById("ring-chip");
     if (!chip) return;
-    const F = FILTER;
-    if (!F || !F.active) {
+    if (!FILTER || !FILTER.active) {
       chip.classList.remove("on");
       chip.textContent = UI.ring_chip_none || "";
       return;
     }
-    const label = F.onlyQuery ? UI.ring_chip_search : UI.ring_chip_filter;
-    const txt = fmt(label, { what: F.parts.join(" · ") }) + " · " + plural(F.ids.length, UI.count_one, UI.count_other).replace(/^\s+/, "");
+    const label = FILTER.onlyQuery ? UI.ring_chip_search : UI.ring_chip_filter;
+    const txt = fmt(label, { what: FILTER.parts.join(" · ") }) + " · " + plural(FILTER.ids.length, UI.count_one, UI.count_other).replace(/^\s+/, "");
     chip.classList.add("on");
     chip.innerHTML = `<span class="chip-t">${esc(txt)}</span><button type="button" class="chip-x" id="ring-chip-clear">${esc(UI.ring_clear)} <span aria-hidden="true">×</span></button>`;
   }
 
   function patternIds(lines) {
     const seen = [], set = new Set();
-    lines.forEach((l) => { if (!set.has(l.p)) { set.add(l.p); seen.push(l); } });
+    lines.forEach((l) => { if (!set.has(l.p) && PATTERNS[l.p]) { set.add(l.p); seen.push(l); } });
     return seen;
   }
 
   function renderMeta(book, lines) {
     const pats = patternIds(lines).length;
+    const h = document.getElementById("book-panel-h");
+    if (h) h.textContent = book.name;
     if (els.meta) {
       const chapters = plural(book.ch, UI.chapters_one, UI.chapters_other);
-      const F = FILTER;
-      const on = !!(F && F.active) && state.mode === "match";
-      if (lines.length && on) {
-        const ids = new Set(F.ids);
-        const m = patternIds(lines).filter((l) => ids.has(l.p)).length;
-        els.meta.textContent = `${chapters} · ${fmt(UI.ring_match, { m: m, n: pats })}`;
+      const ids = new Set((FILTER && FILTER.ids) || []);
+      const visiblePats = patternIds(lines).filter((l) => !lineHidden(l, ids)).length;
+      if (lines.length && (mapActive() || strengthOff() || kindOff())) {
+        els.meta.textContent = `${chapters} · ${fmt(UI.ring_match, { m: visiblePats, n: pats })}`;
       } else {
         els.meta.textContent = lines.length
           ? `${chapters} · ${plural(pats, UI.traced_one, UI.traced_other)}`
@@ -357,23 +482,45 @@
       }
     }
     if (els.sel) els.sel.value = String(state.sel);
+    host.dataset.empty = lines.length ? "0" : "1";
   }
 
   function renderList(lines) {
     if (!els.list) return;
-    const seen = patternIds(lines).sort((a, b) => mid(a.self) - mid(b.self) || PATTERNS[a.p].order - PATTERNS[b.p].order);
+    const seen = patternIds(lines).sort((a, b) => mid(a.self) - mid(b.self) || (PATTERNS[a.p].order - PATTERNS[b.p].order));
     if (!seen.length) {
       els.list.innerHTML = `<p class="ring-empty">${esc(fmt(UI.ring_empty, { book: BOOKS[state.sel].name }))}</p>`;
       return;
     }
-    const open = els.list.querySelector("details") && els.list.querySelector("details").open;
-    els.list.innerHTML = `<details class="ring-all"${open ? " open" : ""}><summary>${esc(fmt(plural(seen.length, UI.all_one, UI.all_other), { book: BOOKS[state.sel].name }))}</summary>` +
+    els.list.innerHTML = `<details class="ring-all" open><summary>${esc(fmt(plural(seen.length, UI.all_one, UI.all_other), { book: BOOKS[state.sel].name }))}</summary>` +
       '<ul class="ring-items">' + seen.map((l) => {
       const p = PATTERNS[l.p];
       const ref = p.ntShort ? `${p.otShort} → ${p.ntShort}` : p.otShort;
+      const kindLabel = l.kind === "l" ? (UI.kind_leads || "") : (UI.kind_type || "");
       return `<li><button type="button" class="ring-item" data-p="${esc(p.id)}"><i class="sw ${p.confidence}"></i>` +
-        `<span class="t">${esc(p.title)}</span><span class="r">${esc(ref)}</span></button></li>`;
+        `<span class="t">${esc(p.title)}</span><span class="k">${esc(kindLabel)}</span><span class="r">${esc(ref)}</span></button></li>`;
     }).join("") + "</ul></details>";
+  }
+
+  function renderBookList() {
+    const list = document.getElementById("book-list");
+    if (!list) return;
+    const ids = new Set((FILTER && FILTER.ids) || []);
+    const counts = BOOKS.map((_, i) => {
+      const set = new Set();
+      linesFor(i).forEach((l) => { if (!lineHidden(l, ids)) set.add(l.p); });
+      return set.size;
+    });
+    list.innerHTML = SECTIONS.map(([sec, a, b, key]) => {
+      const rows = [];
+      for (let i = a; i < b; i++) {
+        const n = counts[i];
+        const current = i === state.sel ? ' aria-current="true" class="book-row on"' : ' class="book-row"';
+        rows.push(`<button type="button"${current} data-b="${i}">` +
+          `<span class="ab">${esc(BOOKS[i].abbr)}</span><span class="nm">${esc(BOOKS[i].name)}</span><span class="ct">${n}</span></button>`);
+      }
+      return `<section class="book-sec sec-${sec}"><h3 class="book-sec-h">${esc(UI[key] || sec)}</h3>${rows.join("")}</section>`;
+    }).join("");
   }
 
   function renderDetail() {
@@ -381,23 +528,27 @@
     const id = state.hover || state.pin;
     if (!id) {
       const empty = host.dataset.empty === "1";
-      const msg = state.noMatch && UI.ring_none_hint ? UI.ring_none_hint : (empty ? UI.hint_empty : UI.hint);
-      els.detail.innerHTML = `<p class="ring-hint">${esc(msg)}</p>`;
+      let msg = UI.hint;
+      if (state.noMatch) msg = state.lineFilterEmpty && UI.line_filters_none ? UI.line_filters_none : (UI.ring_none_hint || UI.ring_none_match || msg);
+      else if (empty) msg = UI.hint_empty;
+      els.detail.innerHTML = `<p class="ring-hint">${esc(msg || "")}</p>`;
       return;
     }
     const p = PATTERNS[id];
     if (!p) return;
     const nt = p.ntRefs || UI.no_nt_ring;
+    const summary = p.summary || (window.DETAIL_READY ? "" : (UI.loading || ""));
+    const kindLabel = (p.kind === "l" ? UI.kind_leads : UI.kind_type) || "";
     els.detail.innerHTML =
       `<div class="ring-card"><div class="ring-card-h"><strong>${esc(p.title)}</strong>` +
       `<span class="badge badge-${esc(p.confidence)}">${esc(CONF[p.confidence].label)}</span></div>` +
+      (kindLabel ? `<p class="refs">${esc(kindLabel)}</p>` : "") +
       `<p class="refs">${esc(p.otRefs)} <span aria-hidden="true">→</span> ${esc(nt)}</p>` +
-      `<p>${esc(p.summary)}</p>` +
+      (summary ? `<p>${esc(summary)}</p>` : "") +
       `<a class="ring-more" href="#${esc(p.id)}">${esc(UI.read_catalog)}</a>` +
       `<a class="ring-share" data-pl="${esc(p.id)}" href="${esc(permalink(p.id))}">${esc(UI.share_pattern || "Share this pattern")}</a></div>`;
   }
 
-  // Tell the map page which pattern is pinned, so its Show all button knows a selection exists.
   let lastPin = null;
   function emitPin() {
     const cur = state.pin || null;
@@ -405,69 +556,170 @@
     lastPin = cur;
     window.dispatchEvent(new CustomEvent("ring:pin", { detail: { id: cur } }));
   }
-
   function applyActive() {
     emitPin();
     const id = state.hover || state.pin;
     host.classList.toggle("has-active", !!id);
-    host.querySelectorAll(".ln-glow").forEach((n) => n.remove());
-    host.querySelectorAll(".ln").forEach((g) => {
-      const on = !!id && g.dataset.p === id;
-      g.classList.toggle("on", on);
-      // The soft glow is only ever visible on the active line, so it is made on demand
-      // instead of shipping a third stroked path for every line in the ring.
-      if (on && !g.querySelector(".ln-glow")) {
-        const vis = g.querySelector(".ln-vis");
-        if (vis) {
-          const gl = document.createElementNS("http://www.w3.org/2000/svg", "path");
-          gl.setAttribute("class", "ln-glow");
-          gl.setAttribute("d", vis.getAttribute("d"));
-          g.insertBefore(gl, g.querySelector(".ln-case"));
-        }
-      }
-    });
+    host.querySelectorAll(".ln").forEach((g) => g.classList.toggle("on", !!id && g.dataset.p === id));
     if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => b.classList.toggle("on", !!id && b.dataset.p === id));
     renderDetail();
+    paintLines();
   }
 
-  // Taps come faster than frames. Record the choice at once, but rebuild the wheel at most once
-  // per frame (and keep the URL update off the tap path), so a burst of taps cannot pile up
-  // full SVG rebuilds and repaints on a phone.
-  let frame = 0, urlTimer = 0;
+  let frame = 0;
   function scheduleRender() {
     if (frame) return;
     frame = requestAnimationFrame(() => { frame = 0; render(); setTimeout(verify, 250); });
   }
   const MU = () => window.MAP_URL || null;
   function permalink(id) { const U = MU(); return U ? U.permalink(id) : "#" + id; }
-  // The address bar follows the wheel: a pinned pattern shows its permalink, otherwise the book
-  // shows as ?ring=. replaceState only; nothing reloads.
-  function writeUrl() {
+
+  function writeUrl(push) {
+    if (navLock) return;
     try {
       const U = MU();
-      if (state.pin && U) { history.replaceState(null, "", U.permalink(state.pin)); return; }
-      const atRoot = !U || location.pathname === U.root;
-      const sp = new URLSearchParams(atRoot ? location.search : "");
-      sp.delete("pattern");
-      sp.set("ring", BOOKS[state.sel].key || BOOKS[state.sel].abbr);
-      history.replaceState(null, "", (U ? U.root : location.pathname) + "?" + sp.toString() + (atRoot ? location.hash : ""));
+      let next;
+      if (state.pin && U) next = U.permalink(state.pin);
+      else {
+        const atRoot = !U || location.pathname === U.root;
+        const sp = new URLSearchParams(atRoot ? location.search : "");
+        sp.delete("pattern");
+        sp.set("ring", BOOKS[state.sel].key || BOOKS[state.sel].abbr);
+        next = (U ? U.root : location.pathname) + "?" + sp.toString() + (atRoot ? location.hash : "");
+      }
+      if (next === lastUrl) return;
+      history[push ? "pushState" : "replaceState"]({ ring: state.sel, pin: state.pin || null }, "", next);
+      lastUrl = location.pathname + location.search + location.hash;
     } catch (e) { /* non-critical */ }
   }
-  function scheduleUrl() { clearTimeout(urlTimer); urlTimer = setTimeout(writeUrl, 250); }
-  function setPin(id) { state.pin = id; applyActive(); scheduleUrl(); }
+  function scheduleUrl(push) {
+    if (push) wantPush = true;
+    clearTimeout(urlTimer);
+    urlTimer = setTimeout(() => { const p = wantPush; wantPush = false; urlTimer = 0; writeUrl(p); }, 280);
+  }
+
+  function openPanel() {
+    const panel = document.getElementById("book-panel");
+    const layout = document.getElementById("ring-layout");
+    const back = document.getElementById("sheet-backdrop");
+    const was = state.panel;
+    state.panel = true;
+    if (panel) { panel.hidden = false; panel.classList.add("open"); }
+    if (layout) layout.classList.add("panel-open");
+    if (back) back.hidden = false;
+    const h = document.getElementById("book-panel-h");
+    if (h && BOOKS[state.sel]) h.textContent = BOOKS[state.sel].name;
+    if (!was && state.view !== "list") scheduleRender();
+    if (state.view !== "list" && window.matchMedia("(max-width: 999px)").matches) {
+      requestAnimationFrame(() => {
+        const sheet = window.innerHeight * 0.4;
+        const rect = host.getBoundingClientRect();
+        const limit = window.innerHeight - sheet - 12;
+        if (rect.bottom > limit) window.scrollBy(0, rect.bottom - limit);
+      });
+    }
+  }
+  function closePanel() {
+    const was = state.panel;
+    state.panel = false;
+    const panel = document.getElementById("book-panel");
+    const layout = document.getElementById("ring-layout");
+    const back = document.getElementById("sheet-backdrop");
+    if (panel) { panel.classList.remove("open"); panel.hidden = true; }
+    if (layout) layout.classList.remove("panel-open");
+    if (back) back.hidden = true;
+    if (was && state.view !== "list") scheduleRender();
+  }
+
+  function refresh() {
+    curLines = linesFor(state.sel);
+    if (state.view === "list") render();
+    else scheduleRender();
+  }
   function select(i, keepPin) {
     state.sel = ((i % N) + N) % N;
     if (!keepPin) { state.pin = null; state.hover = null; emitPin(); }
-    scheduleRender();
-    scheduleUrl();
+    openPanel();
+    refresh();
+    scheduleUrl(true);
+  }
+  function chooseBook(i) {
+    i = ((i % N) + N) % N;
+    if (i === state.sel) { state.panel ? closePanel() : openPanel(); return; }
+    select(i);
+  }
+
+  function applyLocation() {
+    const sp = new URLSearchParams(location.search);
+    const book = bookFromParam(sp.get("ring"));
+    const want = patternFromLocation();
+    let deep = false;
+    if (want) {
+      const edges = RING.edges.filter((e) => e.p === want);
+      const here = book !== null && edges.some((e) => e.a.b === book || e.z.b === book);
+      if (here) state.sel = book;
+      else if (edges.length) state.sel = edges[0].a.b;
+      else if (book !== null) state.sel = book;
+      state.pin = want;
+      deep = true;
+    } else if (book !== null) {
+      state.sel = book;
+      state.pin = null;
+      deep = true;
+    } else {
+      state.sel = 0;
+      state.pin = null;
+      state.hover = null;
+      closePanel();
+      return false;
+    }
+    if (deep) openPanel();
+    return deep;
+  }
+
+  function initialView() {
+    try {
+      const s = sessionStorage.getItem("ringView");
+      if (s === "list" || s === "wheel") { state.viewLocked = true; return s; }
+    } catch (e) {}
+    return window.matchMedia("(max-width: 720px)").matches ? "list" : "wheel";
+  }
+  function applyView(mode, persist) {
+    state.view = mode;
+    if (persist) {
+      state.viewLocked = true;
+      try { sessionStorage.setItem("ringView", mode); } catch (e) {}
+    }
+    const list = document.getElementById("book-list");
+    const stage = host.closest(".ring-stage");
+    const section = document.getElementById("book-ring");
+    if (section) section.dataset.view = mode;
+    if (stage) stage.hidden = mode === "list";
+    if (list) list.hidden = mode !== "list";
+    const wb = document.getElementById("view-wheel");
+    const lb = document.getElementById("view-list");
+    if (wb) wb.setAttribute("aria-pressed", String(mode === "wheel"));
+    if (lb) lb.setAttribute("aria-pressed", String(mode === "list"));
+    render();
   }
 
   function bind() {
-    if (els.sel) {
-      els.sel.addEventListener("change", () => select(parseInt(els.sel.value, 10)));
-    }
+    if (els.sel) els.sel.addEventListener("change", () => select(parseInt(els.sel.value, 10)));
     if (els.prev) els.prev.addEventListener("click", () => select(state.sel - 1));
     if (els.next) els.next.addEventListener("click", () => select(state.sel + 1));
+    const wheelBtn = document.getElementById("view-wheel");
+    const listBtn = document.getElementById("view-list");
+    if (wheelBtn) wheelBtn.addEventListener("click", () => applyView("wheel", true));
+    if (listBtn) listBtn.addEventListener("click", () => applyView("list", true));
+    document.querySelectorAll(".line-filters [data-str], .line-filters [data-kind]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const next = btn.getAttribute("aria-pressed") !== "true";
+        btn.setAttribute("aria-pressed", String(next));
+        if (btn.dataset.str) state.str[btn.dataset.str] = next;
+        if (btn.dataset.kind) state.kind[btn.dataset.kind] = next;
+        applyFilter();
+      });
+    });
     host.addEventListener("keydown", (e) => {
       if (e.key === "ArrowLeft") { e.preventDefault(); select(state.sel - 1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); select(state.sel + 1); }
@@ -480,22 +732,40 @@
       if (id !== state.hover) { state.hover = id; applyActive(); }
     });
     host.addEventListener("pointerleave", () => { if (state.hover) { state.hover = null; applyActive(); } });
-    host.addEventListener("click", () => { setTimeout(verify, 120); }, true);
+
+    let gesture = null, swiped = false;
+    host.addEventListener("pointerdown", (e) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      gesture = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    });
+    host.addEventListener("pointerup", (e) => {
+      if (!gesture || gesture.id !== e.pointerId) return;
+      const dx = e.clientX - gesture.x, dy = e.clientY - gesture.y;
+      gesture = null;
+      if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy) * 1.3) return;
+      swiped = true;
+      select(state.sel + (dx < 0 ? 1 : -1));
+    });
+    host.addEventListener("pointercancel", () => { gesture = null; });
+    host.addEventListener("click", (e) => {
+      if (swiped) { swiped = false; e.preventDefault(); e.stopPropagation(); return; }
+      setTimeout(verify, 120);
+      const g = e.target.closest && e.target.closest(".ln");
+      if (g) { setPin(state.pin === g.dataset.p ? null : g.dataset.p); openPanel(); return; }
+      const s = e.target.closest && e.target.closest(".slice-g");
+      if (s) { chooseBook(parseInt(s.dataset.b, 10)); return; }
+      if (e.target.closest && e.target.closest(".slice.sel")) { state.panel ? closePanel() : openPanel(); return; }
+      if (state.pin) setPin(null);
+    });
     if ("IntersectionObserver" in window) {
       new IntersectionObserver((entries) => { if (entries.some((en) => en.isIntersecting)) verify(); }).observe(host);
     }
-    host.addEventListener("click", (e) => {
-      const g = e.target.closest && e.target.closest(".ln");
-      if (g) { setPin(state.pin === g.dataset.p ? null : g.dataset.p); return; }
-      const s = e.target.closest && e.target.closest(".slice-g");
-      if (s) { select(parseInt(s.dataset.b, 10)); return; }
-      if (state.pin) setPin(null);
-    });
     if (els.list) {
       els.list.addEventListener("click", (e) => {
         const b = e.target.closest && e.target.closest(".ring-item");
         if (!b) return;
         setPin(state.pin === b.dataset.p ? null : b.dataset.p);
+        openPanel();
       });
       els.list.addEventListener("pointerover", (e) => {
         if (e.pointerType === "touch") return;
@@ -504,6 +774,24 @@
         if (id !== state.hover) { state.hover = id; applyActive(); }
       });
       els.list.addEventListener("pointerleave", () => { if (state.hover) { state.hover = null; applyActive(); } });
+    }
+    const bookList = document.getElementById("book-list");
+    if (bookList) {
+      bookList.addEventListener("click", (e) => {
+        const b = e.target.closest && e.target.closest(".book-row");
+        if (!b) return;
+        chooseBook(parseInt(b.dataset.b, 10));
+      });
+      bookList.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+        const row = e.target.closest && e.target.closest(".book-row");
+        if (!row) return;
+        e.preventDefault();
+        const i = parseInt(row.dataset.b, 10) + (e.key === "ArrowDown" ? 1 : -1);
+        select(((i % N) + N) % N);
+        const next = bookList.querySelector('.book-row[aria-current="true"]');
+        if (next) next.focus();
+      });
     }
     const bm = document.getElementById("ring-mode-match"), ba = document.getElementById("ring-mode-all");
     if (bm) bm.addEventListener("click", () => { state.mode = "match"; applyFilter(); });
@@ -515,46 +803,74 @@
         if (r) r.click();
       }
     });
-    // Show all on the map page: let go of the pinned line (the page has already cleaned the address).
+    const closeBtn = document.getElementById("book-panel-close");
+    const handle = document.getElementById("book-panel-handle");
+    const backdrop = document.getElementById("sheet-backdrop");
+    if (closeBtn) closeBtn.addEventListener("click", () => closePanel());
+    if (handle) handle.addEventListener("click", () => closePanel());
+    if (backdrop) backdrop.addEventListener("click", () => closePanel());
+    const panel = document.getElementById("book-panel");
+    let sheetG = null;
+    if (panel) {
+      panel.addEventListener("pointerdown", (e) => {
+        if (!window.matchMedia("(max-width: 999px)").matches) return;
+        sheetG = { y: e.clientY, id: e.pointerId, top: panel.scrollTop };
+      });
+      panel.addEventListener("pointerup", (e) => {
+        if (!sheetG || sheetG.id !== e.pointerId) return;
+        const dy = e.clientY - sheetG.y, top = sheetG.top;
+        sheetG = null;
+        if (top <= 0 && dy > 70) closePanel();
+      });
+      panel.addEventListener("pointercancel", () => { sheetG = null; });
+    }
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape" || !state.panel) return;
+      const t = e.target;
+      if (t && t.closest && t.closest("input, select, textarea")) return;
+      closePanel();
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }, true);
     window.addEventListener("map:reset", () => { state.pin = null; state.hover = null; applyActive(); });
     window.addEventListener("map:filter", (e) => { FILTER = e.detail; applyFilter(); setTimeout(verify, 120); });
-    // Coming back to the installed app (or a restored tab) is a good moment to make sure the
-    // wheel is really there and drawn at the current width.
+    window.addEventListener("details:ready", () => { renderDetail(); if (curLines.length) renderList(curLines); applyFilter(); });
+    window.addEventListener("popstate", () => {
+      navLock = true;
+      try { applyLocation(); refresh(); }
+      finally { navLock = false; lastUrl = location.pathname + location.search + location.hash; }
+    });
     const heal = () => {
       if (document.visibilityState === "hidden") return;
+      if (state.view === "list") return;
       if (host.clientWidth !== lastW) { lastW = host.clientWidth; render(); }
       else verify();
     };
     document.addEventListener("visibilitychange", heal);
     window.addEventListener("pageshow", heal);
-    let t, lastW = host.clientWidth;
+    let t, lastW = host.clientWidth, lastDpr = window.devicePixelRatio || 1;
     window.addEventListener("resize", () => {
       clearTimeout(t);
-      t = setTimeout(() => { if (host.clientWidth !== lastW) { lastW = host.clientWidth; render(); } }, 120);
+      t = setTimeout(() => {
+        const dpr = window.devicePixelRatio || 1;
+        if (state.view === "list") { renderBookList(); return; }
+        if (host.clientWidth !== lastW || dpr !== lastDpr) { lastW = host.clientWidth; lastDpr = dpr; render(); }
+      }, 120);
     });
+    const mq = window.matchMedia("(max-width: 720px)");
+    const onMq = () => { if (!state.viewLocked) applyView(mq.matches ? "list" : "wheel", false); };
+    if (mq.addEventListener) mq.addEventListener("change", onMq);
   }
 
+  function setPin(id) { state.pin = id; applyActive(); scheduleUrl(true); }
+
   function init() {
-    const sp = new URLSearchParams(location.search);
-    const fromUrl = bookFromParam(sp.get("ring"));
-    if (fromUrl !== null) state.sel = fromUrl;
-    // ?pattern=<id> (from a pattern page): open the wheel with that pattern pinned, on the book
-    // the pattern is joined to, and show its permalink in the address bar.
-    const U = MU();
-    const want = (U && U.initialPattern) || sp.get("pattern");
-    let deep = false;
-    if (want && PATTERNS[want]) {
-      const edges = RING.edges.filter((e) => e.p === want);
-      const here = fromUrl !== null && edges.find((e) => e.a.b === fromUrl || e.z.b === fromUrl);
-      if (here) state.sel = fromUrl;
-      else if (edges.length) state.sel = edges[0].a.b;
-      state.pin = want;
-      deep = true;
-    }
+    state.view = initialView();
     bind();
-    render();
+    const deep = applyLocation();
+    applyView(state.view, false);
     if (deep) {
-      writeUrl();
+      writeUrl(false);
       setTimeout(() => {
         const sec = host.closest("section") || host;
         sec.scrollIntoView({ behavior: "auto", block: "start" });
