@@ -178,6 +178,8 @@ def build_radial(data: dict) -> tuple[dict, list[str]]:
             seen.add(key)
             edges.append({
                 "p": p["id"], "c": p["confidence"],
+                # t = a type of Christ (no leadsToChrist note); l = another kind of line to him.
+                "k": "l" if p.get("leadsToChrist") else "t",
                 "a": {"b": a[0], "f": a[1], "t": a[2]},
                 "z": {"b": b[0], "f": b[1], "t": b[2]},
             })
