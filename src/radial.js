@@ -606,18 +606,11 @@
     state.panel = true;
     if (panel) { panel.hidden = false; panel.classList.add("open"); }
     if (layout) layout.classList.add("panel-open");
-    if (back) back.hidden = false;
+    // On phones and tablets the panel sits inline under the wheel, so no backdrop covers the wheel.
+    if (back) back.hidden = true;
     const h = document.getElementById("book-panel-h");
     if (h && BOOKS[state.sel]) h.textContent = BOOKS[state.sel].name;
     if (!was && state.view !== "list") scheduleRender();
-    if (state.view !== "list" && window.matchMedia("(max-width: 999px)").matches) {
-      requestAnimationFrame(() => {
-        const sheet = window.innerHeight * 0.4;
-        const rect = host.getBoundingClientRect();
-        const limit = window.innerHeight - sheet - 12;
-        if (rect.bottom > limit) window.scrollBy(0, rect.bottom - limit);
-      });
-    }
   }
   function closePanel() {
     const was = state.panel;
@@ -811,20 +804,6 @@
     if (handle) handle.addEventListener("click", () => closePanel());
     if (backdrop) backdrop.addEventListener("click", () => closePanel());
     const panel = document.getElementById("book-panel");
-    let sheetG = null;
-    if (panel) {
-      panel.addEventListener("pointerdown", (e) => {
-        if (!window.matchMedia("(max-width: 999px)").matches) return;
-        sheetG = { y: e.clientY, id: e.pointerId, top: panel.scrollTop };
-      });
-      panel.addEventListener("pointerup", (e) => {
-        if (!sheetG || sheetG.id !== e.pointerId) return;
-        const dy = e.clientY - sheetG.y, top = sheetG.top;
-        sheetG = null;
-        if (top <= 0 && dy > 70) closePanel();
-      });
-      panel.addEventListener("pointercancel", () => { sheetG = null; });
-    }
     document.addEventListener("keydown", (e) => {
       if (e.key !== "Escape" || !state.panel) return;
       const t = e.target;

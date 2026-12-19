@@ -750,32 +750,17 @@ section > h2, .section-h {
 .book-panel .ring-items { grid-template-columns: 1fr; }
 .sheet-handle { display: none; }
 @media (max-width: 999px) {
-  /* List view: keep the book list tappable. The patterns sit in the page flow, not over the rows. */
-  #book-ring[data-view="list"] .book-panel.open {
-    position: relative; left: auto; right: auto; bottom: auto; z-index: 1;
-    max-height: 42vh; overflow: auto; box-shadow: none; border-radius: 8px;
-  }
-  #book-ring[data-view="list"] .sheet-backdrop { display: none !important; }
-  #book-ring[data-view="list"] .ring-layout.panel-open { display: flex; flex-direction: column; }
-  #book-ring[data-view="list"] .ring-layout.panel-open .book-panel { order: -1; }
-  /* Wheel: keep the drawing visible above a short sheet. */
-  #book-ring[data-view="wheel"] .book-panel.open { max-height: min(40vh, 340px); }
+  /* Phones and tablets: the panel flows inline directly under the wheel (or the book list), never over it. */
+  .ring-layout.panel-open { display: flex; flex-direction: column; }
+  .ring-layout.panel-open .ring-main { min-width: 0; }
   .book-panel.open {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
-    max-height: min(72vh, 640px); overflow: auto;
-    border-radius: 16px 16px 0 0;
-    padding: 0.35rem 0.9rem calc(0.9rem + env(safe-area-inset-bottom));
-    box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.5);
+    position: static; width: 100%; max-height: none; overflow: visible;
+    margin: 0.9rem 0 0; box-shadow: none; border-radius: 8px;
   }
-  .book-panel.open .sheet-handle {
-    display: block; width: 100%; min-height: 28px; margin: 0 0 0.35rem; padding: 0.45rem 0;
-    border: 0; background: transparent; cursor: pointer;
-  }
-  .book-panel.open .sheet-handle::before {
-    content: ""; display: block; width: 2.75rem; height: 0.28rem; margin: 0 auto;
-    border-radius: 99px; background: var(--line-strong);
-  }
-  .sheet-backdrop[hidden] { display: none !important; }
+  /* List view: show the patterns above the book rows so they are immediately visible. */
+  #book-ring[data-view="list"] .ring-layout.panel-open .book-panel { order: -1; margin: 0 0 0.9rem; }
+  .book-panel .sheet-handle { display: none; }
+  .sheet-backdrop { display: none !important; }
 }
 @media (min-width: 1000px) {
   .book-panel { position: sticky; top: calc(var(--header-h) + 0.6rem); max-height: calc(100vh - var(--header-h) - 1.4rem); overflow: auto; }
