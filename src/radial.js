@@ -682,7 +682,8 @@
       const s = sessionStorage.getItem("ringView");
       if (s === "list" || s === "wheel") { state.viewLocked = true; return s; }
     } catch (e) {}
-    return window.matchMedia("(max-width: 720px)").matches ? "list" : "wheel";
+    // The wheel is the default view on every screen size; List is only shown when the visitor picks it.
+    return "wheel";
   }
   function applyView(mode, persist) {
     state.view = mode;
@@ -857,9 +858,6 @@
         if (host.clientWidth !== lastW || dpr !== lastDpr) { lastW = host.clientWidth; lastDpr = dpr; render(); }
       }, 120);
     });
-    const mq = window.matchMedia("(max-width: 720px)");
-    const onMq = () => { if (!state.viewLocked) applyView(mq.matches ? "list" : "wheel", false); };
-    if (mq.addEventListener) mq.addEventListener("change", onMq);
   }
 
   function setPin(id) { state.pin = id; applyActive(); scheduleUrl(true); }
