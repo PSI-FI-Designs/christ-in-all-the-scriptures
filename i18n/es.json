@@ -1155,7 +1155,7 @@
    "ntNote": "Aquí no se cita ningún versículo del Nuevo Testamento. La inferencia apunta hacia el sacrificio sustitutivo.",
    "confidenceNote": "Una inferencia sólida. El texto no afirma que muriera un animal.",
    "notes": [
-    "Inferencia sólida, no un hecho declarado por el texto, y todavía no unida a una cita específica del NT en este mapa.",
+    "Inferencia sólida, no un hecho declarado por el texto. Aunque ningún versículo del Nuevo Testamento cita Génesis 3:21, el principio que insinúa se declara en Hebreos 9:22, “sin derramamiento de sangre no se hace remisión,” y apunta hacia “el Cordero de Dios, que quita el pecado del mundo” (Juan 1:29).",
     "La primera ofrenda animal registrada viene poco después, cuando Abel trae de los primogénitos de sus ovejas y de su grosura (Génesis 4:4). Hebreos 9:22 expresa el principio que la ley detalla después: sin derramamiento de sangre no se hace remisión.",
     "Cubrir el pecado por provisión de Dios y no por esfuerzo humano es el hilo que va desde aquí hasta el Cordero de Dios que quita el pecado del mundo (Juan 1:29)."
    ],
@@ -2086,7 +2086,10 @@
    "otNote": "El clamor de Sodoma y Gomorra se aumenta; trastornó aquellas ciudades.",
    "ntNote": "A la tierra de los de Sodoma será más tolerable el castigo en el día del juicio que a ti.",
    "confidenceNote": "Jesús mismo hace la comparación.",
-   "notes": [],
+   "notes": [
+    "Jesús nombra a Sodoma dos veces en esta advertencia: dice que habría permanecido si en ella se hubieran hecho las maravillas hechas en Capernaum (Mateo 11:23), y que a Sodoma le será más tolerable en el día del juicio (Mateo 10:15; 11:24). La comparación es suya, y por eso la ficha es explícita.",
+    "La destrucción de Sodoma con azufre y fuego de parte de Jehová (Génesis 19:24) llegó a ser el modelo del juicio que la Escritura posterior recuerda (2 Pedro 2:6; Judas 7). Jesús la usa como medida: las ciudades que vieron sus obras y no se arrepintieron enfrentan un juicio más pesado que Sodoma. La advertencia conduce a su invitación en el versículo siguiente, “Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar” (Mateo 11:28)."
+   ],
    "quotes": [
     "“Si en los de Sodoma fueran hechas las maravillas que han sido hechas en ti, hubieran quedado hasta el día de hoy”.",
     "“Á la tierra de los de Sodoma será más tolerable el castigo en el día del juicio, que á ti”.",
@@ -2464,7 +2467,10 @@
    "otNote": "No temas, que yo soy contigo y te bendeciré; hemos visto que Jehová es contigo.",
    "ntNote": "Emmanuel, que quiere decir Dios con nosotros; yo estoy con vosotros todos los días, hasta el fin del mundo.",
    "confidenceNote": "Una lectura sólida del pacto: la promesa de la presencia de Dios se cumple en Emmanuel. El Nuevo Testamento no cita Génesis 26 en sí.",
-   "notes": [],
+   "notes": [
+    "Jehová repite la promesa a Isaac: “y seré contigo, y te bendeciré” (Génesis 26:3), y otra vez: “No temas, que yo soy contigo” (Génesis 26:24). Es la misma promesa de la presencia de Dios dada a Jacob en Bet-el, “he aquí, yo soy contigo” (Génesis 28:15), y la presencia del pacto que sigue hasta Emmanuel.",
+    "El Nuevo Testamento no cita Génesis 26, así que la ficha es una lectura fuerte del pacto más que un vínculo explícito. Mateo enmarca su Evangelio con la promesa: al principio, “llamarás su nombre Emmanuel, que declarado, es: Con nosotros Dios” (Mateo 1:23), y al final el Jesús resucitado dice: “he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo” (Mateo 28:20)."
+   ],
    "quotes": [
     "“No temas, que yo soy contigo”.",
     "“He aquí, yo estoy con vosotros todos los días, hasta el fin del mundo”.",
@@ -2588,6 +2594,7 @@
    "title": "Peniel: “Vi a Dios cara a cara”",
    "mapLabel": "Peniel",
    "summary": "Quedándose solo junto al Jaboc, Jacob lucha hasta el alba con un varón que le toca el muslo, lo bendice y le cambia el nombre a Israel: “has peleado con Dios y con los hombres, y has vencido.” Jacob llama al lugar Peniel: “Vi a Dios cara a cara, y fue librada mi alma.” Oseas dice que luchó con Dios, y que luchó con el ángel. El varón es el ángel, y el ángel es Dios. Muchos intérpretes reformados ven aquí al Hijo antes de su encarnación. Así puede un hombre ver a Dios cara a cara y vivir: el Dios invisible es dado a conocer en Aquel que lucha, hiere y bendice. Esta aparición apunta a Cristo; Jacob mismo es quien necesita la bendición, no un tipo de Cristo.",
+   "leadsToChrist": "Jacob mismo es quien necesitaba la bendición, no un tipo de Cristo; el pasaje señala a Cristo por medio de aquel con quien luchó, a quien Oseas llama a la vez Dios y el ángel (Oseas 12:3–4). Conduce a Cristo como aquel en quien el Dios invisible es dado a conocer: “A Dios nadie le vió jamás: el unigénito Hijo, que está en el seno del Padre, él le declaró” (Juan 1:18).",
    "otNote": "Un varón luchó con él hasta que rayaba el alba. No se dirá más tu nombre Jacob, sino Israel. Vi a Dios cara a cara, y fue librada mi alma. Oseas: luchó con Dios; luchó con el ángel, y prevaleció.",
    "ntNote": "A Dios nadie le vio jamás; el unigénito Hijo, que está en el seno del Padre, él le declaró.",
    "confidenceNote": "Oseas 12:4–5 identifica al varón como Dios y como el ángel. El Nuevo Testamento no cita Génesis 32, así que esta es una lectura reformada sólida, no una cita explícita. Algunos intérpretes leen al que lucha como un ángel creado.",
@@ -7550,7 +7557,7 @@
    "seed-of-woman": "54a80cf2b1",
    "satan-crushed": "df235d60c1",
    "garments-christ": "5407c03a7b",
-   "skins-sacrifice": "a10cc20010",
+   "skins-sacrifice": "0faa2ec294",
    "curse-bearing": "33a0f245eb",
    "thorns-sweat": "db8b5f062c",
    "cherubim-veil": "d37d2da845",
@@ -7606,7 +7613,7 @@
    "days-of-lot": "975b4c3746",
    "lot-rescued": "da9bb586b8",
    "lots-wife": "2f385dd061",
-   "more-bearable-sodom": "7b60031cbd",
+   "more-bearable-sodom": "c415e8890d",
    "moab-ammon-line": "cf9328dc60",
    "promised-mother-guarded": "4187dcf655",
    "born-by-promise": "585e5b8020",
@@ -7628,7 +7635,7 @@
    "older-serves-younger": "e5fb5ef076",
    "birthright-despised": "5892cc1e93",
    "oath-renewed-isaac": "d077759e4d",
-   "with-you": "c3de6043bd",
+   "with-you": "cd447a9850",
    "wells-room": "44ea8c8ccb",
    "isaac-blesses-jacob": "3c5477ecb3",
    "esau-seeks-blessing": "dbf52e8be5",
@@ -7636,7 +7643,7 @@
    "promise-renewed-jacob": "ce4dc05eea",
    "judah-born": "988a883235",
    "god-of-bethel": "1e644c5fc8",
-   "peniel-face-to-face": "85fe4c6510",
+   "peniel-face-to-face": "62f7a1b9a3",
    "jacobs-well": "2d49218198",
    "kings-from-jacob": "09d0f2a742",
    "rachel-bethlehem": "b8d6d85405",

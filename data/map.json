@@ -636,7 +636,7 @@
       "summary": "The text does not say an animal died, but skins imply it, which makes this the first hint that a life is given to cover sin. God himself acts here: he makes the garments and clothes them.",
       "otRefs": "Gen 3:21",
       "otNote": "The LORD God made garments of skin and clothed them.",
-      "ntRefs": "",
+      "ntRefs": "Heb 9:22; John 1:29",
       "ntNote": "No New Testament verse is cited here. The inference points toward substitutionary sacrifice.",
       "confidence": "strong",
       "confidenceNote": "A strong inference. The text does not state that an animal died.",
@@ -661,7 +661,7 @@
         }
       ],
       "notes": [
-        "Strong inference, not a stated fact of the text, and not yet joined to a specific NT citation on this map.",
+        "Strong inference, not a stated fact of the text. Though no New Testament verse cites Genesis 3:21, the principle it hints at is stated in Hebrews 9:22, “without the shedding of blood there is no forgiveness of sins,” and it points on to “the Lamb of God, who takes away the sin of the world” (John 1:29).",
         "The first recorded animal offering follows soon after, when Abel brings “of the firstborn of his flock and of their fat portions” (Genesis 4:4). Hebrews 9:22 states the principle the law later spells out: without the shedding of blood there is no forgiveness of sins.",
         "Covering sin by God’s provision rather than human effort is the thread that runs from here to the Lamb of God who takes away the sin of the world (John 1:29)."
       ]
@@ -905,7 +905,7 @@
       "confidence": "explicit",
       "confidenceNote": "Jude makes this link.",
       "threads": [
-        "death-undone"
+        "judgment-rescue"
       ],
       "era": "enoch-flood",
       "canon": "Genesis 5",
@@ -1198,7 +1198,7 @@
       "summary": "The waters cover the earth as in the beginning. Dry land comes up again, and Noah becomes a new Adam: be fruitful and multiply.",
       "otRefs": "Gen 1:2; Gen 7–8; 9:1",
       "otNote": "The waters, the dry land, and a new Adam.",
-      "ntRefs": "",
+      "ntRefs": "2 Pet 3:5–7, 13",
       "ntNote": "A strong typological reading of the flood as a new creation. No single NT citation is recorded here for this parallel itself.",
       "confidence": "strong",
       "confidenceNote": "A strong typological parallel, including Noah as a new Adam in Genesis 9:1.",
@@ -1383,7 +1383,7 @@
       "leadsToChrist": "Not a picture of Christ, but a step in the line that leads to him. Luke’s genealogy of Jesus runs through “the son of Arphaxad, the son of Shem, the son of Noah” (Luke 3:36).",
       "otRefs": "Gen 9:26",
       "otNote": "The blessing is tied to the God of Shem.",
-      "ntRefs": "",
+      "ntRefs": "Luke 3:36; Gal 3:16",
       "ntNote": "The line runs on toward Abraham and Christ. No NT citation is recorded here yet.",
       "confidence": "strong",
       "confidenceNote": "A strong reading of the narrowing seed line. No NT citation is recorded on this pattern yet.",
@@ -1493,7 +1493,8 @@
       "confidence": "strong",
       "confidenceNote": "A classic Reformed reading of Pentecost as the reversal of Babel. Acts 2 does not cite Genesis 11.",
       "threads": [
-        "covenant"
+        "judgment-rescue",
+        "word-light"
       ],
       "era": "babel-abram",
       "canon": "Genesis 11",
@@ -1528,7 +1529,8 @@
       "confidence": "strong",
       "confidenceNote": "The contrast between Genesis 11:4 and 12:2 is in the narrative itself. Philippians 2 is a strong thematic fulfillment, not a citation of Babel.",
       "threads": [
-        "covenant"
+        "judgment-rescue",
+        "promised-son"
       ],
       "era": "babel-abram",
       "canon": "Genesis 11",
@@ -1872,7 +1874,7 @@
       "confidenceNote": "Psalm 76:2 identifies Salem with Zion. Hebrews 12:22 names the heavenly Zion, but does not cite Genesis 14 for that identification.",
       "threads": [
         "priest-king",
-        "covenant"
+        "eden"
       ],
       "era": "babel-abram",
       "canon": "Genesis 14",
@@ -2595,8 +2597,7 @@
       "confidence": "explicit",
       "confidenceNote": "Jesus makes this link in Luke 17, and 2 Peter 2 and Jude 7 make Sodom an example.",
       "threads": [
-        "judgment-rescue",
-        "flood"
+        "judgment-rescue"
       ],
       "canon": "Genesis 19",
       "order": 207,
@@ -2729,7 +2730,10 @@
           "cite": "Matthew 10:15"
         }
       ],
-      "notes": [],
+      "notes": [
+        "Jesus names Sodom twice in this warning: he says it would have remained if the mighty works done in Capernaum had been done there (Matthew 11:23), and that it will be more bearable for Sodom on the day of judgment (Matthew 10:15; 11:24). The comparison is his own, which is why the card is explicit.",
+        "Sodom’s overthrow by sulfur and fire from the LORD (Genesis 19:24) became the pattern of judgment that later Scripture recalls (2 Peter 2:6; Jude 7). Jesus uses it as a measure: the towns that saw his works and did not repent face a heavier judgment than Sodom. The warning leads on to his invitation in the next verse, “Come to me, all who labor and are heavy laden, and I will give you rest” (Matthew 11:28)."
+      ],
       "era": "mamre-sodom"
     },
     {
@@ -2882,7 +2886,7 @@
       "confidence": "suggestive",
       "confidenceNote": "A fitting pattern, not stated by the New Testament. Genesis 21 is not cited in these passages.",
       "threads": [
-        "covenant"
+        "judgment-rescue"
       ],
       "era": "moriah-machpelah",
       "canon": "Genesis 21",
@@ -3536,7 +3540,10 @@
           "cite": "Matthew 1:23"
         }
       ],
-      "notes": []
+      "notes": [
+        "The LORD repeats the promise to Isaac: “I will be with you and will bless you” (Genesis 26:3), and again, “Fear not, for I am with you” (Genesis 26:24). It is the same promise of God’s presence given to Jacob at Bethel, “Behold, I am with you” (Genesis 28:15), and the covenant presence that runs on to Immanuel.",
+        "The New Testament does not cite Genesis 26, so the card is a strong covenant reading rather than an explicit link. Matthew frames his Gospel with the promise: at the beginning, “they shall call his name Immanuel” (which means, God with us) (Matthew 1:23), and at the end the risen Jesus says, “Behold, I am with you always, to the end of the age” (Matthew 28:20)."
+      ]
     },
     {
       "id": "wells-room",
@@ -3549,7 +3556,7 @@
       "confidence": "suggestive",
       "confidenceNote": "A fitting picture of living water, but the New Testament does not link Genesis 26 to Christ.",
       "threads": [
-        "covenant"
+        "eden"
       ],
       "era": "isaac-rebekah",
       "canon": "Genesis 26",
@@ -3755,8 +3762,7 @@
       "confidence": "strong",
       "confidenceNote": "A widely held Reformed reading, in line with the other Angel of the LORD appearances on this map. The New Testament does not identify the angel of God in Genesis 31 as Christ.",
       "threads": [
-        "christophany",
-        "covenant"
+        "christophany"
       ],
       "era": "jacob-peniel",
       "canon": "Genesis 31",
@@ -3783,6 +3789,7 @@
       "id": "peniel-face-to-face",
       "title": "Peniel: “I have seen God face to face”",
       "summary": "Left alone at the Jabbok, Jacob wrestles until daybreak with a man who touches his hip, blesses him, and renames him Israel: “you have striven with God and with men, and have prevailed.” Jacob names the place Peniel: “For I have seen God face to face, and yet my life has been delivered.” Hosea says he strove with God, and that he strove with the angel. The man is the angel, and the angel is God. Many Reformed interpreters see here the Son before His incarnation. That is how a man can see God face to face and live: the unseen God is made known in the One who wrestles, wounds, and blesses him. This appearance points to Christ; Jacob himself is the one who needs the blessing, not a type of Christ.",
+      "leadsToChrist": "Jacob himself is the one who needed the blessing, not a type of Christ; the passage points to Christ through the One he met, whom Hosea calls both God and the angel (Hosea 12:3–4). It leads to Christ as the One in whom the unseen God is made known: “No one has ever seen God; God the only Son, who is at the Father’s side, he has made him known” (John 1:18).",
       "otRefs": "Gen 32:24–32; Hos 12:3–4",
       "otNote": "A man wrestled with him until the breaking of the day. Your name shall no longer be called Jacob, but Israel. I have seen God face to face, and yet my life has been delivered. Hosea: he strove with God; he strove with the angel and prevailed.",
       "ntRefs": "John 1:18",
@@ -3826,7 +3833,7 @@
       "confidence": "explicit",
       "confidenceNote": "John 4:5–6 names the field Jacob had given to Joseph and Jacob’s well. Jesus’ claim to give living water is spoken at that well.",
       "threads": [
-        "covenant"
+        "eden"
       ],
       "era": "jacob-shechem",
       "canon": "Genesis 33",
@@ -4245,7 +4252,7 @@
       "confidence": "explicit",
       "confidenceNote": "Acts 7:9–10 names this presence and rescue directly. Stephen is telling Joseph’s history; he does not call Joseph a type of Christ.",
       "threads": [
-        "covenant"
+        "rejected-servant"
       ],
       "era": "joseph-egypt",
       "canon": "Genesis 39",
@@ -4705,7 +4712,7 @@
       "confidence": "suggestive",
       "confidenceNote": "The hook is the pair of titles, Shepherd and Stone, both used of Christ in 1 Peter. The New Testament stone passages cite Psalm 118 and Isaiah 28, not Genesis 49:24, and the ESV footnote offers another way to read the clause. Some interpreters read the titles as names of the Messiah; labeled Suggestive.",
       "threads": [
-        "christophany"
+        "promised-son"
       ],
       "era": "goshen-blessings",
       "canon": "Genesis 49",
@@ -5027,7 +5034,8 @@
       "confidence": "explicit",
       "confidenceNote": "Hebrews 3:1–6 compares Jesus with Moses directly, and Peter and Stephen apply Moses’ word about “a prophet like me” to Jesus (Acts 3:22; 7:37). The comparison is explicit; Exodus 3–4 is where Moses is first sent.",
       "threads": [
-        "covenant"
+        "rejected-servant",
+        "promised-son"
       ],
       "era": "exodus-moses-bush",
       "canon": "Exodus 3–4",
@@ -5098,7 +5106,7 @@
       "confidence": "suggestive",
       "confidenceNote": "The hook is the shared wording: signs given “that they may believe” (Exod 4:5) and “so that you may believe” (John 20:31). John does not cite Exodus 4, and signs that confirm a messenger run all through Scripture, so this is Suggestive.",
       "threads": [
-        "covenant"
+        "word-light"
       ],
       "era": "exodus-moses-bush",
       "canon": "Exodus 4",
@@ -5209,7 +5217,8 @@
       "confidence": "strong",
       "confidenceNote": "Moses’ promise of a prophet like him (Deuteronomy 18:15) is applied to Jesus by Peter and Stephen (Acts 3:22; 7:37), which is explicit. But neither cites Exodus 7:1, and no New Testament author calls Aaron’s role beside Moses a picture of Christ. The prophet office is a well-established Reformed reading (LBCF 8.10), so Strong.",
       "threads": [
-        "covenant"
+        "word-light",
+        "priest-king"
       ],
       "era": "exodus-redemption",
       "canon": "Exodus 7; Deuteronomy 18",
@@ -5362,7 +5371,8 @@
       "confidence": "explicit",
       "confidenceNote": "Paul introduces Exodus 9:16 with “For the Scripture says to Pharaoh” (Romans 9:17; the ESV says “Cited from Ex. 9:16”). It is an explicit citation, used for God’s sovereign freedom in mercy and hardening, not a type of Christ.",
       "threads": [
-        "justification"
+        "justification",
+        "judgment-rescue"
       ],
       "era": "exodus-plagues",
       "canon": "Exodus 9",
@@ -5705,8 +5715,7 @@
       "confidence": "explicit",
       "confidenceNote": "John names the song himself: “the song of Moses, the servant of God, and the song of the Lamb” (Revelation 15:3), and the ESV cross-references it to Exodus 15:1. It is a passage-to-passage link: Revelation does not quote the whole of Exodus 15, and the words it sings are drawn from several places in the Old Testament.",
       "threads": [
-        "judgment-rescue",
-        "covenant"
+        "judgment-rescue"
       ],
       "era": "exodus-sea",
       "canon": "Exodus 15",
@@ -5843,7 +5852,7 @@
       "confidence": "explicit",
       "confidenceNote": "Jesus himself sets the manna beside himself: “it was not Moses who gave you the bread from heaven, but my Father gives you the true bread from heaven… I am the bread of life” (John 6:32, 35). The ESV cross-references Exodus 16:4 to John 6:31–32 and to 1 Corinthians 10:3, where Paul calls the manna “spiritual food.”",
       "threads": [
-        "covenant"
+        "eden"
       ],
       "era": "exodus-manna-rock",
       "canon": "Exodus 16",
@@ -5883,7 +5892,7 @@
       "confidence": "explicit",
       "confidenceNote": "Paul quotes it: “As it is written, ‘Whoever gathered much had nothing left over, and whoever gathered little had no lack’” (2 Corinthians 8:15), and the ESV marks Exodus 16:18 as cited there. It is an explicit citation about fair sharing, not a claim that the manna is a type of Christ at this point; that is mapped at “The true bread from heaven.”",
       "threads": [
-        "covenant"
+        "justification"
       ],
       "era": "exodus-manna-rock",
       "canon": "Exodus 16",
@@ -5917,7 +5926,7 @@
       "confidence": "suggestive",
       "confidenceNote": "The hooks are the bread, the daily portion and the testing, and many readers hear the manna behind the prayer. No New Testament author says so, the ESV cross-references Matthew 6:11 to Proverbs 30:8 rather than to Exodus 16, and the meaning of “daily” in the prayer is debated. It is Suggestive and drawn dashed.",
       "threads": [
-        "covenant"
+        "eden"
       ],
       "era": "exodus-manna-rock",
       "canon": "Exodus 16",
@@ -5951,7 +5960,7 @@
       "confidence": "strong",
       "confidenceNote": "Christ himself promises “hidden manna” (Revelation 2:17), and John 6 has already made him the true bread from heaven (the ESV gives John 6:48–50 as a cross-reference), while Hebrews 9:4 records the urn in the ark. No New Testament author says outright that the jar pictures Christ, so this is a Strong Reformed reading and not an explicit citation.",
       "threads": [
-        "covenant"
+        "eden"
       ],
       "era": "exodus-manna-rock",
       "canon": "Exodus 16",
@@ -5984,7 +5993,8 @@
       "confidence": "explicit",
       "confidenceNote": "Paul says it: “the Rock was Christ” (1 Corinthians 10:4), and the ESV cross-references Exodus 17:6 to 1 Corinthians 10:4. In verse 9 he warns against putting “Christ” to the test, as Israel did at Massah and Meribah (Exodus 17:2, 7).",
       "threads": [
-        "covenant"
+        "sacrifice",
+        "christophany"
       ],
       "era": "exodus-manna-rock",
       "canon": "Exodus 17",
@@ -6019,7 +6029,7 @@
       "confidence": "suggestive",
       "confidenceNote": "The hook is the shared picture of thirst and drinking water that God provides. John does not name Exodus 17, and the ESV cross-references John 7:38 to Isaiah 12:3 and Ezekiel 47:1 and John 7:37 to Isaiah 55:1 rather than to this passage, so this is Suggestive and drawn dashed. The firm link between the rock and Christ is mapped at “The Rock was Christ.”",
       "threads": [
-        "covenant"
+        "eden"
       ],
       "era": "exodus-manna-rock",
       "canon": "Exodus 17",
@@ -6273,7 +6283,7 @@
       "confidence": "suggestive",
       "confidenceNote": "The hook is the name and the promise “I will come to you… there am I among them.” Matthew does not cite Exodus 20:24, and the ESV does not cross-reference the two, so it is Suggestive and drawn dashed. The setting is also different: Exodus speaks of the altar and its sacrifices, and Jesus speaks of a church gathered in discipline and prayer.",
       "threads": [
-        "covenant"
+        "eden"
       ],
       "era": "exodus-sinai",
       "canon": "Exodus 20",
@@ -6307,7 +6317,7 @@
       "confidence": "suggestive",
       "confidenceNote": "The hooks are the servant who chooses to stay, the ear (Psalm 40:6, “an open ear”) and the servant’s obedience (Philippians 2:7–8), and many Reformed readers see the picture. No New Testament author cites Exodus 21:5–6 of Christ, and Hebrews 10:5 quotes the Greek of Psalm 40 (“a body”), so this is Suggestive and drawn dashed.",
       "threads": [
-        "covenant"
+        "rejected-servant"
       ],
       "era": "exodus-sinai",
       "canon": "Exodus 21",
@@ -6346,7 +6356,7 @@
       "confidence": "explicit",
       "confidenceNote": "Jesus quotes it: “‘An eye for an eye and a tooth for a tooth’” (Matthew 5:38), and the ESV marks Exodus 21:24 as cited there. It is an explicit citation, and Jesus is not setting aside the judge’s limit on punishment but teaching his disciples how to answer personal wrongs. It is not a claim that the law is a type of Christ.",
       "threads": [
-        "covenant"
+        "rejected-servant"
       ],
       "era": "exodus-sinai",
       "canon": "Exodus 21",
@@ -6380,7 +6390,7 @@
       "confidence": "suggestive",
       "confidenceNote": "The hook is the same sum, thirty shekels or pieces of silver, as the price of a slave in the law and of the Lord in the betrayal (the ESV lists Exodus 21:32 beside Matthew 26:15). Matthew does not cite Exodus 21:32, and the prophecy he points to is Zechariah 11:12–13, so this is Suggestive and drawn dashed.",
       "threads": [
-        "sacrifice"
+        "rejected-servant"
       ],
       "era": "exodus-sinai",
       "canon": "Exodus 21",
@@ -7977,7 +7987,7 @@
       "confidence": "suggestive",
       "confidenceNote": "The pillar of cloud and fire is already traced at “Baptized into Moses in the cloud and in the sea” (Exod 13–14), where Paul himself makes the link. The new point here is the cloud resting on the finished tabernacle and leading Israel at every stage. No New Testament text quotes Exodus 40:36–38. The links to Jesus the light of the world and to the Lamb who shelters and guides rest on shared images, so this is Suggestive and drawn dashed.",
       "threads": [
-        "christophany",
+        "eden",
         "word-light"
       ],
       "era": "exodus-finished-glory",
@@ -8677,7 +8687,8 @@
       "confidence": "explicit",
       "confidenceNote": "Peter quotes Leviticus word for word (“since it is written”), so the link is Explicit. It connects a passage to a passage: the holiness God commanded the people he brought out of Egypt is the holiness he calls the church to, now grounded in the blood of Christ. It is not a type of Christ.",
       "threads": [
-        "sacrifice"
+        "sacrifice",
+        "covenant"
       ],
       "era": "leviticus-clean-unclean",
       "canon": "Leviticus 11",
@@ -8715,7 +8726,7 @@
       "confidence": "explicit",
       "confidenceNote": "Paul calls questions of food and drink a shadow whose substance belongs to Christ, and Mark says Jesus declared all foods clean, so the link is Explicit. The 1689 Confession teaches that the ceremonial laws given to Israel prefigured Christ and were appointed only until the time of reformation, and that Christ has abrogated and taken them away (LBCF 19.3). The call to holiness itself remains (see “Be holy, for I am holy”).",
       "threads": [
-        "sabbath"
+        "covenant"
       ],
       "era": "leviticus-clean-unclean",
       "canon": "Leviticus 11",
@@ -8791,7 +8802,8 @@
       "confidence": "explicit",
       "confidenceNote": "Jesus himself sends the cleansed to the priest to offer “what Moses commanded,” which is the law of Leviticus 14, so the link is Explicit. It connects a passage to a passage and is not a type of Christ.",
       "threads": [
-        "death-undone"
+        "death-undone",
+        "priest-king"
       ],
       "era": "leviticus-clean-unclean",
       "canon": "Leviticus 14",
