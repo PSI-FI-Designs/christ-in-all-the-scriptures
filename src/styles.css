@@ -718,7 +718,7 @@ section > h2, .section-h {
 .ring-frame svg { display: block; width: 100%; height: auto; }
 .ring-frame canvas.ring-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .ring-kind-legend i.l-type { border-top-style: solid; border-color: var(--cream-soft); }
-.ring-kind-legend i.l-leads { border-top-style: dotted; border-color: var(--cream-soft); }
+.ring-kind-legend i.l-leads { border-top-style: dashed; border-color: var(--cream-soft); }
 .book-list { display: flex; flex-direction: column; gap: 0.85rem; margin: 0.4rem 0 0.8rem; min-width: 0; }
 .book-sec-h { margin: 0 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .book-sec.sec-law { --sec: var(--g-law); }
@@ -768,3 +768,40 @@ section > h2, .section-h {
 }
 body:has(.book-panel.open) .back-top { visibility: hidden; }
 .ring-item .k { grid-area: k; color: var(--faint); font-size: 0.78rem; letter-spacing: 0.04em; }
+
+/* Sticky header offset: on phones and tablets the header wraps onto two rows, so anchor jumps
+   (About, Catalog) must clear its full height. */
+@media (min-width: 641px) and (max-width: 999px) { :root { --header-h: 6rem; } }
+@media (max-width: 640px) { :root { --header-h: 6.75rem; } }
+
+/* View row + filters. The "Ring shows" row lives inside .view-line so phones can fold it away. */
+.filters-toggle { display: none; }
+.view-line > .ring-scope-mode { flex: 1 0 100%; order: -1; margin: 0 0 0.3rem; }
+.view-line > .ring-chip { flex: 1 0 100%; }
+
+/* Phones and tablets: one neat row (Wheel | List + Filters); the filters fold into a drawer. */
+@media (max-width: 999px) {
+  .ring-meta { margin-bottom: 0.55rem; }
+  .view-line { align-items: center; gap: 0.45rem 0.6rem; margin-bottom: 0.6rem; }
+  .view-line .view-pick .scope-l { display: none; }
+  .filters-toggle {
+    display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px; padding: 0.35rem 0.95rem;
+    border-radius: 999px; border: 1px solid var(--line-strong); background: var(--bg-elev); color: var(--cream);
+    font: inherit; font-size: 0.95rem; font-weight: 500; cursor: pointer;
+  }
+  .filters-toggle[aria-expanded="true"] { background: var(--bg-soft); border-color: var(--gold); }
+  .filters-toggle .ft-dot { display: none; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--gold); }
+  .filters-toggle.has-active .ft-dot { display: inline-block; }
+  #book-ring:not(.filters-open) .view-line > .ring-scope-mode,
+  #book-ring:not(.filters-open) .view-line > .line-filters,
+  #book-ring:not(.filters-open) .view-line > .ring-chip { display: none; }
+  #book-ring.filters-open .view-line {
+    padding: 0.55rem 0.5rem 0.2rem; border: 1px solid var(--line); border-radius: 10px; background: rgba(21, 16, 31, 0.45);
+  }
+  .view-line > .ring-scope-mode { order: 0; margin: 0.2rem 0 0; }
+  .view-line .line-filters { flex-direction: column; align-items: center; gap: 0.45rem; width: 100%; }
+  .view-line .lf-row { justify-content: center; gap: 0.3rem 0.35rem; }
+  .view-line .lf-row .scope-l { flex: 1 0 100%; text-align: center; }
+  .view-line .line-filters button { min-height: 40px; padding: 0.3rem 0.7rem; font-size: 0.88rem; }
+  .view-line > .ring-chip { margin: 0.1rem auto 0.4rem; font-size: 0.86rem; }
+}

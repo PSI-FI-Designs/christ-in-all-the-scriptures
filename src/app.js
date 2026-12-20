@@ -1257,7 +1257,17 @@
 
     const back = $("#back-top");
     if (back) {
-      const onScroll = () => { back.hidden = window.scrollY < 600; };
+      // Phones and tablets: keep the floating arrow from covering the wheel, its controls,
+      // or the List-view book rows while the Typewheel section is on screen.
+      const ringSec = document.getElementById("book-ring");
+      const onScroll = () => {
+        let overRing = false;
+        if (ringSec && window.matchMedia("(max-width: 999px)").matches) {
+          const r = ringSec.getBoundingClientRect();
+          overRing = r.top < window.innerHeight && r.bottom > window.innerHeight * 0.5;
+        }
+        back.hidden = window.scrollY < 600 || overRing;
+      };
       window.addEventListener("scroll", onScroll, { passive: true });
       onScroll();
       back.addEventListener("click", () => window.scrollTo({ top: 0, behavior: reducedMotion() ? "auto" : "smooth" }));

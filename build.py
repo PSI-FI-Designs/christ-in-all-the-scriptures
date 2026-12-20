@@ -627,22 +627,23 @@ data: dict, about: dict, ctx: dict) -> str:
         <button type="button" class="btn" id="ring-next" aria-label="{u["ring_next"]}">→</button>
       </div>
       <p class="ring-meta" id="ring-meta" aria-live="polite"></p>
-      <div class="ring-scope">
-        <span class="scope-l" id="ring-scope-l">{u["ring_scope"]}</span>
-        <div class="seg" role="group" aria-labelledby="ring-scope-l">
-          <button type="button" id="ring-mode-match" aria-pressed="true">{u["ring_mode_match"]}</button>
-          <button type="button" id="ring-mode-all" aria-pressed="false">{u["ring_mode_all"]}</button>
-        </div>
-      </div>
       <div class="view-line">
-        <div class="ring-scope">
+        <div class="ring-scope view-pick">
           <span class="scope-l" id="view-l">{u["view_label"]}</span>
           <div class="seg" role="group" aria-labelledby="view-l">
             <button type="button" id="view-wheel" aria-pressed="true">{u["view_wheel"]}</button>
             <button type="button" id="view-list" aria-pressed="false">{u["view_list"]}</button>
           </div>
         </div>
-        <div class="line-filters">
+        <button type="button" class="filters-toggle" id="ring-filters-toggle" aria-expanded="false" aria-controls="ring-scope ring-line-filters ring-chip"><span class="ft-label">{u["filters_toggle"]}</span><span class="ft-dot" aria-hidden="true"></span></button>
+        <div class="ring-scope ring-scope-mode" id="ring-scope">
+          <span class="scope-l" id="ring-scope-l">{u["ring_scope"]}</span>
+          <div class="seg" role="group" aria-labelledby="ring-scope-l">
+            <button type="button" id="ring-mode-match" aria-pressed="true">{u["ring_mode_match"]}</button>
+            <button type="button" id="ring-mode-all" aria-pressed="false">{u["ring_mode_all"]}</button>
+          </div>
+        </div>
+        <div class="line-filters" id="ring-line-filters">
           <div class="lf-row" role="group" aria-labelledby="lf-strength">
             <span class="scope-l" id="lf-strength">{u["filter_strength"]}</span>
             <button type="button" data-str="explicit" aria-pressed="true">{esc(conf["explicit"]["label"])}</button>
@@ -655,8 +656,8 @@ data: dict, about: dict, ctx: dict) -> str:
             <button type="button" data-kind="l" aria-pressed="true">{u["kind_leads"]}</button>
           </div>
         </div>
+        <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
       </div>
-      <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
       <div class="ring-layout" id="ring-layout">
         <div class="ring-main">
           <div class="ring-stage">

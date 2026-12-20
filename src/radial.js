@@ -300,10 +300,13 @@
     if (!ctx) return;
     ctx.setTransform(dpr * (cssW / vb), 0, 0, dpr * (cssH / vb), 0, 0);
     ctx.clearRect(0, 0, vb, vb);
-    ctx.lineCap = "round";
+    // Hairline strokes with flat caps: crisp on every screen, no dark outline, no beaded dots.
+    ctx.lineCap = "butt";
     ctx.lineJoin = "round";
     const nodes = Array.from(host.querySelectorAll(".ln"));
     const active = state.hover || state.pin;
+    // Dense books (Exodus) carry many lines, so unselected lines are lighter there.
+    const dense = nodes.length >= 40;
     const strokeOne = (g, on) => {
       const d = g.dataset.d;
       if (!d || typeof Path2D === "undefined") return;
@@ -311,30 +314,20 @@
       const kind = g.dataset.kind || "t";
       const path = new Path2D(d);
       const dim = !!active && !on;
-      ctx.globalAlpha = dim ? 0.1 : 0.9;
-      ctx.setLineDash([]);
-      ctx.lineWidth = on ? 5.2 : 2.6;
-      ctx.strokeStyle = "rgba(8,6,14,0.82)";
-      ctx.stroke(path);
-      let w = c === "explicit" ? 2.25 : c === "strong" ? 1.6 : 1.15;
-      if (on) w += 1.2;
+      let w = c === "explicit" ? 1.2 : c === "strong" ? 1.1 : 1.0;
+      if (on) w = c === "suggestive" ? 1.8 : 2.0;
       ctx.lineWidth = w;
       ctx.strokeStyle = COL[c] || "#fff6e6";
-      if (kind === "l") ctx.setLineDash(c === "suggestive" ? [1, 3.4] : [0.5, 2.6]);
+      // Type of Christ: solid (suggestive: long dash). Leads to Christ: fine, even dash.
+      if (kind === "l") ctx.setLineDash(c === "suggestive" ? [3.5, 3] : [4.5, 3.2]);
       else if (c === "suggestive") ctx.setLineDash([6, 3.6]);
       else ctx.setLineDash([]);
+      ctx.globalAlpha = dim ? 0.12 : on ? 1 : dense ? 0.62 : 0.8;
       ctx.stroke(path);
-      if (on) {
-        ctx.globalAlpha = 0.34;
-        ctx.setLineDash([]);
-        ctx.lineWidth = w + 4.5;
-        ctx.strokeStyle = COL[c];
-        ctx.stroke(path);
-      }
-      ctx.globalAlpha = dim ? 0.16 : 1;
       ctx.setLineDash([]);
+      ctx.globalAlpha = dim ? 0.16 : on ? 1 : 0.9;
       ctx.fillStyle = COL[c] || "#fff6e6";
-      const r = on ? 3.2 : 2;
+      const r = on ? 2.6 : 1.5;
       ctx.beginPath(); ctx.arc(+g.dataset.x1, +g.dataset.y1, r, 0, Math.PI * 2); ctx.fill();
       ctx.beginPath(); ctx.arc(+g.dataset.x2, +g.dataset.y2, r, 0, Math.PI * 2); ctx.fill();
       ctx.globalAlpha = 1;
@@ -411,6 +404,7 @@
     renderMeta(BOOKS[state.sel], curLines);
     renderBookList();
     renderChip();
+    updateFilterBadge();
     renderNoMatch();
     const bm = document.getElementById("ring-mode-match"), ba = document.getElementById("ring-mode-all");
     if (bm) bm.setAttribute("aria-pressed", String(state.mode === "match"));
@@ -457,6 +451,15 @@
     const txt = fmt(label, { what: FILTER.parts.join(" · ") }) + " · " + plural(FILTER.ids.length, UI.count_one, UI.count_other).replace(/^\s+/, "");
     chip.classList.add("on");
     chip.innerHTML = `<span class="chip-t">${esc(txt)}</span><button type="button" class="chip-x" id="ring-chip-clear">${esc(UI.ring_clear)} <span aria-hidden="true">×</span></button>`;
+  }
+
+  // Phones: the Filters button shows a small dot when any filter differs from the default.
+  function updateFilterBadge() {
+    const btn = document.getElementById("ring-filters-toggle");
+    if (!btn) return;
+    const lineOff = Object.values(state.str).some((v) => !v) || Object.values(state.kind).some((v) => !v);
+    const active = lineOff || state.mode !== "match" || !!(FILTER && FILTER.active);
+    btn.classList.toggle("has-active", active);
   }
 
   function patternIds(lines) {
@@ -678,6 +681,29 @@
     // The wheel is the default view on every screen size; List is only shown when the visitor picks it.
     return "wheel";
   }
+  function setFiltersOpen(open) {
+    const section = document.getElementById("book-ring");
+    const btn = document.getElementById("ring-filters-toggle");
+    if (section) section.classList.toggle("filters-open", open);
+    if (btn) btn.setAttribute("aria-expanded", String(open));
+  }
+
+  // List view on phones and tablets: the book panel sits above the book rows, so bring it
+  // into view under the sticky header when a book row is tapped.
+  function revealListPanel() {
+    if (state.view !== "list" || !state.panel) return;
+    if (!window.matchMedia("(max-width: 999px)").matches) return;
+    const panel = document.getElementById("book-panel");
+    if (!panel || panel.hidden) return;
+    requestAnimationFrame(() => {
+      const header = document.querySelector(".site-header");
+      const hh = header ? header.getBoundingClientRect().height : 0;
+      const top = panel.getBoundingClientRect().top + window.scrollY - hh - 10;
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: Math.max(0, top), behavior: reduce ? "auto" : "smooth" });
+    });
+  }
+
   function applyView(mode, persist) {
     state.view = mode;
     if (persist) {
@@ -705,6 +731,11 @@
     const listBtn = document.getElementById("view-list");
     if (wheelBtn) wheelBtn.addEventListener("click", () => applyView("wheel", true));
     if (listBtn) listBtn.addEventListener("click", () => applyView("list", true));
+    const ftBtn = document.getElementById("ring-filters-toggle");
+    if (ftBtn) ftBtn.addEventListener("click", () => {
+      const section = document.getElementById("book-ring");
+      setFiltersOpen(!(section && section.classList.contains("filters-open")));
+    });
     document.querySelectorAll(".line-filters [data-str], .line-filters [data-kind]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const next = btn.getAttribute("aria-pressed") !== "true";
@@ -774,7 +805,10 @@
       bookList.addEventListener("click", (e) => {
         const b = e.target.closest && e.target.closest(".book-row");
         if (!b) return;
-        chooseBook(parseInt(b.dataset.b, 10));
+        const wasPanel = state.panel;
+        const idx = parseInt(b.dataset.b, 10);
+        chooseBook(idx);
+        if (wasPanel || state.panel) revealListPanel();
       });
       bookList.addEventListener("keydown", (e) => {
         if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
