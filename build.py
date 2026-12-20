@@ -670,10 +670,6 @@ data: dict, about: dict, ctx: dict) -> str:
             <span><i class="line l-st"></i>{esc(conf["strong"]["label"])}</span>
             <span><i class="line l-su"></i>{esc(conf["suggestive"]["label"])}</span>
           </p>
-          <p class="legend ring-legend ring-kind-legend">
-            <span><i class="line l-type"></i>{u["kind_type"]}</span>
-            <span><i class="line l-leads"></i>{u["kind_leads"]}</span>
-          </p>
         </div>
         <button type="button" class="sheet-backdrop" id="sheet-backdrop" hidden aria-label="{u["sheet_close"]}"></button>
         <aside id="book-panel" class="book-panel" hidden aria-labelledby="book-panel-h">

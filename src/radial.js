@@ -290,7 +290,8 @@
     const frame = host.querySelector(".ring-frame");
     const canvas = host.querySelector("canvas.ring-lines");
     if (!frame || !canvas) return;
-    const dpr = Math.max(1, Math.min(window.devicePixelRatio || 1, 3));
+    // At least 2x backing resolution (up to 3x) so hairlines stay crisp on phones and in screenshots.
+    const dpr = Math.min(Math.max(window.devicePixelRatio || 1, 2), 3);
     const cssW = frame.clientWidth || viewSize;
     const cssH = frame.clientHeight || cssW;
     const vb = parseFloat(frame.dataset.size) || viewSize || cssW;
@@ -311,23 +312,22 @@
       const d = g.dataset.d;
       if (!d || typeof Path2D === "undefined") return;
       const c = g.dataset.c || "strong";
-      const kind = g.dataset.kind || "t";
       const path = new Path2D(d);
       const dim = !!active && !on;
-      let w = c === "explicit" ? 1.2 : c === "strong" ? 1.1 : 1.0;
-      if (on) w = c === "suggestive" ? 1.8 : 2.0;
+      let w = c === "explicit" ? 1.0 : c === "strong" ? 0.95 : 0.9;
+      if (on) w = c === "suggestive" ? 1.8 : 1.9;
       ctx.lineWidth = w;
       ctx.strokeStyle = COL[c] || "#fff6e6";
-      // Type of Christ: solid (suggestive: long dash). Leads to Christ: fine, even dash.
-      if (kind === "l") ctx.setLineDash(c === "suggestive" ? [3.5, 3] : [4.5, 3.2]);
-      else if (c === "suggestive") ctx.setLineDash([6, 3.6]);
+      // Strength alone sets the line style: Explicit and Strong are solid (Type of Christ
+      // and Leads to Christ alike); only Suggestive is drawn with a clean fine dash.
+      if (c === "suggestive") ctx.setLineDash([4, 3.5]);
       else ctx.setLineDash([]);
-      ctx.globalAlpha = dim ? 0.12 : on ? 1 : dense ? 0.62 : 0.8;
+      ctx.globalAlpha = dim ? 0.14 : on ? 1 : dense ? 0.72 : 0.86;
       ctx.stroke(path);
       ctx.setLineDash([]);
       ctx.globalAlpha = dim ? 0.16 : on ? 1 : 0.9;
       ctx.fillStyle = COL[c] || "#fff6e6";
-      const r = on ? 2.6 : 1.5;
+      const r = on ? 2.4 : 1.3;
       ctx.beginPath(); ctx.arc(+g.dataset.x1, +g.dataset.y1, r, 0, Math.PI * 2); ctx.fill();
       ctx.beginPath(); ctx.arc(+g.dataset.x2, +g.dataset.y2, r, 0, Math.PI * 2); ctx.fill();
       ctx.globalAlpha = 1;
