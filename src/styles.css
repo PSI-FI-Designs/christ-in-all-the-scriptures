@@ -803,3 +803,21 @@ body:has(.book-panel.open) .back-top { visibility: hidden; }
   .view-line .line-filters button { min-height: 40px; padding: 0.3rem 0.7rem; font-size: 0.88rem; }
   .view-line > .ring-chip { margin: 0.1rem auto 0.4rem; font-size: 0.86rem; }
 }
+
+/* Inline Scripture links: the reference itself opens the passage (ESV, Reina-Valera, 1933). */
+.ref-link { color: inherit; text-decoration: underline; text-decoration-style: dotted; text-decoration-color: rgba(232, 200, 128, 0.55); text-decoration-thickness: 1px; text-underline-offset: 0.2em; border-radius: 2px; padding: 0.3em 0; margin: -0.3em 0; -webkit-tap-highlight-color: rgba(255, 184, 28, 0.18); }
+.ref-link:hover, .ref-link:focus-visible { color: var(--gold-text); text-decoration-style: solid; text-decoration-color: var(--gold-text); }
+.ref-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.ref-ext { font-size: 0.72em; opacity: 0.7; margin-left: 0.12em; text-decoration: none; display: inline-block; }
+.ref-link:hover .ref-ext, .ref-link:focus-visible .ref-ext { opacity: 1; }
+.era-open { display: block; width: 100%; margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.era-card:focus-within { outline: 2px solid var(--gold); outline-offset: 2px; }
+.era-open:focus-visible { outline: none; }
+.era-meta .ref-link { color: var(--muted); }
+.book-band-meta { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.9rem; }
+.book-band-read { white-space: nowrap; }
+.ring-item { cursor: pointer; }
+.ring-pick { grid-column: 1 / -1; grid-row: 1 / 3; display: grid; grid-template-columns: auto 1fr; grid-template-areas: "sw t" "sw k"; gap: 0 0.65rem; align-content: start; margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.ring-pick:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
+.ring-item .r .ref-link { color: var(--muted); }
+.ring-card .refs .ref-link { color: inherit; }

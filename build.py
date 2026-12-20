@@ -360,6 +360,14 @@ def scripture_ref(canon_en: str) -> str | None:
     return "; ".join(out)
 
 
+def scripture_book_aliases() -> list[list[str]]:
+    """[alias, English book name] pairs, longest alias first, for the inline Scripture links."""
+    from radial import _ALIASES
+    pairs = [(a, name) for name, *_ in RING_BOOKS for a in [name, *_ALIASES.get(name, [])]]
+    pairs.sort(key=lambda x: len(x[0]), reverse=True)
+    return [[a, n] for a, n in pairs]
+
+
 def scripture_link_html(canon_en: str, shown: str, code: str, ui: dict) -> str:
     ref = scripture_ref(canon_en)
     if not ref or "see_scripture" not in ui:
@@ -820,6 +828,19 @@ def write_client_payload(loc: dict, radial: dict, ctx: dict, code: str) -> None:
     boot["labels"] = {k: ui_html[k] for k in LABEL_KEYS if k in ui_html}
     boot["lang"] = code
     boot["booksEn"] = [b[0] for b in RING_BOOKS]
+    # Inline Scripture links: the same destinations as the catalog's "See in Scripture" links
+    # (English ESV.org, Spanish BibleGateway RVA, Danish BibleGateway DN1933). Links are built
+    # from the English references, which both sites read in every language.
+    _en_refs = {p["id"]: p for p in load_map()["patterns"]}
+    for row in slim:
+        src = _en_refs.get(row["id"], {})
+        row["refEn"] = [src.get(f) or "" for f in ("otRefs", "ntRefs", "otShort", "ntShort")]
+    _aria = ui_html.get("see_scripture_aria", "{label}: {chapter}")
+    boot["scripture"] = {
+        "href": SCRIPTURE_LINKS[code][0],
+        "aria": _aria.replace("{label}: ", "").replace("{label}", ""),
+        "books": scripture_book_aliases(),
+    }
     boot["detailUrl"] = f"generated/detail-{code}.json"
     raw = json.dumps(boot, ensure_ascii=False, separators=(",", ":"))
     raw = raw.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")

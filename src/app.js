@@ -22,6 +22,89 @@
     },
   };
 
+  // Inline Scripture links. A reference shown on the page (in the reader's language) becomes a
+  // quiet link to the same passage on ESV.org (English) or BibleGateway (Spanish RVA, Danish
+  // DN1933), the destinations the catalog's "See in Scripture" links already use. Links are
+  // built from each pattern's English references (refEn in the boot data), split on ";" in step
+  // with the displayed text, so localized book names never reach the Bible sites.
+  const SCRIPTURE = MAP.scripture || null;
+  const REF_BOOKS = SCRIPTURE ? SCRIPTURE.books.map(([a, n]) => [a.toLowerCase(), n]) : [];
+  const REF_NUMS = /^\d+(?::\d+)?(?:\s*[-\u2013]\s*\d+(?::\d+)?)?(?:\s*,\s*\d+(?::\d+)?(?:\s*[-\u2013]\s*\d+)?)*(?=$|[\s(])/;
+  const REF_CONT = /^\d+(?::\d+)?(?:\s*[-\u2013]\s*\d+(?::\d+)?)?(?:\s*,\s*\d+(?::\d+)?(?:\s*[-\u2013]\s*\d+)?)*$/;
+
+  function refBook(seg) {
+    const low = seg.toLowerCase();
+    for (const [alias, name] of REF_BOOKS) {
+      if (low.startsWith(alias) && !/[a-z]/.test(low.charAt(alias.length))) return { name: name, len: alias.length };
+    }
+    return null;
+  }
+
+  function scriptureHref(ref) {
+    const enc = encodeURIComponent(ref).replace(/%20/g, "+");
+    return SCRIPTURE.href.replace("{ref}", enc);
+  }
+
+  function refLink(shown, ref) {
+    const aria = fmt(SCRIPTURE.aria || "{chapter}", { chapter: shown.trim() });
+    return '<a class="ref-link" href="' + escapeXml(scriptureHref(ref)) + '" target="_blank" rel="noopener noreferrer"' +
+      (aria ? ' aria-label="' + escapeXml(aria) + '"' : "") + ">" + escapeXml(shown) +
+      '<span class="ref-ext" aria-hidden="true">\u2197</span></a>';
+  }
+
+  // HTML for a displayed reference string with each passage linked. en is the same
+  // reference in English. Text that is not a reference (notes, "Inference") stays plain.
+  function scriptureHtml(shown, en) {
+    shown = String(shown == null ? "" : shown);
+    if (!SCRIPTURE || !shown) return escapeXml(shown);
+    en = String(en == null ? shown : en);
+    const ds = shown.split(";"), es = en.split(";");
+    if (ds.length !== es.length) return escapeXml(shown);
+    let book = null;
+    return ds.map((d, i) => {
+      const e = es[i];
+      const et = e.trim();
+      if (!et) return escapeXml(d);
+      let ref = null, cut = 0;
+      const b = refBook(et);
+      if (b) {
+        const rest = et.slice(b.len);
+        const m = REF_NUMS.exec(rest.trim());
+        const gap = rest.length - rest.trim().length;
+        if (m) { book = b.name; ref = b.name + " " + m[0]; cut = b.len + gap + m[0].length; }
+        else if (!rest.trim()) { book = b.name; ref = b.name; cut = et.length; }
+      } else if (book && REF_CONT.test(et)) {
+        ref = book + " " + et; cut = et.length;
+      }
+      if (!ref) return escapeXml(d);
+      ref = ref.replace(/\s*[\u2013-]\s*/g, "-").replace(/\s*,\s*/g, ", ");
+      // Same passage in the displayed text: keep its leading spaces, link the reference
+      // itself, and leave any trailing note outside the link.
+      const dl = (d.match(/^\s*/) || [""])[0];
+      const body = d.slice(dl.length);
+      // The displayed text may name the book differently ("1 Mos", "Hechos"), so find the end
+      // of the reference in the displayed text itself: right after its last chapter/verse numbers.
+      let end;
+      if (/\d/.test(et)) {
+        const runs = body.match(/\d+(?::\d+)?(?:\s*[\u2013-]\s*\d+(?::\d+)?)?(?:\s*,\s*\d+(?::\d+)?(?:\s*[\u2013-]\s*\d+(?::\d+)?)?)*/g);
+        const last = runs ? runs[runs.length - 1] : null;
+        end = last ? body.lastIndexOf(last) + last.length : body.replace(/\s+$/, "").length;
+      } else {
+        end = body.replace(/\s+$/, "").length;
+      }
+      const tail = body.slice(end);
+      if (tail && !/^[\s(]/.test(tail)) return escapeXml(d);
+      return escapeXml(dl) + refLink(body.slice(0, end), ref) + escapeXml(body.slice(end));
+    }).join(";");
+  }
+  window.SCRIPTURE_LINKS = { html: scriptureHtml, ready: !!SCRIPTURE };
+
+  // A tap on a Scripture link opens Scripture only; it never also triggers the card or row.
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("a.ref-link");
+    if (a) e.stopPropagation();
+  }, true);
+
   const CONF_CLASS = {
     explicit: "explicit",
     strong: "strong",
@@ -561,6 +644,25 @@
     return bookAbbr(n.book) + " " + (a === b ? a : a + "\u2013" + b);
   }
 
+  // The era's chapter range as a Scripture link (e.g. "Gen 1-3"), using the node's book and the
+  // chapters the card shows.
+  function eraRangeHtml(n, range) {
+    if (!SCRIPTURE || n.book == null || !MAP.booksEn || !MAP.booksEn[n.book]) return escapeXml(range);
+    const m = /(\d+)(?:\s*[\u2013-]\s*(\d+))?\s*$/.exec(range);
+    if (!m) return escapeXml(range);
+    const ref = MAP.booksEn[n.book] + " " + m[1] + (m[2] && m[2] !== m[1] ? "-" + m[2] : "");
+    return refLink(range, ref);
+  }
+
+  function bookRangeHtml(b) {
+    const bk = BOOKS[b];
+    if (!SCRIPTURE || !bk || !MAP.booksEn || !MAP.booksEn[b] || b < 0) return "";
+    const n = bk.ch || 1;
+    const shown = bookAbbr(b) + " " + (n === 1 ? "1" : "1\u2013" + n);
+    const ref = MAP.booksEn[b] + " " + (n === 1 ? "1" : "1-" + n);
+    return '<span class="book-band-read">' + refLink(shown, ref) + "</span>";
+  }
+
   function confCounts(ps) {
     const c = { explicit: 0, strong: 0, suggestive: 0 };
     ps.forEach((p) => { if (c[p.confidence] != null) c[p.confidence] += 1; });
@@ -614,11 +716,14 @@
     const badge = thread && inThread
       ? '<span class="era-badge">' + escapeXml(fmt(UI.tl_in_thread || "{n} in {thread}", { n: inThread, thread: threadLabel(thread) })) + "</span>"
       : "";
-    const meta = [range, countText(ps.length)].filter(Boolean).join(" \u00b7 ");
-    return '<button type="button" class="' + cls + '" data-era="' + escapeXml(n.id) + '">' +
-      '<span class="era-title">' + escapeXml(n.label) + "</span>" +
-      '<span class="era-meta">' + escapeXml(meta) + "</span>" +
-      confBar(ps) + badge + "</button>";
+    const rangeHtml = range ? eraRangeHtml(n, range) : "";
+    const meta = [rangeHtml, escapeXml(countText(ps.length))].filter(Boolean).join(" \u00b7 ");
+    // The card is a div holding a real button (the title) and, when there is one, a Scripture
+    // link, so no link sits inside a button. A tap anywhere on the card still opens the era.
+    return '<div class="' + cls + '" data-era="' + escapeXml(n.id) + '">' +
+      '<button type="button" class="era-open"><span class="era-title">' + escapeXml(n.label) + "</span></button>" +
+      '<span class="era-meta">' + meta + "</span>" +
+      confBar(ps) + badge + "</div>";
   }
 
   function renderTimeline(wrap) {
@@ -642,7 +747,7 @@
       const meta = countText(ps.length) + (thread ? " \u00b7 " + fmt(UI.tl_in_thread || "{n} in {thread}", { n: hit, thread: threadLabel(thread) }) : "");
       return '<section class="book-band' + (thread && !hit ? " is-dim" : "") + '" id="' + bookSlug(bd.book) + '" aria-labelledby="' + bookSlug(bd.book) + '-h">' +
         '<header class="book-band-h"><h3 id="' + bookSlug(bd.book) + '-h">' + escapeXml(bookName(bd.book) || UI.overview || "") + "</h3>" +
-        '<span class="book-band-meta">' + escapeXml(meta) + "</span></header>" +
+        '<span class="book-band-meta">' + escapeXml(meta) + bookRangeHtml(bd.book) + "</span></header>" +
         '<div class="snake">' + bd.nodes.map((n) => eraCard(n, thread)).join("") + "</div></section>";
     }).join("");
     wrap.innerHTML = '<div class="timeline' + (thread ? " has-highway" : "") + '">' + jump + chips +

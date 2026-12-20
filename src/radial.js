@@ -488,6 +488,19 @@
     host.dataset.empty = lines.length ? "0" : "1";
   }
 
+  // Inline Scripture links, from the helper in app.js (loaded first).
+  const SL = window.SCRIPTURE_LINKS && window.SCRIPTURE_LINKS.ready ? window.SCRIPTURE_LINKS : null;
+  function refsHtml(p, field, idx) {
+    const shown = p[field] || "";
+    if (!SL) return esc(shown);
+    return SL.html(shown, p.refEn ? p.refEn[idx] : shown);
+  }
+  function refHtml(p) {
+    const ot = refsHtml(p, "otShort", 2);
+    if (!p.ntShort) return ot;
+    return ot + ' <span aria-hidden="true">→</span> ' + refsHtml(p, "ntShort", 3);
+  }
+
   function renderList(lines) {
     if (!els.list) return;
     const seen = patternIds(lines).sort((a, b) => mid(a.self) - mid(b.self) || (PATTERNS[a.p].order - PATTERNS[b.p].order));
@@ -498,10 +511,12 @@
     els.list.innerHTML = `<details class="ring-all" open><summary>${esc(fmt(plural(seen.length, UI.all_one, UI.all_other), { book: BOOKS[state.sel].name }))}</summary>` +
       '<ul class="ring-items">' + seen.map((l) => {
       const p = PATTERNS[l.p];
-      const ref = p.ntShort ? `${p.otShort} → ${p.ntShort}` : p.otShort;
+      const ref = refHtml(p);
       const kindLabel = l.kind === "l" ? (UI.kind_leads || "") : (UI.kind_type || "");
-      return `<li><button type="button" class="ring-item" data-p="${esc(p.id)}"><i class="sw ${p.confidence}"></i>` +
-        `<span class="t">${esc(p.title)}</span><span class="k">${esc(kindLabel)}</span><span class="r">${esc(ref)}</span></button></li>`;
+      // The row is an li holding a button (swatch, title, kind) and the reference line, so the
+      // Scripture links in it are not nested inside a button. Tapping the row still selects it.
+      return `<li class="ring-item" data-p="${esc(p.id)}"><button type="button" class="ring-pick" data-p="${esc(p.id)}"><i class="sw ${p.confidence}"></i>` +
+        `<span class="t">${esc(p.title)}</span><span class="k">${esc(kindLabel)}</span></button><span class="r">${ref}</span></li>`;
     }).join("") + "</ul></details>";
   }
 
@@ -546,7 +561,7 @@
       `<div class="ring-card"><div class="ring-card-h"><strong>${esc(p.title)}</strong>` +
       `<span class="badge badge-${esc(p.confidence)}">${esc(CONF[p.confidence].label)}</span></div>` +
       (kindLabel ? `<p class="refs">${esc(kindLabel)}</p>` : "") +
-      `<p class="refs">${esc(p.otRefs)} <span aria-hidden="true">→</span> ${esc(nt)}</p>` +
+      `<p class="refs">${refsHtml(p, "otRefs", 0)} <span aria-hidden="true">→</span> ${p.ntRefs ? refsHtml(p, "ntRefs", 1) : esc(nt)}</p>` +
       (summary ? `<p>${esc(summary)}</p>` : "") +
       `<a class="ring-more" href="#${esc(p.id)}">${esc(UI.read_catalog)}</a>` +
       `<a class="ring-share" data-pl="${esc(p.id)}" href="${esc(permalink(p.id))}">${esc(UI.share_pattern || "Share this pattern")}</a></div>`;
@@ -789,6 +804,7 @@
       els.list.addEventListener("click", (e) => {
         const b = e.target.closest && e.target.closest(".ring-item");
         if (!b) return;
+        if (e.target.closest("a")) return;
         setPin(state.pin === b.dataset.p ? null : b.dataset.p);
         openPanel();
       });
