@@ -15,6 +15,7 @@ __pycache__/
 venv/
 
 # Tooling / local caches
+node_modules/
 .cache/
 .chrome-profile/
 .chrome-profile-*/

@@ -319,8 +319,18 @@ section > h2, .section-h {
 .about-quote { margin: 0.5rem 0 0; padding: 0.45rem 0 0.3rem 1.1rem; border-left: 3px solid var(--gold); color: var(--cream); font-style: italic; font-weight: 400; font-size: 1.25rem; }
 .about-quote p { margin: 0; color: inherit; font-size: inherit; }
 
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
 /* ========== Book ring ========== */
-.ring-controls { display: flex; align-items: center; justify-content: center; gap: 0.6rem; margin: 0 0 0.5rem; }
+.tw-bar { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; margin: 0 0 0.35rem; }
+.tw-primary { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.55rem 1rem; }
+.tw-filters { display: flex; flex-direction: column; align-items: center; gap: 0.45rem; width: 100%; }
+#book-ring .filters { margin: 0; justify-content: center; }
+#book-ring .view-pick .seg { margin: 0; }
+.ring-controls { display: flex; align-items: center; justify-content: center; gap: 0.6rem; margin: 0; }
 .ring-controls .btn { min-width: 2.75rem; min-height: 2.75rem; padding: 0; font-size: 1.25rem; line-height: 1; }
 .ring-controls select {
   flex: 1 1 8rem; min-width: 0; max-width: 16rem; min-height: 2.75rem; font-family: var(--font-display); font-weight: 600; font-size: 1.1rem;
@@ -469,6 +479,14 @@ section > h2, .section-h {
 .ring-card .refs { margin: 0.2rem 0 0.5rem; color: var(--gold-text); font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; }
 .ring-card p { margin: 0 0 0.5rem; color: var(--cream-soft); font-size: 1.05rem; }
 .ring-more { font-size: 0.98rem; font-weight: 500; }
+.ring-study h3 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 1.28rem; line-height: 1.25; color: var(--cream); }
+.ring-study-h { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.7rem; margin: 0 0 0.55rem; }
+.book-panel .ring-study .summary { margin: 0 0 0.75rem; color: var(--cream-soft); font-size: 1.02rem; line-height: 1.55; }
+.book-panel .props { grid-template-columns: 1fr; gap: 0.15rem 0; margin-bottom: 0.8rem; }
+.book-panel .prop-label { padding-top: 0.55rem; }
+.book-panel .prop-val { font-size: 0.98rem; line-height: 1.45; }
+.book-panel .quote { font-size: 1.05rem; margin: 0.7rem 0; }
+.book-panel .leads { margin-bottom: 0.8rem; }
 .ring-all { margin-top: 0.8rem; }
 .ring-all > summary { cursor: pointer; color: var(--gold-text); font-size: 0.74rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; padding: 0.8rem 0.2rem; min-height: 2.75rem; }
 .ring-items { list-style: none; margin: 0.4rem 0 0; padding: 0; display: grid; gap: 0.1rem 1.2rem; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
@@ -761,7 +779,19 @@ section > h2, .section-h {
   .sheet-backdrop { display: none !important; }
 }
 @media (min-width: 1000px) {
+  .tw-filters { order: -1; }
   .book-panel { position: sticky; top: calc(var(--header-h) + 0.6rem); max-height: calc(100vh - var(--header-h) - 1.4rem); overflow: auto; }
+  .book-panel.open {
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .book-panel .book-panel-bar { flex: none; }
+  .book-panel .ring-detail { flex: 1 1 auto; min-height: 0; overflow: auto; margin-top: 0.55rem; }
+  .book-panel #ring-list {
+    flex: 0 1 40%; min-height: 8.5rem; overflow: auto;
+    border-top: 1px solid var(--line); margin-top: 0.35rem; padding-top: 0.15rem;
+  }
+  .book-panel:not(:has(.ring-study)) #ring-list { flex: 1 1 auto; border-top: 0; margin-top: 0; }
+  .book-panel:not(:has(.ring-study)) .ring-detail { flex: 0 0 auto; }
   .sheet-backdrop { display: none !important; }
 }
 body:has(.book-panel.open) .back-top { visibility: hidden; }
@@ -772,16 +802,14 @@ body:has(.book-panel.open) .back-top { visibility: hidden; }
 @media (min-width: 641px) and (max-width: 999px) { :root { --header-h: 6rem; } }
 @media (max-width: 640px) { :root { --header-h: 6.75rem; } }
 
-/* View row + filters. The "Ring shows" row lives inside .view-line so phones can fold it away. */
+/* Phones and tablets: book + Wheel/List stay put; search, strength, and type fold into one drawer. */
 .filters-toggle { display: none; }
-.view-line > .ring-scope-mode { flex: 1 0 100%; order: -1; margin: 0 0 0.3rem; }
-.view-line > .ring-chip { flex: 1 0 100%; }
-
-/* Phones and tablets: one neat row (Wheel | List + Filters); the filters fold into a drawer. */
 @media (max-width: 999px) {
-  .ring-meta { margin-bottom: 0.55rem; }
-  .view-line { align-items: center; gap: 0.45rem 0.6rem; margin-bottom: 0.6rem; }
-  .view-line .view-pick .scope-l { display: none; }
+  .tw-bar { align-items: stretch; }
+  .tw-primary { order: -1; }
+  .ring-meta { order: 0; margin-bottom: 0.35rem; }
+  .tw-filters { order: 1; }
+  .tw-primary .view-pick .scope-l { display: none; }
   .filters-toggle {
     display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px; padding: 0.35rem 0.95rem;
     border-radius: 999px; border: 1px solid var(--line-strong); background: var(--bg-elev); color: var(--cream);
@@ -790,18 +818,14 @@ body:has(.book-panel.open) .back-top { visibility: hidden; }
   .filters-toggle[aria-expanded="true"] { background: var(--bg-soft); border-color: var(--gold); }
   .filters-toggle .ft-dot { display: none; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--gold); }
   .filters-toggle.has-active .ft-dot { display: inline-block; }
-  #book-ring:not(.filters-open) .view-line > .ring-scope-mode,
-  #book-ring:not(.filters-open) .view-line > .line-filters,
-  #book-ring:not(.filters-open) .view-line > .ring-chip { display: none; }
-  #book-ring.filters-open .view-line {
-    padding: 0.55rem 0.5rem 0.2rem; border: 1px solid var(--line); border-radius: 10px; background: rgba(21, 16, 31, 0.45);
+  #book-ring:not(.filters-open) .tw-filters { display: none; }
+  #book-ring.filters-open .tw-filters {
+    padding: 0.7rem 0.55rem 0.45rem; border: 1px solid var(--line); border-radius: 10px; background: rgba(21, 16, 31, 0.45);
   }
-  .view-line > .ring-scope-mode { order: 0; margin: 0.2rem 0 0; }
-  .view-line .line-filters { flex-direction: column; align-items: center; gap: 0.45rem; width: 100%; }
-  .view-line .lf-row { justify-content: center; gap: 0.3rem 0.35rem; }
-  .view-line .lf-row .scope-l { flex: 1 0 100%; text-align: center; }
-  .view-line .line-filters button { min-height: 40px; padding: 0.3rem 0.7rem; font-size: 0.88rem; }
-  .view-line > .ring-chip { margin: 0.1rem auto 0.4rem; font-size: 0.86rem; }
+  .tw-filters .line-filters { flex-direction: column; align-items: center; gap: 0.45rem; width: 100%; }
+  .tw-filters .lf-row { justify-content: center; }
+  .tw-filters .lf-row .scope-l { flex: 1 0 100%; text-align: center; }
+  #book-ring .filters { margin-bottom: 0.35rem; }
 }
 
 /* Inline Scripture links: the reference itself opens the passage (ESV, Reina-Valera, 1933). */

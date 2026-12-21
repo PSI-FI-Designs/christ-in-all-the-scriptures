@@ -170,6 +170,14 @@ def render_page(p: dict, data: dict, ui: dict, code: str, badge, emblem, nbrs: l
         <span class="brand-text"><strong>{esc(data["title"])}</strong>
         <span>{esc(data["subtitle"])}</span></span>
       </a>
+      <nav class="nav" aria-label="{u["nav_aria"]}">
+        <a href="{maproot}#about">{u["nav_about"]}</a>
+        <a href="{maproot}#book-ring">{u["nav_ring"]}</a>
+        <a href="{maproot}#how-to-read">{u["nav_how"]}</a>
+        <a href="{maproot}#theme-threads">{u["nav_threads"]}</a>
+        <a href="{maproot}#the-map">{u["nav_map"]}</a>
+        <a href="{maproot}#catalog">{u["nav_catalog"]}</a>
+      </nav>
       <div class="lang" role="group" aria-label="{u["lang_label"]}">
 {lang_links}
       </div>
@@ -182,7 +190,7 @@ def render_page(p: dict, data: dict, ui: dict, code: str, badge, emblem, nbrs: l
     <p class="pp-refs">{esc(refs)} {badge(p["confidence"], label)}</p>
     <p class="summary">{esc(p["summary"])}</p>
     {leads}
-    <p class="pp-open"><a class="btn" href="{maproot}?pattern={esc(pid)}">{u["pp_open_map"]}</a></p>
+    <p class="pp-open"><a class="btn" href="{maproot}?pattern={esc(pid)}#book-ring">{u["pp_open_map"]}</a></p>
     <div class="props">
       <div class="prop-label">{u["p_why"]}</div>
       <div class="prop-val">{esc(p["confidenceNote"])}</div>
