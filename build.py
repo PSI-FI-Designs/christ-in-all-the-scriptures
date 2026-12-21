@@ -395,9 +395,6 @@ data: dict, about: dict, ctx: dict) -> str:
     eras = data["eras"]
     threads = data["threads"]
     patterns = sorted(data["patterns"], key=lambda p: p["order"])
-    counts = {k: 0 for k in conf}
-    for p in patterns:
-        counts[p["confidence"]] += 1
     thread_counts = {t["id"]: 0 for t in threads}
     for p in patterns:
         for tid in p["threads"]:
@@ -597,75 +594,64 @@ data: dict, about: dict, ctx: dict) -> str:
 
     <section class="wrap" id="book-ring" aria-labelledby="ring-h">
       <h2 class="section-h" id="ring-h">{u["ring_h"]}</h2>
-      <div class="filters">
-        <div class="field grow">
-          <label for="q">{u["search"]}</label>
-          <input id="q" type="search" placeholder="{u["search_ph"]}" autocomplete="off">
-        </div>
-        <div class="field">
-          <label for="map-sel">{u["map_label"]}</label>
-          <select id="map-sel">
-              <option value="overview">{u["overview"]}</option>
-{era_opts}
-          </select>
-        </div>
-        <div class="field">
-          <label for="thread-sel">{u["thread_label"]}</label>
-          <select id="thread-sel">
-              <option value="all">{u["all_threads"]}</option>
-{thread_opts}
-          </select>
-        </div>
-        <div class="field">
-          <label for="conf-sel">{u["conf_label"]}</label>
-          <select id="conf-sel">
-              <option value="all">{u["all_labels"]}</option>
-              <option value="explicit">{esc(conf["explicit"]["label"])} ({counts["explicit"]})</option>
-              <option value="strong">{esc(conf["strong"]["label"])} ({counts["strong"]})</option>
-              <option value="suggestive">{esc(conf["suggestive"]["label"])} ({counts["suggestive"]})</option>
-          </select>
-        </div>
-        <button type="button" class="btn" id="reset-view">{u["reset"]}</button>
-      </div>
-      <div class="ring-controls">
-        <button type="button" class="btn" id="ring-prev" aria-label="{u["ring_prev"]}">←</button>
-        <select id="ring-sel" aria-label="{u["ring_choose"]}">
+      <div class="tw-bar">
+        <div class="tw-primary">
+          <div class="ring-controls">
+            <button type="button" class="btn" id="ring-prev" aria-label="{u["ring_prev"]}">←</button>
+            <select id="ring-sel" aria-label="{u["ring_choose"]}">
 {ring_opts}
-        </select>
-        <button type="button" class="btn" id="ring-next" aria-label="{u["ring_next"]}">→</button>
+            </select>
+            <button type="button" class="btn" id="ring-next" aria-label="{u["ring_next"]}">→</button>
+          </div>
+          <div class="ring-scope view-pick">
+            <span class="scope-l" id="view-l">{u["view_label"]}</span>
+            <div class="seg" role="group" aria-labelledby="view-l">
+              <button type="button" id="view-wheel" aria-pressed="true">{u["view_wheel"]}</button>
+              <button type="button" id="view-list" aria-pressed="false">{u["view_list"]}</button>
+            </div>
+          </div>
+          <button type="button" class="filters-toggle" id="ring-filters-toggle" aria-expanded="false" aria-controls="tw-filters"><span class="ft-label">{u["filters_toggle"]}</span><span class="ft-dot" aria-hidden="true"></span></button>
+        </div>
+        <p class="ring-meta" id="ring-meta" aria-live="polite"></p>
+        <div class="tw-filters" id="tw-filters">
+          <div class="filters">
+            <div class="field grow">
+              <label for="q">{u["search"]}</label>
+              <input id="q" type="search" placeholder="{u["search_ph"]}" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="map-sel">{u["map_label"]}</label>
+              <select id="map-sel">
+                  <option value="overview">{u["overview"]}</option>
+{era_opts}
+              </select>
+            </div>
+            <div class="field">
+              <label for="thread-sel">{u["thread_label"]}</label>
+              <select id="thread-sel">
+                  <option value="all">{u["all_threads"]}</option>
+{thread_opts}
+              </select>
+            </div>
+            <button type="button" class="btn" id="reset-view">{u["reset"]}</button>
+          </div>
+          <div class="line-filters" id="ring-line-filters">
+            <div class="lf-row" role="group" aria-labelledby="lf-strength">
+              <span class="scope-l" id="lf-strength">{u["filter_strength"]}</span>
+              <button type="button" data-str="explicit" aria-pressed="true">{esc(conf["explicit"]["label"])}</button>
+              <button type="button" data-str="strong" aria-pressed="true">{esc(conf["strong"]["label"])}</button>
+              <button type="button" data-str="suggestive" aria-pressed="true">{esc(conf["suggestive"]["label"])}</button>
+            </div>
+            <div class="lf-row" role="group" aria-labelledby="lf-kind">
+              <span class="scope-l" id="lf-kind">{u["filter_kind"]}</span>
+              <button type="button" data-kind="t" aria-pressed="true">{u["kind_type"]}</button>
+              <button type="button" data-kind="l" aria-pressed="true">{u["kind_leads"]}</button>
+            </div>
+          </div>
+          <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
+        </div>
       </div>
-      <p class="ring-meta" id="ring-meta" aria-live="polite"></p>
-      <div class="view-line">
-        <div class="ring-scope view-pick">
-          <span class="scope-l" id="view-l">{u["view_label"]}</span>
-          <div class="seg" role="group" aria-labelledby="view-l">
-            <button type="button" id="view-wheel" aria-pressed="true">{u["view_wheel"]}</button>
-            <button type="button" id="view-list" aria-pressed="false">{u["view_list"]}</button>
-          </div>
-        </div>
-        <button type="button" class="filters-toggle" id="ring-filters-toggle" aria-expanded="false" aria-controls="ring-scope ring-line-filters ring-chip"><span class="ft-label">{u["filters_toggle"]}</span><span class="ft-dot" aria-hidden="true"></span></button>
-        <div class="ring-scope ring-scope-mode" id="ring-scope">
-          <span class="scope-l" id="ring-scope-l">{u["ring_scope"]}</span>
-          <div class="seg" role="group" aria-labelledby="ring-scope-l">
-            <button type="button" id="ring-mode-match" aria-pressed="true">{u["ring_mode_match"]}</button>
-            <button type="button" id="ring-mode-all" aria-pressed="false">{u["ring_mode_all"]}</button>
-          </div>
-        </div>
-        <div class="line-filters" id="ring-line-filters">
-          <div class="lf-row" role="group" aria-labelledby="lf-strength">
-            <span class="scope-l" id="lf-strength">{u["filter_strength"]}</span>
-            <button type="button" data-str="explicit" aria-pressed="true">{esc(conf["explicit"]["label"])}</button>
-            <button type="button" data-str="strong" aria-pressed="true">{esc(conf["strong"]["label"])}</button>
-            <button type="button" data-str="suggestive" aria-pressed="true">{esc(conf["suggestive"]["label"])}</button>
-          </div>
-          <div class="lf-row" role="group" aria-labelledby="lf-kind">
-            <span class="scope-l" id="lf-kind">{u["filter_kind"]}</span>
-            <button type="button" data-kind="t" aria-pressed="true">{u["kind_type"]}</button>
-            <button type="button" data-kind="l" aria-pressed="true">{u["kind_leads"]}</button>
-          </div>
-        </div>
-        <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
-      </div>
+      <p class="visually-hidden" id="ring-status" aria-live="polite"></p>
       <div class="ring-layout" id="ring-layout">
         <div class="ring-main">
           <div class="ring-stage">
@@ -686,7 +672,7 @@ data: dict, about: dict, ctx: dict) -> str:
             <h3 id="book-panel-h"></h3>
             <button type="button" class="btn" id="book-panel-close">{u["panel_close"]}</button>
           </div>
-          <div class="ring-detail" id="ring-detail" aria-live="polite"></div>
+          <div class="ring-detail" id="ring-detail"></div>
           <div id="ring-list"></div>
         </aside>
       </div>

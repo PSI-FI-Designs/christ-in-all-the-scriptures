@@ -44,7 +44,7 @@
   };
 
   const state = {
-    sel: 0, pin: null, hover: null, mode: "match",
+    sel: 0, pin: null, hover: null,
     view: "wheel", viewLocked: false, panel: false,
     str: { explicit: true, strong: true, suggestive: true },
     kind: { t: true, l: true },
@@ -53,8 +53,6 @@
   let FILTER = window.MAP_FILTER || null;
   let curLines = [];
   let navLock = false;
-  let wantPush = false;
-  let urlTimer = 0;
   let lastUrl = location.pathname + location.search + location.hash;
   let viewSize = 320;
 
@@ -103,7 +101,7 @@
     return out;
   }
   function mid(r) { return (r.f + r.t) / 2; }
-  function mapActive() { return !!(FILTER && FILTER.active) && state.mode === "match"; }
+  function mapActive() { return !!(FILTER && FILTER.active); }
   function strengthOff() { return Object.keys(state.str).some((k) => !state.str[k]); }
   function kindOff() { return Object.keys(state.kind).some((k) => !state.kind[k]); }
   function lineHidden(l, ids) {
@@ -382,9 +380,11 @@
     curLines.forEach((l) => { if (!lineHidden(l, ids)) shown += 1; });
     host.classList.toggle("filtered", on || strengthOff() || kindOff());
     host.classList.toggle("few", shown > 0 && shown <= 8);
+    const pinBefore = state.pin;
     if (on && state.pin && !ids.has(state.pin)) state.pin = null;
     if (on && state.hover && !ids.has(state.hover)) state.hover = null;
     if (state.pin && (state.str[patternConf(state.pin)] === false || state.kind[patternKind(state.pin)] === false)) state.pin = null;
+    if (pinBefore && !state.pin && !navLock) writeUrl(false);
     state.noMatch = curLines.length > 0 && shown === 0;
     state.lineFilterEmpty = state.noMatch && (strengthOff() || kindOff());
     host.querySelectorAll(".ln").forEach((g) => {
@@ -396,19 +396,12 @@
     host.querySelectorAll(".slice-g").forEach((g) => {
       g.classList.toggle("dim", (on || strengthOff() || kindOff()) && g.dataset.hot === "1" && !live.has(parseInt(g.dataset.b, 10)));
     });
-    if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => {
-      const p = PATTERNS[b.dataset.p];
-      const hidden = !p || state.str[p.confidence] === false || state.kind[p.kind || "t"] === false || (on && !ids.has(b.dataset.p));
-      b.classList.toggle("ghost", hidden);
-    });
     renderMeta(BOOKS[state.sel], curLines);
+    renderList(curLines);
     renderBookList();
     renderChip();
     updateFilterBadge();
     renderNoMatch();
-    const bm = document.getElementById("ring-mode-match"), ba = document.getElementById("ring-mode-all");
-    if (bm) bm.setAttribute("aria-pressed", String(state.mode === "match"));
-    if (ba) ba.setAttribute("aria-pressed", String(state.mode === "all"));
     applyActive();
   }
   function patternConf(id) { const p = PATTERNS[id]; return p ? p.confidence : "strong"; }
@@ -439,16 +432,28 @@
     svg.appendChild(t);
   }
 
+  function lineParts() {
+    const parts = [];
+    const strOn = Object.keys(state.str).filter((k) => state.str[k]);
+    const kindOn = Object.keys(state.kind).filter((k) => state.kind[k]);
+    if (strOn.length && strOn.length < 3) parts.push(strOn.map((k) => (CONF[k] && CONF[k].label) || k).join(", "));
+    if (kindOn.length && kindOn.length < 2) parts.push(kindOn.map((k) => (k === "l" ? UI.kind_leads : UI.kind_type) || k).join(", "));
+    return parts;
+  }
   function renderChip() {
     const chip = document.getElementById("ring-chip");
     if (!chip) return;
-    if (!FILTER || !FILTER.active) {
+    const parts = lineParts();
+    if (FILTER && FILTER.active && FILTER.parts) parts.unshift.apply(parts, FILTER.parts);
+    const narrowed = (FILTER && FILTER.active) || strengthOff() || kindOff();
+    if (!narrowed) {
       chip.classList.remove("on");
       chip.textContent = UI.ring_chip_none || "";
       return;
     }
-    const label = FILTER.onlyQuery ? UI.ring_chip_search : UI.ring_chip_filter;
-    const txt = fmt(label, { what: FILTER.parts.join(" · ") }) + " · " + plural(FILTER.ids.length, UI.count_one, UI.count_other).replace(/^\s+/, "");
+    const n = (FILTER && FILTER.active && FILTER.ids) ? FILTER.ids.length : null;
+    let txt = parts.join(" · ");
+    if (n != null) txt += (txt ? " · " : "") + plural(n, UI.count_one, UI.count_other).replace(/^\s+/, "");
     chip.classList.add("on");
     chip.innerHTML = `<span class="chip-t">${esc(txt)}</span><button type="button" class="chip-x" id="ring-chip-clear">${esc(UI.ring_clear)} <span aria-hidden="true">×</span></button>`;
   }
@@ -458,7 +463,7 @@
     const btn = document.getElementById("ring-filters-toggle");
     if (!btn) return;
     const lineOff = Object.values(state.str).some((v) => !v) || Object.values(state.kind).some((v) => !v);
-    const active = lineOff || state.mode !== "match" || !!(FILTER && FILTER.active);
+    const active = lineOff || !!(FILTER && FILTER.active);
     btn.classList.toggle("has-active", active);
   }
 
@@ -503,9 +508,14 @@
 
   function renderList(lines) {
     if (!els.list) return;
-    const seen = patternIds(lines).sort((a, b) => mid(a.self) - mid(b.self) || (PATTERNS[a.p].order - PATTERNS[b.p].order));
+    const ids = new Set((FILTER && FILTER.ids) || []);
+    const seen = patternIds(lines).filter((l) => !lineHidden(l, ids))
+      .sort((a, b) => mid(a.self) - mid(b.self) || (PATTERNS[a.p].order - PATTERNS[b.p].order));
     if (!seen.length) {
-      els.list.innerHTML = `<p class="ring-empty">${esc(fmt(UI.ring_empty, { book: BOOKS[state.sel].name }))}</p>`;
+      const msg = lines.length
+        ? (state.lineFilterEmpty && UI.line_filters_none ? UI.line_filters_none : (UI.ring_none_hint || UI.ring_none_match || UI.ring_empty))
+        : fmt(UI.ring_empty, { book: BOOKS[state.sel].name });
+      els.list.innerHTML = `<p class="ring-empty">${esc(fmt(msg, { book: BOOKS[state.sel].name }))}</p>`;
       return;
     }
     els.list.innerHTML = `<details class="ring-all" open><summary>${esc(fmt(plural(seen.length, UI.all_one, UI.all_other), { book: BOOKS[state.sel].name }))}</summary>` +
@@ -543,31 +553,39 @@
 
   function renderDetail() {
     if (!els.detail) return;
-    const id = state.hover || state.pin;
+    lastDetail = state.pin || null;
+    const status = document.getElementById("ring-status");
+    const id = state.pin;
     if (!id) {
       const empty = host.dataset.empty === "1";
       let msg = UI.hint;
       if (state.noMatch) msg = state.lineFilterEmpty && UI.line_filters_none ? UI.line_filters_none : (UI.ring_none_hint || UI.ring_none_match || msg);
       else if (empty) msg = UI.hint_empty;
       els.detail.innerHTML = `<p class="ring-hint">${esc(msg || "")}</p>`;
+      if (status) status.textContent = "";
       return;
     }
     const p = PATTERNS[id];
     if (!p) return;
-    const nt = p.ntRefs || UI.no_nt_ring;
-    const summary = p.summary || (window.DETAIL_READY ? "" : (UI.loading || ""));
-    const kindLabel = (p.kind === "l" ? UI.kind_leads : UI.kind_type) || "";
-    els.detail.innerHTML =
-      `<div class="ring-card"><div class="ring-card-h"><strong>${esc(p.title)}</strong>` +
-      `<span class="badge badge-${esc(p.confidence)}">${esc(CONF[p.confidence].label)}</span></div>` +
-      (kindLabel ? `<p class="refs">${esc(kindLabel)}</p>` : "") +
-      `<p class="refs">${refsHtml(p, "otRefs", 0)} <span aria-hidden="true">→</span> ${p.ntRefs ? refsHtml(p, "ntRefs", 1) : esc(nt)}</p>` +
-      (summary ? `<p>${esc(summary)}</p>` : "") +
-      `<a class="ring-more" href="#${esc(p.id)}">${esc(UI.read_catalog)}</a>` +
-      `<a class="ring-share" data-pl="${esc(p.id)}" href="${esc(permalink(p.id))}">${esc(UI.share_pattern || "Share this pattern")}</a></div>`;
+    if (status) status.textContent = p.title || "";
+    if (p.summary == null && !window.DETAIL_READY && !window.DETAIL_ERROR) {
+      const nt = p.ntRefs || UI.no_nt_ring;
+      const kindLabel = (p.kind === "l" ? UI.kind_leads : UI.kind_type) || "";
+      els.detail.innerHTML =
+        `<article class="ring-study" data-pattern="${esc(p.id)}"><div class="ring-study-h"><h3>${esc(p.title)}</h3>` +
+        `<span class="badge badge-${esc(p.confidence)}">${esc(CONF[p.confidence].label)}</span></div>` +
+        (kindLabel ? `<p class="refs">${esc(kindLabel)}</p>` : "") +
+        `<p class="refs">${refsHtml(p, "otRefs", 0)} <span aria-hidden="true">→</span> ${p.ntRefs ? refsHtml(p, "ntRefs", 1) : esc(nt)}</p>` +
+        `<p class="ring-hint">${esc(UI.loading || "")}</p></article>`;
+      if (window.loadPatternDetails) window.loadPatternDetails().then(() => { if (state.pin === id) renderDetail(); });
+      return;
+    }
+    const study = window.PATTERN_STUDY && window.PATTERN_STUDY.html ? window.PATTERN_STUDY.html(p) : "";
+    els.detail.innerHTML = `<article class="ring-study" data-pattern="${esc(p.id)}">${study}</article>`;
   }
 
   let lastPin = null;
+  let lastDetail = undefined;
   function emitPin() {
     const cur = state.pin || null;
     if (cur === lastPin) return;
@@ -580,7 +598,7 @@
     host.classList.toggle("has-active", !!id);
     host.querySelectorAll(".ln").forEach((g) => g.classList.toggle("on", !!id && g.dataset.p === id));
     if (els.list) els.list.querySelectorAll(".ring-item").forEach((b) => b.classList.toggle("on", !!id && b.dataset.p === id));
-    renderDetail();
+    if (lastDetail !== (state.pin || null)) renderDetail();
     paintLines();
   }
 
@@ -592,28 +610,54 @@
   const MU = () => window.MAP_URL || null;
   function permalink(id) { const U = MU(); return U ? U.permalink(id) : "#" + id; }
 
+  // The open connection stays on this document (?ring=&pattern=). Pushing the
+  // address to /pattern/<id>/ only renamed the bar: that path is a different
+  // page, so the study appeared only after a refresh loaded it.
+  const SECTION_HASH = /^#(top|about|book-ring|how-to-read|theme-threads|the-map|catalog)$/;
+  function queryFromState() {
+    const sp = new URLSearchParams();
+    const book = BOOKS[state.sel];
+    sp.set("ring", (book && (book.key || book.abbr)) || "");
+    if (state.pin) sp.set("pattern", state.pin);
+    const f = window.MAP_QUERY && window.MAP_QUERY.read ? window.MAP_QUERY.read() : null;
+    if (f) {
+      if (f.q) sp.set("q", f.q);
+      if (f.map && f.map !== "overview") sp.set("era", f.map);
+      if (f.thread && f.thread !== "all") sp.set("thread", f.thread);
+    }
+    const strOn = Object.keys(state.str).filter((k) => state.str[k]);
+    if (strOn.length < 3) sp.set("str", strOn.join(","));
+    const kindOn = Object.keys(state.kind).filter((k) => state.kind[k]);
+    if (kindOn.length < 2) sp.set("kind", kindOn.join(","));
+    return sp;
+  }
   function writeUrl(push) {
     if (navLock) return;
     try {
       const U = MU();
-      let next;
-      if (state.pin && U) next = U.permalink(state.pin);
-      else {
-        const atRoot = !U || location.pathname === U.root;
-        const sp = new URLSearchParams(atRoot ? location.search : "");
-        sp.delete("pattern");
-        sp.set("ring", BOOKS[state.sel].key || BOOKS[state.sel].abbr);
-        next = (U ? U.root : location.pathname) + "?" + sp.toString() + (atRoot ? location.hash : "");
-      }
-      if (next === lastUrl) return;
+      const root = U ? U.root : location.pathname;
+      const q = queryFromState().toString();
+      const hash = SECTION_HASH.test(location.hash) ? location.hash : "";
+      const next = root + (q ? "?" + q : "") + hash;
+      const here = location.pathname + location.search + location.hash;
+      if (next === here || next === lastUrl) return;
       history[push ? "pushState" : "replaceState"]({ ring: state.sel, pin: state.pin || null }, "", next);
       lastUrl = location.pathname + location.search + location.hash;
     } catch (e) { /* non-critical */ }
   }
-  function scheduleUrl(push) {
-    if (push) wantPush = true;
-    clearTimeout(urlTimer);
-    urlTimer = setTimeout(() => { const p = wantPush; wantPush = false; urlTimer = 0; writeUrl(p); }, 280);
+  function scheduleUrl(push) { writeUrl(!!push); }
+
+  function revealDetail() {
+    const panel = document.getElementById("book-panel");
+    if (panel) panel.scrollTop = 0;
+    if (els.detail) els.detail.scrollTop = 0;
+    if (!state.pin || !els.detail) return;
+    if (window.matchMedia("(min-width: 1000px)").matches) return;
+    const header = document.querySelector(".site-header");
+    const hh = header ? header.getBoundingClientRect().height : 0;
+    const top = els.detail.getBoundingClientRect().top + window.scrollY - hh - 8;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: Math.max(0, top), behavior: reduce ? "auto" : "smooth" });
   }
 
   function openPanel() {
@@ -681,7 +725,6 @@
       state.sel = 0;
       state.pin = null;
       state.hover = null;
-      closePanel();
       return false;
     }
     if (deep) openPanel();
@@ -757,7 +800,9 @@
         btn.setAttribute("aria-pressed", String(next));
         if (btn.dataset.str) state.str[btn.dataset.str] = next;
         if (btn.dataset.kind) state.kind[btn.dataset.kind] = next;
+        publishLines();
         applyFilter();
+        writeUrl(true);
       });
     });
     host.addEventListener("keydown", (e) => {
@@ -837,9 +882,6 @@
         if (next) next.focus();
       });
     }
-    const bm = document.getElementById("ring-mode-match"), ba = document.getElementById("ring-mode-all");
-    if (bm) bm.addEventListener("click", () => { state.mode = "match"; applyFilter(); });
-    if (ba) ba.addEventListener("click", () => { state.mode = "all"; applyFilter(); });
     const chip = document.getElementById("ring-chip");
     if (chip) chip.addEventListener("click", (e) => {
       if (e.target.closest && e.target.closest("#ring-chip-clear")) {
@@ -850,25 +892,50 @@
     const closeBtn = document.getElementById("book-panel-close");
     const handle = document.getElementById("book-panel-handle");
     const backdrop = document.getElementById("sheet-backdrop");
-    if (closeBtn) closeBtn.addEventListener("click", () => closePanel());
-    if (handle) handle.addEventListener("click", () => closePanel());
-    if (backdrop) backdrop.addEventListener("click", () => closePanel());
+    const dismiss = () => { if (state.pin) setPin(null); else closePanel(); };
+    if (closeBtn) closeBtn.addEventListener("click", dismiss);
+    if (handle) handle.addEventListener("click", dismiss);
+    if (backdrop) backdrop.addEventListener("click", dismiss);
     const panel = document.getElementById("book-panel");
     document.addEventListener("keydown", (e) => {
-      if (e.key !== "Escape" || !state.panel) return;
+      if (e.key !== "Escape" || e.defaultPrevented) return;
       const t = e.target;
       if (t && t.closest && t.closest("input, select, textarea")) return;
-      closePanel();
+      if (!state.panel && !state.pin) return;
+      if (state.pin) setPin(null);
+      else closePanel();
       e.preventDefault();
       e.stopImmediatePropagation();
     }, true);
-    window.addEventListener("map:reset", () => { state.pin = null; state.hover = null; applyActive(); });
+    window.addEventListener("map:reset", () => {
+      state.pin = null;
+      state.hover = null;
+      state.str = { explicit: true, strong: true, suggestive: true };
+      state.kind = { t: true, l: true };
+      if (window.MAP_LINES) {
+        window.MAP_LINES.str = state.str;
+        window.MAP_LINES.kind = state.kind;
+      }
+      syncLineButtons();
+      applyFilter();
+    });
     window.addEventListener("map:filter", (e) => { FILTER = e.detail; applyFilter(); setTimeout(verify, 120); });
     window.addEventListener("details:ready", () => { renderDetail(); if (curLines.length) renderList(curLines); applyFilter(); });
     window.addEventListener("popstate", () => {
       navLock = true;
-      try { applyLocation(); refresh(); }
-      finally { navLock = false; lastUrl = location.pathname + location.search + location.hash; }
+      try {
+        if (window.MAP_QUERY && window.MAP_QUERY.applyFromLocation) window.MAP_QUERY.applyFromLocation();
+        adoptLines();
+        applyLinesFromUrl();
+        syncLineButtons();
+        publishLines();
+        const deep = applyLocation();
+        if (deep || state.panel) openPanel();
+        refresh();
+      } finally {
+        navLock = false;
+        lastUrl = location.pathname + location.search + location.hash;
+      }
     });
     const heal = () => {
       if (document.visibilityState === "hidden") return;
@@ -889,15 +956,62 @@
     });
   }
 
-  function setPin(id) { state.pin = id; applyActive(); scheduleUrl(true); }
+  function adoptLines() {
+    const seeded = window.MAP_LINES;
+    if (seeded && seeded.str && seeded.kind) {
+      state.str = seeded.str;
+      state.kind = seeded.kind;
+    }
+  }
+  function applyLinesFromUrl() {
+    const sp = new URLSearchParams(location.search);
+    const str = sp.get("str");
+    const kind = sp.get("kind");
+    if (str != null) {
+      const on = new Set(str.split(",").filter(Boolean));
+      Object.keys(state.str).forEach((k) => { state.str[k] = on.has(k); });
+    }
+    if (kind != null) {
+      const on = new Set(kind.split(",").filter(Boolean));
+      Object.keys(state.kind).forEach((k) => { state.kind[k] = on.has(k); });
+    }
+  }
+  function syncLineButtons() {
+    document.querySelectorAll(".line-filters [data-str]").forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(state.str[btn.dataset.str] !== false));
+    });
+    document.querySelectorAll(".line-filters [data-kind]").forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(state.kind[btn.dataset.kind] !== false));
+    });
+  }
+  function publishLines() {
+    window.MAP_LINES = { str: state.str, kind: state.kind };
+    window.dispatchEvent(new CustomEvent("ring:lines"));
+  }
+
+  function setPin(id) {
+    state.pin = id || null;
+    state.hover = null;
+    if (state.pin) openPanel();
+    applyActive();
+    writeUrl(true);
+    revealDetail();
+  }
 
   function init() {
     state.view = initialView();
     bind();
+    adoptLines();
+    applyLinesFromUrl();
+    syncLineButtons();
     const deep = applyLocation();
+    const wide = window.matchMedia("(min-width: 1000px)").matches;
+    if (deep || (wide && state.view !== "list")) openPanel();
     applyView(state.view, false);
+    publishLines();
+    writeUrl(false);
+    window.TYPEWHEEL = { syncUrl: writeUrl };
     if (deep) {
-      writeUrl(false);
       setTimeout(() => {
         const sec = host.closest("section") || host;
         sec.scrollIntoView({ behavior: "auto", block: "start" });

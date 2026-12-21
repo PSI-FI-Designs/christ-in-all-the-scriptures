@@ -7,9 +7,17 @@
   const UI = MAP.ui || {};
   const fmt = (s, v) => String(s).replace(/\{(\w+)\}/g, (_, k) => (v && v[k] != null ? v[k] : "{" + k + "}"));
 
-  // Address helpers shared with the Typewheel. root is this page's own folder (/, /es/ or /da/),
-  // read before anything changes the address bar, so permalinks work under any site path.
-  const ROOT_PATH = location.pathname.replace(/[^/]*$/, "");
+  // Address helpers shared with the Typewheel. root is this language's map folder
+  // (/, /es/ or /da/, including a GitHub Pages subpath). A pattern address is not a
+  // different site root: /pattern/<id>/ still belongs to the map that was loaded.
+  function mapRootFromPath(path) {
+    let p = path || location.pathname;
+    p = p.replace(/index\.html$/, "");
+    p = p.replace(/pattern\/[^/]+\/?$/, "");
+    if (!p.endsWith("/")) p += "/";
+    return p;
+  }
+  const ROOT_PATH = mapRootFromPath();
   const MAP_URL = window.MAP_URL = {
     root: ROOT_PATH,
     initialPattern: new URLSearchParams(location.search).get("pattern"),
@@ -167,6 +175,42 @@
     return t ? t.label : id;
   }
 
+  // Line strength and line type live on the Typewheel pills. The catalog and the map
+  // read the same object, so one control narrows every view.
+  function linesDefault() {
+    const L = window.MAP_LINES;
+    if (!L) return true;
+    const strAll = !L.str || Object.keys(L.str).every((k) => L.str[k] !== false);
+    const kindAll = !L.kind || Object.keys(L.kind).every((k) => L.kind[k] !== false);
+    return strAll && kindAll;
+  }
+  function lineAllowed(p) {
+    const L = window.MAP_LINES;
+    if (!L) return true;
+    if (L.str && L.str[p.confidence] === false) return false;
+    const kind = p.kind || "t";
+    if (L.kind && L.kind[kind] === false) return false;
+    return true;
+  }
+
+  function seedLinesFromUrl() {
+    const sp = new URLSearchParams(location.search);
+    const str = sp.get("str");
+    const kind = sp.get("kind");
+    if (str == null && kind == null) return;
+    const baseStr = { explicit: true, strong: true, suggestive: true };
+    const baseKind = { t: true, l: true };
+    if (str != null) {
+      const on = new Set(str.split(",").filter(Boolean));
+      Object.keys(baseStr).forEach((k) => { baseStr[k] = on.has(k); });
+    }
+    if (kind != null) {
+      const on = new Set(kind.split(",").filter(Boolean));
+      Object.keys(baseKind).forEach((k) => { baseKind[k] = on.has(k); });
+    }
+    window.MAP_LINES = { str: baseStr, kind: baseKind };
+  }
+
   function visiblePatterns() {
     const q = state.query.trim().toLowerCase();
     return MAP.patterns.filter((p) => {
@@ -176,7 +220,7 @@
         const allow = OVERVIEW_PATTERNS[state.clusterId];
         if (allow && allow.indexOf(p.id) === -1) return false;
       }
-      if (state.confSel !== "all" && p.confidence !== state.confSel) return false;
+      if (!lineAllowed(p)) return false;
       if (q && searchBlob(p).indexOf(q) === -1) return false;
       return true;
     }).slice().sort((a, b) => a.order - b.order);
@@ -188,7 +232,8 @@
       state.threadSel === "all" &&
       state.confSel === "all" &&
       state.query.trim() === "" &&
-      !state.clusterId
+      !state.clusterId &&
+      linesDefault()
     );
   }
 
@@ -495,13 +540,22 @@
 
   let diagramArmed = false;
 
-  function patternBodyHtml(p) {
+  function linkedRef(shown, en) {
+    if (window.SCRIPTURE_LINKS && window.SCRIPTURE_LINKS.ready) {
+      return window.SCRIPTURE_LINKS.html(shown || "", en || shown || "");
+    }
+    return escapeXml(shown || "");
+  }
+
+  function patternBodyHtml(p, withTitle) {
     const L = MAP.labels || {};
     const conf = MAP.confidence[p.confidence] || { label: p.confidence };
     const badge = '<span class="badge badge-' + escapeXml(p.confidence) + '">' + escapeXml(conf.label) + "</span>";
     const threadNames = (p.threads || []).map(threadLabel).join("; ");
     const era = (MAP.eras && MAP.eras[p.era]) || p.era || "";
-    const nt = p.ntRefs || L.p_no_nt || "";
+    const en = p.refEn || [];
+    const ntShown = p.ntRefs || L.p_no_nt || "";
+    const ntHtml = p.ntRefs ? linkedRef(p.ntRefs, en[1]) : escapeXml(ntShown);
     let leads = "";
     if (p.leadsToChrist) {
       leads = '<div class="leads"><h4 class="leads-h">' + escapeXml(L.p_leads || "") + "</h4><p>" +
@@ -512,12 +566,15 @@
     ).join("");
     const notes = p.notes && p.notes.length ? '<p class="notes">' + escapeXml(p.notes.join(" ")) + "</p>" : "";
     const row = (lab, val) => '<div class="prop-label">' + escapeXml(lab) + '</div><div class="prop-val">' + val + "</div>";
-    return '<p class="summary">' + escapeXml(p.summary || "") + "</p>" + leads + '<div class="props">' +
+    const head = withTitle
+      ? '<div class="ring-study-h"><h3>' + escapeXml(p.title || "") + "</h3>" + badge + "</div>"
+      : "";
+    return head + '<p class="summary">' + escapeXml(p.summary || "") + "</p>" + leads + '<div class="props">' +
       row(L.p_confidence || "", badge) +
       row(L.p_why || "", escapeXml(p.confidenceNote || "")) +
-      row(L.p_ot || "", escapeXml(p.otRefs || "")) +
+      row(L.p_ot || "", linkedRef(p.otRefs || "", en[0])) +
       row(L.p_ot_note || "", escapeXml(p.otNote || "")) +
-      row(L.p_nt || "", escapeXml(nt)) +
+      row(L.p_nt || "", ntHtml) +
       row(L.p_nt_note || "", escapeXml(p.ntNote || "")) +
       row(L.p_threads || "", escapeXml(threadNames)) +
       row(L.p_canon || "", escapeXml(p.canon || "")) +
@@ -686,6 +743,7 @@
       state.mapSel === "overview" &&
       !state.clusterId &&
       state.confSel === "all" &&
+      linesDefault() &&
       state.query.trim() === ""
     );
   }
@@ -1172,13 +1230,18 @@
     state.ringPin = null;
     state.selectedId = "";
     $$(".pattern").forEach((el) => { el.open = false; });
-    clearAddress();
+    // The Typewheel owns the address bar. map:reset clears a pinned connection there.
     window.dispatchEvent(new CustomEvent("map:reset"));
+  }
+
+  function syncWheelUrl(push) {
+    if (window.TYPEWHEEL) window.TYPEWHEEL.syncUrl(!!push);
   }
 
   function clearSelection() {
     dropSelection();
     draw();
+    syncWheelUrl(true);
   }
 
   function resetAll() {
@@ -1198,6 +1261,7 @@
     );
     dropSelection();
     draw();
+    syncWheelUrl(true);
   }
 
   function draw() {
@@ -1276,20 +1340,25 @@
     const mapSel = $("#map-sel");
     const threadSel = $("#thread-sel");
     const confSel = $("#conf-sel");
+    let qTimer = 0;
     if (q) q.addEventListener("input", () => {
       state.query = q.value;
       state.clusterId = null;
       if (state.query.trim() && !window.DETAIL_READY) loadDetails().then(() => draw());
       draw();
+      clearTimeout(qTimer);
+      qTimer = setTimeout(() => syncWheelUrl(true), 350);
     });
-    if (mapSel) mapSel.addEventListener("change", () => { state.mapSel = mapSel.value; state.clusterId = null; draw(); });
+    if (mapSel) mapSel.addEventListener("change", () => {
+      state.mapSel = mapSel.value; state.clusterId = null; draw(); syncWheelUrl(true);
+    });
     if (threadSel) threadSel.addEventListener("change", () => {
       state.threadSel = threadSel.value; state.clusterId = null;
       if (state.threadSel !== "all") state.diagMode = "overview";
       draw();
-      if (state.threadSel !== "all") scrollMapIntoView();
+      syncWheelUrl(true);
     });
-    if (confSel) confSel.addEventListener("change", () => { state.confSel = confSel.value; state.clusterId = null; draw(); });
+    if (confSel) confSel.addEventListener("change", () => { state.confSel = confSel.value; state.clusterId = null; draw(); syncWheelUrl(true); });
 
     $$("#diag-mode button").forEach((b) => {
       b.addEventListener("click", () => {
@@ -1318,6 +1387,7 @@
       state.ringPin = (e.detail && e.detail.id) || null;
       updateResetBars();
     });
+    window.addEventListener("ring:lines", () => { draw(); });
 
     $$(".thread-row").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1351,13 +1421,13 @@
     });
 
     window.addEventListener("hashchange", () => {
-      // After a pattern is pinned in the wheel the address bar shows its permalink; a click on an
-      // in-page link (#about, #catalog ...) should put the map's own address back.
+      // A section link (#about, #catalog) should land on this map, keeping the
+      // wheel's query (book, filters, open connection) instead of dropping it.
       if (location.pathname !== ROOT_PATH) {
-        try { history.replaceState(null, "", ROOT_PATH + location.hash); } catch (e) { /* non-critical */ }
+        try { history.replaceState(null, "", ROOT_PATH + location.search + location.hash); } catch (e) { /* non-critical */ }
       }
       const id = location.hash.replace(/^#/, "");
-      if (id) openPattern(id, true);
+      if (id && MAP.patterns.some((x) => x.id === id)) openPattern(id, true);
     });
 
     const back = $("#back-top");
@@ -1403,6 +1473,17 @@
     $$(".lang a, a[data-abs]").forEach((a) => {
       try { a.setAttribute("href", new URL(a.getAttribute("href"), location.href).pathname); } catch (e) { /* keep */ }
     });
+    // Keep the open connection and the filters when the reader changes language.
+    document.addEventListener("click", (e) => {
+      const lang = e.target.closest && e.target.closest(".lang a");
+      if (!lang || lang.getAttribute("aria-current")) return;
+      try {
+        const dest = new URL(lang.href, location.origin);
+        dest.search = location.search;
+        if (dest.searchParams.get("pattern") || location.hash === "#book-ring") dest.hash = "#book-ring";
+        lang.href = dest.pathname + dest.search + dest.hash;
+      } catch (err) { /* keep the href */ }
+    }, true);
     document.addEventListener("click", (e) => {
       const a = e.target.closest && e.target.closest("a[data-pl]");
       if (!a) return;
@@ -1412,13 +1493,36 @@
     });
   }
 
+  window.MAP_QUERY = {
+    read() {
+      return { q: state.query.trim(), map: state.mapSel, thread: state.threadSel };
+    },
+    applyFromLocation() {
+      const sp = new URLSearchParams(location.search);
+      const era = sp.get("era") || "overview";
+      const thread = sp.get("thread") || "all";
+      state.query = sp.get("q") || "";
+      state.mapSel = era !== "overview" && MAP.eras && MAP.eras[era] ? era : "overview";
+      state.threadSel = MAP.threads.some((t) => t.id === thread) ? thread : "all";
+      state.clusterId = null;
+      const qEl = $("#q"), mapSel = $("#map-sel"), threadSel = $("#thread-sel");
+      if (qEl) qEl.value = state.query;
+      if (mapSel) mapSel.value = state.mapSel;
+      if (threadSel) threadSel.value = state.threadSel;
+    },
+  };
+  window.PATTERN_STUDY = { html: (p) => patternBodyHtml(p, true) };
+  window.loadPatternDetails = loadDetails;
+
   function init() {
     bind();
     bindShare();
+    seedLinesFromUrl();
+    window.MAP_QUERY.applyFromLocation();
     const fromLink = MAP.patterns.some((x) => x.id === MAP_URL.initialPattern) ? MAP_URL.initialPattern : "";
     const id = location.hash.replace(/^#/, "");
     if (id && MAP.patterns.some((x) => x.id === id)) state.picked = true;
-    if (!id && fromLink) { state.selectedId = fromLink; state.picked = true; } // arrived from a pattern page: the wheel scrolls into view, the catalog stays put
+    if (fromLink) { state.selectedId = fromLink; state.picked = true; } // the wheel opens it; the catalog stays put
     // Only a pattern id opens a pattern. A section anchor (#the-map, #catalog, #about ...) names a
     // page section, not a pattern, so the map is still drawn and the browser's own jump stands.
     if (id && MAP.patterns.some((x) => x.id === id) && document.getElementById(id)) {
@@ -1426,8 +1530,10 @@
       // Open without jumping on first paint; user landed with a hash, so scroll once.
       requestAnimationFrame(() => openPattern(id, true));
     } else {
-      const first = document.getElementById(state.selectedId);
-      if (first) first.open = true;
+      if (!fromLink) {
+        const first = document.getElementById(state.selectedId);
+        if (first && first.tagName === "DETAILS") first.open = true;
+      }
       draw();
     }
     // The map diagram and the pattern prose are not needed for the first paint of the wheel.
