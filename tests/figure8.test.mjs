@@ -92,6 +92,7 @@ async function main() {
     await testOscillation(browser);
     await testLockstep(browser);
     await testNoAutoScroll(browser);
+    await testChristAll(browser);
   } finally {
     await browser.close();
     server.kill();
@@ -418,6 +419,203 @@ async function testNoAutoScroll(browser) {
     const m = await metrics(page);
     check(m.overflowX <= 0, `${c.w}x${c.h}: no-autoscroll zero horizontal overflow (${m.overflowX})`);
     check(errors.length === 0, `${c.w}x${c.h}: no-autoscroll 0 console/page errors ${errors.join(" | ")}`);
+    await page.close();
+  }
+}
+
+async function waitPaint(page) {
+  await page.evaluate(() => new Promise((resolve) => {
+    requestAnimationFrame(() => requestAnimationFrame(resolve));
+  }));
+}
+
+async function highlight(page) {
+  return page.evaluate(() => window.FIGURE8.getHighlight());
+}
+
+async function nodeLuma(page, book) {
+  return page.evaluate((b) => {
+    const canvas = document.getElementById("fig8-canvas");
+    const ctx = canvas.getContext("2d");
+    const pt = window.FIGURE8.nodePoint(b);
+    const box = canvas.getBoundingClientRect();
+    const x = Math.round((pt.x - box.left) * (canvas.width / box.width));
+    const y = Math.round((pt.y - box.top) * (canvas.height / box.height));
+    const d = ctx.getImageData(Math.max(0, x), Math.max(0, y), 1, 1).data;
+    return d[0] + d[1] + d[2];
+  }, book);
+}
+
+async function christRingLuma(page) {
+  return page.evaluate(() => {
+    const canvas = document.getElementById("fig8-canvas");
+    const ctx = canvas.getContext("2d");
+    const apex = window.FIGURE8.apexPoint();
+    const box = canvas.getBoundingClientRect();
+    const sx = canvas.width / box.width;
+    const sy = canvas.height / box.height;
+    let best = 0;
+    for (const ang of [0, 0.7, 1.4, 2.1, 2.8, 3.5, 4.2, 4.9, 5.6]) {
+      const x = Math.round((apex.x - box.left + Math.cos(ang) * 21.7) * sx);
+      const y = Math.round((apex.y - box.top + Math.sin(ang) * 21.7) * sy);
+      const d = ctx.getImageData(Math.max(0, x), Math.max(0, y), 1, 1).data;
+      best = Math.max(best, d[0] + d[1] + d[2]);
+    }
+    return best;
+  });
+}
+
+async function dimBookAwayFrom(page, focus) {
+  return page.evaluate((sel) => {
+    const books = [65, 43, 39, 22, 18, 3, 1, 40, 58, 12, 30];
+    for (const b of books) {
+      if (b === sel) continue;
+      if (window.FIGURE8.nodePoint(b)) return b;
+    }
+    return 65;
+  }, focus);
+}
+
+async function testChristAll(browser) {
+  const cases = [
+    { w: 390, h: 844, dpr: 3, touch: true, shot: "figure8-christ-all-390.png" },
+    { w: 1440, h: 900, dpr: 2, touch: false, shot: "figure8-christ-all-1440.png" },
+  ];
+  for (const c of cases) {
+    const page = await browser.newPage({
+      viewport: { width: c.w, height: c.h },
+      deviceScaleFactor: c.dpr,
+      hasTouch: c.touch,
+    });
+    const errors = [];
+    track(page, errors);
+    await quiet(page);
+    await page.goto(BASE + "/", { waitUntil: "networkidle" });
+    await ready(page);
+    await page.locator("#fig8-canvas").scrollIntoViewIfNeeded();
+    await waitPaint(page);
+
+    const prefix = `${c.w}x${c.h} Christ-all`;
+    const before = await highlight(page);
+    check(before.apex === false, `${prefix}: starts in single-book focus`);
+    check(before.christAll === false, `${prefix}: Christ-all is off before the medallion tap`);
+    check(before.litBooks < before.visibleBooks || before.litEdges < before.visibleEdges,
+      `${prefix}: single-book focus does not light the whole web (${before.litBooks}/${before.visibleBooks} books, ${before.litEdges}/${before.visibleEdges} edges)`);
+
+    const dimBook = await dimBookAwayFrom(page, before.selectedBook);
+    const dimBefore = await nodeLuma(page, dimBook);
+    const ringBefore = await christRingLuma(page);
+
+    await scrollTargetIntoView(page, "figure8");
+    let scrollBefore = await page.evaluate(() => window.scrollY);
+    const apex = await visibleFigure8Point(page, "apex");
+    check(!!apex, `${prefix}: Christ medallion is tappable`);
+    if (apex) {
+      await tapOrClick(page, apex, c.touch);
+      await page.waitForFunction(() => window.TYPEWHEEL.getState().apex === true);
+      await waitPaint(page);
+      await assertScrollUntouched(page, `${prefix} Christ medallion`, scrollBefore);
+    }
+
+    const all = await highlight(page);
+    check(all.apex === true && all.christAll === true, `${prefix}: Christ medallion activates Christ-all`);
+    check(all.christRing === true, `${prefix}: Christ medallion reports the active highlight ring`);
+    check(all.focusBook === null, `${prefix}: Christ-all clears single-book focus (got ${all.focusBook})`);
+    check(all.visibleBooks > 0 && all.litBooks === all.visibleBooks,
+      `${prefix}: every visible book is lit (${all.litBooks}/${all.visibleBooks})`);
+    check(all.visibleEdges > 0 && all.litEdges === all.visibleEdges,
+      `${prefix}: every visible connection is lit (${all.litEdges}/${all.visibleEdges})`);
+    check(all.visibleSpokes > 0 && all.litSpokes === all.visibleSpokes,
+      `${prefix}: every visible Christ spoke is lit (${all.litSpokes}/${all.visibleSpokes})`);
+
+    const dimAfter = await nodeLuma(page, dimBook);
+    check(dimAfter > dimBefore + 40, `${prefix}: previously dim book ${dimBook} brightens (${dimBefore} -> ${dimAfter})`);
+    const ringAfter = await christRingLuma(page);
+    check(ringAfter > ringBefore + 30, `${prefix}: Christ highlight ring is brighter (${ringBefore} -> ${ringAfter})`);
+
+    await page.locator("#fig8-wrap").screenshot({ path: `${SHOTS}/${c.shot}` });
+
+    await openFiltersIfNeeded(page);
+    await page.click('[data-str="suggestive"]');
+    await page.waitForTimeout(80);
+    await waitPaint(page);
+    const filtered = await highlight(page);
+    check(filtered.christAll === true, `${prefix}: Christ-all stays on after a confidence filter`);
+    check(filtered.litBooks === filtered.visibleBooks && filtered.litEdges === filtered.visibleEdges,
+      `${prefix}: filtered visible web stays fully lit (${filtered.litBooks}/${filtered.visibleBooks} books, ${filtered.litEdges}/${filtered.visibleEdges} edges)`);
+    await page.click('[data-str="suggestive"]');
+    await page.waitForTimeout(80);
+    await waitPaint(page);
+
+    await scrollTargetIntoView(page, "figure8");
+    scrollBefore = await page.evaluate(() => window.scrollY);
+    const figBook = await visibleFigure8Point(page, "book");
+    check(!!figBook, `${prefix}: Figure-8 book is tappable after Christ-all`);
+    if (figBook) {
+      await tapOrClick(page, figBook, c.touch);
+      await page.waitForFunction((b) => {
+        const st = window.TYPEWHEEL.getState();
+        return st.apex === false && st.sel === b;
+      }, figBook.book);
+      await waitPaint(page);
+      const back = await highlight(page);
+      check(back.apex === false && back.christAll === false, `${prefix}: Figure-8 book tap exits Christ-all`);
+      check(back.focusBook === figBook.book, `${prefix}: Figure-8 book tap restores single-book focus on ${figBook.book}`);
+      check(back.litBooks < back.visibleBooks || back.litEdges < back.visibleEdges,
+        `${prefix}: Figure-8 book tap no longer lights the whole web`);
+      await assertScrollUntouched(page, `${prefix} Figure-8 book exit`, scrollBefore);
+    }
+
+    await scrollTargetIntoView(page, "figure8");
+    const apexAgain = await visibleFigure8Point(page, "apex");
+    if (apexAgain) {
+      await tapOrClick(page, apexAgain, c.touch);
+      await page.waitForFunction(() => window.TYPEWHEEL.getState().apex === true);
+      await waitPaint(page);
+    }
+
+    if (!(await bothWheelsVisible(page))) await scrollMidPair(page);
+    scrollBefore = await page.evaluate(() => window.scrollY);
+    const twBook = await visibleTypewheelPoint(page, "book");
+    check(!!twBook, `${prefix}: Typewheel book is tappable after Christ-all`);
+    if (twBook) {
+      await tapOrClick(page, twBook, c.touch);
+      await page.waitForFunction((b) => {
+        const st = window.TYPEWHEEL.getState();
+        return st.apex === false && st.sel === Number(b);
+      }, twBook.book);
+      await waitPaint(page);
+      const back = await highlight(page);
+      check(back.apex === false && back.christAll === false, `${prefix}: Typewheel book tap exits Christ-all`);
+      check(back.focusBook === Number(twBook.book), `${prefix}: Typewheel book tap restores single-book focus on ${twBook.book}`);
+      await assertScrollUntouched(page, `${prefix} Typewheel book exit`, scrollBefore);
+    }
+
+    const apexThird = await visibleFigure8Point(page, "apex");
+    if (!apexThird) await scrollTargetIntoView(page, "figure8");
+    const apexDrop = await visibleFigure8Point(page, "apex");
+    if (apexDrop) {
+      await tapOrClick(page, apexDrop, c.touch);
+      await page.waitForFunction(() => window.TYPEWHEEL.getState().apex === true);
+      await waitPaint(page);
+    }
+    scrollBefore = await page.evaluate(() => window.scrollY);
+    const current = await page.evaluate(() => String(window.TYPEWHEEL.getState().sel));
+    const nextBook = current === "3" ? "18" : "3";
+    await page.selectOption("#ring-sel", nextBook);
+    await page.waitForFunction((b) => {
+      const st = window.TYPEWHEEL.getState();
+      return st.apex === false && st.sel === Number(b);
+    }, nextBook);
+    await waitPaint(page);
+    const dropped = await highlight(page);
+    check(dropped.apex === false && dropped.focusBook === Number(nextBook),
+      `${prefix}: book dropdown exits Christ-all to book ${nextBook}`);
+    await assertScrollUntouched(page, `${prefix} book dropdown exit`, scrollBefore);
+
+    const m = await metrics(page);
+    check(m.overflowX <= 0, `${c.w}x${c.h}: Christ-all zero horizontal overflow (${m.overflowX})`);
+    check(errors.length === 0, `${c.w}x${c.h}: Christ-all 0 console/page errors ${errors.join(" | ")}`);
     await page.close();
   }
 }
