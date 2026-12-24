@@ -27,7 +27,7 @@
    "how_rim_gosp": "Gold, Gospels and Acts",
    "how_rim_let": "Silver, Letters and Revelation",
    "how_filters_h": "Filters",
-   "how_filters": "Search, the map menu, and the theme thread narrow the Typewheel, its list, and the catalog together. Line strength and line type do the same: turn a label off to hide those connections. Reset brings every connection back. Try {thread}.",
+   "how_filters": "Search, the map menu, and the theme thread narrow the Typewheel, the Figure-8, the list, and the catalog together. Line strength, line type, and connections do the same. Reset brings every connection back. Try {thread}.",
    "how_sources": "References are from the ESV. Nothing is placed here without a source already covered in the study.",
    "living_map": "A living map",
    "threads_h": "Theme threads",
@@ -103,7 +103,22 @@
    "pp_open_map": "Open in the map",
    "pp_connected": "Connected patterns",
    "share_pattern": "Share this pattern",
-   "show_all": "Show all"
+   "show_all": "Show all",
+   "filter_edges": "Connections",
+   "edges_shared": "Shared patterns",
+   "edges_story": "Story edges",
+   "edges_both": "Both",
+   "orient_label": "Layout",
+   "orient_auto": "Auto",
+   "orient_side": "Side-by-side",
+   "orient_stack": "Stacked",
+   "pair_typewheel": "Typewheel",
+   "pair_figure8": "Figure-8",
+   "fig8_legend": "Rings from inner to outer",
+   "fig8_note": "Top lobe, inner to outer: Gospels & Acts · Pauline Epistles · General Epistles & Revelation. Bottom lobe, inner to outer: Major Prophets · Wisdom & Poetry · Pentateuch · Minor Prophets · Historical Books",
+   "fig8_size_note": "Node size = visible pattern count · open circles = no patterns yet · arc weight = connection strength",
+   "how_fig8_h": "The Figure-8",
+   "how_fig8": "The Figure-8 shows all 66 books at once. The New Testament fills the top lobe and the Old Testament the bottom lobe. Every ring meets at Christ, the center hinge. The same search, thread, strength, type, and connection controls drive the Typewheel and the Figure-8 together. Tap a book on either wheel to open it on both."
   },
   "js": {
    "map_aria": "Typology map",
@@ -164,7 +179,18 @@
    "loading": "Loading…",
    "detail_error": "This pattern could not be loaded. Open its page instead.",
    "kind_type": "Type of Christ",
-   "kind_leads": "Leads to Christ"
+   "kind_leads": "Leads to Christ",
+   "fig8_christ": "Christ",
+   "fig8_aria": "Figure-8 of the 66 books of the Bible: New Testament top lobe, Old Testament bottom lobe, meeting at Christ at the center hinge",
+   "fig8_apex": "Every ring meets at this point. {n} visible patterns across {books} books converge here: {types} types of Christ and {leads} that lead to Christ.",
+   "fig8_gosp": "Gospels & Acts",
+   "fig8_paul": "Pauline Epistles",
+   "fig8_gen": "General Epistles & Revelation",
+   "fig8_maj": "Major Prophets",
+   "fig8_wis": "Wisdom & Poetry",
+   "fig8_pent": "Pentateuch",
+   "fig8_min": "Minor Prophets",
+   "fig8_hist": "Historical Books"
   }
  }
 }

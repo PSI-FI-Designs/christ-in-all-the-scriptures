@@ -44,10 +44,11 @@
   };
 
   const state = {
-    sel: 0, pin: null, hover: null,
+    sel: 0, pin: null, hover: null, apex: false,
     view: "wheel", viewLocked: false, panel: false,
     str: { explicit: true, strong: true, suggestive: true },
     kind: { t: true, l: true },
+    edgeMode: "shared",
     noMatch: false, lineFilterEmpty: false,
   };
   let FILTER = window.MAP_FILTER || null;
@@ -91,7 +92,19 @@
     return id && PATTERNS[id] ? id : null;
   }
 
-  function linesFor(bi) {
+  function patternBooks(id) {
+    const p = PATTERNS[id];
+    const set = new Set();
+    if (p && p.book != null) set.add(p.book);
+    if (p && p.ntBooks) p.ntBooks.forEach((b) => set.add(b));
+    RING.edges.forEach((e) => {
+      if (e.p !== id) return;
+      set.add(e.a.b);
+      set.add(e.z.b);
+    });
+    return set;
+  }
+  function sharedLinesFor(bi) {
     const out = [];
     RING.edges.forEach((e, k) => {
       const row = { k: k, p: e.p, c: e.c, kind: e.k || "t" };
@@ -99,6 +112,41 @@
       else if (e.z.b === bi) out.push(Object.assign({ self: e.z, other: e.a }, row));
     });
     return out;
+  }
+  function storyLinesFor(bi) {
+    const out = [];
+    const seen = new Set();
+    (MAP.storyEdges || []).forEach((se, k) => {
+      const aBooks = patternBooks(se.from);
+      const zBooks = patternBooks(se.to);
+      const aHere = aBooks.has(bi);
+      const zHere = zBooks.has(bi);
+      if (!aHere && !zHere) return;
+      const src = PATTERNS[aHere ? se.from : se.to];
+      if (!src) return;
+      const others = aHere ? zBooks : aBooks;
+      others.forEach((ob) => {
+        if (ob === bi) return;
+        const key = src.id + ":" + ob;
+        if (seen.has(key)) return;
+        seen.add(key);
+        out.push({
+          k: 100000 + k,
+          p: src.id,
+          c: src.confidence || "strong",
+          kind: src.kind || "t",
+          self: { b: bi, f: 1, t: 1 },
+          other: { b: ob, f: 1, t: 1 },
+        });
+      });
+    });
+    return out;
+  }
+  function linesFor(bi) {
+    const mode = state.edgeMode || "shared";
+    if (mode === "story") return storyLinesFor(bi);
+    if (mode === "both") return sharedLinesFor(bi).concat(storyLinesFor(bi));
+    return sharedLinesFor(bi);
   }
   function mid(r) { return (r.f + r.t) / 2; }
   function mapActive() { return !!(FILTER && FILTER.active); }
@@ -557,6 +605,23 @@
     const status = document.getElementById("ring-status");
     const id = state.pin;
     if (!id) {
+      if (state.apex) {
+        const visible = MAP.patterns.filter((p) => {
+          const ids = FILTER && FILTER.active ? new Set(FILTER.ids || []) : null;
+          if (ids && !ids.has(p.id)) return false;
+          if (state.str[p.confidence] === false) return false;
+          if (state.kind[p.kind || "t"] === false) return false;
+          return true;
+        });
+        const leads = visible.filter((p) => (p.kind || "t") === "l").length;
+        const studied = BOOKS.filter((_, i) => linesFor(i).some((l) => !lineHidden(l, new Set((FILTER && FILTER.ids) || [])))).length;
+        els.detail.innerHTML = `<article class="ring-study"><div class="ring-study-h"><h3>${esc(UI.fig8_christ || "Christ")}</h3></div>` +
+          `<p class="ring-hint">${esc(fmt(UI.fig8_apex || "", { n: visible.length, books: studied, types: visible.length - leads, leads: leads }))}</p></article>`;
+        if (status) status.textContent = UI.fig8_christ || "Christ";
+        const h = document.getElementById("book-panel-h");
+        if (h) h.textContent = UI.fig8_christ || "Christ";
+        return;
+      }
       const empty = host.dataset.empty === "1";
       let msg = UI.hint;
       if (state.noMatch) msg = state.lineFilterEmpty && UI.line_filters_none ? UI.line_filters_none : (UI.ring_none_hint || UI.ring_none_match || msg);
@@ -629,6 +694,11 @@
     if (strOn.length < 3) sp.set("str", strOn.join(","));
     const kindOn = Object.keys(state.kind).filter((k) => state.kind[k]);
     if (kindOn.length < 2) sp.set("kind", kindOn.join(","));
+    if (state.edgeMode && state.edgeMode !== "shared") sp.set("edges", state.edgeMode);
+    const orient = (window.FIGURE8 && window.FIGURE8.getOrientPref && window.FIGURE8.getOrientPref())
+      || new URLSearchParams(location.search).get("orient");
+    if (orient && orient !== "auto") sp.set("orient", orient);
+    if (state.apex) sp.set("apex", "1");
     return sp;
   }
   function writeUrl(push) {
@@ -691,12 +761,28 @@
     if (state.view === "list") render();
     else scheduleRender();
   }
+  function emitBook() {
+    window.dispatchEvent(new CustomEvent("ring:book", { detail: { book: state.sel, apex: !!state.apex } }));
+  }
   function select(i, keepPin) {
     state.sel = ((i % N) + N) % N;
+    state.apex = false;
     if (!keepPin) { state.pin = null; state.hover = null; emitPin(); }
     openPanel();
     refresh();
+    emitBook();
     scheduleUrl(true);
+  }
+  function selectApex() {
+    state.apex = true;
+    state.pin = null;
+    state.hover = null;
+    emitPin();
+    openPanel();
+    renderDetail();
+    emitBook();
+    scheduleUrl(true);
+    if (window.FIGURE8) window.FIGURE8.paint();
   }
   function chooseBook(i) {
     i = ((i % N) + N) % N;
@@ -720,12 +806,14 @@
     } else if (book !== null) {
       state.sel = book;
       state.pin = null;
+      state.apex = sp.get("apex") === "1";
       deep = true;
     } else {
       state.sel = 0;
       state.pin = null;
       state.hover = null;
-      return false;
+      state.apex = sp.get("apex") === "1";
+      return state.apex;
     }
     if (deep) openPanel();
     return deep;
@@ -910,14 +998,20 @@
     window.addEventListener("map:reset", () => {
       state.pin = null;
       state.hover = null;
+      state.apex = false;
       state.str = { explicit: true, strong: true, suggestive: true };
       state.kind = { t: true, l: true };
+      state.edgeMode = "shared";
+      window.MAP_EDGES = { mode: "shared" };
       if (window.MAP_LINES) {
         window.MAP_LINES.str = state.str;
         window.MAP_LINES.kind = state.kind;
       }
       syncLineButtons();
+      syncEdgeButtons();
       applyFilter();
+      emitBook();
+      window.dispatchEvent(new CustomEvent("ring:edges", { detail: { mode: "shared" } }));
     });
     window.addEventListener("map:filter", (e) => { FILTER = e.detail; applyFilter(); setTimeout(verify, 120); });
     window.addEventListener("details:ready", () => { renderDetail(); if (curLines.length) renderList(curLines); applyFilter(); });
@@ -927,8 +1021,11 @@
         if (window.MAP_QUERY && window.MAP_QUERY.applyFromLocation) window.MAP_QUERY.applyFromLocation();
         adoptLines();
         applyLinesFromUrl();
+        applyEdgesFromUrl();
         syncLineButtons();
+        syncEdgeButtons();
         publishLines();
+        publishEdges();
         const deep = applyLocation();
         if (deep || state.panel) openPanel();
         refresh();
@@ -940,7 +1037,7 @@
     const heal = () => {
       if (document.visibilityState === "hidden") return;
       if (state.view === "list") return;
-      if (host.clientWidth !== lastW) { lastW = host.clientWidth; render(); }
+      if (Math.abs(host.clientWidth - lastW) >= 40) { lastW = host.clientWidth; render(); }
       else verify();
     };
     document.addEventListener("visibilitychange", heal);
@@ -951,7 +1048,7 @@
       t = setTimeout(() => {
         const dpr = window.devicePixelRatio || 1;
         if (state.view === "list") { renderBookList(); return; }
-        if (host.clientWidth !== lastW || dpr !== lastDpr) { lastW = host.clientWidth; lastDpr = dpr; render(); }
+        if (Math.abs(host.clientWidth - lastW) >= 40 || dpr !== lastDpr) { lastW = host.clientWidth; lastDpr = dpr; render(); }
       }, 120);
     });
   }
@@ -992,10 +1089,38 @@
   function setPin(id) {
     state.pin = id || null;
     state.hover = null;
+    state.apex = false;
     if (state.pin) openPanel();
     applyActive();
     writeUrl(true);
     revealDetail();
+    emitBook();
+  }
+  function publishEdges() {
+    window.MAP_EDGES = { mode: state.edgeMode };
+    window.dispatchEvent(new CustomEvent("ring:edges", { detail: { mode: state.edgeMode } }));
+  }
+  function syncEdgeButtons() {
+    document.querySelectorAll("[data-edges]").forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-edges") === state.edgeMode));
+    });
+  }
+  function applyEdgesFromUrl() {
+    const mode = new URLSearchParams(location.search).get("edges");
+    if (mode === "story" || mode === "both" || mode === "shared") state.edgeMode = mode;
+  }
+  function bindEdges() {
+    document.querySelectorAll("[data-edges]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const mode = btn.getAttribute("data-edges");
+        if (mode !== "shared" && mode !== "story" && mode !== "both") return;
+        state.edgeMode = mode;
+        syncEdgeButtons();
+        publishEdges();
+        refresh();
+        writeUrl(true);
+      });
+    });
   }
 
   function init() {
@@ -1003,14 +1128,25 @@
     bind();
     adoptLines();
     applyLinesFromUrl();
+    applyEdgesFromUrl();
     syncLineButtons();
+    syncEdgeButtons();
+    bindEdges();
     const deep = applyLocation();
     const wide = window.matchMedia("(min-width: 1000px)").matches;
     if (deep || (wide && state.view !== "list")) openPanel();
     applyView(state.view, false);
     publishLines();
+    publishEdges();
     writeUrl(false);
-    window.TYPEWHEEL = { syncUrl: writeUrl };
+    window.TYPEWHEEL = {
+      syncUrl: writeUrl,
+      selectBook: (i) => select(i),
+      selectApex: selectApex,
+      setPin: setPin,
+      getState: () => ({ sel: state.sel, pin: state.pin, apex: !!state.apex, edgeMode: state.edgeMode, str: state.str, kind: state.kind }),
+    };
+    emitBook();
     if (deep) {
       setTimeout(() => {
         const sec = host.closest("section") || host;
