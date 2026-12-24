@@ -380,6 +380,60 @@
     return e !== undefined && edgeWeight(e, v.edgeMode) > 0;
   }
 
+  // Christ-all: apex is selected and the pointer is not previewing a single book.
+  function christAll(v) {
+    return !!(v.apexSelected && v.hoverBook === null && v.selectedPattern === null);
+  }
+
+  function activeFocusBook(v) {
+    if (v.hoverBook !== null) return v.hoverBook;
+    if (v.apexSelected) return null;
+    return v.selectedBook;
+  }
+
+  function highlightState() {
+    const v = computeView();
+    const focusBook = activeFocusBook(v);
+    const patBooks = v.selectedPattern !== null ? new Set(BOOK_OF[v.selectedPattern]) : null;
+    const all = christAll(v);
+    let visibleBooks = 0, litBooks = 0, visibleSpokes = 0, litSpokes = 0;
+    for (let b = 0; b < 66; b++) {
+      if (v.counts[b] === 0) continue;
+      if (v.searchBooks !== null && !v.searchBooks.has(b)) continue;
+      visibleBooks++;
+      visibleSpokes++;
+      const inFocus = focusBook !== null ? b === focusBook || isNeighbor(v, focusBook, b)
+        : patBooks !== null ? patBooks.has(b) : true;
+      if (inFocus) litBooks++;
+      const spokeLit = focusBook !== null ? b === focusBook : patBooks !== null ? patBooks.has(b) : true;
+      if (spokeLit) litSpokes++;
+    }
+    let visibleEdges = 0, litEdges = 0;
+    v.edges.forEach((e, key) => {
+      const wgt = edgeWeight(e, v.edgeMode);
+      if (wgt <= 0) return;
+      const a = Math.floor(key / 66), b = key % 66;
+      if (v.searchBooks !== null && (!v.searchBooks.has(a) || !v.searchBooks.has(b))) return;
+      visibleEdges++;
+      const involved = focusBook !== null ? a === focusBook || b === focusBook
+        : patBooks !== null ? patBooks.has(a) && patBooks.has(b) : true;
+      if (involved) litEdges++;
+    });
+    return {
+      apex: !!v.apexSelected,
+      christAll: all,
+      christRing: !!v.apexSelected,
+      focusBook: focusBook,
+      selectedBook: v.selectedBook,
+      visibleBooks: visibleBooks,
+      litBooks: litBooks,
+      visibleEdges: visibleEdges,
+      litEdges: litEdges,
+      visibleSpokes: visibleSpokes,
+      litSpokes: litSpokes,
+    };
+  }
+
   function draw(ctx, L, v) {
     const w = L.w, h = L.h, ax = L.ax, ay = L.ay;
     ctx.clearRect(0, 0, w, h);
@@ -391,8 +445,9 @@
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, w, h);
 
-    const focusBook = v.hoverBook !== null ? v.hoverBook : v.selectedBook;
+    const focusBook = activeFocusBook(v);
     const patBooks = v.selectedPattern !== null ? new Set(BOOK_OF[v.selectedPattern]) : null;
+    const apexAll = christAll(v);
     const focusActive = focusBook !== null || patBooks !== null || v.apexSelected;
 
     L.ntRadii.forEach((r, i) => {
@@ -419,10 +474,11 @@
       const t = Math.sqrt(wgt / maxW);
       const involved = focusBook !== null ? a === focusBook || b === focusBook
         : patBooks !== null ? patBooks.has(a) && patBooks.has(b) : v.apexSelected;
+      const searchDim = v.searchBooks !== null && (!v.searchBooks.has(a) || !v.searchBooks.has(b));
       curveBetween(ctx, L, L.nodes[a], L.nodes[b], 0.28);
-      if (focusActive && involved) {
-        ctx.strokeStyle = rgba(ARC_GOLD, 0.88 + 0.12 * t);
-        ctx.lineWidth = 0.45 + 0.45 * t;
+      if (focusActive && involved && !searchDim) {
+        ctx.strokeStyle = rgba(ARC_GOLD, apexAll ? 0.96 + 0.04 * t : 0.88 + 0.12 * t);
+        ctx.lineWidth = (apexAll ? 0.55 : 0.45) + 0.45 * t;
       } else if (focusActive) {
         ctx.strokeStyle = rgba(IVORY_ARC, 0.1 + 0.04 * t);
         ctx.lineWidth = 0.25 + 0.07 * t;
@@ -441,10 +497,11 @@
       if (c === 0) continue;
       const t = Math.sqrt(c / maxC);
       const involved = focusBook !== null ? b === focusBook : patBooks !== null ? patBooks.has(b) : v.apexSelected;
+      const searchDim = v.searchBooks !== null && !v.searchBooks.has(b);
       curveToApex(ctx, L, L.nodes[b]);
-      if (focusActive && involved) {
-        ctx.strokeStyle = rgba(ARC_GOLD, 0.9 + 0.1 * t);
-        ctx.lineWidth = 0.45 + 0.45 * t;
+      if (focusActive && involved && !searchDim) {
+        ctx.strokeStyle = rgba(ARC_GOLD, apexAll ? 0.97 + 0.03 * t : 0.9 + 0.1 * t);
+        ctx.lineWidth = (apexAll ? 0.55 : 0.45) + 0.45 * t;
       } else if (focusActive) {
         ctx.strokeStyle = rgba(ARC_GOLD, 0.1 + 0.04 * t);
         ctx.lineWidth = 0.25 + 0.07 * t;
@@ -462,10 +519,11 @@
     }
     const shortOf = (b) => (BOOKS[b] && (BOOKS[b].abbr || BOOKS[b].key)) || String(b);
     const labelText = (b) => shortOf(b) + (v.counts[b] === 0 || L.shortLabels ? "" : " " + v.counts[b]);
-    const focusForLabels = v.hoverBook !== null ? v.hoverBook : v.selectedBook;
+    const focusForLabels = activeFocusBook(v);
     const patternBooksSel = v.selectedPattern !== null ? BOOK_OF[v.selectedPattern] : [];
     const placed = layoutLabels(ctx, L, labelText, v.font, v.counts, (b) =>
-      b === focusForLabels || patternBooksSel.indexOf(b) !== -1 || (v.searchBooks !== null && v.searchBooks.has(b))
+      (focusForLabels !== null && b === focusForLabels) ||
+      patternBooksSel.indexOf(b) !== -1 || (v.searchBooks !== null && v.searchBooks.has(b))
     );
 
     ctx.textBaseline = "middle";
@@ -483,11 +541,11 @@
       if (focusActive && !inFocus) alpha *= 0.28;
       if (dimBySearch) alpha *= 0.3;
       const nt = DIVISIONS[n.ring].nt;
-      if (!zero && (searched || b === focusBook)) {
+      if (!zero && (searched || b === focusBook || (apexAll && !dimBySearch))) {
         ctx.beginPath();
         ctx.arc(n.x, n.y, r + 4, 0, Math.PI * 2);
-        ctx.strokeStyle = rgba(GOLD_SOFT, 0.95);
-        ctx.lineWidth = 1.4;
+        ctx.strokeStyle = rgba(GOLD_SOFT, apexAll ? 0.92 : 0.95);
+        ctx.lineWidth = apexAll ? 1.15 : 1.4;
         ctx.stroke();
       }
       ctx.beginPath();
@@ -497,7 +555,7 @@
         ctx.lineWidth = 1;
         ctx.stroke();
       } else {
-        ctx.fillStyle = rgba(b === focusBook ? WHITE : nt ? GOLD : IVORY, alpha);
+        ctx.fillStyle = rgba(b === focusBook || (apexAll && !dimBySearch) ? WHITE : nt ? GOLD : IVORY, alpha);
         ctx.fill();
         if (b === v.selectedBook && !v.apexSelected) {
           ctx.strokeStyle = GOLD_SOFT;
@@ -507,8 +565,8 @@
       }
       const pl = placed[b];
       if (!pl || pl.hidden) continue;
-      ctx.font = (b === focusBook || searched ? "600 " : "400 ") + L.labelSize + "px " + v.font;
-      const ink = rgba(zero ? SLATE : b === focusBook || searched ? WHITE : IVORY, Math.min(1, alpha + (zero ? 0.2 : 0)));
+      ctx.font = (b === focusBook || searched || (apexAll && !zero && !dimBySearch) ? "600 " : "400 ") + L.labelSize + "px " + v.font;
+      const ink = rgba(zero ? SLATE : b === focusBook || searched || (apexAll && !dimBySearch) ? WHITE : IVORY, Math.min(1, alpha + (zero ? 0.2 : 0)));
       if (pl.moved) {
         const tw = ctx.measureText(pl.text).width;
         const bx = labelBox(pl, tw, L.labelSize);
@@ -527,6 +585,18 @@
       ctx.fillText(pl.text, pl.x, pl.y);
     }
 
+    if (v.apexSelected) {
+      ctx.beginPath();
+      ctx.arc(ax, ay, MEDALLION_R + 7.5, 0, Math.PI * 2);
+      ctx.strokeStyle = rgba(GOLD_SOFT, 0.95);
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(ax, ay, MEDALLION_R + 4.2, 0, Math.PI * 2);
+      ctx.strokeStyle = rgba(WHITE, 0.98);
+      ctx.lineWidth = 2.2;
+      ctx.stroke();
+    }
     ctx.beginPath();
     ctx.arc(ax, ay, 17.5, 0, Math.PI * 2);
     ctx.fillStyle = INK;
@@ -544,7 +614,7 @@
     drawCrown(ctx, ax, ay + 1, 6.5, INK);
     ctx.font = "600 " + (L.labelSize + 1) + "px " + v.font;
     ctx.textAlign = "center";
-    ctx.fillStyle = GOLD_SOFT;
+    ctx.fillStyle = v.apexSelected ? WHITE : GOLD_SOFT;
     ctx.fillText(UI.fig8_christ || "Christ", ax, ay - 29);
   }
 
@@ -762,6 +832,7 @@
         const r = canvas.getBoundingClientRect();
         return { x: r.left + state.layout.ax, y: r.top + state.layout.ay };
       },
+      getHighlight: highlightState,
     };
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedulePaint);
   }

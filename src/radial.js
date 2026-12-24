@@ -779,6 +779,7 @@
   }
   function chooseBook(i) {
     i = ((i % N) + N) % N;
+    if (state.apex) { select(i); return; }
     if (i === state.sel) { state.panel ? closePanel() : openPanel(); return; }
     select(i);
   }
@@ -920,7 +921,11 @@
       if (g) { setPin(state.pin === g.dataset.p ? null : g.dataset.p); openPanel(); return; }
       const s = e.target.closest && e.target.closest(".slice-g");
       if (s) { chooseBook(parseInt(s.dataset.b, 10)); return; }
-      if (e.target.closest && e.target.closest(".slice.sel")) { state.panel ? closePanel() : openPanel(); return; }
+      if (e.target.closest && e.target.closest(".slice.sel")) {
+        if (state.apex) { select(state.sel); return; }
+        state.panel ? closePanel() : openPanel();
+        return;
+      }
       if (state.pin) setPin(null);
     });
     if ("IntersectionObserver" in window) {
