@@ -647,6 +647,18 @@ data: dict, about: dict, ctx: dict) -> str:
               <button type="button" data-kind="t" aria-pressed="true">{u["kind_type"]}</button>
               <button type="button" data-kind="l" aria-pressed="true">{u["kind_leads"]}</button>
             </div>
+            <div class="lf-row" role="group" aria-labelledby="lf-edges">
+              <span class="scope-l" id="lf-edges">{u["filter_edges"]}</span>
+              <button type="button" data-edges="shared" aria-pressed="true">{u["edges_shared"]}</button>
+              <button type="button" data-edges="story" aria-pressed="false">{u["edges_story"]}</button>
+              <button type="button" data-edges="both" aria-pressed="false">{u["edges_both"]}</button>
+            </div>
+            <div class="lf-row" role="group" aria-labelledby="lf-orient">
+              <span class="scope-l" id="lf-orient">{u["orient_label"]}</span>
+              <button type="button" data-orient-pick="auto" aria-pressed="true">{u["orient_auto"]}</button>
+              <button type="button" data-orient-pick="side" aria-pressed="false">{u["orient_side"]}</button>
+              <button type="button" data-orient-pick="stack" aria-pressed="false">{u["orient_stack"]}</button>
+            </div>
           </div>
           <p class="ring-chip" id="ring-chip" aria-live="polite"></p>
         </div>
@@ -654,9 +666,23 @@ data: dict, about: dict, ctx: dict) -> str:
       <p class="visually-hidden" id="ring-status" aria-live="polite"></p>
       <div class="ring-layout" id="ring-layout">
         <div class="ring-main">
-          <div class="ring-stage">
-            <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
-            <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span> <span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
+          <div class="pair-layout" id="pair-layout" data-orient="stack">
+            <div class="pair-col pair-typewheel">
+              <p class="pair-label">{u["pair_typewheel"]}</p>
+              <div class="ring-stage">
+                <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
+                <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span> <span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
+              </div>
+            </div>
+            <div class="pair-col pair-figure8">
+              <p class="pair-label">{u["pair_figure8"]}</p>
+              <div class="fig8-stage">
+                <div class="fig8-wrap" id="fig8-wrap"><div id="fig8"></div></div>
+                <div class="fig8-legend" id="fig8-legend" aria-label="{u["fig8_legend"]}"></div>
+                <p class="fig8-note">{u["fig8_note"]}</p>
+                <p class="fig8-note">{u["fig8_size_note"]}</p>
+              </div>
+            </div>
           </div>
           <div id="book-list" class="book-list" hidden></div>
           <p class="legend ring-legend">
@@ -685,6 +711,10 @@ data: dict, about: dict, ctx: dict) -> str:
         <li>
           <strong>{u["how_wheel_h"]}</strong>
           <p>{u["how_wheel"]}</p>
+        </li>
+        <li>
+          <strong>{u["how_fig8_h"]}</strong>
+          <p>{u["how_fig8"]}</p>
         </li>
         <li>
           <strong>{u["how_lines_h"]}</strong>
@@ -775,6 +805,7 @@ data: dict, about: dict, ctx: dict) -> str:
   <script src="{pfx}generated/boot-{code}.js" defer></script>
   <script src="{pfx}app.js" defer></script>
   <script src="{pfx}radial.js" defer></script>
+  <script src="{pfx}figure8.js" defer></script>
   <script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
@@ -1017,7 +1048,7 @@ async function networkFirst(req) {
 
 def write_service_worker() -> None:
     """sw.js at the site root (scope covers /, /es/, /da/). Versioned by a hash of the shipped files."""
-    files = ["index.html", "es/index.html", "da/index.html", "styles.css", "app.js", "radial.js",
+    files = ["index.html", "es/index.html", "da/index.html", "styles.css", "app.js", "radial.js", "figure8.js",
              "favicon.svg", "manifest.webmanifest", "es/manifest.webmanifest", "da/manifest.webmanifest"]
     files += [f"generated/boot-{code}.js" for code in i18n.LANGS]
     files += [f"generated/detail-{code}.json" for code in i18n.LANGS]
@@ -1361,6 +1392,7 @@ def copy_static() -> None:
     minify_to(SRC / "styles.css", ROOT / "styles.css")
     minify_to(SRC / "app.js", ROOT / "app.js")
     minify_to(SRC / "radial.js", ROOT / "radial.js")
+    minify_to(SRC / "figure8.js", ROOT / "figure8.js")
 
 
 def build(skip_preview: bool = False) -> None:

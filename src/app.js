@@ -1260,6 +1260,7 @@
       x.setAttribute("aria-pressed", String(x.getAttribute("data-mode") === "overview"))
     );
     dropSelection();
+    window.MAP_EDGES = { mode: "shared" };
     draw();
     syncWheelUrl(true);
   }

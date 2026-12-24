@@ -27,7 +27,7 @@
    "how_rim_gosp": "Oro, Evangelios y Hechos",
    "how_rim_let": "Plata, Cartas y Apocalipsis",
    "how_filters_h": "Filtros",
-   "how_filters": "La búsqueda, el menú del mapa y el hilo temático reducen a la vez la Typewheel, su lista y el catálogo. La fuerza de la línea y el tipo de línea hacen lo mismo: desactiva una etiqueta para ocultar esas conexiones. Restablecer vuelve a mostrar todas. Prueba {thread}.",
+   "how_filters": "La búsqueda, el menú del mapa y el hilo temático reducen a la vez la Typewheel, la Figura en 8, su lista y el catálogo. La fuerza de la línea, el tipo de línea y las conexiones hacen lo mismo. Restablecer vuelve a mostrar todas. Prueba {thread}.",
    "how_sources": "Las citas bíblicas son de la Reina-Valera 1909. No se coloca aquí nada sin una fuente ya tratada en el estudio.",
    "living_map": "Un mapa vivo",
    "threads_h": "Hilos temáticos",
@@ -103,7 +103,22 @@
    "pp_open_map": "Abrir en el mapa",
    "pp_connected": "Patrones conectados",
    "share_pattern": "Compartir este patrón",
-   "show_all": "Mostrar todo"
+   "show_all": "Mostrar todo",
+   "filter_edges": "Conexiones",
+   "edges_shared": "Patrones compartidos",
+   "edges_story": "Vínculos del relato",
+   "edges_both": "Ambos",
+   "orient_label": "Disposición",
+   "orient_auto": "Auto",
+   "orient_side": "Lado a lado",
+   "orient_stack": "Apilado",
+   "pair_typewheel": "Typewheel",
+   "pair_figure8": "Figura en 8",
+   "fig8_legend": "Anillos de dentro hacia fuera",
+   "fig8_note": "Lóbulo superior, de dentro hacia fuera: Evangelios y Hechos · Epístolas paulinas · Epístolas generales y Apocalipsis. Lóbulo inferior, de dentro hacia fuera: Profetas mayores · Sabiduría y poesía · Pentateuco · Profetas menores · Libros históricos",
+   "fig8_size_note": "El tamaño del nodo es el número de patrones visibles · los círculos abiertos aún no tienen patrones · el grosor del arco es la fuerza de la conexión",
+   "how_fig8_h": "La Figura en 8",
+   "how_fig8": "La Figura en 8 muestra los 66 libros a la vez. El Nuevo Testamento ocupa el lóbulo superior y el Antiguo Testamento el inferior. Cada anillo se encuentra en Cristo, el eje central. La misma búsqueda, el mismo hilo, la misma fuerza, el mismo tipo y las mismas conexiones mueven a la vez la Typewheel y la Figura en 8. Toca un libro en cualquiera de las dos ruedas para abrirlo en ambas."
   },
   "js": {
    "map_aria": "Mapa tipológico",
@@ -164,7 +179,18 @@
    "loading": "Cargando…",
    "detail_error": "No se pudo cargar este patrón. Abre su página.",
    "kind_type": "Tipo de Cristo",
-   "kind_leads": "Conduce a Cristo"
+   "kind_leads": "Conduce a Cristo",
+   "fig8_christ": "Cristo",
+   "fig8_aria": "Figura en 8 de los 66 libros de la Biblia: el Nuevo Testamento en el lóbulo superior, el Antiguo Testamento en el inferior, y ambos se encuentran en Cristo en el eje central",
+   "fig8_apex": "Cada anillo se encuentra en este punto. Aquí convergen {n} patrones visibles en {books} libros: {types} tipos de Cristo y {leads} que conducen a Cristo.",
+   "fig8_gosp": "Evangelios y Hechos",
+   "fig8_paul": "Epístolas paulinas",
+   "fig8_gen": "Epístolas generales y Apocalipsis",
+   "fig8_maj": "Profetas mayores",
+   "fig8_wis": "Sabiduría y poesía",
+   "fig8_pent": "Pentateuco",
+   "fig8_min": "Profetas menores",
+   "fig8_hist": "Libros históricos"
   }
  },
  "map": {
