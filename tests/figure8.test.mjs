@@ -91,6 +91,7 @@ async function main() {
     await testViewports(browser);
     await testOscillation(browser);
     await testLockstep(browser);
+    await testNoAutoScroll(browser);
   } finally {
     await browser.close();
     server.kill();
@@ -222,6 +223,201 @@ async function testLockstep(browser) {
     const m = await metrics(page);
     check(m.overflowX <= 0, `${path}: torture zero horizontal overflow`);
     check(errors.length === 0, `${path}: torture 0 console/page errors ${errors.join(" | ")}`);
+    await page.close();
+  }
+}
+
+async function instantScroll(page, y) {
+  await page.evaluate((top) => {
+    window.scrollTo({ top: Math.max(0, top), left: 0, behavior: "instant" });
+  }, y);
+}
+
+async function bothWheelsVisible(page) {
+  return page.evaluate(() => {
+    const ring = document.getElementById("ring").getBoundingClientRect();
+    const fig = document.getElementById("fig8-canvas").getBoundingClientRect();
+    const seen = (r) => r.bottom > 8 && r.top < window.innerHeight - 8 && r.height > 20;
+    return seen(ring) && seen(fig);
+  });
+}
+
+async function scrollTargetIntoView(page, target) {
+  const y = await page.evaluate((want) => {
+    const el = want === "figure8" ? document.getElementById("fig8-canvas") : document.getElementById("ring");
+    return el.getBoundingClientRect().top + window.scrollY - 88;
+  }, target);
+  await instantScroll(page, y);
+}
+
+async function scrollMidPair(page) {
+  const y = await page.evaluate(() => {
+    const ring = document.getElementById("ring").getBoundingClientRect();
+    const fig = document.getElementById("fig8-canvas").getBoundingClientRect();
+    const top = ring.top + window.scrollY;
+    const bot = fig.bottom + window.scrollY;
+    return (top + bot) / 2 - window.innerHeight / 2;
+  });
+  await instantScroll(page, y);
+}
+
+async function visibleTypewheelPoint(page, kind) {
+  return page.evaluate((want) => {
+    const header = document.querySelector(".site-header");
+    const hh = header ? header.getBoundingClientRect().bottom : 0;
+    const inView = (x, y) => y >= hh + 6 && y <= window.innerHeight - 10 && x >= 6 && x <= window.innerWidth - 6;
+    const hitOk = (el, sel) => el && el.closest && el.closest(sel);
+    if (want === "arc") {
+      for (const g of document.querySelectorAll("#ring .ln:not(.ghost) .ln-hit")) {
+        const r = g.getBoundingClientRect();
+        const samples = [
+          [r.left + r.width / 2, r.top + r.height / 2],
+          [r.left + r.width * 0.4, r.top + r.height * 0.6],
+          [r.left + r.width * 0.6, r.top + r.height * 0.4],
+        ];
+        for (const [x, y] of samples) {
+          if (!inView(x, y)) continue;
+          const el = document.elementFromPoint(x, y);
+          const ln = hitOk(el, "#ring .ln:not(.ghost)");
+          if (ln) return { x, y, id: ln.dataset.p };
+        }
+      }
+    } else {
+      for (const g of document.querySelectorAll("#ring .slice-g")) {
+        const r = g.getBoundingClientRect();
+        const x = r.left + r.width / 2;
+        const y = r.top + r.height / 2;
+        if (!inView(x, y)) continue;
+        const el = document.elementFromPoint(x, y);
+        const slice = hitOk(el, "#ring .slice-g");
+        if (slice) return { x, y, book: slice.dataset.b };
+      }
+    }
+    return null;
+  }, kind);
+}
+
+async function visibleFigure8Point(page, kind) {
+  return page.evaluate((want) => {
+    const header = document.querySelector(".site-header");
+    const hh = header ? header.getBoundingClientRect().bottom : 0;
+    const inView = (p) => p && p.y >= hh + 6 && p.y <= window.innerHeight - 10 && p.x >= 6 && p.x <= window.innerWidth - 6;
+    if (want === "apex") {
+      const p = window.FIGURE8.apexPoint();
+      return inView(p) ? p : null;
+    }
+    if (want === "book") {
+      for (const b of [3, 0, 18, 22, 39, 43, 65, 1, 40]) {
+        const p = window.FIGURE8.nodePoint(b);
+        if (inView(p)) return { ...p, book: b };
+      }
+    }
+    const apex = window.FIGURE8.apexPoint();
+    for (const b of [0, 3, 39, 43, 22]) {
+      const n = window.FIGURE8.nodePoint(b);
+      if (!n || !apex) continue;
+      const p = { x: n.x + (apex.x - n.x) * 0.45, y: n.y + (apex.y - n.y) * 0.45 };
+      if (inView(p)) return p;
+    }
+    return null;
+  }, kind);
+}
+
+async function tapOrClick(page, pt, touch) {
+  if (touch) await page.touchscreen.tap(pt.x, pt.y);
+  else await page.mouse.click(pt.x, pt.y);
+}
+
+async function assertScrollUntouched(page, label, before) {
+  await page.waitForTimeout(800);
+  const after = await page.evaluate(() => window.scrollY);
+  check(Math.abs(after - before) <= 1, `${label}: window.scrollY stayed put (${before} -> ${after})`);
+}
+
+async function testNoAutoScroll(browser) {
+  const cases = [
+    { w: 390, h: 844, dpr: 3, touch: true },
+    { w: 1440, h: 900, dpr: 2, touch: false },
+  ];
+  for (const c of cases) {
+    const page = await browser.newPage({
+      viewport: { width: c.w, height: c.h },
+      deviceScaleFactor: c.dpr,
+      hasTouch: c.touch,
+    });
+    const errors = [];
+    track(page, errors);
+    await quiet(page);
+    await page.goto(BASE + "/", { waitUntil: "networkidle" });
+    await ready(page);
+
+    for (const pos of ["pair", "mid"]) {
+      const prefix = `${c.w}x${c.h} ${pos}`;
+      const place = async (target) => {
+        if (pos === "pair") await scrollTargetIntoView(page, target);
+        else await scrollMidPair(page);
+        await page.waitForTimeout(40);
+        if (pos === "mid") check(await bothWheelsVisible(page), `${prefix}: both wheels visible`);
+      };
+
+      await place("typewheel");
+      let before = await page.evaluate(() => window.scrollY);
+      const arc = await visibleTypewheelPoint(page, "arc");
+      check(!!arc, `${prefix}: Typewheel arc is tappable`);
+      if (arc) {
+        await tapOrClick(page, arc, c.touch);
+        await page.waitForSelector(`.ring-study[data-pattern="${arc.id}"]`, { state: "attached", timeout: 15000 });
+        const pin = await page.evaluate(() => window.TYPEWHEEL.getState().pin);
+        check(pin === arc.id, `${prefix}: Typewheel arc updates the detail card`);
+        await assertScrollUntouched(page, `${prefix} Typewheel arc`, before);
+      }
+
+      await place("typewheel");
+      before = await page.evaluate(() => window.scrollY);
+      const book = await visibleTypewheelPoint(page, "book");
+      check(!!book, `${prefix}: Typewheel book is tappable`);
+      if (book) {
+        const selBefore = await page.evaluate(() => window.TYPEWHEEL.getState().sel);
+        await tapOrClick(page, book, c.touch);
+        await page.waitForFunction((prev) => window.TYPEWHEEL.getState().sel !== prev, selBefore);
+        await assertScrollUntouched(page, `${prefix} Typewheel book`, before);
+      }
+
+      await place("figure8");
+      before = await page.evaluate(() => window.scrollY);
+      const figArc = await visibleFigure8Point(page, "arc");
+      check(!!figArc, `${prefix}: Figure-8 arc is tappable`);
+      if (figArc) {
+        await tapOrClick(page, figArc, c.touch);
+        await assertScrollUntouched(page, `${prefix} Figure-8 arc`, before);
+      }
+
+      await place("figure8");
+      before = await page.evaluate(() => window.scrollY);
+      const figBook = await visibleFigure8Point(page, "book");
+      check(!!figBook, `${prefix}: Figure-8 book is tappable`);
+      if (figBook) {
+        await tapOrClick(page, figBook, c.touch);
+        await page.waitForFunction((b) => window.TYPEWHEEL.getState().sel === b, figBook.book);
+        await assertScrollUntouched(page, `${prefix} Figure-8 book`, before);
+      }
+
+      await place("figure8");
+      before = await page.evaluate(() => window.scrollY);
+      const apex = await visibleFigure8Point(page, "apex");
+      check(!!apex, `${prefix}: Figure-8 Christ hinge is tappable`);
+      if (apex) {
+        await tapOrClick(page, apex, c.touch);
+        await page.waitForFunction(() => window.TYPEWHEEL.getState().apex === true);
+        const study = await page.locator(".ring-study h3").first().textContent();
+        check(!!study, `${prefix}: Christ hinge updates the detail card`);
+        await assertScrollUntouched(page, `${prefix} Figure-8 Christ hinge`, before);
+      }
+    }
+
+    const m = await metrics(page);
+    check(m.overflowX <= 0, `${c.w}x${c.h}: no-autoscroll zero horizontal overflow (${m.overflowX})`);
+    check(errors.length === 0, `${c.w}x${c.h}: no-autoscroll 0 console/page errors ${errors.join(" | ")}`);
     await page.close();
   }
 }
