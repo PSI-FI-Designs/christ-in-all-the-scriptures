@@ -721,13 +721,6 @@
     const panel = document.getElementById("book-panel");
     if (panel) panel.scrollTop = 0;
     if (els.detail) els.detail.scrollTop = 0;
-    if (!state.pin || !els.detail) return;
-    if (window.matchMedia("(min-width: 1000px)").matches) return;
-    const header = document.querySelector(".site-header");
-    const hh = header ? header.getBoundingClientRect().height : 0;
-    const top = els.detail.getBoundingClientRect().top + window.scrollY - hh - 8;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    window.scrollTo({ top: Math.max(0, top), behavior: reduce ? "auto" : "smooth" });
   }
 
   function openPanel() {
@@ -967,7 +960,7 @@
         const i = parseInt(row.dataset.b, 10) + (e.key === "ArrowDown" ? 1 : -1);
         select(((i % N) + N) % N);
         const next = bookList.querySelector('.book-row[aria-current="true"]');
-        if (next) next.focus();
+        if (next) next.focus({ preventScroll: true });
       });
     }
     const chip = document.getElementById("ring-chip");
