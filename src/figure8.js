@@ -29,6 +29,16 @@
   ];
   const BOOK_RING = BOOKS.map(() => 0);
   DIVISIONS.forEach((d, ri) => d.books.forEach((b) => { BOOK_RING[b] = ri; }));
+  const DIV_COLOR = {
+    gosp: "#ffe28a",
+    paul: "#f0c96b",
+    gen: "#c4a574",
+    maj: "#ff7a62",
+    wis: "#f8f4ec",
+    pent: "#d8b468",
+    min: "#c9845a",
+    hist: "#eb4b46",
+  };
 
   const INK = "#050509";
   const INK_CENTER = "#0c0a16";
@@ -43,6 +53,27 @@
   const IVORY_ARC = "#faf5e8";
   const WHITE = "#ffffff";
   const SLATE = "#a8a2b8";
+  const CONF_COL = { explicit: ARC_GOLD, strong: GOLD, suggestive: IVORY };
+  const CONF_RANK = { suggestive: 1, strong: 2, explicit: 3 };
+  const PALETTE = {
+    stage: INK,
+    center: INK_CENTER,
+    gold: GOLD,
+    goldSoft: GOLD_SOFT,
+    arcGold: ARC_GOLD,
+    ivory: IVORY,
+    crimson: CRIMSON,
+    slate: SLATE,
+    explicit: CONF_COL.explicit,
+    strong: CONF_COL.strong,
+    suggestive: CONF_COL.suggestive,
+    divisions: Object.assign({}, DIV_COLOR),
+  };
+  function confName(rank) {
+    if (rank >= 3) return "explicit";
+    if (rank >= 2) return "strong";
+    return "suggestive";
+  }
   const GAP = (57 * Math.PI) / 180;
   const TOP_PAD = 24;
   const BOTTOM_PAD = 22;
@@ -322,14 +353,18 @@
     const edges = new Map();
     const get = (k) => {
       let e = edges.get(k);
-      if (!e) { e = { shared: 0, story: 0 }; edges.set(k, e); }
+      if (!e) { e = { shared: 0, story: 0, conf: 0 }; edges.set(k, e); }
       return e;
     };
     PATTERNS.forEach((p, i) => {
       if (!visible[i]) return;
       const books = BOOK_OF[i];
       for (let a = 0; a < books.length; a++)
-        for (let b = a + 1; b < books.length; b++) get(pairKey(books[a], books[b])).shared++;
+        for (let b = a + 1; b < books.length; b++) {
+          const edge = get(pairKey(books[a], books[b]));
+          edge.shared++;
+          edge.conf = Math.max(edge.conf, CONF_RANK[p.confidence] || 2);
+        }
     });
     (MAP.storyEdges || []).forEach((se) => {
       const fi = BY_ID[se.from], ti = BY_ID[se.to];
@@ -341,7 +376,14 @@
         const k = pairKey(a, b);
         if (seen.has(k)) return;
         seen.add(k);
-        get(k).story++;
+        const edge = get(k);
+        edge.story++;
+        const fromP = PATTERNS[fi], toP = PATTERNS[ti];
+        edge.conf = Math.max(
+          edge.conf,
+          CONF_RANK[(fromP && fromP.confidence) || "strong"] || 2,
+          CONF_RANK[(toP && toP.confidence) || "strong"] || 2
+        );
       }));
     });
     const q = ((window.MAP_QUERY && window.MAP_QUERY.read && window.MAP_QUERY.read().q) || "").trim().toLowerCase();
@@ -454,14 +496,14 @@
       ctx.beginPath();
       ctx.arc(ax, ay - r, r, 0, Math.PI * 2);
       ctx.lineWidth = i === L.ntRadii.length - 1 ? 0.72 : 0.58;
-      ctx.strokeStyle = rgba(GOLD, i === L.ntRadii.length - 1 ? 0.85 : 0.62 + 0.06 * i);
+      ctx.strokeStyle = rgba(DIV_COLOR[DIVISIONS[i].key], i === L.ntRadii.length - 1 ? 0.9 : 0.72);
       ctx.stroke();
     });
     L.otRadii.forEach((r, i) => {
       ctx.beginPath();
       ctx.arc(ax, ay + r, r, 0, Math.PI * 2);
       ctx.lineWidth = i === L.otRadii.length - 1 ? 0.8 : 0.5;
-      ctx.strokeStyle = i === L.otRadii.length - 1 ? rgba(CRIMSON, 0.88) : rgba(GOLD_INNER_OT, 0.4 + 0.05 * i);
+      ctx.strokeStyle = rgba(DIV_COLOR[DIVISIONS[i + 3].key], i === L.otRadii.length - 1 ? 0.9 : 0.7);
       ctx.stroke();
     });
 
@@ -476,18 +518,22 @@
         : patBooks !== null ? patBooks.has(a) && patBooks.has(b) : v.apexSelected;
       const searchDim = v.searchBooks !== null && (!v.searchBooks.has(a) || !v.searchBooks.has(b));
       curveBetween(ctx, L, L.nodes[a], L.nodes[b], 0.28);
+      const conf = confName(e.conf || 2);
+      const ink = CONF_COL[conf] || GOLD;
+      if (conf === "suggestive") ctx.setLineDash([3.2, 2.6]);
+      else ctx.setLineDash([]);
       if (focusActive && involved && !searchDim) {
-        ctx.strokeStyle = rgba(ARC_GOLD, apexAll ? 0.96 + 0.04 * t : 0.88 + 0.12 * t);
+        ctx.strokeStyle = rgba(ink, apexAll ? 0.96 + 0.04 * t : 0.88 + 0.12 * t);
         ctx.lineWidth = (apexAll ? 0.55 : 0.45) + 0.45 * t;
       } else if (focusActive) {
-        ctx.strokeStyle = rgba(IVORY_ARC, 0.1 + 0.04 * t);
+        ctx.strokeStyle = rgba(ink, 0.1 + 0.04 * t);
         ctx.lineWidth = 0.25 + 0.07 * t;
       } else {
-        const crimson = v.edgeMode !== "story" && e.shared >= Math.max(3, maxW * 0.35);
-        ctx.strokeStyle = crimson ? rgba(CRIMSON_ARC, 0.4 + 0.45 * t) : rgba(IVORY_ARC, 0.35 + 0.5 * t);
+        ctx.strokeStyle = rgba(ink, 0.38 + 0.5 * t);
         ctx.lineWidth = 0.25 + 0.2 * t;
       }
       ctx.stroke();
+      ctx.setLineDash([]);
     });
 
     let maxC = 1;
@@ -540,7 +586,7 @@
       if (zero) alpha = 0.38;
       if (focusActive && !inFocus) alpha *= 0.28;
       if (dimBySearch) alpha *= 0.3;
-      const nt = DIVISIONS[n.ring].nt;
+      const divColor = DIV_COLOR[DIVISIONS[n.ring].key] || IVORY;
       if (!zero && (searched || b === focusBook || (apexAll && !dimBySearch))) {
         ctx.beginPath();
         ctx.arc(n.x, n.y, r + 4, 0, Math.PI * 2);
@@ -555,7 +601,7 @@
         ctx.lineWidth = 1;
         ctx.stroke();
       } else {
-        ctx.fillStyle = rgba(b === focusBook || (apexAll && !dimBySearch) ? WHITE : nt ? GOLD : IVORY, alpha);
+        ctx.fillStyle = rgba(b === focusBook || (apexAll && !dimBySearch) ? WHITE : divColor, alpha);
         ctx.fill();
         if (b === v.selectedBook && !v.apexSelected) {
           ctx.strokeStyle = GOLD_SOFT;
@@ -742,9 +788,19 @@
     const el = document.getElementById("fig8-legend");
     if (!el) return;
     el.innerHTML = DIVISIONS.map((dv) => {
-      const crimson = !dv.nt && dv.ring === 4;
-      return '<span class="fig8-key"><i class="fig8-dot' + (crimson ? " crimson" : "") + '"></i>' +
+      return '<span class="fig8-key"><i class="fig8-dot d-' + dv.key + '"></i>' +
         (UI[dv.labelKey] || dv.key) + " · " + dv.books.length + "</span>";
+    }).join("");
+    const confEl = document.getElementById("fig8-legend-conf");
+    if (!confEl) return;
+    const conf = MAP.confidence || {};
+    confEl.innerHTML = [
+      ["explicit", ""],
+      ["strong", ""],
+      ["suggestive", " dashed"],
+    ].map(([key, extra]) => {
+      const label = (conf[key] && conf[key].label) || key;
+      return '<span class="fig8-key"><i class="fig8-line l-' + key + extra + '"></i>' + label + "</span>";
     }).join("");
   }
 
@@ -833,6 +889,7 @@
         return { x: r.left + state.layout.ax, y: r.top + state.layout.ay };
       },
       getHighlight: highlightState,
+      getPalette: () => Object.assign({}, PALETTE),
     };
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedulePaint);
   }

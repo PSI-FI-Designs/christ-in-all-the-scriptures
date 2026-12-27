@@ -19,14 +19,34 @@
   const UI = MAP.ui || {};
   const fmt = (s, v) => String(s).replace(/\{(\w+)\}/g, (_, k) => (v && v[k] != null ? v[k] : "{" + k + "}"));
   const plural = (n, one, other) => fmt(n === 1 ? one : other, { n: n });
-  const COL = { explicit: "#4dffa0", strong: "#ffd23f", suggestive: "#c9d8ff" };
+  const COL = { explicit: "#ffe28a", strong: "#f0c96b", suggestive: "#f8f4ec" };
+  const PALETTE = {
+    stage: "#050509",
+    center: "#0c0a16",
+    gold: "#f0c96b",
+    goldSoft: "#ffd875",
+    arcGold: "#ffe28a",
+    ivory: "#f8f4ec",
+    crimson: "#eb4b46",
+    slate: "#a8a2b8",
+    explicit: COL.explicit,
+    strong: COL.strong,
+    suggestive: COL.suggestive,
+  };
+  const DIV_COLOR = {
+    gosp: "#ffe28a", paul: "#f0c96b", gen: "#c4a574", maj: "#ff7a62",
+    wis: "#f8f4ec", pent: "#d8b468", min: "#c9845a", hist: "#eb4b46",
+  };
+  PALETTE.divisions = Object.assign({}, DIV_COLOR);
   const SECTIONS = [
-    ["law", 0, 5, "sec_law"],
-    ["hist", 5, 17, "sec_hist"],
-    ["poet", 17, 22, "sec_poet"],
-    ["proph", 22, 39, "sec_proph"],
-    ["gosp", 39, 44, "sec_gosp"],
-    ["let", 44, 66, "sec_let"],
+    ["pent", 0, 5, "fig8_pent"],
+    ["hist", 5, 17, "fig8_hist"],
+    ["wis", 17, 22, "fig8_wis"],
+    ["maj", 22, 27, "fig8_maj"],
+    ["min", 27, 39, "fig8_min"],
+    ["gosp", 39, 44, "fig8_gosp"],
+    ["paul", 44, 57, "fig8_paul"],
+    ["gen", 57, 66, "fig8_gen"],
   ];
 
   const SEL_START = 120, SEL_SPAN = 120;
@@ -58,12 +78,14 @@
   let viewSize = 320;
 
   function secOf(b) {
-    if (b <= 4) return "law";
+    if (b <= 4) return "pent";
     if (b <= 16) return "hist";
-    if (b <= 21) return "poet";
-    if (b <= 38) return "proph";
+    if (b <= 21) return "wis";
+    if (b <= 26) return "maj";
+    if (b <= 38) return "min";
     if (b <= 43) return "gosp";
-    return "let";
+    if (b <= 56) return "paul";
+    return "gen";
   }
   function esc(s) {
     return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -212,7 +234,6 @@
       }
       parts.push("</g>");
     }
-    parts.push(`<path class="sel-glow" d="${arcPath(SEL_START, SEL_START + SEL_SPAN, rIn, rOut)}"/>`);
     parts.push(`<path class="slice sel" d="${arcPath(SEL_START, SEL_START + SEL_SPAN, rIn, rOut)}"><title>${esc(book.name)}</title></path>`);
     const nCh = book.ch;
     const chAngle = (c) => SEL_START + ((c - 0.5) / nCh) * SEL_SPAN;
@@ -261,10 +282,7 @@
 
     const summary = fmt(plural(lines.length, UI.sum_one, UI.sum_other), { book: book.name, chapters: plural(nCh, UI.chapters_one, UI.chapters_other) });
     const svg = `<svg viewBox="0 0 ${f(size)} ${f(size)}" width="100%" role="img" aria-label="${esc(summary)}" shape-rendering="geometricPrecision">` +
-      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 12)}" stroke-width="22" stroke-opacity="0.025"/>` +
-      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 4)}" stroke-width="8" stroke-opacity="0.05"/>` +
-      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 3)}" stroke-width="5" stroke-opacity="0.08"/>` +
-      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 1.5)}" stroke-width="3" stroke-opacity="0.12"/>` +
+      `<circle class="halo" cx="${f(cx)}" cy="${f(cy)}" r="${f(rOut + 1.2)}" stroke-width="0.7" stroke-opacity="0.55"/>` +
       `<circle class="guide" cx="${f(cx)}" cy="${f(cy)}" r="${f(rIn)}"/>` +
       `<g class="lines">${lineSvg.join("")}</g>` +
       parts.join("") + `</svg>`;
@@ -336,8 +354,8 @@
     const frame = host.querySelector(".ring-frame");
     const canvas = host.querySelector("canvas.ring-lines");
     if (!frame || !canvas) return;
-    // At least 2x backing resolution (up to 3x) so hairlines stay crisp on phones and in screenshots.
-    const dpr = Math.min(Math.max(window.devicePixelRatio || 1, 2), 3);
+    // Native devicePixelRatio up to 4x so hairlines stay crisp on phones and in screenshots.
+    const dpr = Math.min(Math.max(window.devicePixelRatio || 1, 1), 4);
     const cssW = frame.clientWidth || viewSize;
     const cssH = frame.clientHeight || cssW;
     const vb = parseFloat(frame.dataset.size) || viewSize || cssW;
@@ -360,20 +378,22 @@
       const c = g.dataset.c || "strong";
       const path = new Path2D(d);
       const dim = !!active && !on;
-      let w = c === "explicit" ? 1.0 : c === "strong" ? 0.95 : 0.9;
-      if (on) w = c === "suggestive" ? 1.8 : 1.9;
+      let w = dense
+        ? (c === "explicit" ? 0.45 : c === "strong" ? 0.38 : 0.32)
+        : (c === "explicit" ? 0.55 : c === "strong" ? 0.48 : 0.40);
+      if (on) w = dense ? (c === "suggestive" ? 0.82 : 0.90) : (c === "suggestive" ? 0.95 : 1.05);
       ctx.lineWidth = w;
-      ctx.strokeStyle = COL[c] || "#fff6e6";
+      ctx.strokeStyle = COL[c] || "#f8f4ec";
       // Strength alone sets the line style: Explicit and Strong are solid (Type of Christ
       // and Leads to Christ alike); only Suggestive is drawn with a clean fine dash.
-      if (c === "suggestive") ctx.setLineDash([4, 3.5]);
+      if (c === "suggestive") ctx.setLineDash([3.2, 2.6]);
       else ctx.setLineDash([]);
-      ctx.globalAlpha = dim ? 0.14 : on ? 1 : dense ? 0.72 : 0.86;
+      ctx.globalAlpha = dim ? 0.14 : on ? 1 : dense ? 0.78 : 0.9;
       ctx.stroke(path);
       ctx.setLineDash([]);
-      ctx.globalAlpha = dim ? 0.16 : on ? 1 : 0.9;
-      ctx.fillStyle = COL[c] || "#fff6e6";
-      const r = on ? 2.4 : 1.3;
+      ctx.globalAlpha = dim ? 0.16 : on ? 1 : 0.92;
+      ctx.fillStyle = COL[c] || "#f8f4ec";
+      const r = on ? 1.7 : 0.85;
       ctx.beginPath(); ctx.arc(+g.dataset.x1, +g.dataset.y1, r, 0, Math.PI * 2); ctx.fill();
       ctx.beginPath(); ctx.arc(+g.dataset.x2, +g.dataset.y2, r, 0, Math.PI * 2); ctx.fill();
       ctx.globalAlpha = 1;
@@ -646,7 +666,10 @@
       return;
     }
     const study = window.PATTERN_STUDY && window.PATTERN_STUDY.html ? window.PATTERN_STUDY.html(p) : "";
-    els.detail.innerHTML = `<article class="ring-study" data-pattern="${esc(p.id)}">${study}</article>`;
+    const jump = UI.jump_map
+      ? `<p class="ring-jump-map"><a href="#the-map">${esc(UI.jump_map)}</a></p>`
+      : "";
+    els.detail.innerHTML = `<article class="ring-study" data-pattern="${esc(p.id)}">${study}${jump}</article>`;
   }
 
   let lastPin = null;
@@ -780,7 +803,7 @@
   function chooseBook(i) {
     i = ((i % N) + N) % N;
     if (state.apex) { select(i); return; }
-    if (i === state.sel) { state.panel ? closePanel() : openPanel(); return; }
+    if (i === state.sel) { if (!state.panel) openPanel(); return; }
     select(i);
   }
 
@@ -1131,8 +1154,7 @@
     syncEdgeButtons();
     bindEdges();
     const deep = applyLocation();
-    const wide = window.matchMedia("(min-width: 1000px)").matches;
-    if (deep || (wide && state.view !== "list")) openPanel();
+    if (state.view !== "list") openPanel();
     applyView(state.view, false);
     publishLines();
     publishEdges();
@@ -1143,6 +1165,7 @@
       selectApex: selectApex,
       setPin: setPin,
       getState: () => ({ sel: state.sel, pin: state.pin, apex: !!state.apex, edgeMode: state.edgeMode, str: state.str, kind: state.kind }),
+      getPalette: () => Object.assign({}, PALETTE),
     };
     emitBook();
     if (deep) {
