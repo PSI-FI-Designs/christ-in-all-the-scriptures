@@ -30,30 +30,30 @@
   const BOOK_RING = BOOKS.map(() => 0);
   DIVISIONS.forEach((d, ri) => d.books.forEach((b) => { BOOK_RING[b] = ri; }));
   const DIV_COLOR = {
-    gosp: "#ffe28a",
-    paul: "#f0c96b",
-    gen: "#c4a574",
-    maj: "#ff7a62",
-    wis: "#f8f4ec",
-    pent: "#d8b468",
-    min: "#c9845a",
-    hist: "#eb4b46",
+    gosp: "#ffb81c",
+    paul: "#a3b4c8",
+    gen: "#a3b4c8",
+    maj: "#f01e3c",
+    wis: "#f3e4be",
+    pent: "#2a6cff",
+    min: "#f01e3c",
+    hist: "#a03cf0",
   };
 
   const INK = "#050509";
   const INK_CENTER = "#0c0a16";
-  const GOLD = "#f0c96b";
-  const GOLD_INNER_OT = "#d8b468";
-  const GOLD_SOFT = "#ffd875";
-  const ARC_GOLD = "#ffe28a";
+  const GOLD = "#ffb81c";
+  const GOLD_INNER_OT = "#8f6a14";
+  const GOLD_SOFT = "#ffd36b";
+  const ARC_GOLD = "#ffd23f";
   const MEDALLION_R = 17.5;
-  const CRIMSON = "#eb4b46";
-  const CRIMSON_ARC = "#ff645e";
-  const IVORY = "#f8f4ec";
-  const IVORY_ARC = "#faf5e8";
+  const CRIMSON = "#f01e3c";
+  const CRIMSON_ARC = "#f01e3c";
+  const IVORY = "#fff6e6";
+  const IVORY_ARC = "#c9d8ff";
   const WHITE = "#ffffff";
-  const SLATE = "#a8a2b8";
-  const CONF_COL = { explicit: ARC_GOLD, strong: GOLD, suggestive: IVORY };
+  const SLATE = "#a3b4c8";
+  const CONF_COL = { explicit: "#4dffa0", strong: "#ffd23f", suggestive: "#c9d8ff" };
   const CONF_RANK = { suggestive: 1, strong: 2, explicit: 3 };
   const PALETTE = {
     stage: INK,
@@ -690,7 +690,7 @@
     if (!state.size.w) return;
     const cssW = state.size.w;
     const cssH = state.size.h;
-    const dpr = Math.max(2, Math.min(window.devicePixelRatio || 2, 4));
+    const dpr = Math.min(Math.max(window.devicePixelRatio || 1, 1), 4);
     c.style.width = cssW + "px";
     c.style.height = cssH + "px";
     c.width = Math.round(cssW * dpr);
@@ -790,17 +790,6 @@
     el.innerHTML = DIVISIONS.map((dv) => {
       return '<span class="fig8-key"><i class="fig8-dot d-' + dv.key + '"></i>' +
         (UI[dv.labelKey] || dv.key) + " · " + dv.books.length + "</span>";
-    }).join("");
-    const confEl = document.getElementById("fig8-legend-conf");
-    if (!confEl) return;
-    const conf = MAP.confidence || {};
-    confEl.innerHTML = [
-      ["explicit", ""],
-      ["strong", ""],
-      ["suggestive", " dashed"],
-    ].map(([key, extra]) => {
-      const label = (conf[key] && conf[key].label) || key;
-      return '<span class="fig8-key"><i class="fig8-line l-' + key + extra + '"></i>' + label + "</span>";
     }).join("");
   }
 
