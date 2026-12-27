@@ -667,20 +667,21 @@ data: dict, about: dict, ctx: dict) -> str:
       <div class="ring-layout" id="ring-layout">
         <div class="ring-main">
           <div class="pair-layout" id="pair-layout" data-orient="stack">
-            <div class="pair-col pair-typewheel">
-              <p class="pair-label">{u["pair_typewheel"]}</p>
-              <div class="ring-stage">
-                <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
-                <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span> <span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
-              </div>
-            </div>
             <div class="pair-col pair-figure8">
               <p class="pair-label">{u["pair_figure8"]}</p>
               <div class="fig8-stage">
                 <div class="fig8-wrap" id="fig8-wrap"><div id="fig8"></div></div>
                 <div class="fig8-legend" id="fig8-legend" aria-label="{u["fig8_legend"]}"></div>
+                <div class="fig8-legend-conf" id="fig8-legend-conf" aria-label="{u["how_lines_h"]}"></div>
                 <p class="fig8-note">{u["fig8_note"]}</p>
                 <p class="fig8-note">{u["fig8_size_note"]}</p>
+              </div>
+            </div>
+            <div class="pair-col pair-typewheel">
+              <p class="pair-label">{u["pair_typewheel"]}</p>
+              <div class="ring-stage">
+                <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
+                <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span> <span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
               </div>
             </div>
           </div>
@@ -709,12 +710,12 @@ data: dict, about: dict, ctx: dict) -> str:
       <p class="how-lead">{u["how_lead"]}</p>
       <ol class="how-list">
         <li>
-          <strong>{u["how_wheel_h"]}</strong>
-          <p>{u["how_wheel"]}</p>
-        </li>
-        <li>
           <strong>{u["how_fig8_h"]}</strong>
           <p>{u["how_fig8"]}</p>
+        </li>
+        <li>
+          <strong>{u["how_wheel_h"]}</strong>
+          <p>{u["how_wheel"]}</p>
         </li>
         <li>
           <strong>{u["how_lines_h"]}</strong>
@@ -727,12 +728,14 @@ data: dict, about: dict, ctx: dict) -> str:
         <li>
           <strong>{u["how_rim_h"]}</strong>
           <ul class="how-rim">
-            <li><i class="r-law" aria-hidden="true"></i>{u["how_rim_law"]}</li>
-            <li><i class="r-hist" aria-hidden="true"></i>{u["how_rim_hist"]}</li>
-            <li><i class="r-poet" aria-hidden="true"></i>{u["how_rim_poet"]}</li>
-            <li><i class="r-proph" aria-hidden="true"></i>{u["how_rim_proph"]}</li>
-            <li><i class="r-gosp" aria-hidden="true"></i>{u["how_rim_gosp"]}</li>
-            <li><i class="r-let" aria-hidden="true"></i>{u["how_rim_let"]}</li>
+            <li><i class="r-gosp" aria-hidden="true"></i>{u["fig8_gosp"]}</li>
+            <li><i class="r-paul" aria-hidden="true"></i>{u["fig8_paul"]}</li>
+            <li><i class="r-gen" aria-hidden="true"></i>{u["fig8_gen"]}</li>
+            <li><i class="r-maj" aria-hidden="true"></i>{u["fig8_maj"]}</li>
+            <li><i class="r-wis" aria-hidden="true"></i>{u["fig8_wis"]}</li>
+            <li><i class="r-pent" aria-hidden="true"></i>{u["fig8_pent"]}</li>
+            <li><i class="r-min" aria-hidden="true"></i>{u["fig8_min"]}</li>
+            <li><i class="r-hist" aria-hidden="true"></i>{u["fig8_hist"]}</li>
           </ul>
         </li>
         <li>

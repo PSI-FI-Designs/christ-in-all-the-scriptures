@@ -19,13 +19,13 @@
    "how_wheel_h": "The Typewheel",
    "how_wheel": "Pick a book. On a small screen, use the list or the compact wheel, and swipe the wheel sideways to change book. The wide arc along the bottom is the book you picked. Each line runs to another book it connects to: color is the confidence, a solid line is a type of Christ, and a dotted line is a passage that leads to him another way. Tap a book to highlight its lines and open its patterns. Hover a line, or tap one, to read it. Use the arrows or the menu to move from Genesis to Revelation.",
    "how_lines_h": "What the lines mean",
-   "how_rim_h": "Rim colors",
-   "how_rim_law": "Blue, Law",
-   "how_rim_hist": "Purple, History",
-   "how_rim_poet": "Cream, Poetry",
-   "how_rim_proph": "Scarlet, Prophets",
-   "how_rim_gosp": "Gold, Gospels and Acts",
-   "how_rim_let": "Silver, Letters and Revelation",
+   "how_rim_h": "Canon division colors",
+   "how_rim_law": "Inner gold, Law",
+   "how_rim_hist": "Crimson, History",
+   "how_rim_poet": "Ivory, Poetry",
+   "how_rim_proph": "Rose, Prophets",
+   "how_rim_gosp": "Bright gold, Gospels and Acts",
+   "how_rim_let": "Gold, Letters and Revelation",
    "how_filters_h": "Filters",
    "how_filters": "Search, the map menu, and the theme thread narrow the Typewheel, the Figure-8, the list, and the catalog together. Line strength, line type, and connections do the same. Reset brings every connection back. Try {thread}.",
    "how_sources": "References are from the ESV. Nothing is placed here without a source already covered in the study.",
@@ -46,7 +46,7 @@
    "reset": "Reset view",
    "pattern_map": "Pattern map",
    "ot_to_nt": "OT to NT",
-   "ring_h": "Typewheel",
+   "ring_h": "Figure-8 and Typewheel",
    "view_label": "View",
    "view_wheel": "Wheel",
    "view_list": "List",
@@ -115,10 +115,18 @@
    "pair_typewheel": "Typewheel",
    "pair_figure8": "Figure-8",
    "fig8_legend": "Rings from inner to outer",
-   "fig8_note": "Top lobe, inner to outer: Gospels & Acts · Pauline Epistles · General Epistles & Revelation. Bottom lobe, inner to outer: Major Prophets · Wisdom & Poetry · Pentateuch · Minor Prophets · Historical Books",
-   "fig8_size_note": "Node size = visible pattern count · open circles = no patterns yet · arc weight = connection strength",
+   "fig8_note": "Each ring color matches the same canon division on the Typewheel. Top lobe rings run inner to outer; bottom lobe rings run inner to outer.",
+   "fig8_size_note": "Node size = visible pattern count · open circles = no patterns yet · arc weight = connection strength · arc color = confidence",
    "how_fig8_h": "The Figure-8",
-   "how_fig8": "The Figure-8 shows all 66 books at once. The New Testament fills the top lobe and the Old Testament the bottom lobe. Every ring meets at Christ, the center hinge. The same search, thread, strength, type, and connection controls drive the Typewheel and the Figure-8 together. Tap a book on either wheel to open it on both."
+   "how_fig8": "The Figure-8 shows all 66 books at once. Pick a book here or with the book menu. The New Testament fills the top lobe and the Old Testament the bottom lobe. Every ring meets at Christ, the center hinge. Tap Christ to light the whole visible web. The same search, thread, strength, type, and connection controls drive the Figure-8 and the Typewheel together. After a book is chosen, the Typewheel below shows that book's connections, and the filtered cards sit under the Typewheel.",
+   "fig8_gosp": "Gospels & Acts",
+   "fig8_paul": "Pauline Epistles",
+   "fig8_gen": "General Epistles & Revelation",
+   "fig8_maj": "Major Prophets",
+   "fig8_wis": "Wisdom & Poetry",
+   "fig8_pent": "Pentateuch",
+   "fig8_min": "Minor Prophets",
+   "fig8_hist": "Historical Books"
   },
   "js": {
    "map_aria": "Typology map",
@@ -190,7 +198,8 @@
    "fig8_wis": "Wisdom & Poetry",
    "fig8_pent": "Pentateuch",
    "fig8_min": "Minor Prophets",
-   "fig8_hist": "Historical Books"
+   "fig8_hist": "Historical Books",
+   "jump_map": "Jump to Map"
   }
  }
 }

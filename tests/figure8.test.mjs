@@ -53,6 +53,14 @@ async function metrics(page) {
     const wr = wrap ? wrap.getBoundingClientRect() : { top: 0 };
     const pillOverflow = pills ? pills.scrollWidth - pills.clientWidth : 0;
     const pillBar = pills ? getComputedStyle(pills).overflowX : "";
+    const figCol = document.querySelector(".pair-figure8");
+    const twCol = document.querySelector(".pair-typewheel");
+    const cards = document.getElementById("book-panel");
+    const figTop = figCol ? figCol.getBoundingClientRect().top + window.scrollY : 0;
+    const twTop = twCol ? twCol.getBoundingClientRect().top + window.scrollY : 0;
+    const cardTop = cards && !cards.hidden ? cards.getBoundingClientRect().top + window.scrollY : 0;
+    const figLeft = figCol ? figCol.getBoundingClientRect().left : 0;
+    const twLeft = twCol ? twCol.getBoundingClientRect().left : 0;
     return {
       overflowX: html.scrollWidth - html.clientWidth,
       pillOverflow,
@@ -64,6 +72,13 @@ async function metrics(page) {
       figure8: !!canvas,
       book: window.TYPEWHEEL ? window.TYPEWHEEL.getState().sel : null,
       pin: window.TYPEWHEEL ? window.TYPEWHEEL.getState().pin : null,
+      figTop,
+      twTop,
+      cardTop,
+      figLeft,
+      twLeft,
+      cardsVisible: !!(cards && !cards.hidden && cards.classList.contains("open")),
+      cardCount: document.querySelectorAll("#ring-list .ring-item").length,
     };
   });
 }
@@ -93,6 +108,8 @@ async function main() {
     await testLockstep(browser);
     await testNoAutoScroll(browser);
     await testChristAll(browser);
+    await testOrderAndPalette(browser);
+    await testI18nAndRationale(browser);
   } finally {
     await browser.close();
     server.kill();
@@ -106,11 +123,12 @@ async function main() {
 
 async function testViewports(browser) {
   const cases = [
-    { w: 360, h: 800, dpr: 3, orient: "stack", shot: null },
-    { w: 390, h: 844, dpr: 3, orient: "stack", shot: "figure8-390.png" },
-    { w: 712, h: 768, dpr: 2, orient: "stack", shot: null },
+    { w: 360, h: 740, dpr: 3, orient: "stack", shot: null },
+    { w: 390, h: 844, dpr: 3, orient: "stack", shot: "unified-390x844.png" },
+    { w: 712, h: 1000, dpr: 2, orient: "stack", shot: "unified-712x1000.png" },
     { w: 1280, h: 800, dpr: 2, orient: "side", shot: null },
-    { w: 1440, h: 900, dpr: 2, orient: "side", shot: "figure8-1440.png" },
+    { w: 1440, h: 900, dpr: 2, orient: "side", shot: "unified-1440x900.png" },
+    { w: 844, h: 390, dpr: 3, orient: "side", shot: null },
   ];
   for (const c of cases) {
     const page = await browser.newPage({ viewport: { width: c.w, height: c.h }, deviceScaleFactor: c.dpr });
@@ -125,6 +143,14 @@ async function testViewports(browser) {
     check(m.orient === c.orient, `${c.w}x${c.h}: Auto orient ${c.orient} (got ${m.orient})`);
     check(m.overflowX <= 0, `${c.w}x${c.h}: zero horizontal overflow (${m.overflowX})`);
     check(m.pillOverflow <= 1, `${c.w}x${c.h}: filter pills do not overflow (${m.pillOverflow})`);
+    check(m.cardsVisible && m.cardCount > 0, `${c.w}x${c.h}: filtered connection cards are present`);
+    if (c.orient === "stack") {
+      check(m.figTop < m.twTop, `${c.w}x${c.h}: Figure-8 sits above the Typewheel`);
+      check(m.twTop < m.cardTop, `${c.w}x${c.h}: connection cards sit below the Typewheel`);
+    } else {
+      check(m.figLeft < m.twLeft, `${c.w}x${c.h}: Figure-8 sits left of the Typewheel`);
+      check(Math.max(m.figTop, m.twTop) < m.cardTop, `${c.w}x${c.h}: connection cards sit below the pair`);
+    }
     check(errors.length === 0, `${c.w}x${c.h}: no console/page errors ${errors.join(" | ")}`);
     if (c.w === 712) {
       await page.click('[data-orient-pick="side"]');
@@ -135,8 +161,17 @@ async function testViewports(browser) {
       check((await metrics(page)).orient === "stack", "712: Auto returns to stacked");
     }
     if (c.shot) {
+      await page.selectOption("#ring-sel", "1");
+      await page.waitForFunction(() => window.TYPEWHEEL.getState().sel === 1);
+      const pinId = await page.locator("#ring-list .ring-item").first().getAttribute("data-p");
+      if (pinId) {
+        await page.locator(`#ring-list .ring-item[data-p="${pinId}"] .ring-pick`).click();
+        await page.waitForSelector(`.ring-study[data-pattern="${pinId}"]`, { state: "attached", timeout: 15000 });
+      }
       await page.locator("#book-ring").scrollIntoViewIfNeeded();
-      await page.locator("#book-ring").screenshot({ path: `${SHOTS}/${c.shot}` });
+      await page.screenshot({ path: `${SHOTS}/${c.shot}`, fullPage: false });
+      await page.locator("#book-panel").scrollIntoViewIfNeeded();
+      await page.screenshot({ path: `${SHOTS}/${c.shot.replace(".png", "-cards.png")}`, fullPage: false });
     }
     await page.close();
   }
@@ -144,7 +179,7 @@ async function testViewports(browser) {
 
 async function testOscillation(browser) {
   for (const width of [360, 712, 1440]) {
-    const height = width === 360 ? 800 : width === 712 ? 768 : 900;
+    const height = width === 360 ? 740 : width === 712 ? 1000 : 900;
     const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: 2 });
     const errors = [];
     track(page, errors);
@@ -308,13 +343,13 @@ async function visibleFigure8Point(page, kind) {
       return inView(p) ? p : null;
     }
     if (want === "book") {
-      for (const b of [3, 0, 18, 22, 39, 43, 65, 1, 40]) {
+      for (let b = 0; b < 66; b++) {
         const p = window.FIGURE8.nodePoint(b);
         if (inView(p)) return { ...p, book: b };
       }
     }
     const apex = window.FIGURE8.apexPoint();
-    for (const b of [0, 3, 39, 43, 22]) {
+    for (let b = 0; b < 66; b++) {
       const n = window.FIGURE8.nodePoint(b);
       if (!n || !apex) continue;
       const p = { x: n.x + (apex.x - n.x) * 0.45, y: n.y + (apex.y - n.y) * 0.45 };
@@ -385,6 +420,7 @@ async function testNoAutoScroll(browser) {
       }
 
       await place("figure8");
+      if (pos === "mid" && !(await visibleFigure8Point(page, "arc"))) await scrollTargetIntoView(page, "figure8");
       before = await page.evaluate(() => window.scrollY);
       const figArc = await visibleFigure8Point(page, "arc");
       check(!!figArc, `${prefix}: Figure-8 arc is tappable`);
@@ -394,6 +430,7 @@ async function testNoAutoScroll(browser) {
       }
 
       await place("figure8");
+      if (pos === "mid" && !(await visibleFigure8Point(page, "book"))) await scrollTargetIntoView(page, "figure8");
       before = await page.evaluate(() => window.scrollY);
       const figBook = await visibleFigure8Point(page, "book");
       check(!!figBook, `${prefix}: Figure-8 book is tappable`);
@@ -404,6 +441,7 @@ async function testNoAutoScroll(browser) {
       }
 
       await place("figure8");
+      if (pos === "mid" && !(await visibleFigure8Point(page, "apex"))) await scrollTargetIntoView(page, "figure8");
       before = await page.evaluate(() => window.scrollY);
       const apex = await visibleFigure8Point(page, "apex");
       check(!!apex, `${prefix}: Figure-8 Christ hinge is tappable`);
@@ -616,6 +654,102 @@ async function testChristAll(browser) {
     const m = await metrics(page);
     check(m.overflowX <= 0, `${c.w}x${c.h}: Christ-all zero horizontal overflow (${m.overflowX})`);
     check(errors.length === 0, `${c.w}x${c.h}: Christ-all 0 console/page errors ${errors.join(" | ")}`);
+    await page.close();
+  }
+}
+
+async function testOrderAndPalette(browser) {
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 2 });
+  const errors = [];
+  track(page, errors);
+  await quiet(page);
+  await page.goto(BASE + "/", { waitUntil: "networkidle" });
+  await ready(page);
+
+  const pal = await page.evaluate(() => ({
+    fig: window.FIGURE8.getPalette(),
+    tw: window.TYPEWHEEL.getPalette(),
+    css: {
+      stage: getComputedStyle(document.documentElement).getPropertyValue("--stage").trim(),
+      explicit: getComputedStyle(document.documentElement).getPropertyValue("--explicit").trim(),
+      strong: getComputedStyle(document.documentElement).getPropertyValue("--strong").trim(),
+      suggestive: getComputedStyle(document.documentElement).getPropertyValue("--suggestive").trim(),
+    },
+    figStage: getComputedStyle(document.querySelector(".fig8-stage")).backgroundColor,
+    twStage: getComputedStyle(document.querySelector(".ring-stage")).backgroundColor,
+  }));
+  check(pal.fig.stage === "#050509" && pal.tw.stage === "#050509", "both wheels share the obsidian stage");
+  check(pal.fig.explicit === pal.tw.explicit && pal.fig.strong === pal.tw.strong && pal.fig.suggestive === pal.tw.suggestive,
+    "both wheels share Explicit / Strong / Suggestive colors");
+  const divKeys = ["gosp", "paul", "gen", "maj", "wis", "pent", "min", "hist"];
+  const figDiv = pal.fig.divisions || {};
+  const twDiv = pal.tw.divisions || {};
+  const unique = new Set(divKeys.map((k) => figDiv[k]));
+  check(unique.size === 8, `Figure-8 division colors are all distinct (${unique.size})`);
+  check(divKeys.every((k) => figDiv[k] && figDiv[k] === twDiv[k]), "Typewheel division colors match the Figure-8");
+  const legend = await page.evaluate(() => {
+    const dots = [...document.querySelectorAll("#fig8-legend .fig8-dot")].map((el) => getComputedStyle(el).backgroundColor);
+    const lines = [...document.querySelectorAll("#fig8-legend-conf .fig8-line")].map((el) => getComputedStyle(el).borderTopColor);
+    return { dots, uniqueDots: new Set(dots).size, lines };
+  });
+  check(legend.dots.length === 8 && legend.uniqueDots === 8, `Figure-8 legend uses 8 distinct division swatches (${legend.uniqueDots})`);
+  check(legend.lines.length === 3, "Figure-8 confidence legend shows three line swatches");
+  check(pal.css.explicit === pal.fig.explicit && pal.css.strong === pal.fig.strong && pal.css.suggestive === pal.fig.suggestive,
+    "legend and badge tokens match the wheel palette");
+  check(pal.figStage === pal.twStage, `both stages share one background (${pal.figStage} vs ${pal.twStage})`);
+  check(pal.css.stage === "#050509", "CSS stage token is #050509");
+
+  await page.selectOption("#ring-sel", "1");
+  await page.waitForFunction(() => window.TYPEWHEEL.getState().sel === 1);
+  const figBook = await page.evaluate(() => window.FIGURE8.getHighlight().selectedBook);
+  check(figBook === 1, "book picker Exodus updates the Figure-8");
+  const cards = await page.locator("#ring-list .ring-item").count();
+  check(cards > 0, "Exodus filtered cards are listed under the Typewheel");
+
+  await page.locator("#ring-next").scrollIntoViewIfNeeded();
+  const before = await page.evaluate(() => window.scrollY);
+  await page.evaluate(() => document.getElementById("ring-next").click());
+  await page.waitForFunction(() => window.TYPEWHEEL.getState().sel === 2);
+  const afterPicker = await page.evaluate(() => ({
+    y: window.scrollY,
+    sel: window.TYPEWHEEL.getState().sel,
+    fig: window.FIGURE8.getHighlight().selectedBook,
+    cards: document.querySelectorAll("#ring-list .ring-item").length,
+  }));
+  check(afterPicker.sel === 2 && afterPicker.fig === 2, "picker arrows keep Figure-8 and Typewheel in lockstep");
+  check(afterPicker.cards > 0, "picker arrows refresh the filtered cards");
+  check(Math.abs(afterPicker.y - before) <= 1, `picker arrows keep scrollY (${before} -> ${afterPicker.y})`);
+
+  const pinId = await page.locator("#ring-list .ring-item").first().getAttribute("data-p");
+  await page.locator(`#ring-list .ring-item[data-p="${pinId}"]`).scrollIntoViewIfNeeded();
+  const beforePin = await page.evaluate(() => window.scrollY);
+  await page.evaluate((id) => document.querySelector(`#ring-list .ring-item[data-p="${id}"] .ring-pick`).click(), pinId);
+  await page.waitForSelector(`.ring-study[data-pattern="${pinId}"]`, { state: "attached", timeout: 15000 });
+  const afterPin = await page.evaluate(() => window.scrollY);
+  check(Math.abs(afterPin - beforePin) <= 1, `card selection keeps scrollY (${beforePin} -> ${afterPin})`);
+  check(await page.locator(".ring-jump-map a[href='#the-map']").count() === 1, "selected card keeps a Jump to Map link");
+  check(await page.locator(`#ring-list .ring-item.on[data-p="${pinId}"]`).count() === 1, "selected connection is highlighted in the cards");
+
+  check(errors.length === 0, "order/palette run has no console errors: " + errors.join(" | "));
+  await page.close();
+}
+
+async function testI18nAndRationale(browser) {
+  for (const path of ["/", "/es/", "/da/"]) {
+    const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+    const errors = [];
+    track(page, errors);
+    await quiet(page);
+    await page.goto(BASE + path, { waitUntil: "networkidle" });
+    await ready(page);
+    const info = await page.evaluate(() => ({
+      fig: document.querySelector(".pair-figure8 .pair-label")?.textContent || "",
+      tw: document.querySelector(".pair-typewheel .pair-label")?.textContent || "",
+      html: document.documentElement.outerHTML,
+    }));
+    check(info.fig.length > 0 && info.tw.length > 0, `${path}: pair labels are present`);
+    check(!/rationale/i.test(info.html), `${path}: no rationale leak in the document`);
+    check(errors.length === 0, `${path}: i18n run has no console errors ${errors.join(" | ")}`);
     await page.close();
   }
 }

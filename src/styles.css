@@ -16,19 +16,38 @@
   --faint: #75698c;
   --line: rgba(163, 148, 188, 0.2);
   --line-strong: rgba(255, 184, 28, 0.42);
-  --explicit: #4dffa0;
-  --explicit-bg: rgba(77, 255, 160, 0.14);
-  --strong: #ffd23f;
-  --strong-bg: rgba(255, 210, 63, 0.14);
-  --suggestive: #c9d8ff;
-  --suggestive-bg: rgba(201, 216, 255, 0.14);
-  /* Rim glass */
-  --g-law: #2a6cff;   --g-law-dim: #12296b;
-  --g-hist: #a03cf0;  --g-hist-dim: #33125a;
-  --g-poet: #f3e4be;  --g-poet-dim: #4a4028;
-  --g-proph: #f01e3c; --g-proph-dim: #5a1020;
-  --g-gosp: #ffb81c;  --g-gosp-dim: #4f3a08;
-  --g-let: #a3b4c8;   --g-let-dim: #28303c;
+  /* Unified Figure-8 / Typewheel family on the shared obsidian stage. */
+  --stage: #050509;
+  --stage-center: #0c0a16;
+  --fig-gold: #f0c96b;
+  --fig-gold-soft: #ffd875;
+  --fig-arc-gold: #ffe28a;
+  --fig-gold-inner: #d8b468;
+  --fig-ivory: #f8f4ec;
+  --fig-crimson: #eb4b46;
+  --fig-crimson-arc: #ff645e;
+  --fig-slate: #a8a2b8;
+  --explicit: #ffe28a;
+  --explicit-bg: rgba(255, 226, 138, 0.14);
+  --strong: #f0c96b;
+  --strong-bg: rgba(240, 201, 107, 0.14);
+  --suggestive: #f8f4ec;
+  --suggestive-bg: rgba(248, 244, 236, 0.14);
+  /* Eight canon divisions, shared by the Figure-8 rings, Typewheel rim, and both keys. */
+  --d-gosp: #ffe28a; --d-gosp-dim: #4a3c14;
+  --d-paul: #f0c96b; --d-paul-dim: #3f3414;
+  --d-gen: #c4a574;  --d-gen-dim: #3a3020;
+  --d-maj: #ff7a62;  --d-maj-dim: #4a221c;
+  --d-wis: #f8f4ec;  --d-wis-dim: #3a3428;
+  --d-pent: #d8b468; --d-pent-dim: #3d3218;
+  --d-min: #c9845a;  --d-min-dim: #3d2818;
+  --d-hist: #eb4b46; --d-hist-dim: #4a1614;
+  --g-law: var(--d-pent);   --g-law-dim: var(--d-pent-dim);
+  --g-hist: var(--d-hist);  --g-hist-dim: var(--d-hist-dim);
+  --g-poet: var(--d-wis);   --g-poet-dim: var(--d-wis-dim);
+  --g-proph: var(--d-maj);  --g-proph-dim: var(--d-maj-dim);
+  --g-gosp: var(--d-gosp);  --g-gosp-dim: var(--d-gosp-dim);
+  --g-let: var(--d-paul);   --g-let-dim: var(--d-paul-dim);
   --lead: #08060e;
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-body: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -139,12 +158,14 @@ section > h2, .section-h {
 .how-rim { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; list-style: none; margin: 0.4rem 0 0; padding: 0; color: var(--cream-soft); font-size: 0.98rem; }
 .how-rim li { display: inline-flex; align-items: center; gap: 0.4rem; }
 .how-rim i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; flex: none; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.35); }
-.how-rim .r-law { background: var(--g-law); }
-.how-rim .r-hist { background: var(--g-hist); }
-.how-rim .r-poet { background: var(--g-poet); }
-.how-rim .r-proph { background: var(--g-proph); }
-.how-rim .r-gosp { background: var(--g-gosp); }
-.how-rim .r-let { background: var(--g-let); }
+.how-rim .r-gosp { background: var(--d-gosp); }
+.how-rim .r-paul { background: var(--d-paul); }
+.how-rim .r-gen { background: var(--d-gen); }
+.how-rim .r-maj { background: var(--d-maj); }
+.how-rim .r-wis { background: var(--d-wis); }
+.how-rim .r-pent { background: var(--d-pent); }
+.how-rim .r-min { background: var(--d-min); }
+.how-rim .r-hist { background: var(--d-hist); }
 
 /* Confidence cards */
 .conf-grid { display: grid; gap: 0.9rem; grid-template-columns: 1fr; }
@@ -331,20 +352,32 @@ section > h2, .section-h {
 .pair-layout[data-orient="side"] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.85rem 1rem; align-items: start; }
 .pair-col { min-width: 0; }
 .pair-label {
-  margin: 0 0 0.4rem; text-align: center; color: #f8f4ec; font-size: 0.78rem;
+  margin: 0 0 0.4rem; text-align: center; color: var(--fig-ivory); font-size: 0.78rem;
   letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600;
 }
 .ring-stage, .fig8-stage {
-  background: #050509; border: 1px solid rgba(240, 201, 107, 0.38); border-radius: 12px;
+  background: var(--stage); border: 1px solid rgba(240, 201, 107, 0.38); border-radius: 12px;
   padding: 0.45rem 0.4rem 0.55rem;
 }
-.fig8-wrap { width: 100%; min-width: 0; overflow: hidden; overflow-anchor: none; background: #050509; }
+.fig8-wrap { width: 100%; min-width: 0; overflow: hidden; overflow-anchor: none; background: var(--stage); }
 .fig8-wrap canvas { display: block; max-width: 100%; border-radius: 10px; }
-.fig8-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.85rem; margin: 0.55rem 0 0.2rem; color: #d9cdeb; font-size: 0.78rem; }
+.fig8-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.85rem; margin: 0.55rem 0 0.2rem; color: var(--fig-ivory); font-size: 0.78rem; }
 .fig8-key { display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
-.fig8-dot { width: 0.55rem; height: 0.55rem; border-radius: 999px; border: 1.5px solid #f0c96b; display: inline-block; }
-.fig8-dot.crimson { border-color: #eb4b46; }
-.fig8-note { margin: 0.2rem 0 0; color: #cfc6dc; font-size: 0.78rem; line-height: 1.4; }
+.fig8-dot { width: 0.62rem; height: 0.62rem; border-radius: 999px; display: inline-block; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.35); }
+.fig8-dot.d-gosp { background: var(--d-gosp); }
+.fig8-dot.d-paul { background: var(--d-paul); }
+.fig8-dot.d-gen { background: var(--d-gen); }
+.fig8-dot.d-maj { background: var(--d-maj); }
+.fig8-dot.d-wis { background: var(--d-wis); }
+.fig8-dot.d-pent { background: var(--d-pent); }
+.fig8-dot.d-min { background: var(--d-min); }
+.fig8-dot.d-hist { background: var(--d-hist); }
+.fig8-legend-conf { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0.45rem 0 0.15rem; color: var(--fig-ivory); font-size: 0.78rem; }
+.fig8-line { display: inline-block; width: 1.35rem; height: 0; border-top: 1.5px solid; vertical-align: middle; }
+.fig8-line.l-explicit, .ring-legend i.l-ex, .how-lines i.l-ex { border-color: var(--explicit); }
+.fig8-line.l-strong, .ring-legend i.l-st, .how-lines i.l-st { border-color: var(--strong); }
+.fig8-line.l-suggestive, .ring-legend i.l-su, .how-lines i.l-su { border-color: var(--suggestive); border-top-style: dashed; }
+.fig8-note { margin: 0.2rem 0 0; color: #d8d0c4; font-size: 0.78rem; line-height: 1.4; }
 .tw-primary { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.55rem 1rem; }
 .tw-filters { display: flex; flex-direction: column; align-items: center; gap: 0.45rem; width: 100%; }
 #book-ring .filters { margin: 0; justify-content: center; }
@@ -370,17 +403,13 @@ section > h2, .section-h {
 .ring-chip .chip-x:hover { background: var(--bg-hover); color: var(--cream); }
 
 .ring-wrap {
-  background: radial-gradient(circle at 50% 42%, #0c0a16 0%, #050509 72%); border: 0; padding: 0.25rem 0 0.5rem; outline: none; touch-action: pan-y;
-  /* No CSS filter here: the soft purple halo is drawn inside the SVG with plain strokes (.halo),
-     so the wheel never needs an offscreen filter surface that is rebuilt on every tap. */
+  background: radial-gradient(circle at 50% 42%, var(--stage-center) 0%, var(--stage) 72%);
+  border: 0; padding: 0.25rem 0 0.5rem; outline: none; touch-action: pan-y;
 }
-.ring-wrap .halo { fill: none; stroke: rgb(142, 70, 210); pointer-events: none; }
-.ring-wrap .sel-glow { fill: none; stroke: rgb(255, 184, 28); stroke-opacity: 0.32; stroke-width: 7; stroke-linejoin: round; pointer-events: none; }
-.ring-wrap .ln-glow { fill: none; stroke-width: 6.5; stroke-linecap: round; opacity: 0; pointer-events: none; }
-.ring-wrap .ln.explicit .ln-glow { stroke: var(--explicit); }
-.ring-wrap .ln.strong .ln-glow { stroke: var(--strong); }
-.ring-wrap .ln.suggestive .ln-glow { stroke: var(--suggestive); }
-.ring-wrap:focus-visible { box-shadow: 0 0 0 2px var(--gold); border-radius: 8px; }
+.ring-wrap .halo { fill: none; stroke: var(--fig-gold); pointer-events: none; }
+.ring-wrap .sel-glow { fill: none; stroke: none; pointer-events: none; }
+.ring-wrap .ln-glow { display: none; }
+.ring-wrap:focus-visible { box-shadow: 0 0 0 2px var(--fig-gold); border-radius: 8px; }
 .ring-wrap svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
 
 /* Quiet credit under the ring, aligned to the ring's width (max 760px). */
@@ -413,52 +442,60 @@ section > h2, .section-h {
 
 /* Rim panes: flat glass. Dark by default, jewel colour when lit. */
 .ring-wrap .slice { stroke: var(--lead); stroke-width: 1.15; stroke-linejoin: round; }
-.ring-wrap .slice.sec-law { fill: var(--g-law-dim); }
-.ring-wrap .slice.sec-hist { fill: var(--g-hist-dim); }
-.ring-wrap .slice.sec-poet { fill: var(--g-poet-dim); }
-.ring-wrap .slice.sec-proph { fill: var(--g-proph-dim); }
-.ring-wrap .slice.sec-gosp { fill: var(--g-gosp-dim); }
-.ring-wrap .slice.sec-let { fill: var(--g-let-dim); }
-.ring-wrap .slice.hot.sec-law { fill: var(--g-law); }
-.ring-wrap .slice.hot.sec-hist { fill: var(--g-hist); }
-.ring-wrap .slice.hot.sec-poet { fill: var(--g-poet); }
-.ring-wrap .slice.hot.sec-proph { fill: var(--g-proph); }
-.ring-wrap .slice.hot.sec-gosp { fill: var(--g-gosp); }
-.ring-wrap .slice.hot.sec-let { fill: var(--g-let); }
+.ring-wrap .slice.sec-pent { fill: var(--d-pent-dim); }
+.ring-wrap .slice.sec-hist { fill: var(--d-hist-dim); }
+.ring-wrap .slice.sec-wis { fill: var(--d-wis-dim); }
+.ring-wrap .slice.sec-maj { fill: var(--d-maj-dim); }
+.ring-wrap .slice.sec-min { fill: var(--d-min-dim); }
+.ring-wrap .slice.sec-gosp { fill: var(--d-gosp-dim); }
+.ring-wrap .slice.sec-paul { fill: var(--d-paul-dim); }
+.ring-wrap .slice.sec-gen { fill: var(--d-gen-dim); }
+.ring-wrap .slice.hot.sec-pent { fill: var(--d-pent); }
+.ring-wrap .slice.hot.sec-hist { fill: var(--d-hist); }
+.ring-wrap .slice.hot.sec-wis { fill: var(--d-wis); }
+.ring-wrap .slice.hot.sec-maj { fill: var(--d-maj); }
+.ring-wrap .slice.hot.sec-min { fill: var(--d-min); }
+.ring-wrap .slice.hot.sec-gosp { fill: var(--d-gosp); }
+.ring-wrap .slice.hot.sec-paul { fill: var(--d-paul); }
+.ring-wrap .slice.hot.sec-gen { fill: var(--d-gen); }
 .ring-wrap .slice-g { cursor: pointer; }
-.ring-wrap .slice-g:hover .slice { stroke: var(--gold); stroke-width: 1.6; }
+.ring-wrap .slice-g:hover .slice { stroke: var(--fig-gold); stroke-width: 1.6; }
 /* Books tied only to ghosted lines go back to dark glass */
-.ring-wrap .slice-g.dim .slice.hot.sec-law { fill: var(--g-law-dim); }
-.ring-wrap .slice-g.dim .slice.hot.sec-hist { fill: var(--g-hist-dim); }
-.ring-wrap .slice-g.dim .slice.hot.sec-poet { fill: var(--g-poet-dim); }
-.ring-wrap .slice-g.dim .slice.hot.sec-proph { fill: var(--g-proph-dim); }
-.ring-wrap .slice-g.dim .slice.hot.sec-gosp { fill: var(--g-gosp-dim); }
-.ring-wrap .slice-g.dim .slice.hot.sec-let { fill: var(--g-let-dim); }
+.ring-wrap .slice-g.dim .slice.hot.sec-pent { fill: var(--d-pent-dim); }
+.ring-wrap .slice-g.dim .slice.hot.sec-hist { fill: var(--d-hist-dim); }
+.ring-wrap .slice-g.dim .slice.hot.sec-wis { fill: var(--d-wis-dim); }
+.ring-wrap .slice-g.dim .slice.hot.sec-maj { fill: var(--d-maj-dim); }
+.ring-wrap .slice-g.dim .slice.hot.sec-min { fill: var(--d-min-dim); }
+.ring-wrap .slice-g.dim .slice.hot.sec-gosp { fill: var(--d-gosp-dim); }
+.ring-wrap .slice-g.dim .slice.hot.sec-paul { fill: var(--d-paul-dim); }
+.ring-wrap .slice-g.dim .slice.hot.sec-gen { fill: var(--d-gen-dim); }
 
-.ring-wrap .slice-label { fill: #9a8db3; font-family: var(--font-body); font-weight: 500; pointer-events: none; }
+.ring-wrap .slice-label { fill: #cfc6b4; font-family: var(--font-body); font-weight: 500; pointer-events: none; }
 .ring-wrap .slice-label.hot { fill: #fff6e6; font-weight: 600; }
-.ring-wrap .slice-label.hot.sec-poet, .ring-wrap .slice-label.hot.sec-gosp { fill: #1a1208; }
+.ring-wrap .slice-label.hot.sec-pent, .ring-wrap .slice-label.hot.sec-wis,
+.ring-wrap .slice-label.hot.sec-gosp, .ring-wrap .slice-label.hot.sec-paul { fill: #1a1208; }
 .ring-wrap .slice-g.dim .slice-label.hot { fill: #9a8db3; font-weight: 500; }
-.ring-wrap.compact .slice-label { fill: #b3a6cb; }
+.ring-wrap.compact .slice-label { fill: #cfc6b4; }
 .ring-wrap.compact .slice-label.hot { fill: #fff6e6; }
-.ring-wrap.compact .slice-label.hot.sec-poet, .ring-wrap.compact .slice-label.hot.sec-gosp { fill: #1a1208; }
-.ring-wrap.compact .slice-g.dim .slice-label.hot { fill: #b3a6cb; }
+.ring-wrap.compact .slice-label.hot.sec-pent, .ring-wrap.compact .slice-label.hot.sec-wis,
+.ring-wrap.compact .slice-label.hot.sec-gosp, .ring-wrap.compact .slice-label.hot.sec-paul { fill: #1a1208; }
+.ring-wrap.compact .slice-g.dim .slice-label.hot { fill: #cfc6b4; }
 
 .ring-wrap .slice.sel { fill: var(--g-gosp); stroke-width: 1.4; }
 .ring-wrap .tick { stroke: var(--lead); stroke-width: 1; pointer-events: none; }
 .ring-wrap .tick-num { fill: #1a1208; font-family: var(--font-body); font-weight: 600; font-variant-numeric: tabular-nums; pointer-events: none; }
-.ring-wrap .came { fill: none; stroke: var(--lead); stroke-width: 2; pointer-events: none; }
-.ring-wrap .came.thin { stroke-width: 1.2; }
-.ring-wrap .sel-name { fill: var(--gold); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; pointer-events: none; }
+.ring-wrap .came { fill: none; stroke: var(--fig-gold); stroke-width: 0.8; pointer-events: none; }
+.ring-wrap .came.thin { stroke-width: 0.55; }
+.ring-wrap .sel-name { fill: var(--fig-gold); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; pointer-events: none; }
 
 /* Connection lines: thin, sharp, bright. Solid = explicit / strong, dashed = suggestive. */
 .ring-wrap .ln { cursor: pointer; }
 .ring-wrap .ln-hit { fill: none; stroke: transparent; stroke-width: 14; }
-.ring-wrap .ln-case { fill: none; stroke: var(--lead); stroke-width: 2.1; stroke-linecap: round; opacity: 0.7; }
-.ring-wrap .ln-vis { fill: none; stroke-width: 1.15; stroke-linecap: round; opacity: 0.85; }
+.ring-wrap .ln-case { fill: none; stroke: var(--lead); stroke-width: 0.7; stroke-linecap: butt; opacity: 0.55; }
+.ring-wrap .ln-vis { fill: none; stroke-width: 0.4; stroke-linecap: butt; opacity: 0.9; }
 .ring-wrap .ln.explicit .ln-vis { stroke: var(--explicit); }
 .ring-wrap .ln.strong .ln-vis { stroke: var(--strong); }
-.ring-wrap .ln.suggestive .ln-vis { stroke: var(--suggestive); stroke-dasharray: 5 4; stroke-width: 1.05; }
+.ring-wrap .ln.suggestive .ln-vis { stroke: var(--suggestive); stroke-dasharray: 3.2 2.6; stroke-width: 0.35; }
 /* No transitions on the ring: with ~300 lines, one tap would animate ~900 elements at once,
    which is exactly the kind of load that made Android Chrome stop painting it. */
 .ring-wrap .ln.explicit .dot, .ring-wrap .ln.explicit .band { fill: var(--explicit); }
@@ -468,10 +505,10 @@ section > h2, .section-h {
 
 /* Map filter: lines outside the filter are removed from the wheel entirely (no ghosts).
    Normal lines are thin and crisp; only a hovered / tapped / pinned line glows. */
-.ring-wrap.filtered .ln:not(.ghost) .ln-vis { stroke-width: 1.4; }
-.ring-wrap.filtered .ln.suggestive:not(.ghost) .ln-vis { stroke-width: 1.25; }
-.ring-wrap.filtered.few .ln:not(.ghost) .ln-vis { stroke-width: 1.9; }
-.ring-wrap.filtered.few .ln.suggestive:not(.ghost) .ln-vis { stroke-width: 1.7; }
+.ring-wrap.filtered .ln:not(.ghost) .ln-vis { stroke-width: 0.5; }
+.ring-wrap.filtered .ln.suggestive:not(.ghost) .ln-vis { stroke-width: 0.42; }
+.ring-wrap.filtered.few .ln:not(.ghost) .ln-vis { stroke-width: 0.7; }
+.ring-wrap.filtered.few .ln.suggestive:not(.ghost) .ln-vis { stroke-width: 0.6; }
 .ring-wrap .ln.ghost { display: none; }
 .ring-wrap .ring-none-t { fill: var(--muted); font-family: var(--font-body); font-weight: 500; pointer-events: none; }
 
@@ -479,8 +516,8 @@ section > h2, .section-h {
 .ring-wrap.has-active .ln:not(.on) .ln-vis { opacity: 0.1; }
 .ring-wrap.has-active .ln:not(.on) .ln-case { opacity: 0; }
 .ring-wrap.has-active .ln:not(.on) .dot, .ring-wrap.has-active .ln:not(.on) .band { opacity: 0.1; }
-.ring-wrap.has-active .ln.on .ln-vis { opacity: 1; stroke-width: 2.4; }
-.ring-wrap.has-active .ln.on .ln-glow { opacity: 0.28; }
+.ring-wrap.has-active .ln.on .ln-vis { opacity: 1; stroke-width: 0.9; }
+.ring-wrap.has-active .ln.on .ln-glow { opacity: 0; }
 .ring-wrap.has-active .ln.on .dot, .ring-wrap.has-active .ln.on .band { opacity: 1; }
 .ring-wrap.has-active .ln.on .dot { r: 3.2px; }
 
@@ -743,12 +780,13 @@ section > h2, .section-h {
   font: inherit; font-size: 0.92rem; cursor: pointer;
 }
 .line-filters button[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: #1a1208; font-weight: 600; }
-.line-filters button[data-str="explicit"][aria-pressed="true"] { background: var(--explicit); color: #06210f; }
-.line-filters button[data-str="strong"][aria-pressed="true"] { background: var(--strong); color: #2a2204; }
-.line-filters button[data-str="suggestive"][aria-pressed="true"] { background: var(--suggestive); color: #12182a; }
+.line-filters button[data-str="explicit"][aria-pressed="true"] { background: var(--explicit); color: #1a1208; }
+.line-filters button[data-str="strong"][aria-pressed="true"] { background: var(--strong); color: #1a1208; }
+.line-filters button[data-str="suggestive"][aria-pressed="true"] { background: var(--suggestive); color: #1a1208; }
 .ring-layout { display: block; min-width: 0; }
 @media (min-width: 1000px) {
-  .ring-layout.panel-open { display: grid; grid-template-columns: minmax(0, 1fr) minmax(17rem, 24rem); gap: 0.5rem 1.25rem; align-items: start; }
+  /* Cards stay under the Typewheel on every width so the flow is Figure-8 → Typewheel → cards. */
+  .ring-layout.panel-open { display: block; }
   .ring-layout.panel-open .ring-main { min-width: 0; }
 }
 .ring-frame { position: relative; margin: 0 auto; max-width: 100%; }
@@ -756,12 +794,14 @@ section > h2, .section-h {
 .ring-frame canvas.ring-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .book-list { display: flex; flex-direction: column; gap: 0.85rem; margin: 0.4rem 0 0.8rem; min-width: 0; }
 .book-sec-h { margin: 0 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-.book-sec.sec-law { --sec: var(--g-law); }
-.book-sec.sec-hist { --sec: var(--g-hist); }
-.book-sec.sec-poet { --sec: var(--g-poet); }
-.book-sec.sec-proph { --sec: var(--g-proph); }
-.book-sec.sec-gosp { --sec: var(--g-gosp); }
-.book-sec.sec-let { --sec: var(--g-let); }
+.book-sec.sec-pent { --sec: var(--d-pent); }
+.book-sec.sec-hist { --sec: var(--d-hist); }
+.book-sec.sec-wis { --sec: var(--d-wis); }
+.book-sec.sec-maj { --sec: var(--d-maj); }
+.book-sec.sec-min { --sec: var(--d-min); }
+.book-sec.sec-gosp { --sec: var(--d-gosp); }
+.book-sec.sec-paul { --sec: var(--d-paul); }
+.book-sec.sec-gen { --sec: var(--d-gen); }
 .book-row {
   display: flex; align-items: center; gap: 0.7rem; width: 100%; max-width: 100%;
   min-height: 48px; padding: 0.45rem 0.75rem; margin: 0 0 0.35rem;
@@ -799,20 +839,23 @@ section > h2, .section-h {
 }
 @media (min-width: 1000px) {
   .tw-filters { order: -1; }
-  .book-panel { position: sticky; top: calc(var(--header-h) + 0.6rem); max-height: calc(100vh - var(--header-h) - 1.4rem); overflow: auto; }
+  .book-panel { position: static; max-height: none; overflow: visible; margin-top: 1rem; }
   .book-panel.open {
-    display: flex; flex-direction: column; overflow: hidden;
+    display: flex; flex-direction: column; overflow: visible;
   }
   .book-panel .book-panel-bar { flex: none; }
-  .book-panel .ring-detail { flex: 1 1 auto; min-height: 0; overflow: auto; margin-top: 0.55rem; }
+  .book-panel .ring-detail { flex: none; min-height: 0; overflow: visible; margin-top: 0.55rem; }
   .book-panel #ring-list {
-    flex: 0 1 40%; min-height: 8.5rem; overflow: auto;
+    flex: none; min-height: 0; overflow: visible;
     border-top: 1px solid var(--line); margin-top: 0.35rem; padding-top: 0.15rem;
   }
-  .book-panel:not(:has(.ring-study)) #ring-list { flex: 1 1 auto; border-top: 0; margin-top: 0; }
-  .book-panel:not(:has(.ring-study)) .ring-detail { flex: 0 0 auto; }
+  .book-panel:not(:has(.ring-study)) #ring-list { flex: none; border-top: 0; margin-top: 0; }
+  .book-panel:not(:has(.ring-study)) .ring-detail { flex: none; }
   .sheet-backdrop { display: none !important; }
 }
+.ring-jump-map { margin: 0.85rem 0 0; }
+.ring-jump-map a { color: var(--fig-gold); text-decoration: none; border-bottom: 1px solid rgba(240, 201, 107, 0.4); }
+.ring-jump-map a:hover, .ring-jump-map a:focus-visible { color: var(--fig-ivory); border-bottom-color: var(--fig-gold); }
 body:has(.book-panel.open) .back-top { visibility: hidden; }
 .ring-item .k { grid-area: k; color: var(--faint); font-size: 0.78rem; letter-spacing: 0.04em; }
 
