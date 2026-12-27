@@ -19,23 +19,23 @@
   const UI = MAP.ui || {};
   const fmt = (s, v) => String(s).replace(/\{(\w+)\}/g, (_, k) => (v && v[k] != null ? v[k] : "{" + k + "}"));
   const plural = (n, one, other) => fmt(n === 1 ? one : other, { n: n });
-  const COL = { explicit: "#ffe28a", strong: "#f0c96b", suggestive: "#f8f4ec" };
+  const COL = { explicit: "#4dffa0", strong: "#ffd23f", suggestive: "#c9d8ff" };
   const PALETTE = {
     stage: "#050509",
     center: "#0c0a16",
-    gold: "#f0c96b",
-    goldSoft: "#ffd875",
-    arcGold: "#ffe28a",
-    ivory: "#f8f4ec",
-    crimson: "#eb4b46",
-    slate: "#a8a2b8",
+    gold: "#ffb81c",
+    goldSoft: "#ffd36b",
+    arcGold: "#ffd23f",
+    ivory: "#fff6e6",
+    crimson: "#f01e3c",
+    slate: "#a3b4c8",
     explicit: COL.explicit,
     strong: COL.strong,
     suggestive: COL.suggestive,
   };
   const DIV_COLOR = {
-    gosp: "#ffe28a", paul: "#f0c96b", gen: "#c4a574", maj: "#ff7a62",
-    wis: "#f8f4ec", pent: "#d8b468", min: "#c9845a", hist: "#eb4b46",
+    gosp: "#ffb81c", paul: "#a3b4c8", gen: "#a3b4c8", maj: "#f01e3c",
+    wis: "#f3e4be", pent: "#2a6cff", min: "#f01e3c", hist: "#a03cf0",
   };
   PALETTE.divisions = Object.assign({}, DIV_COLOR);
   const SECTIONS = [
@@ -383,7 +383,7 @@
         : (c === "explicit" ? 0.55 : c === "strong" ? 0.48 : 0.40);
       if (on) w = dense ? (c === "suggestive" ? 0.82 : 0.90) : (c === "suggestive" ? 0.95 : 1.05);
       ctx.lineWidth = w;
-      ctx.strokeStyle = COL[c] || "#f8f4ec";
+      ctx.strokeStyle = COL[c] || "#fff6e6";
       // Strength alone sets the line style: Explicit and Strong are solid (Type of Christ
       // and Leads to Christ alike); only Suggestive is drawn with a clean fine dash.
       if (c === "suggestive") ctx.setLineDash([3.2, 2.6]);
@@ -392,7 +392,7 @@
       ctx.stroke(path);
       ctx.setLineDash([]);
       ctx.globalAlpha = dim ? 0.16 : on ? 1 : 0.92;
-      ctx.fillStyle = COL[c] || "#f8f4ec";
+      ctx.fillStyle = COL[c] || "#fff6e6";
       const r = on ? 1.7 : 0.85;
       ctx.beginPath(); ctx.arc(+g.dataset.x1, +g.dataset.y1, r, 0, Math.PI * 2); ctx.fill();
       ctx.beginPath(); ctx.arc(+g.dataset.x2, +g.dataset.y2, r, 0, Math.PI * 2); ctx.fill();

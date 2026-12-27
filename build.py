@@ -672,7 +672,6 @@ data: dict, about: dict, ctx: dict) -> str:
               <div class="fig8-stage">
                 <div class="fig8-wrap" id="fig8-wrap"><div id="fig8"></div></div>
                 <div class="fig8-legend" id="fig8-legend" aria-label="{u["fig8_legend"]}"></div>
-                <div class="fig8-legend-conf" id="fig8-legend-conf" aria-label="{u["how_lines_h"]}"></div>
                 <p class="fig8-note">{u["fig8_note"]}</p>
                 <p class="fig8-note">{u["fig8_size_note"]}</p>
               </div>
@@ -681,7 +680,7 @@ data: dict, about: dict, ctx: dict) -> str:
               <p class="pair-label">{u["pair_typewheel"]}</p>
               <div class="ring-stage">
                 <div class="ring-wrap" id="ring" tabindex="0" role="group" aria-label="{u["ring_group"]}"></div>
-                <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span> <span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
+                <p class="ring-credit"><span class="ring-credit-name">{u["ring_credit_name"]}</span><span class="ring-credit-sep"> · </span><span class="ring-credit-mark">{u["ring_credit_mark"]}</span></p>
               </div>
             </div>
           </div>

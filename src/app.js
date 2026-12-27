@@ -570,7 +570,7 @@
       ? '<div class="ring-study-h"><h3>' + escapeXml(p.title || "") + "</h3>" + badge + "</div>"
       : "";
     return head + '<p class="summary">' + escapeXml(p.summary || "") + "</p>" + leads + '<div class="props">' +
-      row(L.p_confidence || "", badge) +
+      (withTitle ? "" : row(L.p_confidence || "", badge)) +
       row(L.p_why || "", escapeXml(p.confidenceNote || "")) +
       row(L.p_ot || "", linkedRef(p.otRefs || "", en[0])) +
       row(L.p_ot_note || "", escapeXml(p.otNote || "")) +

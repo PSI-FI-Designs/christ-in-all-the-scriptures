@@ -16,38 +16,38 @@
   --faint: #75698c;
   --line: rgba(163, 148, 188, 0.2);
   --line-strong: rgba(255, 184, 28, 0.42);
-  /* Unified Figure-8 / Typewheel family on the shared obsidian stage. */
+  /* Shared obsidian stage; confidence and rim glass follow the original Typewheel. */
   --stage: #050509;
   --stage-center: #0c0a16;
-  --fig-gold: #f0c96b;
-  --fig-gold-soft: #ffd875;
-  --fig-arc-gold: #ffe28a;
-  --fig-gold-inner: #d8b468;
-  --fig-ivory: #f8f4ec;
-  --fig-crimson: #eb4b46;
-  --fig-crimson-arc: #ff645e;
-  --fig-slate: #a8a2b8;
-  --explicit: #ffe28a;
-  --explicit-bg: rgba(255, 226, 138, 0.14);
-  --strong: #f0c96b;
-  --strong-bg: rgba(240, 201, 107, 0.14);
-  --suggestive: #f8f4ec;
-  --suggestive-bg: rgba(248, 244, 236, 0.14);
-  /* Eight canon divisions, shared by the Figure-8 rings, Typewheel rim, and both keys. */
-  --d-gosp: #ffe28a; --d-gosp-dim: #4a3c14;
-  --d-paul: #f0c96b; --d-paul-dim: #3f3414;
-  --d-gen: #c4a574;  --d-gen-dim: #3a3020;
-  --d-maj: #ff7a62;  --d-maj-dim: #4a221c;
-  --d-wis: #f8f4ec;  --d-wis-dim: #3a3428;
-  --d-pent: #d8b468; --d-pent-dim: #3d3218;
-  --d-min: #c9845a;  --d-min-dim: #3d2818;
-  --d-hist: #eb4b46; --d-hist-dim: #4a1614;
-  --g-law: var(--d-pent);   --g-law-dim: var(--d-pent-dim);
-  --g-hist: var(--d-hist);  --g-hist-dim: var(--d-hist-dim);
-  --g-poet: var(--d-wis);   --g-poet-dim: var(--d-wis-dim);
-  --g-proph: var(--d-maj);  --g-proph-dim: var(--d-maj-dim);
-  --g-gosp: var(--d-gosp);  --g-gosp-dim: var(--d-gosp-dim);
-  --g-let: var(--d-paul);   --g-let-dim: var(--d-paul-dim);
+  --fig-gold: #ffb81c;
+  --fig-gold-soft: #ffd36b;
+  --fig-arc-gold: #ffd23f;
+  --fig-gold-inner: #8f6a14;
+  --fig-ivory: #fff6e6;
+  --fig-crimson: #f01e3c;
+  --fig-crimson-arc: #f01e3c;
+  --fig-slate: #a3b4c8;
+  --explicit: #4dffa0;
+  --explicit-bg: rgba(77, 255, 160, 0.14);
+  --strong: #ffd23f;
+  --strong-bg: rgba(255, 210, 63, 0.14);
+  --suggestive: #c9d8ff;
+  --suggestive-bg: rgba(201, 216, 255, 0.14);
+  /* Original Typewheel rim glass. Eight Figure-8 / Typewheel divisions reuse these tokens. */
+  --g-law: #2a6cff;   --g-law-dim: #12296b;
+  --g-hist: #a03cf0;  --g-hist-dim: #33125a;
+  --g-poet: #f3e4be;  --g-poet-dim: #4a4028;
+  --g-proph: #f01e3c; --g-proph-dim: #5a1020;
+  --g-gosp: #ffb81c;  --g-gosp-dim: #4f3a08;
+  --g-let: #a3b4c8;   --g-let-dim: #28303c;
+  --d-pent: var(--g-law);   --d-pent-dim: var(--g-law-dim);
+  --d-hist: var(--g-hist);  --d-hist-dim: var(--g-hist-dim);
+  --d-wis: var(--g-poet);   --d-wis-dim: var(--g-poet-dim);
+  --d-maj: var(--g-proph);  --d-maj-dim: var(--g-proph-dim);
+  --d-min: var(--g-proph);  --d-min-dim: var(--g-proph-dim);
+  --d-gosp: var(--g-gosp);  --d-gosp-dim: var(--g-gosp-dim);
+  --d-paul: var(--g-let);   --d-paul-dim: var(--g-let-dim);
+  --d-gen: var(--g-let);    --d-gen-dim: var(--g-let-dim);
   --lead: #08060e;
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-body: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -349,19 +349,19 @@ section > h2, .section-h {
 #book-ring.wrap { width: min(100% - 2rem, 92rem); }
 .tw-bar { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; margin: 0 0 0.35rem; }
 .pair-layout { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
-.pair-layout[data-orient="side"] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.85rem 1rem; align-items: start; }
-.pair-col { min-width: 0; }
+.pair-layout[data-orient="side"] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.85rem 1rem; align-items: stretch; }
+.pair-col { min-width: 0; display: flex; flex-direction: column; }
 .pair-label {
-  margin: 0 0 0.4rem; text-align: center; color: var(--fig-ivory); font-size: 0.78rem;
+  margin: 0 0 0.4rem; text-align: center; color: var(--cream); font-size: 0.78rem;
   letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600;
 }
 .ring-stage, .fig8-stage {
-  background: var(--stage); border: 1px solid rgba(240, 201, 107, 0.38); border-radius: 12px;
-  padding: 0.45rem 0.4rem 0.55rem;
+  background: var(--stage); border: 1px solid rgba(255, 184, 28, 0.38); border-radius: 12px;
+  padding: 0.45rem 0.4rem 0.55rem; flex: 1 1 auto;
 }
 .fig8-wrap { width: 100%; min-width: 0; overflow: hidden; overflow-anchor: none; background: var(--stage); }
 .fig8-wrap canvas { display: block; max-width: 100%; border-radius: 10px; }
-.fig8-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.85rem; margin: 0.55rem 0 0.2rem; color: var(--fig-ivory); font-size: 0.78rem; }
+.fig8-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.85rem; margin: 0.55rem 0 0.2rem; color: var(--cream-soft); font-size: 0.78rem; }
 .fig8-key { display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
 .fig8-dot { width: 0.62rem; height: 0.62rem; border-radius: 999px; display: inline-block; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.35); }
 .fig8-dot.d-gosp { background: var(--d-gosp); }
@@ -372,11 +372,9 @@ section > h2, .section-h {
 .fig8-dot.d-pent { background: var(--d-pent); }
 .fig8-dot.d-min { background: var(--d-min); }
 .fig8-dot.d-hist { background: var(--d-hist); }
-.fig8-legend-conf { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0.45rem 0 0.15rem; color: var(--fig-ivory); font-size: 0.78rem; }
-.fig8-line { display: inline-block; width: 1.35rem; height: 0; border-top: 1.5px solid; vertical-align: middle; }
-.fig8-line.l-explicit, .ring-legend i.l-ex, .how-lines i.l-ex { border-color: var(--explicit); }
-.fig8-line.l-strong, .ring-legend i.l-st, .how-lines i.l-st { border-color: var(--strong); }
-.fig8-line.l-suggestive, .ring-legend i.l-su, .how-lines i.l-su { border-color: var(--suggestive); border-top-style: dashed; }
+.ring-legend i.l-ex, .how-lines i.l-ex { border-color: var(--explicit); }
+.ring-legend i.l-st, .how-lines i.l-st { border-color: var(--strong); }
+.ring-legend i.l-su, .how-lines i.l-su { border-color: var(--suggestive); border-top-style: dashed; }
 .fig8-note { margin: 0.2rem 0 0; color: #d8d0c4; font-size: 0.78rem; line-height: 1.4; }
 .tw-primary { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.55rem 1rem; }
 .tw-filters { display: flex; flex-direction: column; align-items: center; gap: 0.45rem; width: 100%; }
@@ -406,10 +404,10 @@ section > h2, .section-h {
   background: radial-gradient(circle at 50% 42%, var(--stage-center) 0%, var(--stage) 72%);
   border: 0; padding: 0.25rem 0 0.5rem; outline: none; touch-action: pan-y;
 }
-.ring-wrap .halo { fill: none; stroke: var(--fig-gold); pointer-events: none; }
+.ring-wrap .halo { fill: none; stroke: var(--gold); pointer-events: none; }
 .ring-wrap .sel-glow { fill: none; stroke: none; pointer-events: none; }
 .ring-wrap .ln-glow { display: none; }
-.ring-wrap:focus-visible { box-shadow: 0 0 0 2px var(--fig-gold); border-radius: 8px; }
+.ring-wrap:focus-visible { box-shadow: 0 0 0 2px var(--gold); border-radius: 8px; }
 .ring-wrap svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
 
 /* Quiet credit under the ring, aligned to the ring's width (max 760px). */
@@ -438,6 +436,12 @@ section > h2, .section-h {
   font-weight: 400;
   letter-spacing: 0.02em;
 }
+.ring-credit-sep {
+  color: #8f82a8;
+  font-size: 11.5px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
 .ring-wrap .guide { fill: #0c0914; stroke: none; }
 
 /* Rim panes: flat glass. Dark by default, jewel colour when lit. */
@@ -459,7 +463,7 @@ section > h2, .section-h {
 .ring-wrap .slice.hot.sec-paul { fill: var(--d-paul); }
 .ring-wrap .slice.hot.sec-gen { fill: var(--d-gen); }
 .ring-wrap .slice-g { cursor: pointer; }
-.ring-wrap .slice-g:hover .slice { stroke: var(--fig-gold); stroke-width: 1.6; }
+.ring-wrap .slice-g:hover .slice { stroke: var(--gold); stroke-width: 1.6; }
 /* Books tied only to ghosted lines go back to dark glass */
 .ring-wrap .slice-g.dim .slice.hot.sec-pent { fill: var(--d-pent-dim); }
 .ring-wrap .slice-g.dim .slice.hot.sec-hist { fill: var(--d-hist-dim); }
@@ -470,23 +474,21 @@ section > h2, .section-h {
 .ring-wrap .slice-g.dim .slice.hot.sec-paul { fill: var(--d-paul-dim); }
 .ring-wrap .slice-g.dim .slice.hot.sec-gen { fill: var(--d-gen-dim); }
 
-.ring-wrap .slice-label { fill: #cfc6b4; font-family: var(--font-body); font-weight: 500; pointer-events: none; }
+.ring-wrap .slice-label { fill: #9a8db3; font-family: var(--font-body); font-weight: 500; pointer-events: none; }
 .ring-wrap .slice-label.hot { fill: #fff6e6; font-weight: 600; }
-.ring-wrap .slice-label.hot.sec-pent, .ring-wrap .slice-label.hot.sec-wis,
-.ring-wrap .slice-label.hot.sec-gosp, .ring-wrap .slice-label.hot.sec-paul { fill: #1a1208; }
+.ring-wrap .slice-label.hot.sec-wis, .ring-wrap .slice-label.hot.sec-gosp { fill: #1a1208; }
 .ring-wrap .slice-g.dim .slice-label.hot { fill: #9a8db3; font-weight: 500; }
-.ring-wrap.compact .slice-label { fill: #cfc6b4; }
+.ring-wrap.compact .slice-label { fill: #b3a6cb; }
 .ring-wrap.compact .slice-label.hot { fill: #fff6e6; }
-.ring-wrap.compact .slice-label.hot.sec-pent, .ring-wrap.compact .slice-label.hot.sec-wis,
-.ring-wrap.compact .slice-label.hot.sec-gosp, .ring-wrap.compact .slice-label.hot.sec-paul { fill: #1a1208; }
-.ring-wrap.compact .slice-g.dim .slice-label.hot { fill: #cfc6b4; }
+.ring-wrap.compact .slice-label.hot.sec-wis, .ring-wrap.compact .slice-label.hot.sec-gosp { fill: #1a1208; }
+.ring-wrap.compact .slice-g.dim .slice-label.hot { fill: #b3a6cb; }
 
 .ring-wrap .slice.sel { fill: var(--g-gosp); stroke-width: 1.4; }
 .ring-wrap .tick { stroke: var(--lead); stroke-width: 1; pointer-events: none; }
 .ring-wrap .tick-num { fill: #1a1208; font-family: var(--font-body); font-weight: 600; font-variant-numeric: tabular-nums; pointer-events: none; }
-.ring-wrap .came { fill: none; stroke: var(--fig-gold); stroke-width: 0.8; pointer-events: none; }
+.ring-wrap .came { fill: none; stroke: var(--gold); stroke-width: 0.8; pointer-events: none; }
 .ring-wrap .came.thin { stroke-width: 0.55; }
-.ring-wrap .sel-name { fill: var(--fig-gold); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; pointer-events: none; }
+.ring-wrap .sel-name { fill: var(--gold); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; pointer-events: none; }
 
 /* Connection lines: thin, sharp, bright. Solid = explicit / strong, dashed = suggestive. */
 .ring-wrap .ln { cursor: pointer; }
@@ -780,9 +782,9 @@ section > h2, .section-h {
   font: inherit; font-size: 0.92rem; cursor: pointer;
 }
 .line-filters button[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: #1a1208; font-weight: 600; }
-.line-filters button[data-str="explicit"][aria-pressed="true"] { background: var(--explicit); color: #1a1208; }
-.line-filters button[data-str="strong"][aria-pressed="true"] { background: var(--strong); color: #1a1208; }
-.line-filters button[data-str="suggestive"][aria-pressed="true"] { background: var(--suggestive); color: #1a1208; }
+.line-filters button[data-str="explicit"][aria-pressed="true"] { background: var(--explicit); color: #06210f; }
+.line-filters button[data-str="strong"][aria-pressed="true"] { background: var(--strong); color: #2a2204; }
+.line-filters button[data-str="suggestive"][aria-pressed="true"] { background: var(--suggestive); color: #12182a; }
 .ring-layout { display: block; min-width: 0; }
 @media (min-width: 1000px) {
   /* Cards stay under the Typewheel on every width so the flow is Figure-8 → Typewheel → cards. */
@@ -854,8 +856,8 @@ section > h2, .section-h {
   .sheet-backdrop { display: none !important; }
 }
 .ring-jump-map { margin: 0.85rem 0 0; }
-.ring-jump-map a { color: var(--fig-gold); text-decoration: none; border-bottom: 1px solid rgba(240, 201, 107, 0.4); }
-.ring-jump-map a:hover, .ring-jump-map a:focus-visible { color: var(--fig-ivory); border-bottom-color: var(--fig-gold); }
+.ring-jump-map a { color: var(--gold-text); text-decoration: none; border-bottom: 1px solid rgba(255, 184, 28, 0.4); }
+.ring-jump-map a:hover, .ring-jump-map a:focus-visible { color: var(--cream); border-bottom-color: var(--gold); }
 body:has(.book-panel.open) .back-top { visibility: hidden; }
 .ring-item .k { grid-area: k; color: var(--faint); font-size: 0.78rem; letter-spacing: 0.04em; }
 

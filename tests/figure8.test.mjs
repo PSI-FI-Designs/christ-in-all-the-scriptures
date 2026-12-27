@@ -170,6 +170,18 @@ async function testViewports(browser) {
       }
       await page.locator("#book-ring").scrollIntoViewIfNeeded();
       await page.screenshot({ path: `${SHOTS}/${c.shot}`, fullPage: false });
+      if (c.w === 390 && c.h === 844) {
+        await page.locator("#fig8-wrap").scrollIntoViewIfNeeded();
+        await page.locator("#fig8-wrap").screenshot({ path: `${SHOTS}/figure8-390x844.png` });
+        await page.locator("#ring").scrollIntoViewIfNeeded();
+        await page.locator(".pair-typewheel").screenshot({ path: `${SHOTS}/typewheel-390x844.png` });
+        await page.locator(".ring-study").scrollIntoViewIfNeeded();
+        await page.locator(".ring-study").screenshot({ path: `${SHOTS}/connection-detail-390x844.png` });
+      }
+      if (c.w === 1440 && c.h === 900) {
+        await page.locator("#pair-layout").scrollIntoViewIfNeeded();
+        await page.screenshot({ path: `${SHOTS}/pair-1440x900.png`, fullPage: false });
+      }
       await page.locator("#book-panel").scrollIntoViewIfNeeded();
       await page.screenshot({ path: `${SHOTS}/${c.shot.replace(".png", "-cards.png")}`, fullPage: false });
     }
@@ -679,21 +691,33 @@ async function testOrderAndPalette(browser) {
     twStage: getComputedStyle(document.querySelector(".ring-stage")).backgroundColor,
   }));
   check(pal.fig.stage === "#050509" && pal.tw.stage === "#050509", "both wheels share the obsidian stage");
+  check(pal.fig.explicit === "#4dffa0" && pal.tw.explicit === "#4dffa0", "Explicit uses the original Typewheel emerald");
+  check(pal.fig.strong === "#ffd23f" && pal.tw.strong === "#ffd23f", "Strong uses the original Typewheel gold");
+  check(pal.fig.suggestive === "#c9d8ff" && pal.tw.suggestive === "#c9d8ff", "Suggestive uses the original Typewheel ice blue");
   check(pal.fig.explicit === pal.tw.explicit && pal.fig.strong === pal.tw.strong && pal.fig.suggestive === pal.tw.suggestive,
     "both wheels share Explicit / Strong / Suggestive colors");
+  const expectedDiv = {
+    pent: "#2a6cff", hist: "#a03cf0", wis: "#f3e4be", maj: "#f01e3c",
+    min: "#f01e3c", gosp: "#ffb81c", paul: "#a3b4c8", gen: "#a3b4c8",
+  };
   const divKeys = ["gosp", "paul", "gen", "maj", "wis", "pent", "min", "hist"];
   const figDiv = pal.fig.divisions || {};
   const twDiv = pal.tw.divisions || {};
-  const unique = new Set(divKeys.map((k) => figDiv[k]));
-  check(unique.size === 8, `Figure-8 division colors are all distinct (${unique.size})`);
-  check(divKeys.every((k) => figDiv[k] && figDiv[k] === twDiv[k]), "Typewheel division colors match the Figure-8");
+  check(divKeys.every((k) => figDiv[k] === expectedDiv[k] && twDiv[k] === expectedDiv[k]),
+    "Typewheel and Figure-8 division colors match the original Typewheel rim glass");
   const legend = await page.evaluate(() => {
     const dots = [...document.querySelectorAll("#fig8-legend .fig8-dot")].map((el) => getComputedStyle(el).backgroundColor);
-    const lines = [...document.querySelectorAll("#fig8-legend-conf .fig8-line")].map((el) => getComputedStyle(el).borderTopColor);
-    return { dots, uniqueDots: new Set(dots).size, lines };
+    const shared = [...document.querySelectorAll(".ring-legend .line")].map((el) => getComputedStyle(el).borderTopColor);
+    const confLegends = document.querySelectorAll("#fig8-legend-conf, .fig8-legend-conf").length;
+    const sharedBlocks = document.querySelectorAll(".ring-legend").length;
+    const credit = (document.querySelector(".ring-credit") || {}).textContent || "";
+    return { dots, shared, confLegends, sharedBlocks, credit };
   });
-  check(legend.dots.length === 8 && legend.uniqueDots === 8, `Figure-8 legend uses 8 distinct division swatches (${legend.uniqueDots})`);
-  check(legend.lines.length === 3, "Figure-8 confidence legend shows three line swatches");
+  check(legend.dots.length === 8, `Figure-8 legend lists all 8 divisions (${legend.dots.length})`);
+  check(legend.confLegends === 0, "Figure-8 card does not repeat the confidence legend");
+  check(legend.sharedBlocks === 1 && legend.shared.length === 3, "one shared confidence legend sits below both wheels");
+  check(/Typewheel\s·\sPSI-FI Designs/.test(legend.credit.replace(/\s+/g, " ")),
+    `Typewheel watermark keeps a separator (${legend.credit})`);
   check(pal.css.explicit === pal.fig.explicit && pal.css.strong === pal.fig.strong && pal.css.suggestive === pal.fig.suggestive,
     "legend and badge tokens match the wheel palette");
   check(pal.figStage === pal.twStage, `both stages share one background (${pal.figStage} vs ${pal.twStage})`);
@@ -729,6 +753,15 @@ async function testOrderAndPalette(browser) {
   check(Math.abs(afterPin - beforePin) <= 1, `card selection keeps scrollY (${beforePin} -> ${afterPin})`);
   check(await page.locator(".ring-jump-map a[href='#the-map']").count() === 1, "selected card keeps a Jump to Map link");
   check(await page.locator(`#ring-list .ring-item.on[data-p="${pinId}"]`).count() === 1, "selected connection is highlighted in the cards");
+  const badges = await page.evaluate(() => {
+    const study = document.querySelector(".ring-study");
+    if (!study) return { title: 0, confRows: 0, badges: 0 };
+    const titleBadges = study.querySelectorAll(".ring-study-h .badge").length;
+    const confRows = [...study.querySelectorAll(".prop-label")].filter((el) => /confidence/i.test(el.textContent || "")).length;
+    return { title: titleBadges, confRows, badges: study.querySelectorAll(".badge").length };
+  });
+  check(badges.title === 1 && badges.badges === 1 && badges.confRows === 0,
+    `connection detail shows the confidence badge once by the title (${JSON.stringify(badges)})`);
 
   check(errors.length === 0, "order/palette run has no console errors: " + errors.join(" | "));
   await page.close();
