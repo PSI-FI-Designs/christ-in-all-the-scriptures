@@ -281,7 +281,13 @@
   "joshua-crossing": "El paso del Jordán: Josué, Rahab, Gilgal y el Príncipe del ejército de Jehová (Jos 1–5)",
   "joshua-conquest": "La conquista: Jericó, Hai, Gabaón y el reposo de la guerra (Jos 6–12)",
   "joshua-inheritance": "La repartición de la heredad: Caleb, Silo y las promesas cumplidas (Jos 13–21)",
-  "joshua-covenant-renewal": "El altar del testimonio, la despedida de Josué y la renovación del pacto en Sichêm (Jos 22–24)"
+  "joshua-covenant-renewal": "El altar del testimonio, la despedida de Josué y la renovación del pacto en Sichêm (Jos 22–24)",
+  "judges-prologue-deborah": "Bochîm, los primeros jueces, Barac y el cántico de Débora (Jue 1–5)",
+  "judges-gideon": "Gedeón, el ángel en Ophra, los 300 y el señorío de Jehová (Jue 6–8)",
+  "judges-abimelech-jephthah": "Abimelech, Jehová angustiado por el trabajo de Israel, y Jephté (Jue 9–12)",
+  "judges-samson": "Samsón, el ángel a Manoa y la liberación comenzada (Jue 13–16)",
+  "judges-no-king": "No había rey en Israel: Michâs, Dan, Gabaa y Benjamín (Jue 17–21)",
+  "ruth": "Rut: el redentor cercano y la línea hasta David (Rut 1–4)"
  },
  "threads": {
   "word-light": {
@@ -581,6 +587,30 @@
   "ov-joshua-covenant-renewal": {
    "label": "El altar del testimonio, la despedida de Josué y Sichêm",
    "detail": "Jos 22–24; He 13:10; Ef 4:4–5; Jn 15:4–5; 2 Co 1:20; Jn 6:68; 1 P 2:9–10; Ro 8:3–4; He 8:6–12; 1 P 2:4–5; He 11:22; Hch 7:16"
+  },
+  "ov-judges-prologue-deborah": {
+   "label": "Bochîm, Othoniel, Barac y Débora",
+   "detail": "Jue 1–5; Jud 5; 1 Co 10:4; He 7:23–25; Hch 13:20–23; Lc 4:18; He 11:32–34; He 12:1–2; Ro 16:20; Ef 4:8; Mt 13:43"
+  },
+  "ov-judges-gideon": {
+   "label": "Gedeón, Ophra, los 300 y el señorío de Jehová",
+   "detail": "Jue 6–8; He 11:32–34; He 12:1–2; Ef 2:14; Ro 5:1; Is 9:4, 6; 1 Co 1:27–29; Lc 1:33; 1 Ti 2:5"
+  },
+  "ov-judges-abimelech-jephthah": {
+   "label": "Abimelech, el trabajo de Israel y Jephté",
+   "detail": "Jue 9–12; Mt 9:36; He 4:15; Hch 7:35; Hch 4:11; He 11:32–34; He 12:1–2"
+  },
+  "ov-judges-samson": {
+   "label": "Samsón, Manoa y la liberación comenzada",
+   "detail": "Jue 13–16; Is 9:6; Mt 1:21; Lc 1:15, 31; Mr 15:1; He 2:14; Col 2:15; He 11:32–34; He 12:1–2"
+  },
+  "ov-judges-no-king": {
+   "label": "No había rey en Israel",
+   "detail": "Jue 17–21; Lc 1:33; Jn 1:49; Jer 23:5; 1 Ti 2:5; He 5:4; He 7:24; Mt 2:1, 6"
+  },
+  "ov-ruth": {
+   "label": "Rut",
+   "detail": "Rut 1–4; Mt 1:5–6; Lc 3:32; Gá 4:4–5; Ef 2:13; Mt 23:37"
   }
  },
  "edgeLabels": {
@@ -594,7 +624,9 @@
   "leviticus": "levítico",
   "numbers": "números",
   "deuteronomy": "deuteronomio",
-  "joshua": "josué"
+  "joshua": "josué",
+  "judges": "jueces",
+  "ruth": "rut"
  },
  "words": {
   "Adam": "Adán",
@@ -7573,13 +7605,1145 @@
     "“Los cuales fueron trasladados á Sichêm, y puestos en el sepulcro que compró Abraham á precio de dinero de los hijos de Hemor de Sichêm.”",
     "“Mas ahora Cristo ha resucitado de los muertos; primicias de los que durmieron es hecho.”"
    ]
+  },
+  "angel-of-the-lord-at-bochim": {
+   "title": "El ángel de Jehová en Bochîm: «No invalidaré jamás mi pacto con vosotros», y Cristo que salvó a Israel de Egipto",
+   "mapLabel": "El ángel de Jehová en Bochîm",
+   "otNote": "Y El ángel de Jehová subió de Gilgal á Bochîm, y dijo: Yo os saqué de Egipto, y os introduje en la tierra de la cual había jurado á vuestros padres; y dije: No invalidaré jamás mi pacto con vosotros;",
+   "ntNote": "Os quiero pues amonestar, ya que alguna vez habéis sabido esto, que el Señor habiendo salvado al pueblo de Egipto, después destruyó á los que no creían:",
+   "summary": "Tras la conquista incompleta de Israel en Jueces 1, «el ángel de Jehová subió de Gilgal á Bochîm», partiendo del mismo campamento donde el Príncipe del ejército de Jehová se había aparecido a Josué (Jos 5:13–15). Hablando en primera persona como el Dios del pacto de Israel, declara: «Yo os saqué de Egipto, y os introduje en la tierra de la cual había jurado á vuestros padres; y dije: No invalidaré jamás mi pacto con vosotros… mas vosotros no habéis atendido á mi voz». El pueblo lloró y ofreció sacrificios allí a Jehová. En la lectura reformada, este Ángel que habla como Jehová y recibe el llanto y la adoración de Israel es el Hijo de Dios preencarnado. El Nuevo Testamento identifica a Cristo como el que acompañó a Israel en el éxodo y en el desierto: Judas recuerda «que el Señor habiendo salvado al pueblo de Egipto, después destruyó á los que no creían» (Jud 5), y Pablo escribe acerca de la piedra en el desierto: «y la piedra era Cristo» (1 Co 10:4). Aun cuando Israel es infiel, él permanece fiel a su juramento de pacto (2 Ti 2:13).",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita Jueces 2:1–5 directamente, pero el Ángel habla en primera persona como Jehová que sacó a Israel de Egipto y juró el pacto a los padres, en armonía con Judas 5 y 1 Corintios 10:4. La Confesión de 1689 (7.2–3) enseña que el pacto de gracia se revela a lo largo del Antiguo Testamento y se funda en el pacto eterno entre el Padre y el Hijo.",
+   "notes": [
+    "De Gilgal a Bochîm: en Josué 5:13–15 el Príncipe del ejército de Jehová apareció junto a Jericó y Gilgal. Aquí el Ángel sale de Gilgal para reprender la transigencia de Israel, haciendo eco de Éxodo 23:20–23.",
+    "Nota textual: en Judas 5, la ESV sigue la lectura manuscrita antigua «Jesús», mientras que Reina-Valera 1909 («el Señor») y la traducción danesa de 1933 («Herren») leen «el Señor». Ambas señalan al Salvador del pacto en el éxodo.",
+    "Hilo del pacto: etiquetado porque el Ángel declara expresamente: «No invalidaré jamás mi pacto con vosotros, con tal que vosotros no hagáis alianza con los moradores de aquesta tierra» (Jue 2:1–2)."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 2:1",
+     "text": "Y El ángel de Jehová subió de Gilgal á Bochîm, y dijo: Yo os saqué de Egipto, y os introduje en la tierra de la cual había jurado á vuestros padres; y dije: No invalidaré jamás mi pacto con vosotros;"
+    },
+    {
+     "cite": "Jueces 2:2",
+     "text": "Con tal que vosotros no hagáis alianza con los moradores de aquesta tierra, cuyos altares habéis de derribar: mas vosotros no habéis atendido á mi voz: ¿por qué habéis hecho esto?"
+    },
+    {
+     "cite": "Jueces 2:5",
+     "text": "Y llamaron por nombre aquel lugar Bochîm: y sacrificaron allí á Jehová."
+    },
+    {
+     "cite": "Judas 5",
+     "text": "Os quiero pues amonestar, ya que alguna vez habéis sabido esto, que el Señor habiendo salvado al pueblo de Egipto, después destruyó á los que no creían:"
+    },
+    {
+     "cite": "1 Corintios 10:4",
+     "text": "Y todos bebieron la misma bebida espiritual; porque bebían de la piedra espiritual que los seguía, y la piedra era Cristo."
+    },
+    {
+     "cite": "2 Timoteo 2:13",
+     "text": "Si fuéremos infieles, él permanece fiel: no se puede negar á sí mismo."
+    }
+   ]
+  },
+  "dying-judges-and-the-undying-savior": {
+   "title": "El ciclo de los jueces mortales que libraron a Israel, y el Salvador que vive para siempre para salvar eternamente",
+   "mapLabel": "Jueces mortales y el Salvador eterno",
+   "otNote": "Y cuando Jehová les suscitaba jueces, Jehová era con el juez, y librábalos de mano de los enemigos todo el tiempo de aquel juez: porque Jehová se arrepentía por sus gemidos á causa de los que los oprimían y afligían.",
+   "ntNote": "Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos.",
+   "summary": "Jueces 2:16–19 fija el patrón de todo el libro: cuando Israel caía en idolatría y opresión, «Jehová suscitó jueces que los librasen de mano de los que los despojaban», y «los libraba de mano de sus enemigos todo el tiempo de aquel juez». Pero cada liberación terminaba igual: «en muriendo el juez, ellos se tornaban, y se corrompían más que sus padres». Othoniel dio reposo a la tierra cuarenta años y murió (3:11); Aod y Samgar también libraron a Israel por un tiempo (3:15, 30–31). En su predicación en Antioquía de Pisidia, Pablo traza la obra salvadora de Dios desde el tiempo en que «les dió jueces hasta el profeta Samuel» (Hch 13:20) hasta el Hijo prometido de David: «De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel» (Hch 13:23). Hebreos agudiza el contraste: los mediadores mortales «por la muerte no podían permanecer», mientras que Cristo «permanece para siempre» y por eso «puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos» (He 7:23–25).",
+   "confidenceNote": "Lectura reformada sólida: Hechos 13:20–23 traza la historia de la redención desde los jueces hasta «Jesús por Salvador», y Hebreos 7:23–25 expone el contraste entre los mediadores mortales detenidos por la muerte y el Mediador eterno que salva por completo. Como ningún pasaje del Nuevo Testamento cita Jueces 2:16–19 directamente como tipo formal, se mantiene en Sólida. La Confesión de 1689 (8.9–10) confiesa solo a Cristo como nuestro Mediador y Rey que nos rescata y preserva de nuestros adversarios espirituales.",
+   "notes": [
+    "Terminología hebrea: Jueces 3:9 y 3:15 llaman al juez «salvador» (moshia), en correspondencia con la compasión de Jehová en 2:18 («los libraba»).",
+    "Aod (Jue 3:12–30) y Samgar (3:31) forman parte de este ciclo de libertadores temporales; el puñal de dos filos de Aod (3:16) y la aguijada de bueyes de Samgar (3:31) no se fuerzan como alegorías aparte.",
+    "Hilo del reposo sabático: etiquetado porque la liberación de cada juez trae un «reposo» temporal a la tierra (3:11, 30; 5:31) que se rompe al morir el juez, apuntando al reposo permanente en Cristo."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 2:16",
+     "text": "Mas Jehová suscitó jueces que los librasen de mano de los que los despojaban."
+    },
+    {
+     "cite": "Jueces 2:18",
+     "text": "Y cuando Jehová les suscitaba jueces, Jehová era con el juez, y librábalos de mano de los enemigos todo el tiempo de aquel juez: porque Jehová se arrepentía por sus gemidos á causa de los que los oprimían y afligían."
+    },
+    {
+     "cite": "Jueces 2:19",
+     "text": "Mas en muriendo el juez, ellos se tornaban, y se corrompían más que sus padres, siguiendo dioses ajenos para servirles, é inclinándose delante de ellos; y nada disminuían de sus obras, ni de su duro camino."
+    },
+    {
+     "cite": "Hechos 13:20",
+     "text": "Y después, como por cuatrocientos y cincuenta años, dió les jueces hasta el profeta Samuel."
+    },
+    {
+     "cite": "Hechos 13:23",
+     "text": "De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel;"
+    },
+    {
+     "cite": "Hebreos 7:23",
+     "text": "Y los otros cierto fueron muchos sacerdotes, en cuanto por la muerte no podían permanecer."
+    },
+    {
+     "cite": "Hebreos 7:25",
+     "text": "Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos."
+    }
+   ]
+  },
+  "othniel-spirit-anointed-deliverer": {
+   "title": "Othoniel, el libertador ungido por el Espíritu que dio reposo a la tierra, y Cristo ungido con el Espíritu Santo",
+   "mapLabel": "Othoniel y el Espíritu de Jehová",
+   "otNote": "Y el espíritu de Jehová fué sobre él, y juzgó á Israel, y salió á batalla, y Jehová entregó en su mano á Chusan-risathaim, rey de Siria, y prevaleció su mano contra Chusan-risathaim.",
+   "ntNote": "El Espíritu del Señor es sobre mí, Por cuanto me ha ungido para dar buenas nuevas á los pobres: Me ha enviado para sanar á los quebrantados de corazón; Para pregonar á los cautivos libertad, Y á los ciegos vista; Para poner en libertad á los quebrantados:",
+   "summary": "Othoniel, hermano menor de Caleb de la tribu de Judá, es el primer juez y modelo del ciclo de Israel. Cuando el pueblo clamó bajo Chusán-risathaim, «Jehová levantó un salvador á los hijos de Israel y librólos», y «el espíritu de Jehová fué sobre él, y juzgó á Israel» (Jue 3:9–10). Fortalecido por el Espíritu, salió a la guerra, prevaleció y «reposó la tierra cuarenta años; y murió Othoniel, hijo de Cenez» (3:11). Esa expresión —«el espíritu de Jehová fué sobre él»— se conecta con la unción mesiánica cumplida en Jesús, quien leyó Isaías 61 en Nazaret: «El Espíritu del Señor es sobre mí, por cuanto me ha ungido para dar buenas nuevas á los pobres» (Lc 4:18). Pedro predicó igualmente «cómo le ungió Dios de Espíritu Santo y de potencia» a Jesús de Nazaret (Hch 10:38), y Hebreos declara que «queda un reposo para el pueblo de Dios» (He 4:9) que ni Josué ni Othoniel pudieron hacer permanente.",
+   "leadsToChrist": "La liberación de Othoniel por el Espíritu se conecta con Cristo, de quien Lucas escribe: «El Espíritu del Señor es sobre mí, por cuanto me ha ungido» (Lc 4:18), y Pedro testifica que «le ungió Dios de Espíritu Santo y de potencia» (Hch 10:38), trayendo un reposo que no termina con la muerte (He 4:9).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento nombra a Othoniel ni cita Jueces 3:9–11. La conexión descansa en la frase concreta «el espíritu de Jehová fué sobre él» (Jue 3:10) junto al Libertador ungido por el Espíritu en Lucas 4:18 y Hechos 10:38, y en el reposo temporal de cuarenta años que concluye con su muerte. La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Primer juez de Judá: Othoniel aparece sin falta moral registrada como el juez de referencia antes de que los jueces posteriores muestren mayores fallas; su muerte en 3:11 vuelve a abrir el ciclo.",
+    "Relación con tarjetas previas: mientras Números 11 trata del Espíritu sobre los setenta ancianos, esta tarjeta recoge el Espíritu descendiendo sobre un juez-libertador para salvar y dar reposo."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 3:9",
+     "text": "Y clamaron los hijos de Israel á Jehová; y Jehová suscitó salvador á los hijos de Israel y librólos; es á saber, á Othoniel hijo de Cenez, hermano menor de Caleb."
+    },
+    {
+     "cite": "Jueces 3:10",
+     "text": "Y el espíritu de Jehová fué sobre él, y juzgó á Israel, y salió á batalla, y Jehová entregó en su mano á Chusan-risathaim, rey de Siria, y prevaleció su mano contra Chusan-risathaim."
+    },
+    {
+     "cite": "Jueces 3:11",
+     "text": "Y reposó la tierra cuarenta años; y murió Othoniel, hijo de Cenez."
+    },
+    {
+     "cite": "Lucas 4:18",
+     "text": "El Espíritu del Señor es sobre mí, Por cuanto me ha ungido para dar buenas nuevas á los pobres: Me ha enviado para sanar á los quebrantados de corazón; Para pregonar á los cautivos libertad, Y á los ciegos vista; Para poner en libertad á los quebrantados:"
+    },
+    {
+     "cite": "Hechos 10:38",
+     "text": "Cuanto á Jesús de Nazaret; cómo le ungió Dios de Espíritu Santo y de potencia; el cual anduvo haciendo bienes, y sanando á todos los oprimidos del diablo; porque Dios era con él."
+    },
+    {
+     "cite": "Hebreos 4:9",
+     "text": "Por tanto, queda un reposo para el pueblo de Dios."
+    }
+   ]
+  },
+  "barak-named-among-the-witnesses-of-faith": {
+   "title": "Barac nombrado en Hebreos 11: la fe que «pusieron en huída ejércitos de extranjeros», puestos los ojos en Jesús",
+   "mapLabel": "Barac nombrado en Hebreos 11",
+   "otNote": "Entonces Débora dijo á Barac: Levántate; porque este es el día en que Jehová ha entregado á Sísara en tus manos: ¿No ha salido Jehová delante de ti? Y Barac descendió del monte de Tabor, y diez mil hombres en pos de él.",
+   "ntNote": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:",
+   "summary": "Cuando Jabín rey de Canaán oprimió a Israel durante veinte años con novecientos carros herrados, la profetisa Débora convocó a Barac con la orden de Jehová de reunir diez mil hombres en el monte Tabor. Aunque Barac vaciló e insistió en que Débora fuera con él —perdiendo la honra personal (Jue 4:8–9)—, obedeció cuando Débora le dijo: «Levántate; porque este es el día en que Jehová ha entregado á Sísara en tus manos: ¿no ha salido Jehová delante de ti?» (4:14), y «Jehová quebrantó á Sísara, y á todos sus carros y á todo su ejército, á filo de espada delante de Barac» (4:15). Hebreos 11:32 nombra explícitamente a Barac entre quienes «por fe ganaron reinos, obraron justicia, alcanzaron promesas… convalecieron de enfermedades, fueron hechos fuertes en batallas, pusieron en huída ejércitos de extranjeros» (He 11:32–34). Barac no es un tipo de Cristo, sino un testigo nombrado de la fe cuya confianza imperfecta descansó en la palabra de Jehová y se conecta con la nube de testigos que dirige a los creyentes hacia «Jesús, el autor y consumador de la fe» (He 12:1–2).",
+   "leadsToChrist": "Barac es un ejemplo de fe, no un tipo de Cristo; Hebreos lo incluye en la «tan grande nube de testigos» para que corramos la carrera «puestos los ojos en el autor y consumador de la fe, en Jesús» (He 12:1–2).",
+   "confidenceNote": "Explícita en el Nuevo Testamento: Hebreos 11:32 nombra directamente a Barac entre los testigos que obraron por fe y «pusieron en huída ejércitos de extranjeros» (11:34). Como Barac es un ejemplo de fe y no un tipo de Cristo, la tarjeta usa «se conecta con» y lleva un puente sencillo hacia Jesús en Hebreos 12:1–2.",
+   "notes": [
+    "Fe vacilante pero encomiada: la reserva de Barac en Jueces 4:8–9 no anuló su fe cuando descendió del monte Tabor contra carros de hierro confiando en la promesa de Jehová. Hebreos 11:34 señala que tales testigos fueron fortalecidos en su debilidad.",
+    "Continuidad en Hebreos 11: esta tarjeta continúa la línea de Hebreos 11 desde los huesos de José (He 11:22) hasta los jueces nombrados en Hebreos 11:32 (Gedeón, Barac, Samsón y Jephté)."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 4:6",
+     "text": "Y ella envió á llamar á Barac hijo de Abinoam, de Cedes de Nephtalí, y díjole: ¿No te ha mandado Jehová Dios de Israel, diciendo: Ve, y haz gente en el monte de Tabor, y toma contigo diez mil hombres de los hijos de Nephtalí, y de los hijos de Zabulón:"
+    },
+    {
+     "cite": "Jueces 4:14",
+     "text": "Entonces Débora dijo á Barac: Levántate; porque este es el día en que Jehová ha entregado á Sísara en tus manos: ¿No ha salido Jehová delante de ti? Y Barac descendió del monte de Tabor, y diez mil hombres en pos de él."
+    },
+    {
+     "cite": "Jueces 4:15",
+     "text": "Y Jehová desbarató á Sísara, y á todos sus carros y á todo su ejército, á filo de espada delante de Barac: y Sísara descendió del carro, y huyó á pie."
+    },
+    {
+     "cite": "Hebreos 11:32",
+     "text": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:"
+    },
+    {
+     "cite": "Hebreos 11:34",
+     "text": "Apagaron fuegos impetuosos, evitaron filo de cuchillo, convalecieron de enfermedades, fueron hechos fuertes en batallas, trastornaron campos de extraños."
+    },
+    {
+     "cite": "Hebreos 12:2",
+     "text": "Puestos los ojos en al autor y consumador de la fe, en Jesús; el cual, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza, y sentóse á la diestra del trono de Dios."
+    }
+   ]
+  },
+  "jael-crushes-siseras-head": {
+   "title": "Jael hiere la cabeza de Sísara: «en mano de mujer venderá Jehová á Sísara», eco de la cabeza herida de la serpiente",
+   "mapLabel": "Jael hiere la cabeza de Sísara",
+   "otNote": "Su mano tendió á la estaca, Y su diestra al mazo de trabajadores; Y majó á Sísara, hirió su cabeza, Llagó y atravesó sus sienes.",
+   "ntNote": "Y el Dios de paz quebrantará presto á Satanás debajo de vuestros pies. la gracia del Señor nuestro Jesucristo sea con vosotros.",
+   "summary": "Débora anunció que «en mano de mujer venderá Jehová á Sísara» (Jue 4:9). Cuando el capitán cananeo huyó a la tienda de Jael la cenea, ella tomó una estaca de la tienda y un mazo y «metióle la estaca por las sienes, enclavándolo en la tierra» (4:21). El cántico de Débora la celebra con dos frases notables: «Bendita sea entre las mujeres Jael» (5:24) y «majó á Sísara, hirió su cabeza, llagó y atravesó sus sienes» (5:26). Ese lenguaje de aplastar la cabeza se conecta con la primera promesa del evangelio de que la simiente de la mujer «te herirá en la cabeza» (Gn 3:15) y con la promesa de Pablo de que «el Dios de paz quebrantará presto á Satanás debajo de vuestros pies» (Ro 16:20), cumplida porque Cristo participó de carne y sangre «para destruir por la muerte al que tenía el imperio de la muerte, es á saber, al diablo» (He 2:14). La bendición de Débora sobre Jael («Bendita sea entre las mujeres») comparte además la frase poco común que resuena en el saludo de Elisabet a María, la madre del Mesías: «Bendita tú entre las mujeres» (Lc 1:42).",
+   "leadsToChrist": "Jael misma es un instrumento humano de liberación, no un tipo de Cristo, pero la cabeza aplastada del enemigo se conecta con Cristo, quien por la muerte destruyó «al que tenía el imperio de la muerte, es á saber, al diablo» (He 2:14), para que «el Dios de paz quebrantará presto á Satanás debajo de vuestros pies» (Ro 16:20).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita a Jael ni Jueces 4–5. La tarjeta descansa en dos ganchos textuales concretos —«hirió su cabeza» (Jue 5:26, eco de Gn 3:15 y Ro 16:20) y «Bendita sea entre las mujeres» (Jue 5:24, eco de Lc 1:42)— y lleva un puente sencillo hacia Cristo.",
+   "notes": [
+    "Relación con tarjetas previas: las tarjetas de Génesis 3:15 y Romanos 16:20 tratan directamente la promesa de la simiente. Esta tarjeta recoge Jueces 4–5 como eco de ese conflicto mediante una mujer gentil inesperada.",
+    "La Confesión de 1689 (7.3) traza el pacto de gracia desde «la promesa de salvación por la simiente de la mujer» avanzando por pasos hasta su revelación plena en el Nuevo Testamento."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 4:9",
+     "text": "Y ella dijo: Iré contigo; mas no será tu honra en el camino que vas; porque en mano de mujer venderá Jehová á Sísara. Y levantándose Débora fué con Barac á Cedes."
+    },
+    {
+     "cite": "Jueces 4:21",
+     "text": "Y Jael, mujer de Heber, tomó una estaca de la tienda, y poniendo un mazo en su mano, vino á él calladamente, y metióle la estaca por las sienes, y enclavólo en la tierra, pues él estaba cargado de sueño y cansado; y así murió."
+    },
+    {
+     "cite": "Jueces 5:24",
+     "text": "Bendita sea entre las mujeres Jael, Mujer de Heber Cineo; Sobre las mujeres bendita sea en la tienda."
+    },
+    {
+     "cite": "Jueces 5:26",
+     "text": "Su mano tendió á la estaca, Y su diestra al mazo de trabajadores; Y majó á Sísara, hirió su cabeza, Llagó y atravesó sus sienes."
+    },
+    {
+     "cite": "Romanos 16:20",
+     "text": "Y el Dios de paz quebrantará presto á Satanás debajo de vuestros pies. la gracia del Señor nuestro Jesucristo sea con vosotros."
+    },
+    {
+     "cite": "Hebreos 2:14",
+     "text": "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por la muerte al que tenía el imperio de la muerte, es á saber, al diablo,"
+    },
+    {
+     "cite": "Lucas 1:42",
+     "text": "Y exclamó á gran voz, y dijo. Bendita tú entre las mujeres, y bendito el fruto de tu vientre."
+    }
+   ]
+  },
+  "song-of-deborah-captives-and-rising-sun": {
+   "title": "El cántico de Débora: «lleva tus cautivos» y «como el sol cuando nace en su fuerza», eco de la ascensión y el reino de Cristo",
+   "mapLabel": "Cántico de Débora: cautivos y sol",
+   "otNote": "Despierta, despierta, Débora; Despierta, despierta, profiere un cántico. Levántate, Barac, y lleva tus cautivos, hijo de Abinoam.",
+   "ntNote": "Por lo cual dice: Subiendo á lo alto, llevó cautiva la cautividad, Y dió dones á los hombres.",
+   "summary": "El cántico de Débora alaba a Jehová como el Guerrero divino que marcha desde Sinaí («Cuando saliste de Seir, oh Jehová… la tierra tembló», Jue 5:4–5), convoca a Barac diciendo «lleva tus cautivos» (5:12), y concluye con una oración por el fin de los enemigos de Dios y el resplandor de quienes le aman: «Así perezcan todos tus enemigos, oh Jehová: mas los que le aman, sean como el sol cuando nace en su fuerza» (5:31). El Salmo 68 retoma tanto la marcha desde Sinaí (Sal 68:7–8) como el grito de victoria, cantando a Dios: «Subiste á lo alto, cautivaste la cautividad» (Sal 68:18), el mismo versículo que Pablo cita acerca de la ascensión de Cristo: «Subiendo á lo alto, llevó cautiva la cautividad, y dió dones á los hombres» (Ef 4:8; cf. Col 2:15). Y la oración final de Débora por los que aman a Jehová se conecta con la promesa de Jesús al fin del siglo: «Entonces los justos resplandecerán como el sol en el reino de su Padre» (Mt 13:43).",
+   "leadsToChrist": "El cántico de victoria de Débora se conecta con Cristo a través del Salmo 68:18, que Pablo aplica directamente al Señor resucitado: «Subiendo á lo alto, llevó cautiva la cautividad, y dió dones á los hombres» (Ef 4:8), y mediante la promesa de Jesús de que «los justos resplandecerán como el sol en el reino de su Padre» (Mt 13:43).",
+   "confidenceNote": "Sugestiva o especulativa: Pablo cita el Salmo 68:18 en Efesios 4:8 y no Jueces 5:12 directamente, y Mateo 13:43 no cita Jueces 5:31. Como el enlace de Jueces 5 a Efesios 4:8 pasa por la reutilización literaria del cántico de Débora en el Salmo 68, esta tarjeta se mantiene en Sugestiva con un puente sencillo.",
+   "notes": [
+    "Puente literario por el Salmo 68: el Salmo 68:7–8 hace eco directo de Jueces 5:4–5 (Dios saliendo, la tierra temblando, Sinaí estremeciéndose), y el Salmo 68:18 hace eco de Jueces 5:12 («lleva tus cautivos»).",
+    "Nota de versificación: el inglés (ESV) y el español (RV1909) numeran «Subiste á lo alto» como Salmo 68:18; la traducción danesa de 1933 sigue la numeración hebrea como Salme 68:19."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 5:4",
+     "text": "Cuando saliste de Seir, oh Jehová, Cuando te apartaste del campo de Edom, La tierra tembló, y los cielos destilaron, Y las nubes gotearon aguas."
+    },
+    {
+     "cite": "Jueces 5:12",
+     "text": "Despierta, despierta, Débora; Despierta, despierta, profiere un cántico. Levántate, Barac, y lleva tus cautivos, hijo de Abinoam."
+    },
+    {
+     "cite": "Jueces 5:31",
+     "text": "Así perezcan todos tus enemigos, oh Jehová: Mas los que le aman, sean como el sol cuando nace en su fuerza. Y la tierra reposó cuarenta años."
+    },
+    {
+     "cite": "Salmos 68:18",
+     "text": "Subiste á lo alto, cautivaste la cautividad, Tomaste dones para los hombres, Y también para los rebeldes, para que habite entre ellos JAH Dios."
+    },
+    {
+     "cite": "Efesios 4:8",
+     "text": "Por lo cual dice: Subiendo á lo alto, llevó cautiva la cautividad, Y dió dones á los hombres."
+    },
+    {
+     "cite": "Colosenses 2:15",
+     "text": "Y despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo."
+    },
+    {
+     "cite": "Mateo 13:43",
+     "text": "Entonces los justos resplandecerán como el sol en el reino de su Padre: el que tiene oídos para oir, oiga."
+    }
+   ]
+  },
+  "angel-of-the-lord-at-ophrah-the-lord-is-peace": {
+   "title": "El ángel de Jehová en Ophra: «Paz á ti», y el altar llamado Jehová-salom",
+   "mapLabel": "Jehová-salom en Ophra",
+   "otNote": "Y edificó allí Gedeón altar á Jehová, al que llamó Jehová-salom: está hasta hoy en Ophra de los Abiezeritas.",
+   "ntNote": "Porque él es nuestra paz, que de ambos hizo uno, derribando la pared intermedia de separación;",
+   "summary": "Mientras Gedeón sacudía el trigo en el lagar para esconderlo de los madianitas, «vino el ángel de Jehová, y sentóse debajo del alcornoque que está en Ophra» y le dijo: «Jehová es contigo, varón esforzado» (Jue 6:11–12). El relato habla luego del visitante como Jehová mismo: «Y mirándole Jehová, díjole: Ve con esta tu fortaleza, y salvarás á Israel de la mano de los Madianitas. ¿No te envío yo?» y «Porque yo seré contigo» (6:14, 16), la misma promesa dada a Moisés: «Ve, porque yo seré contigo» (Ex 3:12). Gedeón trajo un cabrito y panes sin levadura, y «extendiendo el ángel de Jehová el bordón que tenía en su mano, tocó con la punta en la carne y en los panes sin levadura; y subió fuego de la peña» (6:21). Cuando Gedeón temió morir, «Jehová le dijo: Paz á ti; no tengas temor, no morirás. Y edificó allí Gedeón altar á Jehová, al que llamó Jehová-salom» (6:23–24). En la lectura reformada, este Ángel que habla como Jehová, envía a Gedeón, acepta la ofrenda por fuego y concede paz es el Hijo preencarnado. Pablo escribe: «Porque él es nuestra paz» (Ef 2:14), y «justificados pues por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo» (Ro 5:1).",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita Jueces 6:11–24, pero el visitante es llamado tanto «el ángel de Jehová» como «Jehová», pronuncia el envío «¿No te envío yo?», promete «yo seré contigo» y recibe una ofrenda consumida por fuego de la peña. La paz anunciada en Ophra concuerda con «él es nuestra paz» (Ef 2:14) y con la paz para con Dios por medio de Cristo (Ro 5:1). La Confesión de 1689 (8.1) confiesa al Señor Jesús como el mediador entre Dios y el hombre.",
+   "notes": [
+    "Relación con tarjetas previas: la tarjeta del ángel de Jehová en Bochîm (Jue 2) recoge la reprensión del pacto, y la del Príncipe del ejército de Jehová recoge Josué 5. Esta tarjeta recoge la aparición en Ophra, el fuego de la peña y el altar llamado Jehová-salom.",
+    "Relación con tarjetas previas: la tarjeta del sacrificio de paz (Lev 3) recoge la ofrenda de paz de Levítico 3. Esta tarjeta recoge el nombre del altar de Gedeón.",
+    "El saludo «Jehová es contigo» (6:12) se parece a la palabra del ángel a María, «el Señor es contigo» (Lc 1:28), pero es una fórmula de saludo y no se fuerza como tipo.",
+    "Hilo del pacto: no etiquetado. La escena es un llamamiento y una concesión de paz, no un juramento ni una ratificación del pacto."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 6:12",
+     "text": "Y el ángel de Jehová se le apareció, y díjole: Jehová es contigo, varón esforzado."
+    },
+    {
+     "cite": "Jueces 6:14",
+     "text": "Y mirándole Jehová, díjole: Ve con esta tu fortaleza, y salvarás á Israel de la mano de los Madianitas. ¿No te envío yo?"
+    },
+    {
+     "cite": "Jueces 6:16",
+     "text": "Y Jehová le dijo: Porque yo seré contigo, y herirás á los Madianitas como á un solo hombre."
+    },
+    {
+     "cite": "Jueces 6:21",
+     "text": "Y extendiendo el ángel de Jehová el bordón que tenía en su mano, tocó con la punta en la carne y en los panes sin levadura; y subió fuego de la peña, el cual consumió la carne y los panes sin levadura. Y el ángel de Jehová desapareció de delante de él."
+    },
+    {
+     "cite": "Jueces 6:23",
+     "text": "Y Jehová le dijo: Paz á ti; no tengas temor, no morirás."
+    },
+    {
+     "cite": "Jueces 6:24",
+     "text": "Y edificó allí Gedeón altar á Jehová, al que llamó Jehová-salom: está hasta hoy en Ophra de los Abiezeritas."
+    },
+    {
+     "cite": "Éxodo 3:12",
+     "text": "Y él le respondió: Ve, porque yo seré contigo; y esto te será por señal de que yo te he enviado: luego que hubieres sacado este pueblo de Egipto, serviréis á Dios sobre este monte."
+    },
+    {
+     "cite": "Efesios 2:14",
+     "text": "Porque él es nuestra paz, que de ambos hizo uno, derribando la pared intermedia de separación;"
+    },
+    {
+     "cite": "Romanos 5:1",
+     "text": "JUSTIFICADOS pues por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo:"
+    }
+   ]
+  },
+  "three-hundred-lest-israel-boast": {
+   "title": "Los 300 hombres: «porque no se alabe Israel contra mí, diciendo: Mi mano me ha salvado», para que nadie se jacte delante de Dios",
+   "mapLabel": "Los 300, para que Israel no se alabe",
+   "otNote": "Y Jehová dijo á Gedeón: El pueblo que está contigo es mucho para que yo dé á los Madianitas en su mano: porque no se alabe Israel contra mí, diciendo: Mi mano me ha salvado.",
+   "ntNote": "Para que ninguna carne se jacte en su presencia.",
+   "summary": "Gedeón ya había confesado: «mi familia es pobre en Manasés, y yo el menor en la casa de mi padre» (Jue 6:15). Cuando se juntaron muchos, «Jehová dijo á Gedeón: El pueblo que está contigo es mucho para que yo dé á los Madianitas en su mano: porque no se alabe Israel contra mí, diciendo: Mi mano me ha salvado» (7:2). Después de que volvieron los temerosos, Jehová probó al resto junto al agua y dijo: «Con estos trescientos hombres que lamieron el agua os salvaré, y entregaré á los Madianitas en tus manos» (7:7). La victoria fue dispuesta para que la salvación se viera como de Jehová. Pablo escribe que «lo flaco del mundo escogió Dios, para avergonzar lo fuerte», «para que ninguna carne se jacte en su presencia», y «El que se gloría, gloríese en el Señor» (1 Co 1:27, 29, 31).",
+   "confidenceNote": "Lectura reformada sólida: Pablo no cita Jueces 7, pero el propósito declarado de Jehová, «porque no se alabe Israel contra mí», es el mismo propósito que Pablo da a la elección de lo débil, «para que ninguna carne se jacte en su presencia» (1 Co 1:29). La salvación que no deja lugar a la jactancia es la salvación cumplida en Cristo, en quien ha de gloriarse el que se gloría (1 Co 1:31).",
+   "notes": [
+    "La reducción a 300 es obra de Jehová, no una lección de estrategia humana. La propia debilidad de Gedeón (6:15) pertenece al mismo patrón."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 6:15",
+     "text": "Entonces le respondió: Ah, Señor mío, ¿con qué tengo de salvar á Israel? He aquí que mi familia es pobre en Manasés, y yo el menor en la casa de mi padre."
+    },
+    {
+     "cite": "Jueces 7:2",
+     "text": "Y Jehová dijo á Gedeón: El pueblo que está contigo es mucho para que yo dé á los Madianitas en su mano: porque no se alabe Israel contra mí, diciendo: Mi mano me ha salvado."
+    },
+    {
+     "cite": "Jueces 7:7",
+     "text": "Entonces Jehová dijo á Gedeón: Con estos trescientos hombres que lamieron el agua os salvaré, y entregaré á los Madianitas en tus manos: y váyase toda la gente cada uno á su lugar."
+    },
+    {
+     "cite": "1 Corintios 1:27",
+     "text": "Antes lo necio del mundo escogió Dios, para avergonzar á los sabios; y lo flaco del mundo escogió Dios, para avergonzar lo fuerte;"
+    },
+    {
+     "cite": "1 Corintios 1:29",
+     "text": "Para que ninguna carne se jacte en su presencia."
+    },
+    {
+     "cite": "1 Corintios 1:31",
+     "text": "Para que, como está escrito: El que se gloría, gloríese en el Señor."
+    }
+   ]
+  },
+  "day-of-midian-the-yoke-broken": {
+   "title": "«Como en el día de Madián»: la victoria de Gedeón recordada en la promesa del niño llamado Príncipe de paz",
+   "mapLabel": "El día de Madián",
+   "otNote": "Porque tú quebraste su pesado yugo, y la vara de su hombro, y el cetro de su exactor, como en el día de Madián.",
+   "ntNote": "Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz.",
+   "summary": "Jehová salvó a Israel por los 300, y «fué humillado Madián delante de los hijos de Israel, y nunca más levantaron su cabeza» (Jue 8:28). Isaías pone después esa liberación dentro de la promesa del Hijo venidero: «Porque tú quebraste su pesado yugo, y la vara de su hombro, y el cetro de su exactor, como en el día de Madián» (Is 9:4), y en seguida: «Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz» (Is 9:6). Isaías vuelve a la misma victoria: «cual la matanza de Madián en la peña de Oreb» (Is 10:26). Mateo aplica el comienzo de este oráculo al ministerio de Jesús en Galilea (Mt 4:15–16, citando Is 9:1–2). El día de Madián queda así recordado por la Escritura misma como figura del yugo que el Hijo prometido quebraría.",
+   "confidenceNote": "Lectura reformada sólida: Isaías 9:4 compara expresamente el quebrantamiento del yugo del opresor con «el día de Madián», y el oráculo continúa hasta el niño que nace y es llamado Príncipe de paz (Is 9:6–7). Ningún autor del Nuevo Testamento cita Isaías 9:4, por eso la tarjeta se mantiene en Sólida y no en Explícita. Mateo 4:15–16 cita Isaías 9:1–2, el comienzo de la misma promesa, y lo aplica a Cristo.",
+   "notes": [
+    "Hilo del Hijo prometido: etiquetado porque Isaías 9:6 nombra al Hijo que es dado, cuyo principado está sobre su hombro.",
+    "Isaías 10:26 nombra «la peña de Oreb», el lugar donde Efraín mató al príncipe de Madián (Jue 7:25)."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 8:28",
+     "text": "Así fué humillado Madián delante de los hijos de Israel, y nunca más levantaron su cabeza. Y reposó la tierra cuarenta años en los días de Gedeón."
+    },
+    {
+     "cite": "Isaías 9:4",
+     "text": "Porque tú quebraste su pesado yugo, y la vara de su hombro, y el cetro de su exactor, como en el día de Madián."
+    },
+    {
+     "cite": "Isaías 9:6",
+     "text": "Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz."
+    },
+    {
+     "cite": "Isaías 10:26",
+     "text": "Y levantará Jehová de los ejércitos azote contra él, cual la matanza de Madián en la peña de Oreb: y alzará su vara sobre la mar, según hizo por la vía de Egipto."
+    },
+    {
+     "cite": "Lucas 1:33",
+     "text": "Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin."
+    }
+   ]
+  },
+  "gideon-named-among-the-witnesses-of-faith": {
+   "title": "Gedeón nombrado en Hebreos 11: la fe fortalecida en la flaqueza, puestos los ojos en Jesús",
+   "mapLabel": "Gedeón nombrado en Hebreos 11",
+   "otNote": "Entonces le respondió: Ah, Señor mío, ¿con qué tengo de salvar á Israel? He aquí que mi familia es pobre en Manasés, y yo el menor en la casa de mi padre.",
+   "ntNote": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:",
+   "summary": "Gedeón encontró al ángel de Jehová mientras escondía el trigo de Madián, y respondió al llamamiento diciendo: «mi familia es pobre en Manasés, y yo el menor en la casa de mi padre» (Jue 6:15). Derribó de noche el altar de Baal de su padre, porque tenía miedo (6:27), y pidió la señal del vellón (6:36–40). Con todo, bajó contra el campamento cuando se le dijo: «Levántate, porque Jehová ha entregado el campo de Madián en tus manos» (7:15). Hebreos 11:32 nombra a Gedeón el primero entre los jueces: «¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas: Que por fe ganaron reinos… convalecieron de enfermedades, fueron hechos fuertes en batallas» (He 11:32–34). Gedeón no es un tipo de Cristo, sino un testigo nombrado de la fe cuya flaqueza fue encontrada por la fuerza de Jehová, y se conecta con la nube de testigos que dirige a los creyentes hacia «Jesús, el autor y consumador de la fe» (He 12:2).",
+   "leadsToChrist": "Gedeón es un ejemplo de fe, no un tipo de Cristo; Hebreos lo incluye en la «tan grande nube de testigos» para que corramos la carrera «puestos los ojos en el autor y consumador de la fe, en Jesús» (He 12:1–2).",
+   "confidenceNote": "Explícita en el Nuevo Testamento: Hebreos 11:32 nombra directamente a Gedeón entre los que obraron por fe y fueron hechos fuertes en batallas (11:34). Como Gedeón es un ejemplo de fe y no un tipo de Cristo, la tarjeta usa «se conecta con» y lleva un puente sencillo hacia Jesús en Hebreos 12:1–2.",
+   "notes": [
+    "Continuidad en Hebreos 11: esta tarjeta sigue a la de Barac nombrado en Hebreos 11. Hebreos nombra a Gedeón antes que a Barac; el mapa sigue el orden de Jueces.",
+    "Los temores de Gedeón y el vellón forman parte de la fe que Hebreos encomia como fortalecida en la flaqueza, no la anulan."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 6:15",
+     "text": "Entonces le respondió: Ah, Señor mío, ¿con qué tengo de salvar á Israel? He aquí que mi familia es pobre en Manasés, y yo el menor en la casa de mi padre."
+    },
+    {
+     "cite": "Jueces 7:15",
+     "text": "Y como Gedeón oyó la historia del sueño y su interpretación, adoró; y vuelto al campo de Israel, dijo: Levantaos, que Jehová ha entregado el campo de Madián en vuestras manos."
+    },
+    {
+     "cite": "Hebreos 11:32",
+     "text": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:"
+    },
+    {
+     "cite": "Hebreos 11:34",
+     "text": "Apagaron fuegos impetuosos, evitaron filo de cuchillo, convalecieron de enfermedades, fueron hechos fuertes en batallas, trastornaron campos de extraños."
+    },
+    {
+     "cite": "Hebreos 12:2",
+     "text": "Puestos los ojos en al autor y consumador de la fe, en Jesús; el cual, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza, y sentóse á la diestra del trono de Dios."
+    }
+   ]
+  },
+  "the-lord-will-rule-over-you": {
+   "title": "«Jehová será vuestro Señor»: Gedeón rehúsa una dinastía, y el Hijo cuyo reino no tendrá fin",
+   "mapLabel": "Jehová será vuestro Señor",
+   "otNote": "Mas Gedeón respondió: No seré señor sobre vosotros, ni mi hijo os señoreará: Jehová será vuestro Señor.",
+   "ntNote": "Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin.",
+   "summary": "Después que Madián fue humillado, «los Israelitas dijeron á Gedeón: Sé nuestro señor, tú, y tu hijo, y tu nieto; pues que nos has librado de mano de Madián». Gedeón respondió: «No seré señor sobre vosotros, ni mi hijo os señoreará: Jehová será vuestro Señor» (Jue 8:22–23). Rehusó convertir la liberación en una dinastía humana, y confesó que el señorío sobre Israel pertenecía a Jehová. Más tarde, cuando Israel pidió rey, Jehová dijo a Samuel: «no te han desechado á ti, sino á mí me han desechado, para que no reine sobre ellos» (1 S 8:7). El ángel dijo a María acerca de Jesús: «Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin» (Lc 1:33). Isaías había unido el yugo quebrado de Madián al Hijo cuyo imperio y paz no tendrán término (Is 9:4, 6–7).",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita Jueces 8:23, pero la confesión de Gedeón de que Jehová sería el Señor de Israel concuerda con la palabra de Jehová de que la petición de un rey lo desechaba como rey (1 S 8:7), y mira hacia el Hijo que «reinará en la casa de Jacob por siempre» (Lc 1:33). La Confesión de 1689 (8.1) confiesa a Cristo como profeta, sacerdote y rey.",
+   "notes": [
+    "La conducta posterior de Gedeón no anula la verdad de su rechazo: declinó el trono, y luego hizo un ephod que fue por tropiezo (8:27), recogido en la tarjeta siguiente.",
+    "Abimelec, hijo de Gedeón por la concubina de Sichêm (8:31), tomó después el señorío que su padre rehusó (Jue 9). Esa continuación pertenece a la ronda siguiente."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 8:22",
+     "text": "Y los Israelitas dijeron á Gedeón: Sé nuestro señor, tú, y tu hijo, y tu nieto; pues que nos has librado de mano de Madián."
+    },
+    {
+     "cite": "Jueces 8:23",
+     "text": "Mas Gedeón respondió: No seré señor sobre vosotros, ni mi hijo os señoreará: Jehová será vuestro Señor."
+    },
+    {
+     "cite": "1 Samuel 8:7",
+     "text": "Y dijo Jehová á Samuel: Oye la voz del pueblo en todo lo que te dijeren: porque no te han desechado á ti, sino á mí me han desechado, para que no reine sobre ellos."
+    },
+    {
+     "cite": "Lucas 1:33",
+     "text": "Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin."
+    },
+    {
+     "cite": "Isaías 9:7",
+     "text": "Lo dilatado de su imperio y la paz no tendrán término, sobre el trono de David, y sobre su reino, disponiéndolo y confirmándolo en juicio y en justicia desde ahora para siempre. El celo de Jehová de los ejércitos hará esto."
+    }
+   ]
+  },
+  "gideons-ephod-became-a-snare": {
+   "title": "El ephod de Gedeón «fué por tropiezo»: el oro de la victoria desviado, y el único Mediador por quien se adora a Dios",
+   "mapLabel": "El ephod de Gedeón fue tropiezo",
+   "otNote": "Y Gedeón hizo de ellos un ephod, el cual hizo guardar en su ciudad de Ophra: y todo Israel fornicó tras de ese ephod en aquel lugar; y fué por tropiezo á Gedeón y á su casa.",
+   "ntNote": "Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;",
+   "summary": "Gedeón pidió a Israel los zarcillos de oro del despojo, y «Gedeón hizo de ellos un ephod, el cual hizo guardar en su ciudad de Ophra: y todo Israel fornicó tras de ese ephod en aquel lugar; y fué por tropiezo á Gedeón y á su casa» (Jue 8:27). El ephod era una vestidura sacerdotal en la ley (Ex 28:6–12), pero éste, hecho del oro de la victoria y puesto en la propia ciudad de Gedeón, llevó a Israel a la fornicación espiritual. «Y aconteció que como murió Gedeón, los hijos de Israel tornaron, y fornicaron en pos de los Baales» (8:33). La advertencia se conecta con Cristo por contraste y por necesidad: la adoración después de la caída no se ofrece mediante un objeto hecho por mano humana en la ciudad de un libertador, sino mediante el único Mediador. «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre» (1 Ti 2:5).",
+   "leadsToChrist": "El ephod es una advertencia, no un tipo de Cristo. Fué por tropiezo, y la línea lleva a Cristo, «un mediador entre Dios y los hombres, Jesucristo hombre» (1 Ti 2:5), por quien solamente se adora a Dios.",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita el ephod de Gedeón. El texto mismo lo llama tropiezo y usa el lenguaje de la fornicación, y el ciclo de Jueces 2:19 se reanuda en cuanto muere Gedeón (8:33). La Confesión de 1689 (22.2) dice que la adoración se da a Dios «desde la caída, no sin un mediador, ni en la mediación de ningún otro sino de Cristo solo».",
+   "notes": [
+    "Hilo de las vestiduras: etiquetado porque el ephod es una vestidura sacerdotal, aquí desviada de su uso señalado hasta ser tropiezo.",
+    "La tarjeta no trata el ephod como figura de Cristo. Es un ejemplo de advertencia, con un puente al único Mediador."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 8:27",
+     "text": "Y Gedeón hizo de ellos un ephod, el cual hizo guardar en su ciudad de Ophra: y todo Israel fornicó tras de ese ephod en aquel lugar; y fué por tropiezo á Gedeón y á su casa."
+    },
+    {
+     "cite": "Jueces 8:33",
+     "text": "Y aconteció que como murió Gedeón, los hijos de Israel tornaron, y fornicaron en pos de los Baales, y se pusieron por Dios á Baal-berith."
+    },
+    {
+     "cite": "1 Timoteo 2:5",
+     "text": "Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;"
+    }
+   ]
+  },
+  "lord-impatient-over-the-misery-of-israel": {
+   "title": "«Su alma fué angustiada á causa del trabajo de Israel»: Jehová conmovido por la aflicción de su pueblo, y Cristo que tuvo compasión de las gentes",
+   "mapLabel": "Jehová angustiado por el trabajo de Israel",
+   "otNote": "Y quitaron de entre sí los dioses ajenos, y sirvieron á Jehová: y su alma fué angustiada á causa del trabajo de Israel.",
+   "ntNote": "Y viendo las gentes, tuvo compasión de ellas; porque estaban derramadas y esparcidas como ovejas que no tienen pastor.",
+   "summary": "Israel volvió a servir a los dioses de las naciones, y Jehová dijo: «Mas vosotros me habéis dejado, y habéis servido á dioses ajenos: por tanto, yo no os libraré más» (Jue 10:6, 13). El pueblo confesó: «Hemos pecado; haz tú con nosotros como bien te pareciere: solamente que ahora nos libres en este día», y «quitaron de entre sí los dioses ajenos, y sirvieron á Jehová: y su alma fué angustiada á causa del trabajo de Israel» (10:15–16). El hebreo habla del alma de Jehová que se acorta, afligida o impaciente, ante el sufrimiento de su pueblo. Antes el libro dice que cuando Jehová levantaba jueces, era «porque Jehová se arrepentía por sus gemidos á causa de los que los oprimían y afligían» (2:18). Después de esta palabra, la narración pasa al levantamiento de Jephté (11:1–11). La compasión de Jehová por su pueblo afligido se conecta con Cristo, quien «tuvo compasión de ellas; porque estaban derramadas y esparcidas como ovejas que no tienen pastor» (Mt 9:36), y que es el Pontífice que puede «compadecer de nuestras flaquezas» (He 4:15). Isaías dice de Jehová: «En toda angustia de ellos él fué angustiado» (Is 63:9).",
+   "leadsToChrist": "La compasión de Jehová por el trabajo de Israel se conecta con Cristo, quien «tuvo compasión» de las gentes, «como ovejas que no tienen pastor» (Mt 9:36), y que es el Pontífice que puede «compadecer de nuestras flaquezas» (He 4:15).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita Jueces 10:16. El gancho es la propia respuesta de Jehová a la aflicción de su pueblo, en línea con «Jehová se arrepentía por sus gemidos» (2:18), junto a la compasión de Cristo (Mt 9:36) y su capacidad de compadecerse (He 4:15). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Nota de traducción: la Reina-Valera 1909 lee «su alma fué angustiada á causa del trabajo de Israel»; la ESV lee «he became impatient over the misery of Israel», y la danesa de 1933 lee «da kunde han ikke længer holde ud at se Israels Nød». El modismo hebreo habla del alma que se acorta, y las versiones expresan de modo distinto la aflicción de Jehová ante el sufrimiento de su pueblo.",
+    "Relación con tarjetas previas: la tarjeta de los jueces que morían recoge el ciclo de Jueces 2:16–19. Esta tarjeta recoge la respuesta de Jehová en Jueces 10:16.",
+    "La confesión de Israel, «Hemos pecado» (10:10, 15), y el quitar los dioses ajenos (10:16) se registran como el marco de la respuesta de Jehová, sin tarjeta aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 10:13",
+     "text": "Mas vosotros me habéis dejado, y habéis servido á dioses ajenos: por tanto, yo no os libraré más."
+    },
+    {
+     "cite": "Jueces 10:15",
+     "text": "Y los hijos de Israel respondieron á Jehová: Hemos pecado; haz tú con nosotros como bien te pareciere: solamente que ahora nos libres en este día."
+    },
+    {
+     "cite": "Jueces 10:16",
+     "text": "Y quitaron de entre sí los dioses ajenos, y sirvieron á Jehová: y su alma fué angustiada á causa del trabajo de Israel."
+    },
+    {
+     "cite": "Jueces 2:18",
+     "text": "Y cuando Jehová les suscitaba jueces, Jehová era con el juez, y librábalos de mano de los enemigos todo el tiempo de aquel juez: porque Jehová se arrepentía por sus gemidos á causa de los que los oprimían y afligían."
+    },
+    {
+     "cite": "Mateo 9:36",
+     "text": "Y viendo las gentes, tuvo compasión de ellas; porque estaban derramadas y esparcidas como ovejas que no tienen pastor."
+    },
+    {
+     "cite": "Hebreos 4:15",
+     "text": "Porque no tenemos un Pontífice que no se pueda compadecer de nuestras flaquezas; mas tentado en todo según nuestra semejanza, pero sin pecado."
+    },
+    {
+     "cite": "Isaías 63:9",
+     "text": "En toda angustia de ellos él fué angustiado, y el ángel de su faz los salvó: en su amor y en su clemencia los redimió, y los trajo, y los levantó todos los días del siglo."
+    }
+   ]
+  },
+  "jephthah-driven-out-then-made-head": {
+   "title": "Jephté, echado por sus hermanos y luego hecho «cabeza y príncipe»: el rechazado a quien Dios levantó para librar",
+   "mapLabel": "Jephté echado, luego hecho cabeza",
+   "otNote": "Y Jephté respondió á los ancianos de Galaad: ¿No me habéis vosotros aborrecido, y me echasteis de la casa de mi padre? ¿por qué pues venís ahora á mí cuando estáis en aflicción?",
+   "ntNote": "A este Moisés, al cual habían rehusado, diciendo: ¿Quién te ha puesto por príncipe y juez? á éste envió Dios por príncipe y redentor con la mano del ángel que le apareció en la zarza.",
+   "summary": "Jephté «hombre valiente, hijo de una ramera» (Jue 11:1). Sus hermanos lo echaron y le dijeron: «No heredarás en la casa de nuestro padre, porque eres bastardo» (11:2), y huyó a la tierra de Tob (11:3). Cuando Ammón hizo guerra, los ancianos de Galaad fueron a traerlo, y Jephté dijo: «¿No me habéis vosotros aborrecido, y me echasteis de la casa de mi padre? ¿por qué pues venís ahora á mí cuando estáis en aflicción?» (11:7). «Entonces Jephté vino con los ancianos de Galaad, y el pueblo lo eligió por su cabeza y príncipe» (11:11). El patrón del rechazado por sus hermanos y después levantado para guiar y librar se conecta con las palabras de Esteban acerca de Moisés: «A este Moisés, al cual habían rehusado, diciendo: ¿Quién te ha puesto por príncipe y juez? á éste envió Dios por príncipe y redentor» (Hch 7:35), y con la piedra desechada por los edificadores, que vino a ser cabeza del ángulo (Hch 4:11).",
+   "leadsToChrist": "Jephté es un libertador rechazado, no un tipo por declaración alguna del Nuevo Testamento; el patrón se conecta con Cristo por las palabras de Esteban acerca de Moisés, a quien sus hermanos rehusaron y a quien «envió Dios por príncipe y redentor» (Hch 7:35), y por «la piedra reprobada de vosotros los edificadores, la cual es puesta por cabeza del ángulo» (Hch 4:11).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita el rechazo de Jephté. El gancho es el paralelo narrativo con Moisés, de quien Esteban dice que fue rehusado y luego enviado «por príncipe y redentor» (Hch 7:35). El voto posterior de Jephté impide forzar más la conexión. La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Relación con tarjetas previas: la tarjeta de Moisés rechazado recoge directamente el rechazo de Moisés y Hechos 7:35. Esta tarjeta recoge el rechazo de Jephté por sus hermanos y su elección como cabeza.",
+    "La liberación de Jephté vino cuando «el espíritu de Jehová fué sobre Jephté» (11:29); se anota, sin tarjeta aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 11:2",
+     "text": "Y la mujer de Galaad también le había parido hijos; los cuales cuando fueron grandes, echaron fuera á Jephté, diciéndole: No heredarás en la casa de nuestro padre, porque eres bastardo."
+    },
+    {
+     "cite": "Jueces 11:7",
+     "text": "Y Jephté respondió á los ancianos de Galaad: ¿No me habéis vosotros aborrecido, y me echasteis de la casa de mi padre? ¿por qué pues venís ahora á mí cuando estáis en aflicción?"
+    },
+    {
+     "cite": "Jueces 11:11",
+     "text": "Entonces Jephté vino con los ancianos de Galaad, y el pueblo lo eligió por su cabeza y príncipe; y Jephté habló todas sus palabras delante de Jehová en Mizpa."
+    },
+    {
+     "cite": "Hechos 7:35",
+     "text": "A este Moisés, al cual habían rehusado, diciendo: ¿Quién te ha puesto por príncipe y juez? á éste envió Dios por príncipe y redentor con la mano del ángel que le apareció en la zarza."
+    },
+    {
+     "cite": "Hechos 4:11",
+     "text": "Este es la piedra reprobada de vosotros los edificadores, la cual es puesta por cabeza del ángulo."
+    }
+   ]
+  },
+  "jephthah-named-among-the-witnesses-of-faith": {
+   "title": "Jephté nombrado en Hebreos 11: la fe que libró a Israel de Ammón, puestos los ojos en Jesús",
+   "mapLabel": "Jephté nombrado en Hebreos 11",
+   "otNote": "Y el espíritu de Jehová fué sobre Jephté: y pasó por Galaad y Manasés; y de allí pasó á Mizpa de Galaad; y de Mizpa de Galaad pasó á los hijos de Ammón.",
+   "ntNote": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:",
+   "summary": "«Y el espíritu de Jehová fué sobre Jephté» (Jue 11:29), y cuando pasó contra los ammonitas, Jehová los entregó en su mano (11:32), de modo que «Así fueron domeñados los Ammonitas delante de los hijos de Israel» (11:33). Hebreos 11:32 lo nombra entre los testigos de la fe: «¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas: Que por fe ganaron reinos, obraron justicia, alcanzaron promesas… fueron hechos fuertes en batallas» (He 11:32–34). Hebreos encomia la fe de Jephté en Jehová, que dio la victoria; no encomia su voto, que el relato registra como dolor (11:35). Jephté no es un tipo de Cristo, sino un testigo nombrado cuya fe se conecta con la nube de testigos que dirige a los creyentes hacia «al autor y consumador de la fe, en Jesús» (He 12:2).",
+   "leadsToChrist": "Jephté es un ejemplo de fe, no un tipo de Cristo; Hebreos lo incluye en la «tan grande nube de testigos» para que corramos la carrera «Puestos los ojos en al autor y consumador de la fe, en Jesús» (He 12:1–2).",
+   "confidenceNote": "Explícita en el Nuevo Testamento: Hebreos 11:32 nombra directamente a Jephté entre los que obraron por fe. Como Jephté es un ejemplo de fe y no un tipo de Cristo, la tarjeta usa «se conecta con» y lleva un puente sencillo hacia Jesús en Hebreos 12:1–2. El encomio de Hebreos se refiere a su fe en la liberación, no a su voto.",
+   "notes": [
+    "Continuidad en Hebreos 11: esta tarjeta sigue a la de Gedeón nombrado en Hebreos 11. Samsón, a quien Hebreos nombra antes que a Jephté, se recoge en la ronda siguiente.",
+    "El voto de Jephté (11:30–31, 34–40) no se traza en el mapa y se trata con honestidad en las notas de estudio: fue un voto precipitado que trajo dolor, no una figura de la ofrenda de Cristo."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 11:29",
+     "text": "Y el espíritu de Jehová fué sobre Jephté: y pasó por Galaad y Manasés; y de allí pasó á Mizpa de Galaad; y de Mizpa de Galaad pasó á los hijos de Ammón."
+    },
+    {
+     "cite": "Jueces 11:32",
+     "text": "Pasó pues Jephté á los hijos de Ammón para pelear contra ellos; y Jehová los entregó en su mano."
+    },
+    {
+     "cite": "Jueces 11:33",
+     "text": "Y los hirió de grandísimo estrago desde Aroer hasta llegar á Minnith, veinte ciudades; y hasta la vega de las viñas. Así fueron domeñados los Ammonitas delante de los hijos de Israel."
+    },
+    {
+     "cite": "Hebreos 11:32",
+     "text": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:"
+    },
+    {
+     "cite": "Hebreos 11:34",
+     "text": "Apagaron fuegos impetuosos, evitaron filo de cuchillo, convalecieron de enfermedades, fueron hechos fuertes en batallas, trastornaron campos de extraños."
+    },
+    {
+     "cite": "Hebreos 12:2",
+     "text": "Puestos los ojos en al autor y consumador de la fe, en Jesús; el cual, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza, y sentóse á la diestra del trono de Dios."
+    }
+   ]
+  },
+  "angel-of-the-lord-to-manoah-wonderful-name": {
+   "title": "El ángel de Jehová a Manoa: «¿Por qué preguntas por mi nombre, que es oculto?», y el Hijo llamado Admirable",
+   "mapLabel": "El nombre oculto del ángel",
+   "otNote": "Y el ángel de Jehová respondió: ¿Por qué preguntas por mi nombre, que es oculto?",
+   "ntNote": "Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz.",
+   "summary": "A la mujer estéril de Manoa «apareció el ángel de Jehová» y prometió: «concebirás y parirás un hijo… porque aquel niño será Nazareo á Dios desde el vientre, y él comenzará á salvar á Israel de mano de los Filisteos» (Jue 13:3–5). Cuando Manoa preguntó por su nombre, «el ángel de Jehová respondió: ¿Por qué preguntas por mi nombre, que es oculto?» (13:17–18). Al subir la llama del altar, el ángel de Jehová subió en la llama del altar, y Manoa dijo: «Ciertamente moriremos, porque á Dios hemos visto» (13:20, 22). Su mujer respondió que Jehová había aceptado su ofrenda (13:23). La pregunta recuerda a Jacob en Peniel: «¿Por qué preguntas por mi nombre?» (Gn 32:29), e Isaías nombra al Hijo prometido: «llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz» (Is 9:6). En la lectura reformada, este Ángel, cuyo nombre es «oculto» y que sube en la llama de la ofrenda aceptada, es el Hijo preencarnado. El anuncio de nacimiento a una mujer estéril está también junto a la palabra del ángel a Zacarías: «tu mujer Elisabet te parirá un hijo» (Lc 1:13).",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita Jueces 13, pero el ángel responde que su nombre es «oculto», sube en la llama de la ofrenda y es reconocido como Dios («á Dios hemos visto», 13:22). Isaías 9:6 da al Hijo prometido el nombre «Admirable». El enlace de Jueces 13:18 con Isaías 9:6 es una palabra compartida, no una cita del Nuevo Testamento, por lo que la tarjeta descansa en la cristofanía misma.",
+   "notes": [
+    "Relación con tarjetas previas: las tarjetas del ángel de Jehová en Bochîm y en Ophra recogen las apariciones anteriores en Jueces. Esta tarjeta recoge la aparición a Manoa y su mujer.",
+    "Nota textual: Reina-Valera 1909 traduce Jueces 13:18 «que es oculto», mientras que la ESV («wonderful») y la danesa de 1933 («underfuldt») siguen el sentido «admirable». La tarjeta española cita la Reina-Valera tal como está.",
+    "Samsón «comenzará á salvar á Israel» (13:5). El anuncio del nacimiento se recoge en la tarjeta siguiente (orden 696)."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 13:5",
+     "text": "Porque tú te harás embarazada, y parirás un hijo: y no subirá navaja sobre su cabeza, porque aquel niño será Nazareo á Dios desde el vientre, y él comenzará á salvar á Israel de mano de los Filisteos."
+    },
+    {
+     "cite": "Jueces 13:18",
+     "text": "Y el ángel de Jehová respondió: ¿Por qué preguntas por mi nombre, que es oculto?"
+    },
+    {
+     "cite": "Jueces 13:22",
+     "text": "Y dijo Manoa á su mujer: Ciertamente moriremos, porque á Dios hemos visto."
+    },
+    {
+     "cite": "Génesis 32:29",
+     "text": "Entonces Jacob le preguntó, y dijo: Declárame ahora tu nombre. Y él respondió: ¿Por qué preguntas por mi nombre? Y bendíjolo allí."
+    },
+    {
+     "cite": "Isaías 9:6",
+     "text": "Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz."
+    },
+    {
+     "cite": "Lucas 1:13",
+     "text": "Mas el ángel le dijo: Zacarías, no temas; porque tu oración ha sido oída, y tu mujer Elisabet te parirá un hijo, y llamarás su nombre Juan."
+    }
+   ]
+  },
+  "samson-nazirite-from-the-womb-shall-begin-to-save": {
+   "title": "Un hijo anunciado a una mujer estéril, Nazareo desde el vientre que «comenzará á salvar á Israel», y el Hijo que «salvará á su pueblo de sus pecados»",
+   "mapLabel": "Un Nazareo que comenzará á salvar",
+   "otNote": "Porque tú te harás embarazada, y parirás un hijo: y no subirá navaja sobre su cabeza, porque aquel niño será Nazareo á Dios desde el vientre, y él comenzará á salvar á Israel de mano de los Filisteos.",
+   "ntNote": "Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados.",
+   "summary": "A la mujer estéril de Manoa «apareció el ángel de Jehová, y díjole: He aquí que tú eres estéril, y no has parido: mas concebirás y parirás un hijo» (Jue 13:3). El niño había de ser apartado: «no bebas vino, ni sidra, ni comas cosa inmunda… porque aquel niño será Nazareo á Dios desde el vientre, y él comenzará á salvar á Israel de mano de los Filisteos» (13:4–5; cf. Nm 6:2–5). «Y la mujer parió un hijo, y llamóle por nombre Samsón. Y el niño creció, y Jehová lo bendijo» (13:24). Las palabras del ángel a María recuerdan el anuncio: «Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS» (Lc 1:31). De Jesús dijo el ángel: «llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados» (Mt 1:21). Los detalles del nazareato están más cerca de Juan, que «no beberá vino ni sidra» y sería lleno del Espíritu Santo «aun desde el seno de su madre» (Lc 1:15). Samsón sólo comenzó a salvar a Israel; la liberación de los filisteos no se terminó en sus días.",
+   "leadsToChrist": "Samsón fue anunciado como quien «comenzará á salvar á Israel» (Jue 13:5); la línea lleva a Cristo, de quien dijo el ángel: «llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados» (Mt 1:21).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita Jueces 13:5. El gancho es el anuncio angélico de un hijo que nacerá y salvará, junto a Lucas 1:31 y Mateo 1:21. La abstinencia del nazareo de vino y sidra está más cerca del anuncio de Juan (Lc 1:15), y Samsón sólo «comenzará» a salvar, por lo que la tarjeta no se califica más alto. La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Relación con tarjetas previas: la tarjeta del voto de nazareo recoge la ley del nazareato de Números 6. Esta tarjeta recoge el anuncio del nacimiento de Samsón.",
+    "Relación con tarjetas previas: la tarjeta del ángel de Jehová a Manoa recoge la aparición del Ángel y su nombre. Esta tarjeta recoge al hijo prometido y la palabra «comenzará á salvar».",
+    "Samsón quebrantó después su consagración de nazareo cuando le raparon la cabeza (16:17–20). Esa caída es parte de por qué la liberación que comenzó fue parcial."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 13:3",
+     "text": "A esta mujer apareció el ángel de Jehová, y díjole: He aquí que tú eres estéril, y no has parido: mas concebirás y parirás un hijo."
+    },
+    {
+     "cite": "Jueces 13:5",
+     "text": "Porque tú te harás embarazada, y parirás un hijo: y no subirá navaja sobre su cabeza, porque aquel niño será Nazareo á Dios desde el vientre, y él comenzará á salvar á Israel de mano de los Filisteos."
+    },
+    {
+     "cite": "Jueces 13:24",
+     "text": "Y la mujer parió un hijo, y llamóle por nombre Samsón. Y el niño creció, y Jehová lo bendijo."
+    },
+    {
+     "cite": "Números 6:5",
+     "text": "Todo el tiempo del voto de su nazareato no pasará navaja sobre su cabeza, hasta que sean cumplidos los días de su apartamiento á Jehová: santo será; dejará crecer las guedejas del cabello de su cabeza."
+    },
+    {
+     "cite": "Lucas 1:31",
+     "text": "Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS."
+    },
+    {
+     "cite": "Mateo 1:21",
+     "text": "Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados."
+    },
+    {
+     "cite": "Lucas 1:15",
+     "text": "Porque será grande delante de Dios, y no beberá vino ni sidra; y será lleno del Espíritu Santo, aun desde el seno de su madre."
+    }
+   ]
+  },
+  "samson-bound-and-handed-over-by-judah": {
+   "title": "Samsón atado por los hombres de Judá y entregado a los filisteos, y Jesús atado y entregado",
+   "mapLabel": "Samsón atado y entregado",
+   "otNote": "Ellos entonces le dijeron: Nosotros hemos venido para prenderte, y entregarte en mano de los Filisteos. Y Samsón les respondió: Juradme que vosotros no me mataréis.",
+   "ntNote": "Y LUEGO por la mañana, habiendo tenido consejo los príncipes de los sacerdotes con los ancianos, y con los escribas, y con todo el concilio, llevaron á Jesús atado, y le entregaron á Pilato.",
+   "summary": "Cuando los filisteos subieron a prender a Samsón, los hombres de Judá descendieron a él y dijeron: «¿No sabes tú que los Filisteos dominan sobre nosotros? ¿por qué nos has hecho esto?» (Jue 15:10–11). «Ellos entonces le dijeron: Nosotros hemos venido para prenderte, y entregarte en mano de los Filisteos» (15:12). «Entonces le ataron con dos cuerdas nuevas, é hiciéronle venir de la peña» (15:13). En Lehi «el espíritu de Jehová cayó sobre él, y las cuerdas que estaban en sus brazos se tornaron como lino quemado con fuego, y las ataduras se cayeron de sus manos», y con una quijada de asno fresca hirió a mil hombres (15:14–15). Su propio pueblo entregó a su libertador al enemigo. La narración se conecta con Cristo, a quien su propio pueblo entregó: «llevaron á Jesús atado, y le entregaron á Pilato» (Mr 15:1), y Pilato dijo: «Tu gente, y los pontífices, te han entregado á mí» (Jn 18:35). Pero Jesús fue «entregado por determinado consejo y providencia de Dios» (Hch 2:23).",
+   "leadsToChrist": "Samsón, atado y entregado por su propio pueblo, se conecta con Cristo, a quien «llevaron… atado, y le entregaron á Pilato» (Mr 15:1), y que fue «entregado por determinado consejo y providencia de Dios» (Hch 2:23).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita Jueces 15:11–13. El gancho es la narración de un libertador atado por su propio pueblo y entregado a sus enemigos, junto a Jesús atado y entregado (Mr 15:1; Jn 18:35). La liberación de Samsón vino al romper las cuerdas, mientras que la obra salvadora de Cristo se cumplió siendo entregado. La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "El conflicto de Samsón con los filisteos comenzó en sus propias contiendas (15:3–8). La tarjeta no lo presenta como inocente, sino que nota que los hombres de Judá ataron al que había sido levantado entre ellos.",
+    "El espíritu de Jehová que cayó sobre Samsón (15:14) se anota aquí, sin tarjeta aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 15:11",
+     "text": "Y vinieron tres mil hombres de Judá á la cueva de la peña de Etam, y dijeron á Samsón: ¿No sabes tú que los Filisteos dominan sobre nosotros? ¿por qué nos has hecho esto? Y él les respondió: Yo les he hecho como ellos me hicieron."
+    },
+    {
+     "cite": "Jueces 15:12",
+     "text": "Ellos entonces le dijeron: Nosotros hemos venido para prenderte, y entregarte en mano de los Filisteos. Y Samsón les respondió: Juradme que vosotros no me mataréis."
+    },
+    {
+     "cite": "Jueces 15:13",
+     "text": "Y ellos le respondieron, diciendo: No, solamente te prenderemos, y te entregaremos en sus manos; mas no te mataremos. Entonces le ataron con dos cuerdas nuevas, é hiciéronle venir de la peña."
+    },
+    {
+     "cite": "Jueces 15:14",
+     "text": "Y así que vino hasta Lehi, los Filisteos le salieron á recibir con algazara: y el espíritu de Jehová cayó sobre él, y las cuerdas que estaban en sus brazos se tornaron como lino quemado con fuego, y las ataduras se cayeron de sus manos."
+    },
+    {
+     "cite": "Marcos 15:1",
+     "text": "Y LUEGO por la mañana, habiendo tenido consejo los príncipes de los sacerdotes con los ancianos, y con los escribas, y con todo el concilio, llevaron á Jesús atado, y le entregaron á Pilato."
+    },
+    {
+     "cite": "Juan 18:35",
+     "text": "Pilato respondió: ¿Soy yo Judío? Tu gente, y los pontífices, te han entregado á mí: ¿qué has hecho?"
+    },
+    {
+     "cite": "Hechos 2:23",
+     "text": "A éste, entregado por determinado consejo y providencia de Dios, prendisteis y matasteis por manos de los inicuos, crucificándole;"
+    }
+   ]
+  },
+  "samson-death-struck-down-more-than-in-life": {
+   "title": "La muerte de Samsón derribó más que su vida: el libertador que venció a sus enemigos al morir, y Cristo que por la muerte destruyó al diablo",
+   "mapLabel": "La muerte de Samsón venció más",
+   "otNote": "Y dijo Samsón: Muera yo con los Filisteos. Y estribando con esfuerzo, cayó la casa sobre los príncipes, y sobre todo el pueblo que estaba en ella. Y fueron muchos más los que de ellos mató muriendo, que los que había muerto en su vida.",
+   "ntNote": "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por la muerte al que tenía el imperio de la muerte, es á saber, al diablo,",
+   "summary": "Ciego y atado en Gaza, Samsón fue sacado para divertir a los filisteos, que decían: «Nuestro dios entregó en nuestras manos á Samsón nuestro enemigo» (Jue 16:21–25). «Entonces clamó Samsón á Jehová, y dijo: Señor Jehová, acuérdate ahora de mí, y esfuérzame, te ruego, solamente esta vez» (16:28). Asió las dos columnas de en medio, y «dijo Samsón: Muera yo con los Filisteos. Y estribando con esfuerzo, cayó la casa sobre los príncipes, y sobre todo el pueblo que estaba en ella. Y fueron muchos más los que de ellos mató muriendo, que los que había muerto en su vida» (16:30). Una lectura reformada de larga tradición ve en esta muerte una figura de Cristo, que venció a sus enemigos muriendo. «Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por la muerte al que tenía el imperio de la muerte, es á saber, al diablo» (He 2:14). En la cruz, «despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo» (Col 2:15). La figura es por semejanza y por contraste: Samsón murió buscando venganza por sus ojos y murió con sus enemigos, mientras que Cristo puso su vida de sí mismo por su pueblo (Jn 10:17–18; Mr 10:45).",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita Jueces 16:30, pero el texto mismo dice que la muerte de Samsón derribó más enemigos que su vida, y los intérpretes reformados han leído desde hace mucho esa muerte como figura de Cristo, quien por la muerte destruyó al diablo (He 2:14) y triunfó de los principados y las potestades (Col 2:15). Las diferencias se declaran en la tarjeta: Samsón buscaba venganza, mientras que Cristo dio su vida en rescate.",
+   "notes": [
+    "La tarjeta no excusa los pecados de Samsón, que la narración registra claramente (14:3; 16:1, 17–20). Hebreos 11 nombra la fe de Samsón, recogida en la tarjeta siguiente.",
+    "Hilo de la muerte deshecha: etiquetado porque la victoria se gana por la muerte del libertador, apuntando a Cristo, quien por la muerte destruyó al que tenía el imperio de la muerte (He 2:14)."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 16:23",
+     "text": "Entonces los príncipes de los Filisteos se juntaron para ofrecer sacrificio á Dagón su dios, y para alegrarse; y dijeron: Nuestro dios entregó en nuestras manos á Samsón nuestro enemigo."
+    },
+    {
+     "cite": "Jueces 16:28",
+     "text": "Entonces clamó Samsón á Jehová, y dijo: Señor Jehová, acuérdate ahora de mí, y esfuérzame, te ruego, solamente esta vez, oh Dios, para que de una vez tome venganza de los Filisteos, por mis dos ojos."
+    },
+    {
+     "cite": "Jueces 16:30",
+     "text": "Y dijo Samsón: Muera yo con los Filisteos. Y estribando con esfuerzo, cayó la casa sobre los príncipes, y sobre todo el pueblo que estaba en ella. Y fueron muchos más los que de ellos mató muriendo, que los que había muerto en su vida."
+    },
+    {
+     "cite": "Hebreos 2:14",
+     "text": "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por la muerte al que tenía el imperio de la muerte, es á saber, al diablo,"
+    },
+    {
+     "cite": "Colosenses 2:15",
+     "text": "Y despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo."
+    },
+    {
+     "cite": "Juan 10:18",
+     "text": "Nadie me la quita, mas yo la pongo de mí mismo. Tengo poder para ponerla, y tengo poder para volverla á tomar. Este mandamiento recibí de mi Padre."
+    },
+    {
+     "cite": "Marcos 10:45",
+     "text": "Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos."
+    }
+   ]
+  },
+  "samson-named-among-the-witnesses-of-faith": {
+   "title": "Samsón nombrado en Hebreos 11: la fuerza dada por el Espíritu y buscada de nuevo en oración, puestos los ojos en Jesús",
+   "mapLabel": "Samsón nombrado en Hebreos 11",
+   "otNote": "Entonces clamó Samsón á Jehová, y dijo: Señor Jehová, acuérdate ahora de mí, y esfuérzame, te ruego, solamente esta vez, oh Dios, para que de una vez tome venganza de los Filisteos, por mis dos ojos.",
+   "ntNote": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:",
+   "summary": "La fuerza de Samsón venía de Jehová: «el espíritu de Jehová cayó sobre él, y despedazólo como quien despedaza un cabrito, sin tener nada en su mano» (Jue 14:6), y en Lehi el espíritu de Jehová cayó sobre él, y las cuerdas de sus brazos se tornaron como lino quemado (15:14). Su vida también estuvo marcada por el pecado: buscó una mujer filistea porque «ésta agradó á mis ojos» (14:3), entró a una ramera en Gaza (16:1), y dijo a Dalila el secreto de su nazareato, y «no sabiendo que Jehová ya se había de él apartado» (16:20). Ciego y atado, «clamó Samsón á Jehová, y dijo: Señor Jehová, acuérdate ahora de mí, y esfuérzame, te ruego, solamente esta vez, oh Dios» (16:28), y al morir mató a más que en su vida (16:30). Hebreos 11:32 lo nombra entre los que obraron por fe: «¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté…» y «fueron hechos fuertes en batallas» (He 11:32, 34). Hebreos encomia la fe que miró a Jehová por fuerza, no los pecados de Samsón. Samsón no es un tipo de Cristo, sino un testigo nombrado cuya fe se conecta con la nube de testigos que dirige a los creyentes hacia «al autor y consumador de la fe, en Jesús» (He 12:2).",
+   "leadsToChrist": "Samsón es un ejemplo de fe, no un tipo de Cristo, y Hebreos no excusa sus pecados; está en la «tan grande nube de testigos» para que corramos la carrera «Puestos los ojos en al autor y consumador de la fe, en Jesús» (He 12:1–2).",
+   "confidenceNote": "Explícita en el Nuevo Testamento: Hebreos 11:32 nombra directamente a Samsón entre los que obraron por fe y fueron hechos fuertes en batallas (11:34). Como Samsón es un ejemplo de fe y no un tipo de Cristo, la tarjeta usa «se conecta con» y lleva un puente sencillo hacia Jesús en Hebreos 12:1–2. La tarjeta expone sus pecados con claridad para que el encomio no se lea como aprobación de ellos.",
+   "notes": [
+    "Continuidad en Hebreos 11: Hebreos nombra a Samsón antes que a Jephté; el mapa sigue el orden de Jueces, por lo que esta tarjeta sigue a la de Jephté nombrado en Hebreos 11.",
+    "La muerte de Samsón (16:30) se recoge en la tarjeta anterior (orden 699), como lectura reformada sólida."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 14:6",
+     "text": "Y el espíritu de Jehová cayó sobre él, y despedazólo como quien despedaza un cabrito, sin tener nada en su mano: y no dió á entender á su padre ni á su madre lo que había hecho."
+    },
+    {
+     "cite": "Jueces 16:20",
+     "text": "Y díjole: ­Samsón, los Filisteos sobre ti! Y luego que despertó él de su sueño, se dijo: Esta vez saldré como las otras, y me escaparé: no sabiendo que Jehová ya se había de él apartado."
+    },
+    {
+     "cite": "Jueces 16:28",
+     "text": "Entonces clamó Samsón á Jehová, y dijo: Señor Jehová, acuérdate ahora de mí, y esfuérzame, te ruego, solamente esta vez, oh Dios, para que de una vez tome venganza de los Filisteos, por mis dos ojos."
+    },
+    {
+     "cite": "Jueces 16:30",
+     "text": "Y dijo Samsón: Muera yo con los Filisteos. Y estribando con esfuerzo, cayó la casa sobre los príncipes, y sobre todo el pueblo que estaba en ella. Y fueron muchos más los que de ellos mató muriendo, que los que había muerto en su vida."
+    },
+    {
+     "cite": "Hebreos 11:32",
+     "text": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:"
+    },
+    {
+     "cite": "Hebreos 11:34",
+     "text": "Apagaron fuegos impetuosos, evitaron filo de cuchillo, convalecieron de enfermedades, fueron hechos fuertes en batallas, trastornaron campos de extraños."
+    },
+    {
+     "cite": "Hebreos 12:2",
+     "text": "Puestos los ojos en al autor y consumador de la fe, en Jesús; el cual, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza, y sentóse á la diestra del trono de Dios."
+    }
+   ]
+  },
+  "no-king-in-israel-right-in-their-own-eyes": {
+   "title": "«En estos días no había rey en Israel: cada uno hacía lo recto delante de sus ojos»: la necesidad del Rey justo",
+   "mapLabel": "No había rey en Israel",
+   "otNote": "En estos días no había rey en Israel: cada uno hacía lo recto delante de sus ojos.",
+   "ntNote": "Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin.",
+   "summary": "Los capítulos finales de Jueces repiten un estribillo: «En estos días no había rey en Israel: cada uno hacía lo recto delante de sus ojos» (Jue 21:25; cf. 17:6; 18:1; 19:1). Entre esas noticias el libro registra el santuario de Michâs y su levita asalariado (17:1–13), el robo de sus imágenes por los danitas y su sacerdocio idólatra (18:14–31), la atrocidad de Gabaa (19:22–30) y una guerra civil que casi borró a Benjamín (20–21). El estribillo explica el desorden por la falta de un rey, y mira hacia el rey que Dios daría, «al que Jehová tu Dios escogiere» (Dt 17:15). El ángel dijo a María acerca de Jesús: «Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin» (Lc 1:33), y Natanael confesó: «tú eres el Rey de Israel» (Jn 1:49). Jeremías prometió: «despertaré á David renuevo justo, y reinará Rey, el cual será dichoso, y hará juicio y justicia en la tierra» (Jer 23:5). El estribillo es un diagnóstico de la necesidad de Israel, no un tipo; se conecta con Cristo, el Rey justo.",
+   "leadsToChrist": "El estribillo es un diagnóstico, no un tipo: sin un rey justo, cada uno hacía lo recto delante de sus ojos. Lleva a Cristo, de quien el ángel dijo: «Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin» (Lc 1:33), el Rey de Israel (Jn 1:49).",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita Jueces 17:6 ó 21:25, pero el propio estribillo del libro vincula el derrumbe moral de estos capítulos con la falta de un rey, y la Escritura promete un rey davídico justo (Jer 23:5) a quien el Nuevo Testamento identifica como Jesús, que «reinará en la casa de Jacob por siempre» (Lc 1:33). La Confesión de 1689 (8.1) confiesa a Cristo como profeta, sacerdote y rey.",
+   "notes": [
+    "Relación con tarjetas previas: la tarjeta del rey de entre tus hermanos recoge la ley del rey en Deuteronomio. Esta tarjeta recoge el estribillo que cierra Jueces.",
+    "Los episodios enmarcados por el estribillo —los ídolos de Michâs, el sacerdocio de Dan, Gabaa y la guerra con Benjamín— se registran como el desorden que el estribillo explica. No se trazan como conexiones aparte.",
+    "La expresión de 17:6, «como mejor le parecía», describe también la elección de esposa de Samsón (14:3), uniendo la narración de Samsón con este estribillo final."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 17:6",
+     "text": "En estos días no había rey en Israel: cada uno hacía como mejor le parecía."
+    },
+    {
+     "cite": "Jueces 21:25",
+     "text": "En estos días no había rey en Israel: cada uno hacía lo recto delante de sus ojos."
+    },
+    {
+     "cite": "Lucas 1:33",
+     "text": "Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin."
+    },
+    {
+     "cite": "Juan 1:49",
+     "text": "Respondió Natanael, y díjole: Rabbí, tú eres el Hijo de Dios; tú eres el Rey de Israel."
+    },
+    {
+     "cite": "Jeremías 23:5",
+     "text": "He aquí que vienen los días, dice Jehová, y despertaré á David renuevo justo, y reinará Rey, el cual será dichoso, y hará juicio y justicia en la tierra."
+    }
+   ]
+  },
+  "micahs-shrine-self-made-worship-and-hired-priest": {
+   "title": "El santuario de Michâs, su imagen de talla y su levita asalariado: «Ahora sé que Jehová me hará bien», y el único Mediador y verdadero Sacerdote",
+   "mapLabel": "La adoración hecha por Michâs",
+   "otNote": "Y Michâs dijo: Ahora sé que Jehová me hará bien, pues que el Levita es hecho mi sacerdote.",
+   "ntNote": "Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;",
+   "summary": "La madre de Michâs dedicó la plata «á Jehová… para que hagas una imagen de talla y de fundición» (Jue 17:3), aunque Jehová había dicho: «No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra» (Ex 20:4). «Y tuvo este hombre Michâs casa de dioses, é hízose hacer ephod y teraphim, y consagró uno de sus hijos; y fuéle por sacerdote» (17:5). Luego vino un levita de Beth-lehem de Judá, y «Michâs consagró al Levita, y aquel joven le servía de sacerdote» (17:12). «Y Michâs dijo: Ahora sé que Jehová me hará bien, pues que el Levita es hecho mi sacerdote» (17:13). Más tarde los danitas tomaron las imágenes y al sacerdote, y Michâs clamó: «Mis dioses que yo hice, que lleváis juntamente con el sacerdote, y os vais: ¿qué más me queda?» (18:24). Los hijos de Dan levantaron la imagen de talla, y la descendencia del levita fue sacerdote de la tribu «hasta el día de la transmigración de la tierra» (18:30–31). Esto es una advertencia, no un tipo: la adoración y el sacerdocio dispuestos por arreglo humano, ofrecidos al nombre de Jehová pero formados según lo que parecía bien, no pueden asegurar su favor. Lleva a Cristo por contraste y por necesidad. «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre» (1 Ti 2:5), y del sacerdocio: «Ni nadie toma para sí la honra, sino el que es llamado de Dios, como Aarón» (He 5:4). Cristo, «por cuanto permanece para siempre, tiene un sacerdocio inmutable» (He 7:24).",
+   "leadsToChrist": "El santuario de Michâs es una advertencia, no un tipo de Cristo: las imágenes y un sacerdote asalariado no podían asegurar el favor de Jehová. La línea lleva a Cristo, «un mediador entre Dios y los hombres, Jesucristo hombre» (1 Ti 2:5), el Sacerdote que «por cuanto permanece para siempre, tiene un sacerdocio inmutable» (He 7:24).",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita el santuario de Michâs. El texto mismo muestra una adoración dedicada a Jehová pero hecha con una imagen de talla, un hijo consagrado por su padre y un levita asalariado como sacerdote, puesta inmediatamente junto al estribillo de que cada uno hacía lo que le parecía bien (17:6). La advertencia se conecta con Cristo como el único Mediador (1 Ti 2:5) y el Sacerdote llamado por Dios que permanece para siempre (He 5:4; 7:24). La Confesión de 1689 (22.2) dice que la adoración se da a Dios «desde la caída, no sin un mediador, ni en la mediación de ningún otro sino de Cristo solo».",
+   "notes": [
+    "Relación con tarjetas previas: la tarjeta del ephod de Gedeón recoge ese ephod como advertencia. Esta tarjeta recoge el santuario de Michâs, sus imágenes y su levita asalariado.",
+    "La tarjeta no trata el santuario de Michâs como figura de Cristo. Es un ejemplo de advertencia, con un puente al único Mediador y al verdadero Sacerdote.",
+    "Jonathán, hijo de Gersón, y sus hijos fueron sacerdotes de Dan (18:30). Se anota, sin tarjeta aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 17:3",
+     "text": "Y luego que él hubo vuelto á su madre los mil y cien siclos de plata, su madre dijo: Yo he dedicado este dinero á Jehová de mi mano para ti, hijo mío, para que hagas una imagen de talla y de fundición: ahora pues, yo te lo devuelvo."
+    },
+    {
+     "cite": "Éxodo 20:4",
+     "text": "No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:"
+    },
+    {
+     "cite": "Jueces 17:5",
+     "text": "Y tuvo este hombre Michâs casa de dioses, é hízose hacer ephod y teraphim, y consagró uno de sus hijos; y fuéle por sacerdote."
+    },
+    {
+     "cite": "Jueces 17:13",
+     "text": "Y Michâs dijo: Ahora sé que Jehová me hará bien, pues que el Levita es hecho mi sacerdote."
+    },
+    {
+     "cite": "Jueces 18:24",
+     "text": "Y él respondió: Mis dioses que yo hice, que lleváis juntamente con el sacerdote, y os vais: ¿qué más me queda? ¿y á qué propósito me decís: Qué tienes?"
+    },
+    {
+     "cite": "1 Timoteo 2:5",
+     "text": "Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;"
+    },
+    {
+     "cite": "Hebreos 5:4",
+     "text": "Ni nadie toma para sí la honra, sino el que es llamado de Dios, como Aarón."
+    },
+    {
+     "cite": "Hebreos 7:24",
+     "text": "Mas éste, por cuanto permanece para siempre, tiene un sacerdocio inmutable:"
+    }
+   ]
+  },
+  "bethlehem-in-judah-in-the-days-when-the-judges-ruled": {
+   "title": "Beth-lehem de Judá en los capítulos finales de Jueces, el pueblo de la historia de Rut, y Jesús nacido «en Bethlehem de Judea»",
+   "mapLabel": "Beth-lehem de Judá",
+   "otNote": "Y había un joven de Beth-lehem de Judá, de la tribu de Judá, el cual era Levita; y peregrinaba allí.",
+   "ntNote": "Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,",
+   "summary": "En los capítulos finales de Jueces, Beth-lehem de Judá se nombra dos veces. «Y había un joven de Beth-lehem de Judá, de la tribu de Judá, el cual era Levita; y peregrinaba allí» (Jue 17:7), y salió a buscar lugar, llegando a ser el sacerdote asalariado de Michâs (17:8–12). Más tarde hubo «un Levita que moraba como peregrino en los lados del monte de Ephraim, el cual se había tomado mujer concubina de Beth-lehem de Judá», y ella se fue «á casa de su padre, á Beth-lehem de Judá» (19:1–2). El libro de Rut comienza en el mismo tiempo y en el mismo pueblo: «Y aconteció en los días que gobernaban los jueces, que hubo hambre en la tierra. Y un varón de Beth-lehem de Judá, fué á peregrinar en los campos de Moab» (Rut 1:1). La historia de Rut lleva a David, nacido en Beth-lehem. Miqueas prometió al Señor que saldría de «Beth-lehem Ephrata» (Mi 5:2), y Mateo registra: «Y como fué nacido Jesús en Bethlehem de Judea en días del rey Herodes» (Mt 2:1), citando al profeta: «Y tú, Bethlehem, de tierra de Judá… Porque de ti saldrá un guiador, Que apacentará á mi pueblo Israel» (Mt 2:6). Las noticias de Jueces son escenarios, no tipos; se conectan con Cristo por Beth-lehem, el pueblo de donde salió el guiador.",
+   "leadsToChrist": "Beth-lehem de Judá en Jueces es un escenario, no un tipo; conduce a Rut y a la línea de David, y a Cristo: «Y como fué nacido Jesús en Bethlehem de Judea en días del rey Herodes» (Mt 2:1), «Porque de ti saldrá un guiador, Que apacentará á mi pueblo Israel» (Mt 2:6).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita Jueces 17:7 ó 19:1. El gancho es la mención repetida de Beth-lehem de Judá al final de Jueces, en el mismo tiempo en que se sitúa Rut (Rut 1:1), que lleva a David y a Jesús, nacido en Bethlehem de Judea (Mt 2:1, 5–6). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "El levita de Beth-lehem llegó a ser el sacerdote asalariado de Michâs (17:10–12), y el viaje desde Beth-lehem en Jueces 19 conduce a la atrocidad de Gabaa. La tarjeta usa sólo el nombre del lugar y no saca una conexión con Cristo de esos hechos.",
+    "Relación con tarjetas previas: la tarjeta de Raquel en Beth-lehem recoge Beth-lehem en la narración de Raquel. Esta tarjeta recoge las menciones de Beth-lehem en Jueces 17 y 19.",
+    "Ibzan de Beth-lehem (Jue 12:8–10) sólo se anota."
+   ],
+   "quotes": [
+    {
+     "cite": "Jueces 17:7",
+     "text": "Y había un joven de Beth-lehem de Judá, de la tribu de Judá, el cual era Levita; y peregrinaba allí."
+    },
+    {
+     "cite": "Jueces 19:1",
+     "text": "EN aquellos días, cuando no había rey en Israel, hubo un Levita que moraba como peregrino en los lados del monte de Ephraim, el cual se había tomado mujer concubina de Beth-lehem de Judá."
+    },
+    {
+     "cite": "Rut 1:1",
+     "text": "Y ACONTECIO en los días que gobernaban los jueces, que hubo hambre en la tierra. Y un varón de Beth-lehem de Judá, fué á peregrinar en los campos de Moab, él y su mujer, y dos hijos suyos."
+    },
+    {
+     "cite": "Miqueas 5:2",
+     "text": "Mas tú, Beth-lehem Ephrata, pequeña para ser en los millares de Judá, de ti me saldrá el que será Señor en Israel; y sus salidas son desde el principio, desde los días del siglo."
+    },
+    {
+     "cite": "Mateo 2:1",
+     "text": "Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,"
+    },
+    {
+     "cite": "Mateo 2:6",
+     "text": "Y tú, Bethlehem, de tierra de Judá, No eres muy pequeña entre los príncipes de Judá; Porque de ti saldrá un guiador, Que apacentará á mi pueblo Israel."
+    }
+   ]
+  },
+  "generations-of-perez-boaz-obed-and-david": {
+   "title": "«Estas son las generaciones de Phares»: Booz, Obed y David, y la genealogía de Jesucristo",
+   "mapLabel": "Generaciones de Phares a David",
+   "otNote": "Y estas son las generaciones de Phares: Phares engendró á Hesrón;",
+   "ntNote": "Y Salmón engendró de Rachâb á Booz, y Booz engendró de Ruth á Obed y Obed engendró á Jessé:",
+   "summary": "Después que Booz tomó a Ruth por mujer, «Jehová le dió que concibiese y pariese un hijo» (Rut 4:13). Las mujeres dijeron a Noemi: «Loado sea Jehová, que hizo que no te faltase hoy pariente», y las vecinas nombraron al niño: «á Noemi ha nacido un hijo». «y llamáronle Obed. Este es padre de Isaí, padre de David» (4:14, 17). El libro cierra con la línea misma: «Y estas son las generaciones de Phares: Phares engendró á Hesrón», hasta «Y Salmón engendró á Booz, y Booz engendró á Obed» y «Y Obed engendró á Isaí, é Isaí engendró á David» (4:18–22). Mateo comienza «LIBRO de la generación de Jesucristo, hijo de David, hijo de Abraham», y escribe «Y Judas engendró de Thamar á Phares y á Zara», y luego «Y Salmón engendró de Rachâb á Booz, y Booz engendró de Ruth á Obed y Obed engendró á Jessé» y «Y Jessé engendró al rey David» (Mt 1:1, 3, 5–6). Lucas traza a Jesús por «que fué de Obed, que fué de Booz» y «que fué de Phares» (Lc 3:32–33). Esta genealogía no es un tipo; lleva a Cristo, el hijo de David, nacido de esta línea.",
+   "leadsToChrist": "La genealogía desde Phares por Booz, Obed y David no es un tipo; lleva a Cristo, «hijo de David, hijo de Abraham» (Mt 1:1), a quien Lucas traza por «que fué de Obed, que fué de Booz» (Lc 3:32).",
+   "confidenceNote": "Explícito en el Nuevo Testamento: Mateo y Lucas llevan esta línea a la genealogía de Jesucristo (Mt 1:3–6; Lc 3:31–33). La genealogía no es en sí un tipo, por lo que la tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Solapamiento: la conexión sobre Moab y Ammón (Rut 1:4; 4:13–17; Mt 1:5–7) lleva a Ruth la moabita en la línea del Mesías. Esta tarjeta lleva la genealogía final de Rut 4:18–22.",
+    "Solapamiento: la conexión sobre Judá y Tamar lleva a Phares en Mateo 1:3. Aquí Phares se nombra sólo como cabeza de la genealogía de Rut 4:18–22.",
+    "La bendición «sea tu casa como la casa de Phares, al que parió Thamar á Judá» (4:12) se nota con esta genealogía, no se traza aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "Rut 4:13",
+     "text": "Booz pues tomó á Ruth, y ella fué su mujer; y luego que entró á ella, Jehová le dió que concibiese y pariese un hijo."
+    },
+    {
+     "cite": "Rut 4:17",
+     "text": "Y las vecinas diciendo, á Noemi ha nacido un hijo, le pusieron nombre; y llamáronle Obed. Este es padre de Isaí, padre de David."
+    },
+    {
+     "cite": "Rut 4:18",
+     "text": "Y estas son las generaciones de Phares: Phares engendró á Hesrón;"
+    },
+    {
+     "cite": "Rut 4:21",
+     "text": "Y Salmón engendró á Booz, y Booz engendró á Obed;"
+    },
+    {
+     "cite": "Rut 4:22",
+     "text": "Y Obed engendró á Isaí, é Isaí engendró á David."
+    },
+    {
+     "cite": "Mateo 1:1",
+     "text": "LIBRO de la generación de Jesucristo, hijo de David, hijo de Abraham."
+    },
+    {
+     "cite": "Mateo 1:5",
+     "text": "Y Salmón engendró de Rachâb á Booz, y Booz engendró de Ruth á Obed y Obed engendró á Jessé:"
+    },
+    {
+     "cite": "Lucas 3:32",
+     "text": "Que fué de David, que fué de Jessé, que fué de Obed, que fué de Booz, que fué de Salmón, que fué de Naassón,"
+    }
+   ]
+  },
+  "boaz-kinsman-redeemer-who-redeemed-ruth": {
+   "title": "Booz, «de nuestros redentores», que dijo «yo te redimiré», y Cristo, enviado «para que redimiese á los que estaban debajo de la ley»",
+   "mapLabel": "Booz, el redentor cercano",
+   "otNote": "Y dijo Noemi á su nuera: Sea él bendito de Jehová, pues que no ha rehusado á los vivos la benevolencia que tuvo para con los finados. Díjole después Noemi: Nuestro pariente es aquel varón, y de nuestros redentores es.",
+   "ntNote": "Para que redimiese á los que estaban debajo de la ley, á fin de que recibiésemos la adopción de hijos.",
+   "summary": "Noemi dijo a Ruth que aquel varón era «nuestro pariente» y «de nuestros redentores es» (Rut 2:20). La ley había dispuesto: «vendrá el rescatador, su cercano, y rescatará lo que su hermano hubiere vendido» (Lv 25:25). En la era Ruth dijo: «Yo soy Ruth tu sierva: extiende el borde de tu capa sobre tu sierva, por cuanto eres pariente cercano» (3:9). Booz respondió: «aunque es cierto que yo soy pariente cercano, con todo eso hay pariente más cercano que yo», y prometió: «si él no te quisiere redimir, yo te redimiré, vive Jehová» (3:12–13). En la puerta compró la tierra y tomó «por mi mujer á Ruth Moabita, mujer de Mahalón», «para suscitar el nombre del difunto sobre su heredad» (4:9–10). Una lectura reformada de larga tradición ve en Booz, el pariente cercano que redime, una figura de Cristo, que tomó nuestra naturaleza para redimirnos: «Dios envió su Hijo, hecho de mujer, hecho súbdito á la ley», «para que redimiese á los que estaban debajo de la ley, á fin de que recibiésemos la adopción de hijos» (Gá 4:4–5). Él participó de carne y sangre «para destruir por la muerte al que tenía el imperio de la muerte» (He 2:14), y fuimos rescatados «con la sangre preciosa de Cristo» (1 P 1:19). Booz redimió un campo y una viuda por compra y matrimonio; Cristo redimió a su pueblo con su propia sangre.",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento llama a Booz tipo de Cristo. La lectura descansa en el lenguaje de redención del mismo libro de Rut, unido a la ley del redentor cercano, y en la palabra del Nuevo Testamento de que el Hijo fue enviado «para que redimiese á los que estaban debajo de la ley» (Gá 4:5). Se declaran las diferencias: Booz redimió por compra y matrimonio; Cristo, con su sangre.",
+   "notes": [
+    "Solapamiento: la conexión sobre el redentor cercano en Levítico 25:25–28, 47–55 lleva la ley de la redención y a Cristo nuestro Redentor. Esta tarjeta lleva la redención que Booz mismo hizo de Ruth y de la tierra.",
+    "Solapamiento: la conexión sobre el deber del cuñado cita Rut 4:5, 7, 10 y a Jesús sobre la resurrección. Esta tarjeta no vuelve a trazar ese deber."
+   ],
+   "quotes": [
+    {
+     "cite": "Rut 2:20",
+     "text": "Y dijo Noemi á su nuera: Sea él bendito de Jehová, pues que no ha rehusado á los vivos la benevolencia que tuvo para con los finados. Díjole después Noemi: Nuestro pariente es aquel varón, y de nuestros redentores es."
+    },
+    {
+     "cite": "Levítico 25:25",
+     "text": "Cuando tu hermano empobreciere, y vendiere algo de su posesión, vendrá el rescatador, su cercano, y rescatará lo que su hermano hubiere vendido."
+    },
+    {
+     "cite": "Rut 3:9",
+     "text": "Entonces él dijo: ¿Quién eres? Y ella respondió: Yo soy Ruth tu sierva: extiende el borde de tu capa sobre tu sierva, por cuanto eres pariente cercano."
+    },
+    {
+     "cite": "Rut 3:13",
+     "text": "Reposa esta noche, y cuando sea de día, si él te redimiere, bien, redímate; mas si él no te quisiere redimir, yo te redimiré, vive Jehová. Descansa pues hasta la mañana."
+    },
+    {
+     "cite": "Rut 4:10",
+     "text": "Y que también tomo por mi mujer á Ruth Moabita, mujer de Mahalón, para suscitar el nombre del difunto sobre su heredad, para que el nombre del muerto no se borre de entre sus hermanos y de la puerta de su lugar. Vosotros sois hoy testigos."
+    },
+    {
+     "cite": "Gálatas 4:4",
+     "text": "Mas venido el cumplimiento del tiempo, Dios envió su Hijo, hecho de mujer, hecho súbdito á la ley,"
+    },
+    {
+     "cite": "Gálatas 4:5",
+     "text": "Para que redimiese á los que estaban debajo de la ley, á fin de que recibiésemos la adopción de hijos."
+    },
+    {
+     "cite": "1 Pedro 1:19",
+     "text": "Sino con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación:"
+    }
+   ]
+  },
+  "under-whose-wings-you-have-come-to-take-refuge": {
+   "title": "«Que has venido para cubrirte debajo de sus alas»: Ruth amparada por Jehová, y Jesús que quiso juntar a su pueblo debajo de sus alas",
+   "mapLabel": "Bajo las alas de Jehová",
+   "otNote": "Jehová galardone tu obra, y tu remuneración sea llena por Jehová Dios de Israel, que has venido para cubrirte debajo de sus alas.",
+   "ntNote": "Jerusalem, Jerusalem, que matas á los profetas, y apedreas á los que son enviados á ti! ­cuántas veces quise juntar tus hijos, como la gallina junta sus pollos debajo de las alas, y no quisiste!",
+   "summary": "Booz bendijo a Ruth la moabita: «Jehová galardone tu obra, y tu remuneración sea llena por Jehová Dios de Israel, que has venido para cubrirte debajo de sus alas» (Rut 2:12). Los Salmos usan la misma imagen de amparo: «los hijos de los hombres se amparan bajo la sombra de tus alas» (Sal 36:7), y «debajo de sus alas estarás seguro» (Sal 91:4). Después, en la era, Ruth pidió a Booz: «extiende el borde de tu capa sobre tu sierva, por cuanto eres pariente cercano» (3:9). Jesús se lamentó sobre Jerusalem: «cuántas veces quise juntar tus hijos, como la gallina junta sus pollos debajo de las alas, y no quisiste!» (Mt 23:37). Ningún autor del Nuevo Testamento cita Rut 2:12. El amparo que Ruth buscó debajo de las alas de Jehová se conecta con Cristo, que quiso juntar a su pueblo debajo de sus alas.",
+   "leadsToChrist": "El amparo de Ruth debajo de las alas de Jehová es una bendición dicha sobre una viuda extranjera, no un tipo nombrado por el Nuevo Testamento. Lleva a Cristo, que dijo: «cuántas veces quise juntar tus hijos, como la gallina junta sus pollos debajo de las alas» (Mt 23:37).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita Rut 2:12. El gancho es la imagen compartida del amparo debajo de las alas, desde la bendición de Booz por los Salmos hasta el lamento de Jesús sobre Jerusalem (Mt 23:37). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "La petición de Ruth en 3:9 usa la misma palabra hebrea para ala que Booz usó en 2:12, y es una petición de la protección del redentor en el matrimonio.",
+    "Nota de traducción: Rut 3:9 habla del borde de la capa, mientras que 2:12 conserva las alas."
+   ],
+   "quotes": [
+    {
+     "cite": "Rut 2:12",
+     "text": "Jehová galardone tu obra, y tu remuneración sea llena por Jehová Dios de Israel, que has venido para cubrirte debajo de sus alas."
+    },
+    {
+     "cite": "Salmos 36:7",
+     "text": "Cuán ilustre, oh Dios, es tu misericordia! Por eso los hijos de los hombres se amparan bajo la sombra de tus alas."
+    },
+    {
+     "cite": "Salmos 91:4",
+     "text": "Con sus plumas te cubrirá, Y debajo de sus alas estarás seguro: Escudo y adarga es su verdad."
+    },
+    {
+     "cite": "Rut 3:9",
+     "text": "Entonces él dijo: ¿Quién eres? Y ella respondió: Yo soy Ruth tu sierva: extiende el borde de tu capa sobre tu sierva, por cuanto eres pariente cercano."
+    },
+    {
+     "cite": "Mateo 23:37",
+     "text": "Jerusalem, Jerusalem, que matas á los profetas, y apedreas á los que son enviados á ti! ­cuántas veces quise juntar tus hijos, como la gallina junta sus pollos debajo de las alas, y no quisiste!"
+    }
+   ]
+  },
+  "ruth-your-people-shall-be-my-people-and-your-god-my-god": {
+   "title": "«Tu pueblo será mi pueblo, y tu Dios mi Dios»: Ruth la moabita se queda con Noemi, y los que estaban lejos son hechos cercanos",
+   "mapLabel": "Tu Dios mi Dios",
+   "otNote": "Y Ruth respondió: No me ruegues que te deje, y que me aparte de ti: porque donde quiera que tú fueres, iré yo; y donde quiera que vivieres, viviré. Tu pueblo será mi pueblo, y tu Dios mi Dios.",
+   "ntNote": "Mas ahora en Cristo Jesús, vosotros que en otro tiempo estabais lejos, habéis sido hechos cercanos por la sangre de Cristo.",
+   "summary": "Orpha besó a su suegra, «mas Ruth se quedó con ella» (Rut 1:14). Noemi dijo: «He aquí tu cuñada se ha vuelto á su pueblo y á sus dioses; vuélvete tú tras ella» (1:15). «Y Ruth respondió: No me ruegues que te deje, y que me aparte de ti: porque donde quiera que tú fueres, iré yo; y donde quiera que vivieres, viviré. Tu pueblo será mi pueblo, y tu Dios mi Dios. Donde tú murieres, moriré yo, y allí seré sepultada» (1:16–17). Una viuda moabita se unió a Noemi, al pueblo de Noemi y al Dios de Israel. Pablo escribió de los gentiles que «estabais sin Cristo, alejados de la república de Israel, y extranjeros á los pactos de la promesa, sin esperanza y sin Dios en el mundo», y luego: «Mas ahora en Cristo Jesús, vosotros que en otro tiempo estabais lejos, habéis sido hechos cercanos por la sangre de Cristo» (Ef 2:12–13). «Así que ya no sois extranjeros ni advenedizos, sino juntamente ciudadanos con los santos, y domésticos de Dios» (Ef 2:19). La confesión de Ruth no es un tipo; lleva a Cristo, por cuya sangre son hechos cercanos los que estaban lejos.",
+   "leadsToChrist": "Las palabras de Ruth, «Tu pueblo será mi pueblo, y tu Dios mi Dios», son una confesión, no un tipo. Llevan a Cristo: «vosotros que en otro tiempo estabais lejos, habéis sido hechos cercanos por la sangre de Cristo» (Ef 2:13).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita Rut 1:16. El gancho es la confesión misma de Ruth, que se une al pueblo de Noemi y al Dios de Noemi, junto al acercamiento de los que en otro tiempo estaban lejos (Ef 2:12–13, 19). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Solapamiento: la conexión sobre Moab y Ammón lleva a Ruth la moabita en la línea del Mesías (Rut 1:4; 4:13–17; Mt 1:5–7). Esta tarjeta lleva su confesión en Rut 1:16–17."
+   ],
+   "quotes": [
+    {
+     "cite": "Rut 1:14",
+     "text": "Mas ellas alzando otra vez su voz, lloraron: y Orpha besó á su suegra, mas Ruth se quedó con ella."
+    },
+    {
+     "cite": "Rut 1:15",
+     "text": "Y Noemi dijo: He aquí tu cuñada se ha vuelto á su pueblo y á sus dioses; vuélvete tú tras ella."
+    },
+    {
+     "cite": "Rut 1:16",
+     "text": "Y Ruth respondió: No me ruegues que te deje, y que me aparte de ti: porque donde quiera que tú fueres, iré yo; y donde quiera que vivieres, viviré. Tu pueblo será mi pueblo, y tu Dios mi Dios."
+    },
+    {
+     "cite": "Rut 1:17",
+     "text": "Donde tú murieres, moriré yo, y allí seré sepultada: así me haga Jehová, y así me dé, que sólo la muerte hará separación entre mí y ti."
+    },
+    {
+     "cite": "Efesios 2:12",
+     "text": "Que en aquel tiempo estabais sin Cristo, alejados de la república de Israel, y extranjeros á los pactos de la promesa, sin esperanza y sin Dios en el mundo."
+    },
+    {
+     "cite": "Efesios 2:13",
+     "text": "Mas ahora en Cristo Jesús, vosotros que en otro tiempo estabais lejos, habéis sido hechos cercanos por la sangre de Cristo."
+    },
+    {
+     "cite": "Efesios 2:19",
+     "text": "Así que ya no sois extranjeros ni advenedizos, sino juntamente ciudadanos con los santos, y domésticos de Dios;"
+    }
+   ]
+  },
+  "naomi-went-away-full-and-returned-empty": {
+   "title": "«Yo me fuí llena, mas vacía me ha vuelto Jehová»: la amargura de Noemi, y Jehová, que no la dejó sin pariente",
+   "mapLabel": "Noemi, llena y vacía",
+   "otNote": "Yo me fuí llena, mas vacía me ha vuelto Jehová. ¿Por qué me llamaréis Noemi, ya que Jehová ha dado testimonio contra mí, y el Todopoderoso me ha afligido?",
+   "ntNote": "A los hambrientos hinchió de bienes; Y á los ricos envió vacíos.",
+   "summary": "Cuando Noemi volvió a Beth-lehem, dijo: «No me llaméis Noemi, sino llamadme Mara: porque en grande amargura me ha puesto el Todopoderoso. Yo me fuí llena, mas vacía me ha vuelto Jehová. ¿Por qué me llamaréis Noemi, ya que Jehová ha dado testimonio contra mí, y el Todopoderoso me ha afligido?» (Rut 1:20–21). Había perdido a su marido y a sus dos hijos (1:3–5). Al final, las mujeres le dijeron: «Loado sea Jehová, que hizo que no te faltase hoy pariente, cuyo nombre será nombrado en Israel. El cual será restaurador de tu alma, y el que sustentará tu vejez; pues que tu nuera, la cual te ama y te vale más que siete hijos, le ha parido» (4:14–15). «á Noemi ha nacido un hijo» (4:17). María cantó: «A los hambrientos hinchió de bienes; Y á los ricos envió vacíos» (Lc 1:53), y Zacarías bendijo al Señor, «Que ha visitado y hecho redención á su pueblo, Y nos alzó un cuerno de salvación En la casa de David su siervo» (Lc 1:68–69). El vacío de Noemi y el hijo que le fue dado no son un tipo; llevan a Cristo, en quien Dios visitó y redimió a su pueblo.",
+   "leadsToChrist": "El regreso de Noemi, vacía y luego no dejada sin pariente, es su historia, no un tipo. Lleva a Cristo: el Señor «ha visitado y hecho redención á su pueblo», y alzó «un cuerno de salvación En la casa de David su siervo» (Lc 1:68–69).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita Rut 1:21. El gancho son las palabras mismas de Noemi, «Yo me fuí llena, mas vacía me ha vuelto Jehová», y la palabra posterior de que Jehová no la dejó sin pariente (4:14), junto al cántico de María y la bendición de Zacarías (Lc 1:53, 68–69). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "El niño llamado restaurador del alma es Obed, «padre de Isaí, padre de David» (4:17). La tarjeta de la genealogía lleva esa línea.",
+    "La amargura de Noemi se registra como ella la dijo, y no se suaviza hasta decir que le faltó fe."
+   ],
+   "quotes": [
+    {
+     "cite": "Rut 1:20",
+     "text": "Y ella les respondiá: No me llaméis Noemi, sino llamadme Mara: porque en grande amargura me ha puesto el Todopoderoso."
+    },
+    {
+     "cite": "Rut 1:21",
+     "text": "Yo me fuí llena, mas vacía me ha vuelto Jehová. ¿Por qué me llamaréis Noemi, ya que Jehová ha dado testimonio contra mí, y el Todopoderoso me ha afligido?"
+    },
+    {
+     "cite": "Rut 4:14",
+     "text": "Y las mujeres decían á Noemi: Loado sea Jehová, que hizo que no te faltase hoy pariente, cuyo nombre será nombrado en Israel."
+    },
+    {
+     "cite": "Rut 4:15",
+     "text": "El cual será restaurador de tu alma, y el que sustentará tu vejez; pues que tu nuera, la cual te ama y te vale más que siete hijos, le ha parido."
+    },
+    {
+     "cite": "Rut 4:17",
+     "text": "Y las vecinas diciendo, á Noemi ha nacido un hijo, le pusieron nombre; y llamáronle Obed. Este es padre de Isaí, padre de David."
+    },
+    {
+     "cite": "Lucas 1:53",
+     "text": "A los hambrientos hinchió de bienes; Y á los ricos envió vacíos."
+    },
+    {
+     "cite": "Lucas 1:68",
+     "text": "Bendito el Señor Dios de Israel, Que ha visitado y hecho redención á su pueblo,"
+    }
+   ]
   }
  },
  "_src": {
-  "about": "79933f2776",
+  "about": "035e63571b",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "071e4ea68d",
+  "structure": "aca70a05d3",
   "patterns": {
    "word-creation": "579f8f44b3",
    "light-darkness": "8a501f1e17",
@@ -7953,7 +9117,35 @@
    "choose-this-day-whom-you-will-serve": "4099d652f1",
    "you-are-not-able-to-serve-the-lord": "1ebf7b4fb3",
    "great-stone-of-witness-under-the-terebinth": "8891189f34",
-   "josephs-bones-buried-at-shechem": "65c07ddddf"
+   "josephs-bones-buried-at-shechem": "65c07ddddf",
+   "angel-of-the-lord-at-bochim": "27b1f31ec6",
+   "dying-judges-and-the-undying-savior": "22025479e0",
+   "othniel-spirit-anointed-deliverer": "57ccf8bcad",
+   "barak-named-among-the-witnesses-of-faith": "9472c0e772",
+   "jael-crushes-siseras-head": "246ed8c0f6",
+   "song-of-deborah-captives-and-rising-sun": "abcfe4682c",
+   "angel-of-the-lord-at-ophrah-the-lord-is-peace": "f1597855aa",
+   "three-hundred-lest-israel-boast": "cffc5b815a",
+   "day-of-midian-the-yoke-broken": "2f17e867fb",
+   "gideon-named-among-the-witnesses-of-faith": "cf17280f86",
+   "the-lord-will-rule-over-you": "bb3049edc9",
+   "gideons-ephod-became-a-snare": "ed811a2783",
+   "lord-impatient-over-the-misery-of-israel": "dcec2d521b",
+   "jephthah-driven-out-then-made-head": "b2e4da6b7f",
+   "jephthah-named-among-the-witnesses-of-faith": "6a32b1ea29",
+   "angel-of-the-lord-to-manoah-wonderful-name": "2a8a630c2f",
+   "samson-nazirite-from-the-womb-shall-begin-to-save": "5e0b79a639",
+   "samson-bound-and-handed-over-by-judah": "2deff165f8",
+   "samson-death-struck-down-more-than-in-life": "1fd23cdfe2",
+   "samson-named-among-the-witnesses-of-faith": "9556871f1b",
+   "no-king-in-israel-right-in-their-own-eyes": "71d4a46b00",
+   "micahs-shrine-self-made-worship-and-hired-priest": "f5c3506d49",
+   "bethlehem-in-judah-in-the-days-when-the-judges-ruled": "d22faf5589",
+   "generations-of-perez-boaz-obed-and-david": "45e972341b",
+   "boaz-kinsman-redeemer-who-redeemed-ruth": "f40804efee",
+   "under-whose-wings-you-have-come-to-take-refuge": "56c786c474",
+   "ruth-your-people-shall-be-my-people-and-your-god-my-god": "9050401379",
+   "naomi-went-away-full-and-returned-empty": "357cceca70"
   }
  }
 }

@@ -281,7 +281,13 @@
   "joshua-crossing": "Overgangen over Jordan: Josva, Rahab, Gilgal og Fyrsten over Herrens Hær (Jos 1–5)",
   "joshua-conquest": "Erobringen: Jeriko, Ai, Gibeon og Hvilen fra Krig (Jos 6–12)",
   "joshua-inheritance": "Arvens Uddeling: Kaleb, Silo og de opfyldte Forjættelser (Jos 13–21)",
-  "joshua-covenant-renewal": "Vidnealteret, Josvas Afsked og Pagtens Fornyelse i Sikem (Jos 22–24)"
+  "joshua-covenant-renewal": "Vidnealteret, Josvas Afsked og Pagtens Fornyelse i Sikem (Jos 22–24)",
+  "judges-prologue-deborah": "Bokim, de første dommere, Barak og Deboras sang (Dom 1–5)",
+  "judges-gideon": "Gideon, Engelen i Ofra, de 300 og Herrens herredømme (Dom 6–8)",
+  "judges-abimelech-jephthah": "Abimelek, Herren bevæget over Israels Nød, og Jefta (Dom 9–12)",
+  "judges-samson": "Samson, Engelen til Manoa og den begyndte Udfrielse (Dom 13–16)",
+  "judges-no-king": "Ingen Konge i Israel: Mika, Dan, Gibea og Benjamin (Dom 17–21)",
+  "ruth": "Ruth: løseren og slægten til David (Ruth 1–4)"
  },
  "threads": {
   "word-light": {
@@ -581,6 +587,30 @@
   "ov-joshua-covenant-renewal": {
    "label": "Vidnealteret, Josvas Afsked og Sikem",
    "detail": "Jos 22–24; Hebr 13:10; Ef 4:4–5; Joh 15:4–5; 2 Kor 1:20; Joh 6:68; 1 Pet 2:9–10; Rom 8:3–4; Hebr 8:6–12; 1 Pet 2:4–5; Hebr 11:22; ApG 7:16"
+  },
+  "ov-judges-prologue-deborah": {
+   "label": "Bokim, Otniel, Barak og Debora",
+   "detail": "Dom 1–5; Jud 5; 1 Kor 10:4; Hebr 7:23–25; ApG 13:20–23; Luk 4:18; Hebr 11:32–34; Hebr 12:1–2; Rom 16:20; Ef 4:8; Matt 13:43"
+  },
+  "ov-judges-gideon": {
+   "label": "Gideon, Ofra, de 300 og Herrens herredømme",
+   "detail": "Dom 6–8; Hebr 11:32–34; Hebr 12:1–2; Ef 2:14; Rom 5:1; Es 9:4, 6; 1 Kor 1:27–29; Luk 1:33; 1 Tim 2:5"
+  },
+  "ov-judges-abimelech-jephthah": {
+   "label": "Abimelek, Israels Nød og Jefta",
+   "detail": "Dom 9–12; Matt 9:36; Hebr 4:15; ApG 7:35; ApG 4:11; Hebr 11:32–34; Hebr 12:1–2"
+  },
+  "ov-judges-samson": {
+   "label": "Samson, Manoa og den begyndte Udfrielse",
+   "detail": "Dom 13–16; Es 9:6; Matt 1:21; Luk 1:15, 31; Mark 15:1; Hebr 2:14; Kol 2:15; Hebr 11:32–34; Hebr 12:1–2"
+  },
+  "ov-judges-no-king": {
+   "label": "Ingen Konge i Israel",
+   "detail": "Dom 17–21; Luk 1:33; Joh 1:49; Jer 23:5; 1 Tim 2:5; Hebr 5:4; Hebr 7:24; Matt 2:1, 6"
+  },
+  "ov-ruth": {
+   "label": "Ruth",
+   "detail": "Ruth 1–4; Matt 1:5–6; Luk 3:32; Gal 4:4–5; Ef 2:13; Matt 23:37"
   }
  },
  "edgeLabels": {
@@ -594,7 +624,9 @@
   "leviticus": "3. mosebog",
   "numbers": "4. mosebog",
   "deuteronomy": "5. mosebog",
-  "joshua": "josva"
+  "joshua": "josva",
+  "judges": "dommerbogen",
+  "ruth": "ruts bog"
  },
  "words": {
   "Adam": "Adam",
@@ -7584,13 +7616,1147 @@
     "»og de bleve flyttede til Sikem og lagte i den Grav, som Abraham havde købt for en Sum Penge af Hemors Sønner i Sikem.«",
     "»Men nu er Kristus oprejst fra de døde, som Førstegrøde af de hensovede.«"
    ]
+  },
+  "angel-of-the-lord-at-bochim": {
+   "title": "Herrens Engel i Bokim: »Jeg vil i Evighed ikke bryde min Pagt med eder«, og Kristus som frelste Israel fra Ægypten",
+   "mapLabel": "Herrens Engel i Bokim",
+   "otNote": "Herrens Engel drog fra Gilgal op til Betel. Og han sagde: \"Jeg førte eder op fra Ægypten og bragte eder ind i det Land, jeg tilsvor eders Fædre. Og jeg sagde: Jeg vil i Evighed ikke bryde min Pagt med eder!",
+   "ntNote": "Men skønt I een Gang for alle vide det alt sammen, vil jeg minde eder om, at da Herren havde frelst Folket ud af Ægyptens Land, ødelagde han næste Gang dem, som ikke troede,",
+   "summary": "Efter Israels ufuldstændige erobring i Dommerbogen 1 drog »Herrens Engel fra Gilgal op« til Bokim (Betel i DN1933) — fra selve lejren, hvor føreren for Herrens hær havde mødt Josva (Jos 5:13–15). I første person som Israels pagts-Gud erklærer han: »Jeg førte eder op fra Ægypten og bragte eder ind i det Land, jeg tilsvor eders Fædre. Og jeg sagde: Jeg vil i Evighed ikke bryde min Pagt med eder! … Men I adlød ikke min Røst!« Folket græd og ofrede dér til Herren. I reformert læsning er denne Engel, som taler som Herren og modtager Israels sorg og tilbedelse, Guds før-inkarnerede Søn. Det Nye Testamente peger på Kristus som den, der var med Israel i udfrielsen og ørkenen: Judas minder de troende om, »at da Herren havde frelst Folket ud af Ægyptens Land, ødelagde han næste Gang dem, som ikke troede« (Jud 5), og Paulus skriver om klippen i ørkenen: »men Klippen var Kristus« (1 Kor 10:4). Selv når Israel er utro, forbliver han trofast mod sin pagt (2 Tim 2:13).",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer Dommerbogen 2:1–5 direkte, men Engelen taler i første person som Herren, der førte Israel ud af Ægypten og tilsvor fædrene pagten, i samklang med Judas 5 og 1 Korintherbrev 10:4. Bekendelsen fra 1689 (7.2–3) lærer, at nådepagten åbenbares gennem Det Gamle Testamente og hviler på den evige pagt mellem Faderen og Sønnen.",
+   "notes": [
+    "Fra Gilgal til Bokim: i Josva 5:13–15 viste føreren for Herrens hær sig ved Jeriko og Gilgal. Her forlader Engelen Gilgal for at irettesætte Israels kompromis, som ekko af 2 Mosebog 23:20–23.",
+    "Tekstnote: i Dommerbogen 2:1 følger DN1933 den græske Septuaginta-læsemåde »Betel« (hvor den hebraiske tekst og ESV har »Bokim«), og i Judas 5 har DN1933 »Herren« (hvor ESV følger den tidlige håndskriftslæsemåde »Jesus«).",
+    "Pagtstråden: medtaget fordi Engelen udtrykkeligt siger: »Jeg vil i Evighed ikke bryde min Pagt med eder! Men I må ikke slutte Pagt med dette Lands Indbyggere« (Dom 2:1–2)."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 2:1",
+     "text": "Herrens Engel drog fra Gilgal op til Betel. Og han sagde: \"Jeg førte eder op fra Ægypten og bragte eder ind i det Land, jeg tilsvor eders Fædre. Og jeg sagde: Jeg vil i Evighed ikke bryde min Pagt med eder!"
+    },
+    {
+     "cite": "Dommerbogen 2:2",
+     "text": "Men I må ikke slutte Pagt med dette Lands Indbyggere; deres Altre skal I bryde ned! Men I adlød ikke min Røst! Hvad har I dog gjort!"
+    },
+    {
+     "cite": "Dommerbogen 2:5",
+     "text": "Derfor kaldte man Stedet Bokim. Og de ofrede til Herren der."
+    },
+    {
+     "cite": "Judas’ Brev 5",
+     "text": "Men skønt I een Gang for alle vide det alt sammen, vil jeg minde eder om, at da Herren havde frelst Folket ud af Ægyptens Land, ødelagde han næste Gang dem, som ikke troede,"
+    },
+    {
+     "cite": "1 Korintherbrev 10:4",
+     "text": "og drak alle den samme åndelige Drik; thi de drak af en åndelig Klippe, som fulgte med; men Klippen var Kristus."
+    },
+    {
+     "cite": "2 Timotheusbrev 2:13",
+     "text": "dersom vi ere utro, forbliver han dog tro; thi fornægte sig selv kan han ikke."
+    }
+   ]
+  },
+  "dying-judges-and-the-undying-savior": {
+   "title": "Kredsløbet af dødelige dommere som frelste Israel, og Frelseren som lever evigt for at frelse fuldkomment",
+   "mapLabel": "Dødelige dommere og evig Frelser",
+   "otNote": "Men hver Gang Herren lod Dommere fremstå iblandt dem, var Herren med Dommeren og frelste dem fra deres Fjenders Hånd, så længe Dommeren levede; thi Herren ynkedes, når de jamrede sig over dem, som trængte og undertrykte dem.",
+   "ntNote": "hvorfor han også kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gå i Forbøn for dem.",
+   "summary": "Dommerbogen 2:16–19 fastlægger mønsteret for hele bogen: når Israel faldt i afgudsdyrkelse og undertrykkelse, »lod Herren Dommere fremstå, som frelste dem af deres Fjenders Hånd«, og han »frelste dem af deres Fjenders Hånd, så længe Dommeren levede«. Men hver udfrielse endte ens: »når så Dommeren døde, faldt de tilbage og bar sig endnu værre ad end deres Fædre«. Otniel gav landet ro i fyrre år og døde (3:11); Ehud og Sjamgar udfriede ligeledes Israel for en tid (3:15, 30–31). I sin prædiken i Antiokia i Pisidien fører Paulus Guds frelsesværk direkte fra tiden, hvor »han gav dem Dommere indtil Profeten Samuel« (ApG 13:20), til Davids lovede Søn: »Af hans Sæd fremførte Gud efter sin Forjættelse Jesus som Frelser for Israel« (ApG 13:23). Hebræerbrevet skærper kontrasten: dødelige mellemmænd »ved Døden hindres i at forblive«, mens Kristus »forbliver til evig Tid« og derfor »fuldkomment kan frelse dem, som komme til Gud ved ham, efterdi han altid lever til at gå i Forbøn for dem« (Hebr 7:23–25).",
+   "confidenceNote": "Stærk reformert læsning: Apostlenes Gerninger 13:20–23 fører frelseshistorien fra dommerne til »Jesus som Frelser«, og Hebræerbrevet 7:23–25 opstiller kontrasten mellem dødelige mellemmænd, som døden standser, og den evige Mellemmand, der frelser fuldkomment. Da ingen nytestamentlig tekst citerer Dommerbogen 2:16–19 direkte som et formelt forbillede, holdes den på Stærk. Bekendelsen fra 1689 (8.9–10) bekender Kristus alene som vor Mellemmand og Konge, der udfrier og bevarer os fra vore åndelige fjender.",
+   "notes": [
+    "Hebraisk sprogbrug: Dommerbogen 3:9 og 3:15 kalder dommeren en »befrier/frelser« (moshia), svarende til Herrens barmhjertighed i 2:18 (»frelste dem«).",
+    "Ehud (Dom 3:12–30) og Sjamgar (3:31) indgår i dette kredsløb af midlertidige befriere; Ehuds skjulte tveæggede sværd (3:16) og Sjamgars oksedriverstav (3:31) presses ikke som særskilte allegorier.",
+    "Sabbatshvile-tråden: medtaget fordi hver dommers udfrielse giver landet midlertidig »ro« (3:11, 30; 5:31), som brydes ved dommerens død og peger frem mod den blivende hvile i Kristus."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 2:16",
+     "text": "lod han Dommere fremstå, og de frelste dem fra deres Hånd, som udplyndrede dem."
+    },
+    {
+     "cite": "Dommerbogen 2:18",
+     "text": "Men hver Gang Herren lod Dommere fremstå iblandt dem, var Herren med Dommeren og frelste dem fra deres Fjenders Hånd, så længe Dommeren levede; thi Herren ynkedes, når de jamrede sig over dem, som trængte og undertrykte dem."
+    },
+    {
+     "cite": "Dommerbogen 2:19",
+     "text": "Men så snart Dommeren var død, handlede de atter ilde, ja endnu værre end deres Fædre, idet de holdt sig til andre Guder og dyrkede og tilbad dem. De holdt ikke op med deres onde Gerninger og genstridige Færd."
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:20",
+     "text": "og derefter i omtrent fire Hundrede og halvtredsindstyve År gav han dem Dommere indtil Profeten Samuel."
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:23",
+     "text": "Af dennes Sæd bragte Gud efter Forjættelsen Israel en Frelser, Jesus,"
+    },
+    {
+     "cite": "Hebræerbrevet 7:23",
+     "text": "Og hine ere blevne Præster, flere efter hinanden, fordi de ved Døden hindredes i at vedblive;"
+    },
+    {
+     "cite": "Hebræerbrevet 7:25",
+     "text": "hvorfor han også kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gå i Forbøn for dem."
+    }
+   ]
+  },
+  "othniel-spirit-anointed-deliverer": {
+   "title": "Otniel, den åndssalvede befrier der gav landet ro, og Kristus salvet med Helligånden",
+   "mapLabel": "Otniel og Herrens Ånd",
+   "otNote": "Herrens Ånd kom over ham, og han blev Dommer i Israel; han drog ud til Kamp, og Herren gav Kong Kusjan Risjatajim af Aram i hans Hånd, så han fik Overtaget over ham.",
+   "ntNote": "\"Herrens Ånd er over mig, fordi han salvede mig til at forkynde Evangelium for fattige; han har sendt mig for at forkynde fangne, at de skulle lades løs, og blinde, at de skulle få deres Syn, for at sætte plagede i Frihed,",
+   "summary": "Otniel, Kalebs yngre broder af Juda stamme, er den første og forbilledlige dommer i Israels kredsløb. Da folket råbte til Herren under Kusjan-Risjatajim, lod Herren en befrier fremstå for dem, og »Herrens Ånd kom over ham, og han blev Dommer i Israel« (Dom 3:9–10). Udrustet af Ånden drog han i krig, sejrede, og »derpå havde Landet Ro i fyrretyve År. Så døde Otniel, Kenaz’s Søn« (3:11). Ordlyden — »Herrens Ånd kom over ham« — knytter sig til den messianske salvelse, som opfyldtes i Jesus, da han læste Esajas 61 i Nazaret: »Herrens Ånd er over mig, fordi han har salvet mig til at forkynde Evangelium for fattige« (Luk 4:18). Peter forkyndte på samme måde, »hvorledes Gud salvede ham med den Helligånd og Kraft« (ApG 10:38), og Hebræerbrevet lover, at »der står en Sabbatshvile tilbage for Guds Folk« (Hebr 4:9), som hverken Josva eller Otniel kunne gøre blivende.",
+   "leadsToChrist": "Otniels åndsudrustede udfrielse knytter sig til Kristus, om hvem Lukas skriver: »Herrens Ånd er over mig, fordi han har salvet mig« (Luk 4:18), og Peter vidner, at Gud »salvede ham med den Helligånd og Kraft« (ApG 10:38) for at give en hvile, som døden ikke afbryder (Hebr 4:9).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter nævner Otniel eller citerer Dommerbogen 3:9–11. Forbindelsen hviler på den konkrete sætning »Herrens Ånd kom over ham« (Dom 3:10) sammenholdt med den åndssalvede Befrier i Lukas 4:18 og Apostlenes Gerninger 10:38, samt på den fyrre år lange ro, der ender med hans død. Kortet har en enkel bro.",
+   "notes": [
+    "Første dommer af Juda: Otniel står uden omtalt moralsk brist som den grundlæggende dommer, før senere dommere viser større svagheder; hans død i 3:11 åbner straks kredsløbet igen.",
+    "Sammenhæng med tidligere kort: mens 4 Mosebog 11 handler om Ånden over de halvfjerds ældste, bærer dette kort Ånden, der kommer over en dommer-befrier for at frelse og give ro."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 3:9",
+     "text": "Da råbte Israelitterne til Herren, og Herren lod en Befrier fremstå iblandt Israelitterne, og han frelste dem, nemlig Kenizziten Otniel, Kalebs yngre Broder."
+    },
+    {
+     "cite": "Dommerbogen 3:10",
+     "text": "Herrens Ånd kom over ham, og han blev Dommer i Israel; han drog ud til Kamp, og Herren gav Kong Kusjan Risjatajim af Aram i hans Hånd, så han fik Overtaget over ham."
+    },
+    {
+     "cite": "Dommerbogen 3:11",
+     "text": "Og Landet havde Ro i fyrretyve År, og Kenizziten Otniel døde."
+    },
+    {
+     "cite": "Lukasevangeliet 4:18",
+     "text": "\"Herrens Ånd er over mig, fordi han salvede mig til at forkynde Evangelium for fattige; han har sendt mig for at forkynde fangne, at de skulle lades løs, og blinde, at de skulle få deres Syn, for at sætte plagede i Frihed,"
+    },
+    {
+     "cite": "Apostlenes Gerninger 10:38",
+     "text": "det om Jesus fra Nazareth, hvorledes Gud salvede ham med den Helligånd og Kraft, han, som drog omkring og gjorde vel og helbredte alle, som vare overvældede af Djævelen; thi Gud var med ham;"
+    },
+    {
+     "cite": "Hebræerbrevet 4:9",
+     "text": "Altså er der en Sabbatshvile tilbage for Guds Folk."
+    }
+   ]
+  },
+  "barak-named-among-the-witnesses-of-faith": {
+   "title": "Barak nævnt i Hebræerbrevet 11: troen som »dreve fremmedes Hære på Flugt«, med blikket rettet mod Jesus",
+   "mapLabel": "Barak nævnt i Hebræerbrevet 11",
+   "otNote": "Da sagde Debora til Barak: \"Bryd nu op! Thi det er i Dag. Herren vil give Sisera i din Hånd. Er Herren ikke draget foran dig?\" Barak steg da ned fra Tabors Bjerg, fulgt af de 10000 Mand.",
+   "ntNote": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,",
+   "summary": "Da Kana’ans konge Jabin undertrykte Israel i tyve år med ni hundrede jernvogne, tilkaldte profetinden Debora Barak med Herrens befaling om at samle ti tusind mand ved Tabor Bjerg. Selvom Barak tøvede og forlangte, at Debora drog med ham — og dermed mistede sin egen ære (Dom 4:8–9) — adlød han, da Debora sagde: »Op! Thi i Dag giver Herren Sisera i din Hånd! Sandelig, Herren drager ud foran dig!« (4:14), og »Herren bragte Sisera og alle hans Vogne og hele hans Hær i Forvirring for Sværdet foran Barak« (4:15). Hebræerbrevet 11:32 nævner Barak udtrykkeligt blandt dem, »som ved Tro besejrede Riger, øvede Retfærdighed, opnåede Forjættelser… finge Kraft af Svaghed, bleve stærke i Krig, dreve fremmedes Hære på Flugt« (Hebr 11:32–34). Barak er ikke et forbillede på Kristus, men et navngivet trosvidne, hvis ufuldkomne tillid hvilede på Herrens ord og knytter sig til skyen af vidner, der retter de troende mod »Jesus, Troens Begynder og Fuldender« (Hebr 12:1–2).",
+   "leadsToChrist": "Barak er et trosforbillede, ikke en type på Kristus; Hebræerbrevet stiller ham i den store »Sky af Vidner«, for at vi skal løbe løbet, »idet vi se hen til Troens Begynder og Fuldender, Jesus« (Hebr 12:1–2).",
+   "confidenceNote": "Udtrykkelig i Det Nye Testamente: Hebræerbrevet 11:32 nævner Barak direkte blandt vidnerne, der handlede i tro og »dreve fremmedes Hære på Flugt« (11:34). Fordi Barak er et trosforbillede snarere end en type på Kristus, bruger kortet »knytter sig til« og bærer en enkel bro til Jesus i Hebræerbrevet 12:1–2.",
+   "notes": [
+    "Tøvende men anerkendt tro: Baraks tøven i Dommerbogen 4:8–9 ophævede ikke hans tro, da han drog ned fra Tabor mod jernvogne på Herrens løfte. Hebræerbrevet 11:34 bemærker, at sådanne vidner »finge Kraft af Svaghed«.",
+    "Kontinuitet i Hebræerbrevet 11: dette kort fører linjen i Hebræerbrevet 11 videre fra Josefs ben (Hebr 11:22) til dommerne, der nævnes i Hebræerbrevet 11:32 (Gideon, Barak, Samson og Jefta)."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 4:6",
+     "text": "Hun sendte nu Bud efter Barak, Abinoams Søn fra Kedesj i Naftali, og sagde til ham: \"Har ikke Herren, Israels Gud, budt: Bryd op, drag hen på Tabors Bjerg og tag 10000 Mand af Naftali og Zebulon med dig,;"
+    },
+    {
+     "cite": "Dommerbogen 4:14",
+     "text": "Da sagde Debora til Barak: \"Bryd nu op! Thi det er i Dag. Herren vil give Sisera i din Hånd. Er Herren ikke draget foran dig?\" Barak steg da ned fra Tabors Bjerg, fulgt af de 10000 Mand."
+    },
+    {
+     "cite": "Dommerbogen 4:15",
+     "text": "Og foran Barak bragte Herren Uorden iblandt alle Siseras Stridsvogne og i hele hans Hær. Sisera sprang af sin Vogn og flygtede til Fods;"
+    },
+    {
+     "cite": "Hebræerbrevet 11:32",
+     "text": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,"
+    },
+    {
+     "cite": "Hebræerbrevet 11:34",
+     "text": "slukkede Ilds Kraft, undslap Sværds Od, bleve stærke efter Svaghed, bleve vældige i Krig, bragte fremmedes Hære til at vige."
+    },
+    {
+     "cite": "Hebræerbrevet 12:2",
+     "text": "idet vi se hen til Troens Begynder og Fuldender, Jesus, som for den foran ham liggende Glædes Skyld udholdt et Kors, idet han ringeagtede Skændselen, og som har taget Sæde på højre Side af Guds Trone."
+    }
+   ]
+  },
+  "jael-crushes-siseras-head": {
+   "title": "Jael kløver Siseras hoved: »i en Kvindes Hånd vil Herren give Sisera«, ekko af slangens knuste hoved",
+   "mapLabel": "Jael kløver Siseras hoved",
+   "otNote": "Med Hånden griber hun Pælen, med sin højre Arbejdshammeren, fælder Sisera, kløver hans Hoved, knuser, gennemborer hans Tinding.",
+   "ntNote": "Men Fredens Gud skal hastelig knuse Satan under eders Fødder. Vore Herres Jesu Kristi Nåde være med eder!",
+   "summary": "Debora forudsagde, at »i en Kvindes Hånd vil Herren give Sisera« (Dom 4:9). Da den kana’anæiske hærfører flygtede ind i keniten Jaels telt, tog hun en teltpæl og en hammer og »slog ham Pælen gennem Tindingen, så den trængte ned i Jorden« (4:21). Deboras sang priser hende med to slående udtryk: »Priset blandt Kvinder være Jael« (5:24) og »fælder Sisera, kløver hans Hoved, knuser, gennemborer hans Tinding« (5:26). Dette billede af det knuste hoved knytter sig til det første evangelieløfte om, at kvindens sæd skal knuse slangens hoved (1 Mos 3:15), og til Paulus’ løfte om, at »Fredens Gud skal i Hast knuse Satan under eders Fødder« (Rom 16:20), opfyldt fordi Kristus fik del i kød og blod, »for at han ved Døden kunde gøre den magtesløs, som havde Dødens Vælde, det er Djævelen« (Hebr 2:14). Deboras velsignelse over Jael (»Priset blandt Kvinder«) deler desuden den sjældne bibelske hilsen, som lyder igen, da Elisabet hilser Maria, Messias’ moder: »Velsignet være du iblandt Kvinder« (Luk 1:42).",
+   "leadsToChrist": "Jael selv er et menneskeligt redskab til udfrielse, ikke en type på Kristus, men fjendens knuste hoved knytter sig til Kristus, som ved døden gjorde »den magtesløs, som havde Dødens Vælde, det er Djævelen« (Hebr 2:14), så »Fredens Gud skal i Hast knuse Satan under eders Fødder« (Rom 16:20).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Jael eller Dommerbogen 4–5. Kortet bygger på to konkrete tekstlige holdepunkter — »kløver hans Hoved« (Dom 5:26, ekko af 1 Mos 3:15 og Rom 16:20) og »Priset blandt Kvinder« (Dom 5:24, ekko af Luk 1:42) — og bærer en enkel bro til Kristus.",
+   "notes": [
+    "Sammenhæng med tidligere kort: kortene om 1 Mosebog 3:15 og Romerbrevet 16:20 bærer selve sæd-løftet. Dette kort bærer Dommerbogen 4–5 som et ekko af den kamp gennem en uventet hedensk kvinde.",
+    "Bekendelsen fra 1689 (7.3) følger nådepagten fra »løftet om frelse ved kvindens sæd« skridt for skridt frem mod dens fulde åbenbaring i Det Nye Testamente."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 4:9",
+     "text": "Da sagde hun: \"Vel, jeg går med, men så får du ikke Æren af den Færd, du begiver dig ud på, thi Herren vil overgive Sisera i en Kvindes Hånd!\" Så brød Debora op og drog af Sted til Kedesj med Barak."
+    },
+    {
+     "cite": "Dommerbogen 4:21",
+     "text": "Men Jael, Hebers Hustru, greb en Teltpæl og tog en Hammer i Hånden, listede sig ind til ham og slog Pælen igennem hans Tinding, så den trængte ned i Jorden; thi han var faldet i dyb Søvn, træt som han var; således døde han."
+    },
+    {
+     "cite": "Dommerbogen 5:24",
+     "text": "Velsignet blandt Kvinder være Jael, Keniten Hebers Hustru, velsignet blandt Kvinder i Telte!"
+    },
+    {
+     "cite": "Dommerbogen 5:26",
+     "text": "Med Hånden griber hun Pælen, med sin højre Arbejdshammeren, fælder Sisera, kløver hans Hoved, knuser, gennemborer hans Tinding."
+    },
+    {
+     "cite": "Romerbrevet 16:20",
+     "text": "Men Fredens Gud skal hastelig knuse Satan under eders Fødder. Vore Herres Jesu Kristi Nåde være med eder!"
+    },
+    {
+     "cite": "Hebræerbrevet 2:14",
+     "text": "Efterdi da Børnene ere delagtige i Blod og Kød, blev også han i lige Måde delagtig deri, for at han ved Døden skulde gøre den magtesløs, som har Dødens Vælde, det er Djævelen,"
+    },
+    {
+     "cite": "Lukasevangeliet 1:42",
+     "text": "og råbte med høj Røst og sagde: \"Velsignet er du iblandt Kvinder! og velsignet er dit Livs Frugt!"
+    }
+   ]
+  },
+  "song-of-deborah-captives-and-rising-sun": {
+   "title": "Deboras sang: »bortfør dine Fanger« og »som når Sol går op i sin Vælde«, ekko af Kristi himmelfart og rige",
+   "mapLabel": "Deboras sang: fanger og sol",
+   "otNote": "Op, op, Debora, op, op, istem din Sang! Barak, stå op! Fang dig Fanger, du Abinoams Søn!",
+   "ntNote": "Derfor hedder det: \"Da han opfor til det høje, bortførte han Fanger og gav Menneskene Gaver.\"",
+   "summary": "Deboras sang lovpriser Herren som den guddommelige kriger, der drager ud fra Sinaj (»Herre, da du drog ud fra Se’ir… da skælvede Jorden«, Dom 5:4–5), kalder på Barak med ordene »bortfør dine Fanger« (5:12), og slutter med en bøn om Guds fjenders undergang og hans venners glans: »Således skal alle dine Fjender forgå, Herre, men de, der elsker dig, skal være, som når Sol går op i sin Vælde!« (5:31). Salme 68 genoptager både Deboras Sinaj-tog (Sl 68:8–9) og sejrsråbet og synger til Gud: »Du steg op til det høje, du bortførte Fanger« (Sl 68:19; eng. 68:18) — selve det vers, som Paulus anfører om Kristi himmelfart: »Han for op til det høje, han bortførte Fanger, han gav Menneskene Gaver« (Ef 4:8; jf. Kol 2:15). Og Deboras afsluttende bøn for dem, der elsker Herren, knytter sig til Jesu løfte ved tidsalderens ende: »Da skulle de retfærdige skinne som Solen i deres Faders Rige« (Matt 13:43).",
+   "leadsToChrist": "Deboras sejrssang knytter sig til Kristus gennem Salme 68:19 (eng. 68:18), som Paulus anvender direkte om den opstandne Herre: »Han for op til det høje, han bortførte Fanger, han gav Menneskene Gaver« (Ef 4:8), samt gennem Jesu løfte om, at »de retfærdige skinne som Solen i deres Faders Rige« (Matt 13:43).",
+   "confidenceNote": "Antydende eller spekulativ: Paulus citerer Salme 68:19 (68:18) i Efeserbrevet 4:8 og ikke Dommerbogen 5:12 direkte, og Matthæus 13:43 citerer ikke Dommerbogen 5:31. Fordi forbindelsen fra Dommerbogen 5 til Efeserbrevet 4:8 går gennem Salme 68’s litterære brug af Deboras sang, holdes dette kort på Antydende med en enkel bro.",
+   "notes": [
+    "Litterær bro gennem Salme 68: Salme 68:8–9 (eng. 68:7–8) gentager Dommerbogen 5:4–5 (Gud drager ud, jorden skælver, Sinaj bæver), og Salme 68:19 (eng. 68:18) genoptager Dommerbogen 5:12 (»bortfør dine Fanger«).",
+    "Versifikationsnote: dansk 1933 følger den hebraiske versnummerering i Salme 68, hvor engelsk/spansk 68:18 er Salme 68:19."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 5:4",
+     "text": "Herre, da du brød op fra Seir, skred frem fra Edoms Mark, da rystede Jorden, Himmelen drypped, Skyerne drypped af Vand;"
+    },
+    {
+     "cite": "Dommerbogen 5:12",
+     "text": "Op, op, Debora, op, op, istem din Sang! Barak, stå op! Fang dig Fanger, du Abinoams Søn!"
+    },
+    {
+     "cite": "Dommerbogen 5:31",
+     "text": "Således skal alle dine Fjender forgå, Herre, men de, der elsker dig, skal være, som når Sol går op i sin Vælde! Derpå havde Landet Ro i fyrretyve År."
+    },
+    {
+     "cite": "Salmernes Bog 68:19",
+     "text": "Du steg op til det høje, du bortførte Fanger, Gaver tog du blandt Mennesker, også iblandt de genstridige, at du måtte bo der, Herre, o Gud."
+    },
+    {
+     "cite": "Efeserbrevet 4:8",
+     "text": "Derfor hedder det: \"Da han opfor til det høje, bortførte han Fanger og gav Menneskene Gaver.\""
+    },
+    {
+     "cite": "Kolossenserbrevet 2:15",
+     "text": "efter at have afvæbnet Magterne og Myndighederne, stillede han dem åbenlyst til Skue, da han i ham førte dem i Sejrstog."
+    },
+    {
+     "cite": "Matthæusevangeliet 13:43",
+     "text": "Da skulle de retfærdige skinne som Solen i deres Faders Rige. Den. som har Øren, han høre!"
+    }
+   ]
+  },
+  "angel-of-the-lord-at-ophrah-the-lord-is-peace": {
+   "title": "Herrens Engel i Ofra: »Fred være med dig«, og Alteret kaldet »Herren er Fred«",
+   "mapLabel": "Herren er Fred i Ofra",
+   "otNote": "Da byggede Gideon Herren et Alter der og kaldte det \"Herren er Fred\"; det står endnu den Dag i Dag i Abiezriternes Ofra.",
+   "ntNote": "Thi han er vor Fred, han, som gjorde begge til eet og nedbrød Gærdets Skillevæg,",
+   "summary": "Medens Gideon tærskede Hvede i Vinpersen for at have den i Sikkerhed for Midjaniterne, »kom Herrens Engel og satte sig under Egen i Ofra« og sagde til ham: »Herren er med dig, stærke Kriger!« (Dom 6:11–12). Fortællingen taler derefter om den besøgende som Herren selv: »Da vendte Herren sig til ham og sagde: Drag hen i denne din Kraft, så skal du frelse Israel af Midjans Hånd; sandelig, jeg sender dig!« og »Herren vil være med dig« (6:14, 16), det samme Løfte, som blev givet Moses: »Jo, jeg vil være med dig!« (2 Mos 3:12). Gideon bragte et Gedekid og usyrede Brød, og Herrens Engel »udrakte Spidsen af den Stav, han havde i Hånden, og rørte ved Kødet og Brødet. Og Ild slog op af Klippen« (6:21). Da Gideon frygtede at dø, sagde Herren til ham: »Fred være med dig! Frygt ikke, du skal ikke dø!« Da byggede Gideon Herren et Alter der og kaldte det »Herren er Fred« (6:23–24). I reformert læsning er denne Engel, som taler som Herren, sender Gideon, modtager Offeret ved Ild og giver Fred, den før-inkarnerede Søn. Paulus skriver: »Thi han er vor Fred« (Ef 2:14), og »retfærdiggjorte af Tro have vi Fred med Gud ved vor Herre Jesus Krist« (Rom 5:1).",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer Dommerbogen 6:11–24, men den besøgende kaldes både »Herrens Engel« og »Herren«, udtaler Sendelsen »sandelig, jeg sender dig«, lover at være med Gideon og modtager et Offer, som fortæres af Ild fra Klippen. Freden, der forkyndes i Ofra, stemmer med »han er vor Fred« (Ef 2:14) og med Fred med Gud ved Kristus (Rom 5:1). Bekendelsen fra 1689 (8.1) bekender Herren Jesus som Mellemmanden mellem Gud og Mennesker.",
+   "notes": [
+    "Sammenhæng med tidligere kort: kortet om Herrens Engel i Bokim bærer Pagtens irettesættelse, og kortet om føreren for Herrens hær bærer Josva 5. Dette kort bærer Åbenbaringen i Ofra, Ilden fra Klippen og Alteret kaldet »Herren er Fred«.",
+    "Sammenhæng med tidligere kort: kortet om takofferet (3 Mos 3) bærer takofferet i 3 Mosebog 3. Dette kort bærer navnet på Gideons alter.",
+    "Hilsenen »Herren er med dig« (6:12) ligner Engelens ord til Maria, »Herren er med dig« (Luk 1:28), men det er en hilsen og presses ikke som et forbillede.",
+    "Pagtstråden: ikke medtaget. Scenen er et kald og en given Fred, ikke en pagts-ed eller stadfæstelse."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 6:12",
+     "text": "Herrens Engel viste sig for ham og sagde til ham: \"Herren er med dig, stærke Kriger!\""
+    },
+    {
+     "cite": "Dommerbogen 6:14",
+     "text": "Da vendte Herren sig til ham og sagde: \"Drag hen i denne din Kraft, så skal du frelse Israel af Midjans Hånd; sandelig, jeg sender dig!\""
+    },
+    {
+     "cite": "Dommerbogen 6:16",
+     "text": "Han svarede ham: \"Herren vil være med dig, og du skal hugge Midjaniterne ned alle som een!\""
+    },
+    {
+     "cite": "Dommerbogen 6:21",
+     "text": "Da udrakte Herrens Engel Spidsen af den Stav, han havde i Hånden, og rørte ved Kødet og Brødet. Og Ild slog op af Klippen og fortærede Kødet og Brødet; og Herrens Engel forsvandt for hans Blik."
+    },
+    {
+     "cite": "Dommerbogen 6:23",
+     "text": "Men Herren sagde til ham: \"Fred være med dig! Frygt ikke, du skal ikke dø!\""
+    },
+    {
+     "cite": "Dommerbogen 6:24",
+     "text": "Da byggede Gideon Herren et Alter der og kaldte det \"Herren er Fred\"; det står endnu den Dag i Dag i Abiezriternes Ofra."
+    },
+    {
+     "cite": "2 Mosebog 3:12",
+     "text": "Han svarede: \"Jo, jeg vil være med dig! Og dette skal være dig Tegnet på, at det er mig, der har sendt dig: Når du har ført Folket ud af Ægypten, skal I dyrke Gud på dette Bjerg!\""
+    },
+    {
+     "cite": "Efeserbrevet 2:14",
+     "text": "Thi han er vor Fred, han, som gjorde begge til eet og nedbrød Gærdets Skillevæg,"
+    },
+    {
+     "cite": "Romerbrevet 5:1",
+     "text": "Altså retfærdiggjorte af Tro have vi Fred med Gud ved vor Herre Jesus Krist,"
+    }
+   ]
+  },
+  "three-hundred-lest-israel-boast": {
+   "title": "De 300 Mand: for at Israel ikke skulle gøre sig stor og sige, at dets egen Kraft skaffede Sejr, så intet Kød skal rose sig for Gud",
+   "mapLabel": "De 300, for at Israel ikke roser sig",
+   "otNote": "Da sagde Herren til Gideon: \"Du har for mange Folk hos dig, til at jeg kan give Midjaniterne i deres Hånd; gjorde jeg det, vilde Israel gøre sig stor over for mig og sige: Min egen Kraft skaffede mig Sejr!",
+   "ntNote": "for at intet Kød skal rose sig for Gud.",
+   "summary": "Gideon havde allerede bekendt: »min Slægt er den ringeste i Manasse og jeg den yngste i mit Fædrenehus« (Dom 6:15). Da mange var samlet, sagde Herren til Gideon: »Du har for mange Folk hos dig, til at jeg kan give Midjaniterne i deres Hånd; gjorde jeg det, vilde Israel gøre sig stor over for mig og sige: Min egen Kraft skaffede mig Sejr!« (7:2). Efter at de frygtsomme var vendt hjem, prøvede Herren resten ved Vandet og sagde: »Med de 300 Mand, som labede, vil jeg frelse eder og give Midjaniterne i din Hånd« (7:7). Sejren blev ordnet, så Frelsen skulle ses som Herrens. Paulus skriver, at Gud udvalgte »det, som var svagt for Verden«, »for at intet Kød skal rose sig for Gud«, og »Den, som roser sig, rose sig af Herren!« (1 Kor 1:27, 29, 31).",
+   "confidenceNote": "Stærk reformert læsning: Paulus citerer ikke Dommerbogen 7, men Herrens udtalte hensigt, at Israel ikke skulle gøre sig stor over for ham, er den samme hensigt, som Paulus giver for Guds udvælgelse af det svage, »for at intet Kød skal rose sig for Gud« (1 Kor 1:29). Den Frelse, som ikke levner plads til selvros, er den Frelse, der er fuldbragt i Kristus, af hvem den, der roser sig, skal rose sig (1 Kor 1:31).",
+   "notes": [
+    "Formindskelsen til 300 er Herrens gerning, ikke en lektie i menneskelig strategi. Gideons egen ringhed (6:15) hører til samme mønster."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 6:15",
+     "text": "Men han svarede ham: \"Ak, Herre! Hvorledes skal jeg kunne frelse Israel? Se, min Slægt er den ringeste i Manasse og jeg den yngste i mit Fædrenehus!\""
+    },
+    {
+     "cite": "Dommerbogen 7:2",
+     "text": "Da sagde Herren til Gideon: \"Du har for mange Folk hos dig, til at jeg kan give Midjaniterne i deres Hånd; gjorde jeg det, vilde Israel gøre sig stor over for mig og sige: Min egen Kraft skaffede mig Sejr!"
+    },
+    {
+     "cite": "Dommerbogen 7:7",
+     "text": "Da sagde Herren til Gideon: \"Med de 300 Mand, som labede, vil jeg frelse eder og give Midjaniterne i din Hånd; men Resten af Folket skal drage hver til sit!\""
+    },
+    {
+     "cite": "1 Korintherbrev 1:27",
+     "text": "men det, som var Dårskab for Verden udvalgte Gud for at beskæmme de vise, og det, som var svagt for Verden, udvalgte Gud for at beskæmme det stærke;"
+    },
+    {
+     "cite": "1 Korintherbrev 1:29",
+     "text": "for at intet Kød skal rose sig for Gud."
+    },
+    {
+     "cite": "1 Korintherbrev 1:31",
+     "text": "for at, som der er skrevet: \"Den, som roser sig, rose sig af Herren!\""
+    }
+   ]
+  },
+  "day-of-midian-the-yoke-broken": {
+   "title": "»Som på Midjans Dag«: Gideons Sejr mindet i Løftet om Barnet, der kaldes Fredsfyrste",
+   "mapLabel": "Midjans Dag",
+   "otNote": "Thi dets tunge Åg og Stokken til dets Ryg, dets Drivers Kæp, har du brudt som på Midjans Dag;",
+   "ntNote": "Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld Rådgiver, Vældig Gud, Evigheds Fader, Fredsfyrste.",
+   "summary": "Herren frelste Israel ved de 300, og »således bukkede Midjaniterne under for Israelitterne, og de rejste sig ikke mere« (Dom 8:28). Esajas sætter senere den Udfrielse ind i Løftet om den kommende Søn: »Thi dets tunge Åg og Stokken til dets Ryg, dets Drivers Kæp, har du brudt som på Midjans Dag« (Es 9:4), og straks derefter: »Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld Rådgiver, Vældig Gud, Evigheds Fader, Fredsfyrste« (Es 9:6). Esajas vender tilbage til samme Sejr: »som da Midjan blev slået ved Orebs Klippe« (Es 10:26). Matthæus anvender Begyndelsen af dette Ord på Jesu Gerning i Galilæa (Matt 4:15–16, som citerer Es 9:1–2). Midjans Dag mindes således af Skriften selv som et Mønster på det Åg, den lovede Søn skulle bryde.",
+   "confidenceNote": "Stærk reformert læsning: Esajas 9:4 sammenligner udtrykkeligt Brydningen af Undertrykkerens Åg med »Midjans Dag«, og Ordet fortsætter til Barnet, som fødes og kaldes Fredsfyrste (Es 9:6–7). Ingen nytestamentlig forfatter citerer Esajas 9:4, derfor holdes kortet på Stærk og ikke på Udtrykkelig. Matthæus 4:15–16 citerer Esajas 9:1–2, Begyndelsen af samme Løfte, og anvender det på Kristus.",
+   "notes": [
+    "Den lovede Søns tråd: medtaget fordi Esajas 9:6 nævner Sønnen, som er givet, og på hvis Skulder Herredømmet skal hvile.",
+    "Esajas 10:26 nævner »Orebs Klippe«, stedet hvor Efraim dræbte Midjans Fyrste (Dom 7:25)."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 8:28",
+     "text": "Således bukkede Midjaniterne under for Israelitterne, og de rejste sig ikke mere; og Landet havde Ro i fyrretyve År, så længe Gideon levede."
+    },
+    {
+     "cite": "Esajas 9:4",
+     "text": "Thi dets tunge Åg og Stokken til dets Ryg, dets Drivers Kæp, har du brudt som på Midjans Dag;"
+    },
+    {
+     "cite": "Esajas 9:6",
+     "text": "Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld Rådgiver, Vældig Gud, Evigheds Fader, Fredsfyrste."
+    },
+    {
+     "cite": "Esajas 10:26",
+     "text": "Så svinger Hærskarers Herre Svøben imod det, som da Midjan blev slået ved Orebs Klippe; hans Stok er udrakt imod Havet, og han løfter den som fordum mod Ægypten."
+    },
+    {
+     "cite": "Lukasevangeliet 1:33",
+     "text": "Og han skal være Konge over Jakobs Hus evindelig, og der skal ikke være Ende på hans Kongedømme.\""
+    }
+   ]
+  },
+  "gideon-named-among-the-witnesses-of-faith": {
+   "title": "Gideon nævnt i Hebræerbrevet 11: Troen, som blev stærk efter Svaghed, med blikket rettet mod Jesus",
+   "mapLabel": "Gideon nævnt i Hebræerbrevet 11",
+   "otNote": "Men han svarede ham: \"Ak, Herre! Hvorledes skal jeg kunne frelse Israel? Se, min Slægt er den ringeste i Manasse og jeg den yngste i mit Fædrenehus!\"",
+   "ntNote": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,",
+   "summary": "Gideon mødte Herrens Engel, medens han gemte Hvede for Midjan, og han svarede på Kaldet: »min Slægt er den ringeste i Manasse og jeg den yngste i mit Fædrenehus« (Dom 6:15). Han nedrev sin Faders Ba’alsalter om Natten, fordi han var bange (6:27), og han bad om Tegnet med Skindet (6:36–40). Alligevel drog han ned mod Lejren, da der blev sagt: »Stå op, thi Herren har givet Midjaniternes Lejr i din Hånd!« (7:15). Hebræerbrevet 11:32 nævner Gideon først blandt Dommerne: »Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne, som ved Tro overvandt Riger… bleve stærke efter Svaghed, bleve vældige i Krig« (Hebr 11:32–34). Gideon er ikke et forbillede på Kristus, men et navngivet trosvidne, hvis Svaghed blev mødt af Herrens Styrke, og som knytter sig til skyen af vidner, der retter de troende mod »Jesus, Troens Begynder og Fuldender« (Hebr 12:2).",
+   "leadsToChrist": "Gideon er et trosforbillede, ikke en type på Kristus; Hebræerbrevet stiller ham i den store »Sky af Vidner«, for at vi skal løbe løbet, »idet vi se hen til Troens Begynder og Fuldender, Jesus« (Hebr 12:1–2).",
+   "confidenceNote": "Udtrykkelig i Det Nye Testamente: Hebræerbrevet 11:32 nævner Gideon direkte blandt dem, der handlede i Tro og »bleve stærke efter Svaghed« (11:34). Fordi Gideon er et trosforbillede snarere end en type på Kristus, bruger kortet »knytter sig til« og bærer en enkel bro til Jesus i Hebræerbrevet 12:1–2.",
+   "notes": [
+    "Kontinuitet i Hebræerbrevet 11: dette kort følger kortet om Barak nævnt i Hebræerbrevet 11. Hebræerbrevet nævner Gideon før Barak; kortet følger Dommerbogens orden.",
+    "Gideons frygt og Skindet hører til den Tro, som Hebræerbrevet anerkender som stærk efter Svaghed, og ophæver den ikke."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 6:15",
+     "text": "Men han svarede ham: \"Ak, Herre! Hvorledes skal jeg kunne frelse Israel? Se, min Slægt er den ringeste i Manasse og jeg den yngste i mit Fædrenehus!\""
+    },
+    {
+     "cite": "Dommerbogen 7:15",
+     "text": "Da Gideon hørte Beretningen om Drømmen og dens Tydning, tilbad han og vendte derefter tilbage til Israels Lejr, hvor han sagde: \"Stå op, thi Herren har givet Midjaniternes Lejr i eders Hånd!\""
+    },
+    {
+     "cite": "Hebræerbrevet 11:32",
+     "text": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,"
+    },
+    {
+     "cite": "Hebræerbrevet 11:34",
+     "text": "slukkede Ilds Kraft, undslap Sværds Od, bleve stærke efter Svaghed, bleve vældige i Krig, bragte fremmedes Hære til at vige."
+    },
+    {
+     "cite": "Hebræerbrevet 12:2",
+     "text": "idet vi se hen til Troens Begynder og Fuldender, Jesus, som for den foran ham liggende Glædes Skyld udholdt et Kors, idet han ringeagtede Skændselen, og som har taget Sæde på højre Side af Guds Trone."
+    }
+   ]
+  },
+  "the-lord-will-rule-over-you": {
+   "title": "»Herren skal herske over eder«: Gideon afslår et dynasti, og Sønnen, hvis Kongedømme ikke får Ende",
+   "mapLabel": "Herren skal herske over eder",
+   "otNote": "Men Gideon svarede dem: \"Hverken jeg eller min Søn vil herske over eder; Herren skal herske over eder!\"",
+   "ntNote": "Og han skal være Konge over Jakobs Hus evindelig, og der skal ikke være Ende på hans Kongedømme.\"",
+   "summary": "Efter at Midjan var bukket under, sagde Israelitterne til Gideon: »Vær vor Hersker, du selv og siden din Søn og din Sønnesøn, da du nu har frelst os af Midjaniternes Hånd!« Gideon svarede: »Hverken jeg eller min Søn vil herske over eder; Herren skal herske over eder!« (Dom 8:22–23). Han afslog at gøre Udfrielsen til et menneskeligt dynasti og bekendte, at Herredømmet over Israel tilhørte Herren. Senere, da Israel bad om en Konge, sagde Herren til Samuel: »det er ikke dig, de vrager, men det er mig, de vrager som deres Konge« (1 Sam 8:7). Engelen sagde til Maria om Jesus: »Og han skal være Konge over Jakobs Hus evindelig, og der skal ikke være Ende på hans Kongedømme« (Luk 1:33). Esajas havde knyttet Midjans brudte Åg til Sønnen, hvis Herredømme og Fred bliver store og endeløse (Es 9:4, 6–7).",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer Dommerbogen 8:23, men Gideons bekendelse, at Herren skal herske over Israel, stemmer med Herrens ord om, at Israels ønske om en Konge vragede ham som Konge (1 Sam 8:7), og peger frem mod Sønnen, som »skal være Konge over Jakobs Hus evindelig« (Luk 1:33). Bekendelsen fra 1689 (8.1) bekender Kristus som Profet, Præst og Konge.",
+   "notes": [
+    "Gideons senere færd ophæver ikke sandheden i hans afslag: han afviste Tronen og lavede derefter en Efod, som blev en Snare (8:27), båret af det næste kort.",
+    "Abimelek, Gideons Søn med Medhustruen i Sikem (8:31), greb senere det Herredømme, som hans Fader afslog (Dom 9). Den fortsættelse hører til næste runde."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 8:22",
+     "text": "Derefter sagde Israelitterne til Gideon: \"Vær vor Hersker, du selv og siden din Søn og din Sønnesøn, da du nu har frelst os af Midjaniternes Hånd!\""
+    },
+    {
+     "cite": "Dommerbogen 8:23",
+     "text": "Men Gideon svarede dem: \"Hverken jeg eller min Søn vil herske over eder; Herren skal herske over eder!\""
+    },
+    {
+     "cite": "1 Samuelsbog 8:7",
+     "text": "Da sagde Herren til Samuel: \"Ret dig i et og alt efter, hvad Folket siger, thi det er ikke dig, de vrager, men det er mig, de vrager som deres Konge."
+    },
+    {
+     "cite": "Lukasevangeliet 1:33",
+     "text": "Og han skal være Konge over Jakobs Hus evindelig, og der skal ikke være Ende på hans Kongedømme.\""
+    },
+    {
+     "cite": "Esajas 9:7",
+     "text": "Stort bliver Herredømmet, endeløs Freden over Davids Trone og over hans Rige, at det må grundes og fæstnes ved Ret og Retfærd fra nu og til evig Tid. Hærskarers Herres Nidkærhed gør det."
+    }
+   ]
+  },
+  "gideons-ephod-became-a-snare": {
+   "title": "Gideons Efod blev »en Snare«: Sejrens Guld vendt bort, og den ene Mellemmand, ved hvem Gud tilbedes",
+   "mapLabel": "Gideons Efod blev en Snare",
+   "otNote": "Gideon lavede deraf en Efod, som han gav Plads i sin Fødeby Ofra; og alle Israelitterne bolede med den, og den blev Gideon og hans Hus en Snare.",
+   "ntNote": "Thi der er een Gud, og også een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus,",
+   "summary": "Gideon bad Israel om Guldringene af Byttet, og »Gideon lavede deraf en Efod, som han gav Plads i sin Fødeby Ofra; og alle Israelitterne bolede med den, og den blev Gideon og hans Hus en Snare« (Dom 8:27). Efoden var en præstelig Klædning i Loven (2 Mos 28:6–12), men denne, lavet af Sejrens Guld og sat i Gideons egen By, drog Israel ind i åndeligt Boleri. »Men da Gideon var død, gav Israelitterne sig atter til at bole med Ba’alerne og gjorde Ba’al-Berit til deres Gud« (8:33). Advarslen knytter sig til Kristus ved modsætning og ved behov: Tilbedelsen efter Faldet sker ikke gennem en menneskeskabt Genstand i en befrieres By, men gennem den ene Mellemmand. »Thi der er een Gud, og også een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus« (1 Tim 2:5).",
+   "leadsToChrist": "Efoden er en advarsel, ikke en type på Kristus. Den blev en Snare, og linjen fører til Kristus, »een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus« (1 Tim 2:5), ved hvem alene Gud tilbedes.",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer Gideons Efod. Teksten selv kalder den en Snare og bruger Boleriets sprog, og Kredsløbet fra Dommerbogen 2:19 genoptages, så snart Gideon er død (8:33). Bekendelsen fra 1689 (22.2) siger, at Tilbedelse gives Gud »siden Faldet, ikke uden en Mellemmand, og ikke i nogen andens Mægling end Kristi alene«.",
+   "notes": [
+    "Klædningstråden: medtaget fordi en Efod er en præstelig Klædning, her vendt fra sin bestemte brug til en Snare.",
+    "Kortet behandler ikke Efoden som et billede på Kristus. Det er et advarende eksempel med en bro til den ene Mellemmand."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 8:27",
+     "text": "Gideon lavede deraf en Efod, som han gav Plads i sin Fødeby Ofra; og alle Israelitterne bolede med den, og den blev Gideon og hans Hus en Snare."
+    },
+    {
+     "cite": "Dommerbogen 8:33",
+     "text": "Men da Gideon var død, gav Israelitterne sig atter til at bole med Ba'alerne og gjorde Ba'al-Berit til deres Gud;"
+    },
+    {
+     "cite": "1 Timotheusbrev 2:5",
+     "text": "Thi der er een Gud, og også een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus,"
+    }
+   ]
+  },
+  "lord-impatient-over-the-misery-of-israel": {
+   "title": "»Da kunde han ikke længer holde ud at se Israels Nød«: Herren, som blev bevæget over sit Folks Trængsel, og Kristus, som ynkedes over Skarerne",
+   "mapLabel": "Herren bevæget over Israels Nød",
+   "otNote": "Og de skilte sig af med de fremmede Guder og dyrkede Herren; da kunde han ikke længer holde ud at se Israels Nød.",
+   "ntNote": "Men da han så Skarerne, ynkedes han inderligt over dem; thi de vare vanrøgtede og forkomne som Får, der ikke have Hyrde.",
+   "summary": "Israel dyrkede atter Folkeslagenes Guder, og Herren sagde: »Men I forlod mig og dyrkede andre Guder! Derfor vil jeg ikke mere frelse eder!« (Dom 10:6, 13). Folket bekendte: »Vi har syndet! Gør med os, hvad dig tykkes godt, men frels os blot nu!«, og »de skilte sig af med de fremmede Guder og dyrkede Herren; da kunde han ikke længer holde ud at se Israels Nød« (10:15–16). Hebraisk taler om Herrens Sjæl, der blev kort, bedrøvet eller utålmodig over deres Lidelse. Tidligere siger Bogen, at når Herren lod Dommere fremstå, var det, fordi »Herren ynkedes, når de jamrede sig over dem, som trængte og undertrykte dem« (2:18). Efter dette Ord vender Fortællingen sig til Jeftas Fremståen (11:1–11). Herrens Medynk med sit plagede Folk knytter sig til Kristus, som »ynkedes han inderligt over dem; thi de vare vanrøgtede og forkomne som Får, der ikke have Hyrde« (Matt 9:36), og som er den Ypperstepræst, der kan »have Medlidenhed med vore Skrøbeligheder« (Hebr 4:15).",
+   "leadsToChrist": "Herrens Medynk med Israels Nød knytter sig til Kristus, som »ynkedes« over Skarerne, »som Får, der ikke have Hyrde« (Matt 9:36), og som er den Ypperstepræst, der kan »have Medlidenhed med vore Skrøbeligheder« (Hebr 4:15).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Dommerbogen 10:16. Holdepunktet er Herrens egen Reaktion på sit Folks Nød, i Linje med »Herren ynkedes, når de jamrede sig« (2:18), sammen med Kristi Medynk (Matt 9:36) og Medlidenhed (Hebr 4:15). Kortet har en enkel bro.",
+   "notes": [
+    "Oversættelsesnote: dansk 1933 læser »da kunde han ikke længer holde ud at se Israels Nød«; ESV læser »he became impatient over the misery of Israel«, og Reina-Valera 1909 læser »su alma fué angustiada á causa del trabajo de Israel«. Det hebraiske Udtryk taler om Sjælen, der bliver kort, og Oversættelserne gengiver Herrens Bevægelse over sit Folks Lidelse forskelligt.",
+    "Sammenhæng med tidligere kort: kortet om de døende Dommere bærer Kredsløbet i Dommerbogen 2:16–19. Dette kort bærer Herrens Reaktion i Dommerbogen 10:16.",
+    "Israels Bekendelse, »Vi har syndet!« (10:10, 15), og Fjernelsen af de fremmede Guder (10:16) gengives som Rammen om Herrens Reaktion og kortlægges ikke særskilt."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 10:13",
+     "text": "Men I forlod mig og dyrkede andre Guder! Derfor vil jeg ikke mere frelse eder!"
+    },
+    {
+     "cite": "Dommerbogen 10:15",
+     "text": "Da sagde Israelitterne til Herren: \"Vi har syndet! Gør med os, hvad dig tykkes godt, men frels os blot nu!\""
+    },
+    {
+     "cite": "Dommerbogen 10:16",
+     "text": "Og de skilte sig af med de fremmede Guder og dyrkede Herren; da kunde han ikke længer holde ud at se Israels Nød."
+    },
+    {
+     "cite": "Dommerbogen 2:18",
+     "text": "Men hver Gang Herren lod Dommere fremstå iblandt dem, var Herren med Dommeren og frelste dem fra deres Fjenders Hånd, så længe Dommeren levede; thi Herren ynkedes, når de jamrede sig over dem, som trængte og undertrykte dem."
+    },
+    {
+     "cite": "Matthæusevangeliet 9:36",
+     "text": "Men da han så Skarerne, ynkedes han inderligt over dem; thi de vare vanrøgtede og forkomne som Får, der ikke have Hyrde."
+    },
+    {
+     "cite": "Hebræerbrevet 4:15",
+     "text": "Thi vi have ikke en Ypperstepræst, som ej kan have Medlidenhed med vore Skrøbeligheder, men en sådan, som er fristet i alle Ting i Lighed med os, dog uden Synd."
+    },
+    {
+     "cite": "Esajas’ Bog 63:9",
+     "text": "i al deres Trængsel; intet Bud, ingen Engel, hans Åsyn frelste dem. I sin Kærlighed og Skånsel genløste han dem, han løfted og bar dem alle Fortidens Dage."
+    }
+   ]
+  },
+  "jephthah-driven-out-then-made-head": {
+   "title": "Jefta, jaget bort af sine Brødre og siden gjort til “Høvding og Fører”: den forkastede, som Gud oprejste til at udfri",
+   "mapLabel": "Jefta jaget bort, siden Høvding",
+   "otNote": "Jefta svarede Gileads Ældste: \"Har I ikke hadet mig og jaget mig bort fra min Faders Hus? Hvorfor kommer I da til mig, nu I er i Nød?\"",
+   "ntNote": "Denne Moses, hvem de fornægtede, idet de sagde: \"Hvem har sat dig til Hersker og Dommer,\" ham har Gud sendt til at være både Hersker og Befrier ved den Engels Hånd,som viste sig for ham i Tornebusken.",
+   "summary": "Jefta var en dygtig Kriger, men Søn af en Skøge (Dom 11:1). Hans Brødre jog ham bort og sagde, at han ikke skulle arve i deres Faders Hus, fordi han var en anden Kvindes Søn (11:2), og han flygtede til Landet Tob (11:3). Da Ammoniterne førte Krig, kom Gileads Ældste for at hente ham, og Jefta svarede: »Har I ikke hadet mig og jaget mig bort fra min Faders Hus? Hvorfor kommer I da til mig, nu I er i Nød?« (11:7). »Da drog Jefta med Gileads Ældste; og Folket gjorde ham til deres Høvding og Fører« (11:11). Mønsteret med den, der forkastes af sine Brødre og siden oprejses til at føre og udfri, knytter sig til Stefans ord om Moses: »Denne Moses, hvem de fornægtede… ham har Gud sendt til at være både Hersker og Befrier« (ApG 7:35), og til Stenen, som Bygmestrene vragede, og som blev Hovedhjørnesten (ApG 4:11).",
+   "leadsToChrist": "Jefta er en forkastet Befrier, ikke en type efter nogen nytestamentlig udtalelse; Mønsteret knytter sig til Kristus gennem Stefans ord om Moses, som hans Brødre fornægtede, og som Gud sendte »til at være både Hersker og Befrier« (ApG 7:35), og gennem Stenen, som Bygmestrene vragede, og som er blevet Hovedhjørnesten (ApG 4:11).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Jeftas forkastelse. Holdepunktet er det fortællende sidestykke til Moses, om hvem Stefan siger, at han blev fornægtet og siden sendt »til at være både Hersker og Befrier« (ApG 7:35). Jeftas senere Løfte hindrer, at forbindelsen presses videre. Kortet har en enkel bro.",
+   "notes": [
+    "Sammenhæng med tidligere kort: kortet om den forkastede Moses bærer Moses’ forkastelse og Apostlenes Gerninger 7:35 direkte. Dette kort bærer Jeftas forkastelse af sine Brødre og hans indsættelse som Høvding.",
+    "Jeftas udfrielse kom, da »Da kom Herrens Ånd over Jefta« (11:29); det bemærkes, men får ikke et særskilt kort."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 11:2",
+     "text": "Men Gileads Hustru fødte ham Sønner, og da de voksede op, jog de Jefta bort med de Ord: \"Du skal ikke have Arv og Lod i vor Faders Hus, thi du er en fremmed Kvindes Søn!\""
+    },
+    {
+     "cite": "Dommerbogen 11:7",
+     "text": "Jefta svarede Gileads Ældste: \"Har I ikke hadet mig og jaget mig bort fra min Faders Hus? Hvorfor kommer I da til mig, nu I er i Nød?\""
+    },
+    {
+     "cite": "Dommerbogen 11:11",
+     "text": "Da drog Jefta med Gileads Ældste; og Folket gjorde ham til deres Høvding og Fører. Og alle sine Ord udtalte Jefta for Herrens Åsyn i Mizpa."
+    },
+    {
+     "cite": "Apostlenes Gerninger 7:35",
+     "text": "Denne Moses, hvem de fornægtede, idet de sagde: \"Hvem har sat dig til Hersker og Dommer,\" ham har Gud sendt til at være både Hersker og Befrier ved den Engels Hånd,som viste sig for ham i Tornebusken."
+    },
+    {
+     "cite": "Apostlenes Gerninger 4:11",
+     "text": "Han er den Sten, som blev agtet for intet af eder, I Bygningsmænd, men som er bleven til en Hovedhjørnesten."
+    }
+   ]
+  },
+  "jephthah-named-among-the-witnesses-of-faith": {
+   "title": "Jefta nævnt i Hebræerbrevet 11: Troen, som udfriede Israel fra Ammon, med blikket rettet mod Jesus",
+   "mapLabel": "Jefta nævnt i Hebræerbrevet 11",
+   "otNote": "Da kom Herrens Ånd over Jefta; og han drog igennem Gilead og Manasse; derpå drog han til Mizpe i Gilead, og fra Mizpe i Gilead drog han mod Ammoniterne.",
+   "ntNote": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,",
+   "summary": "»Da kom Herrens Ånd over Jefta« (Dom 11:29), og da han drog mod Ammoniterne, gav Herren dem i hans Hånd (11:32), så Ammoniterne blev underkuet af Israelitterne (11:33). Hebræerbrevet 11:32 nævner ham blandt trosvidnerne: »Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne, som ved Tro overvandt Riger, øvede Retfærdighed, opnåede Forjættelser… bleve vældige i Krig« (Hebr 11:32–34). Hebræerbrevet anerkender Jeftas Tro på Herren, som gav Sejren; det anerkender ikke hans Løfte, som Fortællingen beskriver som Sorg (11:35). Jefta er ikke et forbillede på Kristus, men et navngivet trosvidne, hvis Tro knytter sig til skyen af vidner, der retter de troende mod »Troens Begynder og Fuldender, Jesus« (Hebr 12:2).",
+   "leadsToChrist": "Jefta er et trosforbillede, ikke en type på Kristus; Hebræerbrevet stiller ham i den store »Sky af Vidner«, for at vi skal løbe løbet, »idet vi se hen til Troens Begynder og Fuldender, Jesus« (Hebr 12:1–2).",
+   "confidenceNote": "Udtrykkelig i Det Nye Testamente: Hebræerbrevet 11:32 nævner Jefta direkte blandt dem, der handlede i Tro. Fordi Jefta er et trosforbillede snarere end en type på Kristus, bruger kortet »knytter sig til« og bærer en enkel bro til Jesus i Hebræerbrevet 12:1–2. Hebræerbrevets anerkendelse gælder hans Tro på Udfrielsen, ikke hans Løfte.",
+   "notes": [
+    "Kontinuitet i Hebræerbrevet 11: dette kort følger kortet om Gideon nævnt i Hebræerbrevet 11. Samson, som Hebræerbrevet nævner før Jefta, bæres i næste runde.",
+    "Jeftas Løfte (11:30–31, 34–40) kortlægges ikke og behandles ærligt i studienoterne: det var et overilet Løfte, som bragte Sorg, ikke et billede på Kristi Offer."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 11:29",
+     "text": "Da kom Herrens Ånd over Jefta; og han drog igennem Gilead og Manasse; derpå drog han til Mizpe i Gilead, og fra Mizpe i Gilead drog han mod Ammoniterne."
+    },
+    {
+     "cite": "Dommerbogen 11:32",
+     "text": "Så drog Jefta i Kamp mod Ammoniterne, og Herren gav dem i hans Hånd,"
+    },
+    {
+     "cite": "Dommerbogen 11:33",
+     "text": "så at han tilføjede dem et stort Nederlag fra Aroer til Egnen ved Minnit, tyve Byer, og til Abel Keramim. Således bukkede Ammoniterne under for Israelitterne."
+    },
+    {
+     "cite": "Hebræerbrevet 11:32",
+     "text": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,"
+    },
+    {
+     "cite": "Hebræerbrevet 11:34",
+     "text": "slukkede Ilds Kraft, undslap Sværds Od, bleve stærke efter Svaghed, bleve vældige i Krig, bragte fremmedes Hære til at vige."
+    },
+    {
+     "cite": "Hebræerbrevet 12:2",
+     "text": "idet vi se hen til Troens Begynder og Fuldender, Jesus, som for den foran ham liggende Glædes Skyld udholdt et Kors, idet han ringeagtede Skændselen, og som har taget Sæde på højre Side af Guds Trone."
+    }
+   ]
+  },
+  "angel-of-the-lord-to-manoah-wonderful-name": {
+   "title": "Herrens Engel til Manoa: »Hvorfor spørger du om mit Navn? Du skal vide, det er underfuldt«, og Sønnen, som kaldes Underfuld",
+   "mapLabel": "Engelens underfulde Navn",
+   "otNote": "Men Herrens Engel svarede: \"Hvorfor spørger du om mit Navn? Du skal vide, det er underfuldt.\"",
+   "ntNote": "Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld Rådgiver, Vældig Gud, Evigheds Fader, Fredsfyrste.",
+   "summary": "For Manoas ufrugtbare Hustru »viste Herrens Engel sig« og lovede: »du skal blive frugtsommelig og føde en Søn… thi Drengen skal være en Guds Nasiræer fra Moders Liv af; og han skal gøre de første Skridt til at frelse Israel af Filisternes Hånd« (Dom 13:3–5). Da Manoa spurgte om hans Navn, svarede Herrens Engel: »Hvorfor spørger du om mit Navn? Du skal vide, det er underfuldt« (13:17–18). Da Flammen steg op fra Alteret, steg Herrens Engel op i Alterets Flamme, og Manoa sagde: »Vi er dødsens, thi vi har set Gud!« (13:20, 22). Hans Hustru svarede, at Herren havde taget imod deres Offer (13:23). Spørgsmålet minder om Jakob ved Peniel: »Hvorfor spørger du om mit Navn?« (1 Mos 32:29), og Esajas nævner den lovede Søn: »hans Navn skal være: Underfuld Rådgiver, Vældig Gud, Evigheds Fader, Fredsfyrste« (Es 9:6). I reformert læsning er denne Engel, hvis Navn er underfuldt, og som stiger op i Flammen fra det modtagne Offer, den før-inkarnerede Søn. Fødselsbudskabet til en ufrugtbar Kvinde står også ved siden af Engelens ord til Zakarias: »din Hustru Elisabeth skal føde dig en Søn« (Luk 1:13).",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer Dommerbogen 13, men Engelen siger, at hans Navn er underfuldt, stiger op i Offerets Flamme og genkendes som Gud (»vi har set Gud«, 13:22). Esajas 9:6 giver den lovede Søn Navnet »Underfuld«. Forbindelsen fra Dommerbogen 13:18 til Esajas 9:6 er et fælles ord, ikke et nytestamentligt citat, så kortet hviler på selve Kristofanien.",
+   "notes": [
+    "Sammenhæng med tidligere kort: kortene om Herrens Engel i Bokim og i Ofra bærer de tidligere Åbenbaringer i Dommerbogen. Dette kort bærer Åbenbaringen for Manoa og hans Hustru.",
+    "Tekstnote: Reina-Valera 1909 gengiver Dommerbogen 13:18 »que es oculto« (»som er skjult«), mens ESV og dansk 1933 følger betydningen »underfuld«.",
+    "Samson »skal gøre de første Skridt til at frelse Israel« (13:5). Fødselsbudskabet bæres på det næste kort (orden 696)."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 13:5",
+     "text": "Thi se, du skal blive frugtsommelig og føde en Søn. Der må ikke komme Ragekniv på hans Hoved, thi Drengen skal være en Guds Nasiræer fra Moders Liv af; og han skal gøre de første Skridt til at frelse Israel af Filisternes Hånd!\""
+    },
+    {
+     "cite": "Dommerbogen 13:18",
+     "text": "Men Herrens Engel svarede: \"Hvorfor spørger du om mit Navn? Du skal vide, det er underfuldt.\""
+    },
+    {
+     "cite": "Dommerbogen 13:22",
+     "text": "Og Manoa sagde til sin Hustru: \"Vi er dødsens, thi vi har set Gud!\""
+    },
+    {
+     "cite": "1 Mosebog 32:29",
+     "text": "Da sagde Jakob:\"Sig mig dit Navn!\" Men han svarede: \"Hvorfor spørger du om mit Navn?\" Og han velsignede ham der."
+    },
+    {
+     "cite": "Esajas 9:6",
+     "text": "Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld Rådgiver, Vældig Gud, Evigheds Fader, Fredsfyrste."
+    },
+    {
+     "cite": "Lukasevangeliet 1:13",
+     "text": "Men Engelen sagde til ham: \"Frygt ikke, Sakarias! thi din Bøn er hørt, og din Hustru Elisabeth skal føde dig en Søn, og du skal kalde hans Navn Johannes."
+    }
+   ]
+  },
+  "samson-nazirite-from-the-womb-shall-begin-to-save": {
+   "title": "En Søn, der varsles for en ufrugtbar Kvinde, en Nasiræer fra Moders Liv, som »skal gøre de første Skridt til at frelse Israel«, og Sønnen, som »skal frelse sit Folk fra deres Synder«",
+   "mapLabel": "En Nasiræer, som skal begynde at frelse",
+   "otNote": "Thi se, du skal blive frugtsommelig og føde en Søn. Der må ikke komme Ragekniv på hans Hoved, thi Drengen skal være en Guds Nasiræer fra Moders Liv af; og han skal gøre de første Skridt til at frelse Israel af Filisternes Hånd!\"",
+   "ntNote": "Og hun skal føde en Søn, og du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder.\"",
+   "summary": "For Manoas ufrugtbare Hustru »viste Herrens Engel sig for Kvinden og sagde til hende: Se, du er ufrugtbar og har ingen Børn født; men du skal blive frugtsommelig og føde en Søn« (Dom 13:3). Drengen skulle være indviet: »drikke Vin eller stærk Drik« måtte hun ikke, »thi Drengen skal være en Guds Nasiræer fra Moders Liv af; og han skal gøre de første Skridt til at frelse Israel af Filisternes Hånd« (13:4–5; jf. 4 Mos 6:2–5). »Og Kvinden fødte en Søn, som hun gav Navnet Samson. Drengen voksede op, og Herren velsignede ham« (13:24). Engelens ord til Maria minder om Budskabet: »Og se, du skal undfange og føde en Søn,og du skal kalde hans Navn Jesus« (Luk 1:31). Om Jesus sagde Engelen: »du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder« (Matt 1:21). Nasiræertrækkene står nærmere Johannes, som ikke skulle drikke »Vin og stærk Drik« og skulle fyldes med Helligånden »alt fra Moders Liv« (Luk 1:15). Samson gjorde kun de første Skridt til at frelse Israel; Udfrielsen fra Filisterne blev ikke fuldendt i hans Dage.",
+   "leadsToChrist": "Samson blev varslet som den, der »skal gøre de første Skridt til at frelse Israel« (Dom 13:5); linjen fører til Kristus, om hvem Engelen sagde: »du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder« (Matt 1:21).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Dommerbogen 13:5. Holdepunktet er Engelens Budskab om en Søn, der skal fødes og frelse, sammen med Lukas 1:31 og Matthæus 1:21. Nasiræerens afhold fra Vin og stærk Drik står nærmere Budskabet om Johannes (Luk 1:15), og Samson gjorde kun de første Skridt til at frelse, så kortet vurderes ikke højere. Kortet har en enkel bro.",
+   "notes": [
+    "Sammenhæng med tidligere kort: kortet om Nasiræerløftet bærer Nasiræerloven i 4 Mosebog 6. Dette kort bærer Budskabet om Samsons Fødsel.",
+    "Sammenhæng med tidligere kort: kortet om Herrens Engel til Manoa bærer Engelens Åbenbaring og hans underfulde Navn. Dette kort bærer den lovede Søn og ordet om at gøre de første Skridt til at frelse.",
+    "Samson brød senere sin Nasiræerindvielse, da hans Hoved blev raget (16:17–20). Det Fald er en del af Grunden til, at den Udfrielse, han begyndte, var delvis."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 13:3",
+     "text": "Nu viste Herrens Engel sig for Kvinden og sagde til hende: \"Se, du er ufrugtbar og har ingen Børn født; men du skal blive frugtsommelig og føde en Søn."
+    },
+    {
+     "cite": "Dommerbogen 13:5",
+     "text": "Thi se, du skal blive frugtsommelig og føde en Søn. Der må ikke komme Ragekniv på hans Hoved, thi Drengen skal være en Guds Nasiræer fra Moders Liv af; og han skal gøre de første Skridt til at frelse Israel af Filisternes Hånd!\""
+    },
+    {
+     "cite": "Dommerbogen 13:24",
+     "text": "Og Kvinden fødte en Søn, som hun gav Navnet Samson. Drengen voksede op, og Herren velsignede ham;"
+    },
+    {
+     "cite": "4 Mosebog 6:5",
+     "text": "Så længe hans Indvielsesløfte gælder, må ingen Ragekniv komme på hans Hoved; indtil Udløbet af den Tid han indvier sig til Herren, skal han være hellig og lade sit Hovedhår vokse frit."
+    },
+    {
+     "cite": "Lukasevangeliet 1:31",
+     "text": "Og se, du skal undfange og føde en Søn,og du skal kalde hans Navn Jesus."
+    },
+    {
+     "cite": "Matthæusevangeliet 1:21",
+     "text": "Og hun skal føde en Søn, og du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder.\""
+    },
+    {
+     "cite": "Lukasevangeliet 1:15",
+     "text": "thi han skal være stor for Herren. Og Vin og stærk Drik skal han ej drikke, og han skal fyldes med den Helligånd alt fra Moders Liv,"
+    }
+   ]
+  },
+  "samson-bound-and-handed-over-by-judah": {
+   "title": "Samson bundet af Judas Mænd og overgivet til Filisterne, og Jesus bundet og overgivet",
+   "mapLabel": "Samson bundet og overgivet",
+   "otNote": "Men de sagde til ham: \"Vi er kommet ned for at binde dig og overgive dig til Filisterne!\" Da sagde Samson til dem: \"Sværg mig til, at I ikke vil slå mig ihjel!\"",
+   "ntNote": "Og straks om Morgenen, da Ypperstepræsterne havde holdt Råd med de Ældste og de skriftkloge, hele Rådet, bandt de Jesus og førte ham bort og overgave ham til Pilatus.",
+   "summary": "Da Filisterne drog op for at binde Samson, steg Judas Mænd ned til ham og sagde: »Ved du ikke, at Filisterne har Magten over os? Hvad er det dog, du har voldt os?« (Dom 15:10–11). »Men de sagde til ham: Vi er kommet ned for at binde dig og overgive dig til Filisterne!« (15:12). »Så bandt de ham med to nye Reb og førte ham op af Fjeldkløften« (15:13). Ved Lehi »kom Herrens Ånd over ham, og Rebene om hans Arme blev som svedne Sytråde, og hans Bånd faldt skørnet af hans Hænder«, og med en frisk Æselkæbe huggede han 1000 Mand ned (15:14–15). Hans eget Folk overgav deres Befrier til Fjenden. Fortællingen knytter sig til Kristus, som hans eget Folk overgav: »bandt de Jesus og førte ham bort og overgave ham til Pilatus« (Mark 15:1), og Pilatus sagde: »dit Folk og Ypperstepræsterne have overgivet dig til mig« (Joh 18:35). Men Jesus var overgivet »efter Guds bestemte Rådslutning og Forudviden« (ApG 2:23).",
+   "leadsToChrist": "Samson, bundet og overgivet af sit eget Folk, knytter sig til Kristus, som de »bandt« og »overgave… til Pilatus« (Mark 15:1), og som var overgivet »efter Guds bestemte Rådslutning og Forudviden« (ApG 2:23).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Dommerbogen 15:11–13. Holdepunktet er Fortællingen om en Befrier, som bindes af sit eget Folk og overgives til deres Fjender, sammen med Jesus, som blev bundet og overgivet (Mark 15:1; Joh 18:35). Samsons Udfrielse kom ved, at Rebene brast, mens Kristi frelsende Gerning blev fuldbragt ved, at han blev overgivet. Kortet har en enkel bro.",
+   "notes": [
+    "Samsons Strid med Filisterne begyndte i hans egne Mellemværender (15:3–8). Kortet fremstiller ham ikke som uskyldig, men bemærker, at Judas Mænd bandt den, der var oprejst iblandt dem.",
+    "Herrens Ånd, som kom over Samson (15:14), bemærkes her og får ikke et særskilt kort."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 15:11",
+     "text": "Så steg 3000 Mand fra Juda ned til Fjeldkløften ved Etam og sagde til Samson: \"Ved du ikke, at Filisterne har Magten over os? Hvad er det dog, du har voldt os?.\" Han svarede dem: \"Som de har handlet mod mig, har jeg handlet mod dem!\""
+    },
+    {
+     "cite": "Dommerbogen 15:12",
+     "text": "Men de sagde til ham: \"Vi er kommet ned for at binde dig og overgive dig til Filisterne!\" Da sagde Samson til dem: \"Sværg mig til, at I ikke vil slå mig ihjel!\""
+    },
+    {
+     "cite": "Dommerbogen 15:13",
+     "text": "De svarede ham: \"Nej, vi vil Kun binde dig og overgive dig til dem; slå dig ihjel vil vi ikke!\" Så bandt de ham med to nye Reb og førte ham op af Fjeldkløften."
+    },
+    {
+     "cite": "Dommerbogen 15:14",
+     "text": "Men da han kom til Lehi, og Filisterne hilste hans Komme med Jubelråb, kom Herrens Ånd over ham, og Rebene om hans Arme blev som svedne Sytråde, og hans Bånd faldt skørnet af hans Hænder."
+    },
+    {
+     "cite": "Markusevangeliet 15:1",
+     "text": "Og straks om Morgenen, da Ypperstepræsterne havde holdt Råd med de Ældste og de skriftkloge, hele Rådet, bandt de Jesus og førte ham bort og overgave ham til Pilatus."
+    },
+    {
+     "cite": "Johannesevangeliet 18:35",
+     "text": "Pilatus svarede: \"Mon jeg er en Jøde? dit Folk og Ypperstepræsterne have overgivet dig til mig; hvad har du gjort?\""
+    },
+    {
+     "cite": "Apostlenes Gerninger 2:23",
+     "text": "ham, som efter Guds bestemte Rådslutning og Forudviden var bleven forrådt, ham have I ved lovløses Hånd korsfæstet og ihjelslået."
+    }
+   ]
+  },
+  "samson-death-struck-down-more-than-in-life": {
+   "title": "Samsons Død fældede flere end hans Liv: Befrieren, som overvandt sine Fjender i Døden, og Kristus, som ved Døden gjorde Djævelen magtesløs",
+   "mapLabel": "Samsons Død overvandt flere",
+   "otNote": "Og Samson sagde: \"Lad mig dø sammen med Filisterne!\" Derpå bøjede han sig med sådan Kraft, at Hallen styrtede sammen over Fyrsterne og alle Folkene derinde. Således dræbte han ved sin Død flere, end han havde dræbt i levende Live.",
+   "ntNote": "Efterdi da Børnene ere delagtige i Blod og Kød, blev også han i lige Måde delagtig deri, for at han ved Døden skulde gøre den magtesløs, som har Dødens Vælde, det er Djævelen,",
+   "summary": "Blind og lænket i Gaza blev Samson ført ud for at more Filisterne, som sagde: »Vor Gud gav os i Hænde Samson, vor Fjende!« (Dom 16:21–25). »Da råbte Samson til Herren og sagde: Herre, Herre, kom mig i Hu og giv mig Kraft, o Gud, kun denne ene Gang« (16:28). Han greb om de to Midtersøjler, og »Samson sagde: Lad mig dø sammen med Filisterne! Derpå bøjede han sig med sådan Kraft, at Hallen styrtede sammen over Fyrsterne og alle Folkene derinde. Således dræbte han ved sin Død flere, end han havde dræbt i levende Live« (16:30). En reformert læsning med lang tradition ser i denne Død et billede på Kristus, som overvandt sine Fjender ved at dø. »Efterdi da Børnene ere delagtige i Blod og Kød, blev også han i lige Måde delagtig deri, for at han ved Døden skulde gøre den magtesløs, som har Dødens Vælde, det er Djævelen« (Hebr 2:14). På Korset afvæbnede han »Magterne og Myndighederne« og førte dem i Sejrstog (Kol 2:15). Billedet gælder ved lighed og ved modsætning: Samson døde for at hævne sine Øjne og døde sammen med sine Fjender, mens Kristus satte sit Liv til af sig selv for sit Folk (Joh 10:17–18; Mark 10:45).",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer Dommerbogen 16:30, men Teksten selv siger, at Samson ved sin Død fældede flere Fjender end i levende Live, og reformerte Fortolkere har længe læst den Død som et billede på Kristus, som ved Døden gjorde Djævelen magtesløs (Hebr 2:14) og førte Magterne og Myndighederne i Sejrstog (Kol 2:15). Forskellene nævnes på kortet: Samson søgte Hævn, mens Kristus gav sit Liv til en Genløsning.",
+   "notes": [
+    "Kortet undskylder ikke Samsons Synder, som Fortællingen gengiver tydeligt (14:3; 16:1, 17–20). Hebræerbrevet 11 nævner Samsons Tro, som bæres på det næste kort.",
+    "Tråden om Døden, der gøres til intet: medtaget, fordi Sejren vindes ved Befrierens Død og peger på Kristus, som ved Døden gjorde den magtesløs, som har Dødens Vælde (Hebr 2:14)."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 16:23",
+     "text": "Filisternes Fyrster samledes nu for at holde en stor Offerfest til Ære for deres Gud Dagon og for at fornøje sig; og de sagde: \"Vor Gud gav os i Hænde Samson, vor Fjende!\""
+    },
+    {
+     "cite": "Dommerbogen 16:28",
+     "text": "Da råbte Samson til Herren og sagde: \"Herre, Herre, kom mig i Hu og giv mig Kraft, o Gud, kun denne ene Gang, så jeg kan hævne mig på Filisterne for begge mine Øjne på een Gang!\""
+    },
+    {
+     "cite": "Dommerbogen 16:30",
+     "text": "Og Samson sagde: \"Lad mig dø sammen med Filisterne!\" Derpå bøjede han sig med sådan Kraft, at Hallen styrtede sammen over Fyrsterne og alle Folkene derinde. Således dræbte han ved sin Død flere, end han havde dræbt i levende Live."
+    },
+    {
+     "cite": "Hebræerbrevet 2:14",
+     "text": "Efterdi da Børnene ere delagtige i Blod og Kød, blev også han i lige Måde delagtig deri, for at han ved Døden skulde gøre den magtesløs, som har Dødens Vælde, det er Djævelen,"
+    },
+    {
+     "cite": "Kolossenserbrevet 2:15",
+     "text": "efter at have afvæbnet Magterne og Myndighederne, stillede han dem åbenlyst til Skue, da han i ham førte dem i Sejrstog."
+    },
+    {
+     "cite": "Johannesevangeliet 10:18",
+     "text": "Ingen tager det fra mig, men jeg sætter det til af mig selv. Jeg har Magt til at sætte det til, og jeg har Magt til at tage det igen. Dette Bud modtog jeg af min Fader.\""
+    },
+    {
+     "cite": "Markusevangeliet 10:45",
+     "text": "thi også Menneskesønnen er ikke kommen for at lade sig tjene, men for at tjene og give sit Liv til en Genløsning for mange.\""
+    }
+   ]
+  },
+  "samson-named-among-the-witnesses-of-faith": {
+   "title": "Samson nævnt i Hebræerbrevet 11: Styrken givet af Ånden og søgt igen i Bøn, med blikket rettet mod Jesus",
+   "mapLabel": "Samson nævnt i Hebræerbrevet 11",
+   "otNote": "Da råbte Samson til Herren og sagde: \"Herre, Herre, kom mig i Hu og giv mig Kraft, o Gud, kun denne ene Gang, så jeg kan hævne mig på Filisterne for begge mine Øjne på een Gang!\"",
+   "ntNote": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,",
+   "summary": "Samsons Styrke kom fra Herren: »Så kom Herrens Ånd over ham, og han sønderrev den med sine bare Næver, som var det et Gedekid« (Dom 14:6), og i Lehi kom Herrens Ånd over ham, og Rebene om hans Arme blev som svedne Sytråde (15:14). Hans Liv var også mærket af Synd: han ville have en filisterkvinde, fordi hun var den rette i hans Øjne (14:3), gik ind til en Skøge i Gaza (16:1) og fortalte Dalila Hemmeligheden ved sin Nasiræerindvielse, »men han vidste ikke, at Herren var veget fra ham« (16:20). Blind og bundet »råbte Samson til Herren og sagde: Herre, Herre, kom mig i Hu og giv mig Kraft, o Gud, kun denne ene Gang« (16:28), og ved sin Død dræbte han flere, end han havde dræbt i levende Live (16:30). Hebræerbrevet 11:32 nævner ham blandt dem, der handlede i Tro: »Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta…« og »bleve stærke efter Svaghed, bleve vældige i Krig« (Hebr 11:32, 34). Hebræerbrevet anerkender den Tro, som så hen til Herren efter Styrke, ikke Samsons Synder. Samson er ikke et forbillede på Kristus, men et navngivet trosvidne, hvis Tro knytter sig til skyen af vidner, der retter de troende mod »Troens Begynder og Fuldender, Jesus« (Hebr 12:2).",
+   "leadsToChrist": "Samson er et trosforbillede, ikke en type på Kristus, og Hebræerbrevet undskylder ikke hans Synder; han står i den store »Sky af Vidner«, for at vi skal løbe løbet, »idet vi se hen til Troens Begynder og Fuldender, Jesus« (Hebr 12:1–2).",
+   "confidenceNote": "Udtrykkelig i Det Nye Testamente: Hebræerbrevet 11:32 nævner Samson direkte blandt dem, der handlede i Tro og »bleve stærke efter Svaghed« (11:34). Fordi Samson er et trosforbillede snarere end en type på Kristus, bruger kortet »knytter sig til« og bærer en enkel bro til Jesus i Hebræerbrevet 12:1–2. Kortet nævner hans Synder åbent, så anerkendelsen ikke læses som en godkendelse af dem.",
+   "notes": [
+    "Kontinuitet i Hebræerbrevet 11: Hebræerbrevet nævner Samson før Jefta; kortet følger Dommerbogens orden, så dette kort følger kortet om Jefta nævnt i Hebræerbrevet 11.",
+    "Samsons Død (16:30) bæres på det forrige kort (orden 699) som en stærk reformert læsning."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 14:6",
+     "text": "Så kom Herrens Ånd over ham, og han sønderrev den med sine bare Næver, som var det et Gedekid; men sin Fader og Moder fortalte han ikke, hvad han havde gjort."
+    },
+    {
+     "cite": "Dommerbogen 16:20",
+     "text": "Derpå sagde hun: Filisterne er over dig, Samson!\" Da vågnede han og tænkte: \"Jeg skal nok slippe fra det ligesom de andre Gange og ryste det af mig!\" Men han vidste ikke, at Herren var veget fra ham."
+    },
+    {
+     "cite": "Dommerbogen 16:28",
+     "text": "Da råbte Samson til Herren og sagde: \"Herre, Herre, kom mig i Hu og giv mig Kraft, o Gud, kun denne ene Gang, så jeg kan hævne mig på Filisterne for begge mine Øjne på een Gang!\""
+    },
+    {
+     "cite": "Dommerbogen 16:30",
+     "text": "Og Samson sagde: \"Lad mig dø sammen med Filisterne!\" Derpå bøjede han sig med sådan Kraft, at Hallen styrtede sammen over Fyrsterne og alle Folkene derinde. Således dræbte han ved sin Død flere, end han havde dræbt i levende Live."
+    },
+    {
+     "cite": "Hebræerbrevet 11:32",
+     "text": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,"
+    },
+    {
+     "cite": "Hebræerbrevet 11:34",
+     "text": "slukkede Ilds Kraft, undslap Sværds Od, bleve stærke efter Svaghed, bleve vældige i Krig, bragte fremmedes Hære til at vige."
+    },
+    {
+     "cite": "Hebræerbrevet 12:2",
+     "text": "idet vi se hen til Troens Begynder og Fuldender, Jesus, som for den foran ham liggende Glædes Skyld udholdt et Kors, idet han ringeagtede Skændselen, og som har taget Sæde på højre Side af Guds Trone."
+    }
+   ]
+  },
+  "no-king-in-israel-right-in-their-own-eyes": {
+   "title": "»I de Dage var der ingen Konge i Israel; enhver gjorde, hvad han fandt for godt«: Behovet for den retfærdige Konge",
+   "mapLabel": "Ingen Konge i Israel",
+   "otNote": "I de Dage var der ingen Konge i Israel; enhver gjorde, hvad han fandt for godt.",
+   "ntNote": "Og han skal være Konge over Jakobs Hus evindelig, og der skal ikke være Ende på hans Kongedømme.\"",
+   "summary": "Dommerbogens sidste kapitler gentager et omkvæd: »I de Dage var der ingen Konge i Israel; enhver gjorde, hvad han fandt for godt« (Dom 17:6; 21:25; se også 18:1; 19:1). Mellem disse bemærkninger fortæller bogen om Mikas Helligdom og hans lejede Levit (17:1–13), om Daniternes Tyveri af hans Billeder og deres afguderiske Præstedømme (18:14–31), om Ugerningen i Gibea (19:22–30) og om en Borgerkrig, som næsten udslettede Benjamin (20–21). Omkvædet forklarer Uordenen med, at der ingen Konge var, og peger frem mod den Konge, Gud ville give, »den Mand til Konge over dig, som Herren din Gud udvælger« (5 Mos 17:15). Engelen sagde til Maria om Jesus: »Og han skal være Konge over Jakobs Hus evindelig, og der skal ikke være Ende på hans Kongedømme« (Luk 1:33), og Nathanael bekendte: »du er Israels Konge« (Joh 1:49). Jeremias lovede: »jeg opvækker David en retfærdig Spire, og han skal herske som Konge og handle viselig og øve Ret og Retfærd i Landet« (Jer 23:5). Omkvædet er en diagnose af Israels behov, ikke et forbillede; det knytter sig til Kristus, den retfærdige Konge.",
+   "leadsToChrist": "Omkvædet er en diagnose, ikke en type: uden en retfærdig Konge gjorde enhver, hvad han fandt for godt. Det fører til Kristus, om hvem Engelen sagde: »Og han skal være Konge over Jakobs Hus evindelig, og der skal ikke være Ende på hans Kongedømme« (Luk 1:33), Israels Konge (Joh 1:49).",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer Dommerbogen 17:6 eller 21:25, men bogens eget omkvæd knytter disse kapitlers moralske sammenbrud til mangelen på en Konge, og Skriften lover en retfærdig davidisk Konge (Jer 23:5), som Det Nye Testamente identificerer som Jesus, der »skal være Konge over Jakobs Hus evindelig« (Luk 1:33). Bekendelsen fra 1689 (8.1) bekender Kristus som Profet, Præst og Konge.",
+   "notes": [
+    "Sammenhæng med tidligere kort: kortet om Kongen af dine Brødre under Loven bærer 5 Mosebogs Kongelov. Dette kort bærer omkvædet, som afslutter Dommerbogen.",
+    "Episoderne, som omkvædet indrammer — Mikas Afgudsbilleder, Dans Præstedømme, Gibea og Krigen mod Benjamin — gengives som den Uorden, omkvædet forklarer. De kortlægges ikke som særskilte forbindelser.",
+    "»Hvad han fandt for godt« beskriver også Samsons valg af Hustru (14:3) og binder Samsonfortællingen sammen med dette afsluttende omkvæd."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 17:6",
+     "text": "I de Dage var der ingen Konge i Israel; enhver gjorde, hvad han fandt for godt."
+    },
+    {
+     "cite": "Dommerbogen 21:25",
+     "text": "I de Dage var der ingen Konge i Israel; enhver gjorde, hvad han fandt for godt."
+    },
+    {
+     "cite": "Lukasevangeliet 1:33",
+     "text": "Og han skal være Konge over Jakobs Hus evindelig, og der skal ikke være Ende på hans Kongedømme.\""
+    },
+    {
+     "cite": "Johannesevangeliet 1:49",
+     "text": "Nathanael svarede ham: \"Rabbi! du er Guds Søn, du er Israels Konge.\""
+    },
+    {
+     "cite": "Jeremias’ Bog 23:5",
+     "text": "Se, Dage skal komme, lyder det fra Herren, da jeg opvækker David en retfærdig Spire, og han skal herske som Konge og handle viselig og øve Ret og Retfærd i Landet."
+    }
+   ]
+  },
+  "micahs-shrine-self-made-worship-and-hired-priest": {
+   "title": "Mikas Gudshus, hans udskårne Billede og hans lejede Levit: »Nu ved jeg, at Herren vil gøre vel imod mig«, og den ene Mellemmand og sande Præst",
+   "mapLabel": "Mikas selvvalgte Gudsdyrkelse",
+   "otNote": "Da sagde Mika: \"Nu ved jeg, at Herren vil gøre vel imod mig, siden jeg har fået en Levit til Præst!\"",
+   "ntNote": "Thi der er een Gud, og også een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus,",
+   "summary": "Mikas Moder helligede Sølvet »Herren« for at lave »et udskåret og støbt Billede« (Dom 17:3), skønt Herren havde sagt: »Du må ikke gøre dig noget udskåret Billede eller noget Afbillede af det, som er oppe i Himmelen eller nede på Jorden« (2 Mos 20:4). »Manden Mika havde et Gudshus, og han lavede sig en Efod og en Husgud og indsatte en af sine Sønner til sin Præst« (17:5). Siden kom en Levit fra Betlehem i Juda, og »Mika indsatte så Leviten, og den unge Mand blev Præst hos ham« (17:12). »Da sagde Mika: Nu ved jeg, at Herren vil gøre vel imod mig, siden jeg har fået en Levit til Præst!« (17:13). Senere tog Daniterne Billederne og Præsten, og Mika råbte: »I har taget min Gud, som jeg havde lavet mig, tillige med Præsten og er rejst eders Vej! Hvad har jeg nu tilbage?« (18:24). Daniterne stillede det udskårne Billede op, og Levitens Efterkommere var Præster for Stammen »indtil Landets Indbyggere førtes i Landflygtighed« (18:30–31). Dette er en Advarsel, ikke et forbillede: Gudsdyrkelse og Præstedømme, ordnet efter menneskelig Aftale, ofret i Herrens Navn, men formet efter hvad der syntes godt, kan ikke sikre hans Velbehag. Det fører til Kristus ved modsætning og ved behov. »Thi der er een Gud, og også een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus« (1 Tim 2:5), og om Præstedømmet: »Og ingen tager sig selv den Ære, men han kaldes af Gud, ligesom jo også Aron« (Hebr 5:4). Kristus »har et uforgængeligt Præstedømme, fordi han bliver til evig Tid« (Hebr 7:24).",
+   "leadsToChrist": "Mikas Gudshus er en Advarsel, ikke en type på Kristus: Billeder og en lejet Præst kunde ikke sikre Herrens Velbehag. Linjen fører til Kristus, »een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus« (1 Tim 2:5), Præsten, som »har et uforgængeligt Præstedømme, fordi han bliver til evig Tid« (Hebr 7:24).",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer Mikas Gudshus. Teksten selv viser en Gudsdyrkelse, der helliges Herren, men laves med et udskåret Billede, en Søn indsat af sin Fader og en lejet Levit som Præst, sat umiddelbart ved omkvædet om, at enhver gjorde, hvad han fandt for godt (17:6). Advarslen knytter sig til Kristus som den ene Mellemmand (1 Tim 2:5) og den af Gud kaldede Præst, som bliver til evig Tid (Hebr 5:4; 7:24). Bekendelsen fra 1689 (22.2) siger, at Gudsdyrkelsen gives til Gud siden Faldet ikke uden en Mellemmand og ikke ved nogen anden end Kristus alene.",
+   "notes": [
+    "Sammenhæng med tidligere kort: kortet om Gideons Efod bærer den Efod som en Advarsel. Dette kort bærer Mikas Gudshus, hans Billeder og hans lejede Levit.",
+    "Kortet behandler ikke Mikas Gudshus som et billede på Kristus. Det er et advarende eksempel med en bro til den ene Mellemmand og den sande Præst.",
+    "Jonatan, Gersoms Søn, og hans Efterkommere var Præster for Dan (18:30). Det bemærkes, men får ikke et særskilt kort."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 17:3",
+     "text": "Så gav han sin Moder de 1100 Sekel Sølv tilbage; og Moderen sagde: \"Disse Penge helliger jeg Herren og giver min Søn, for at han kan lave et udskåret og støbt Billede.\""
+    },
+    {
+     "cite": "2 Mosebog 20:4",
+     "text": "Du må ikke gøre dig noget udskåret Billede eller noget Afbillede af det, som er oppe i Himmelen eller nede på Jorden eller i Vandet under Jorden;"
+    },
+    {
+     "cite": "Dommerbogen 17:5",
+     "text": "Manden Mika havde et Gudshus, og han lavede sig en Efod og en Husgud og indsatte en af sine Sønner til sin Præst."
+    },
+    {
+     "cite": "Dommerbogen 17:13",
+     "text": "Da sagde Mika: \"Nu ved jeg, at Herren vil gøre vel imod mig, siden jeg har fået en Levit til Præst!\""
+    },
+    {
+     "cite": "Dommerbogen 18:24",
+     "text": "Han svarede: \"I har taget min Gud, som jeg havde lavet mig, tillige med Præsten og er rejst eders Vej! Hvad har jeg nu tilbage? Hvor kan I spørge mig, hvad der er i Vejen?\""
+    },
+    {
+     "cite": "1 Timotheusbrev 2:5",
+     "text": "Thi der er een Gud, og også een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus,"
+    },
+    {
+     "cite": "Hebræerbrevet 5:4",
+     "text": "Og ingen tager sig selv den Ære, men han kaldes af Gud, ligesom jo også Aron."
+    },
+    {
+     "cite": "Hebræerbrevet 7:24",
+     "text": "men denne har et uforgængeligt Præstedømme, fordi han bliver til evig Tid,"
+    }
+   ]
+  },
+  "bethlehem-in-judah-in-the-days-when-the-judges-ruled": {
+   "title": "Betlehem i Juda i Dommerbogens sidste kapitler, Byen i Ruts Historie, og Jesus, som blev født »i Bethlehem i Judæa«",
+   "mapLabel": "Betlehem i Juda",
+   "otNote": "Nu var der i Betlehem i Juda en ung Mand af Judas Slægt; han var Levit og boede der som fremmed.",
+   "ntNote": "Men da Jesus var født i Bethlehem i Judæa, i Kong Herodes's Dage, se, da kom der vise fra Østerland til Jerusalem og sagde:",
+   "summary": "I Dommerbogens sidste kapitler nævnes Betlehem i Juda to Gange. »Nu var der i Betlehem i Juda en ung Mand af Judas Slægt; han var Levit og boede der som fremmed« (Dom 17:7), og han drog bort for at finde et Sted og blev Mikas lejede Præst (17:8–12). Senere var der »en Mand, en Levit, der boede som fremmed i Udkanten af Efraims Bjerge«; han tog sig en Kvinde fra Betlehem i Juda, og hun »tog til sin Faders Hus i Betlehem i Juda« (19:1–2). Ruts Bog begynder i samme Tid og samme By: »I Dommernes Dage blev der engang Hungersnød i Landet. Da drog en Mand fra Betlehem i Juda til Moabiternes Land for at bo der som fremmed med sin Hustru og sine to Sønner« (Rut 1:1). Ruts Historie fører til David, som blev født i Betlehem. Mika lovede Herskeren fra Betlehem: »Og du du Betlehems-Efrata, liden til at være blandt Judas Tusinder! Af dig skal udgå mig een til at være Hersker i Israel« (Mika 5:1), og Matthæus skriver: »Men da Jesus var født i Bethlehem i Judæa, i Kong Herodes's Dage« (Matt 2:1) og anfører Profeten: »Og du, Bethlehem i Judas Land… thi af dig skal der udgå en Fyrste, som skal vogte mit Folk Israel« (Matt 2:6). Bemærkningerne i Dommerbogen er stedsangivelser, ikke forbilleder; de knytter sig til Kristus gennem Betlehem, Byen, hvorfra Herskeren udgik.",
+   "leadsToChrist": "Betlehem i Juda i Dommerbogen er en stedsangivelse, ikke en type; den fører ind i Rut og Davids Slægt og til Kristus: »Men da Jesus var født i Bethlehem i Judæa, i Kong Herodes's Dage« (Matt 2:1), »thi af dig skal der udgå en Fyrste, som skal vogte mit Folk Israel« (Matt 2:6).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Dommerbogen 17:7 eller 19:1. Holdepunktet er den gentagne Nævnelse af Betlehem i Juda ved Dommerbogens Slutning, i samme Tid som Rut er sat (Rut 1:1), som fører til David og til Jesus, født i Bethlehem i Judæa (Matt 2:1, 5–6). Kortet har en enkel bro.",
+   "notes": [
+    "Leviten fra Betlehem blev Mikas lejede Præst (17:10–12), og Rejsen fra Betlehem i Dommerbogen 19 fører til Ugerningen i Gibea. Kortet bruger kun Stednavnet og drager ikke en Kristusforbindelse ud af disse Begivenheder.",
+    "Sammenhæng med tidligere kort: kortet om Rakel ved Betlehem bærer Betlehem i Rakels Fortælling. Dette kort bærer Betlehem-bemærkningerne i Dommerbogen 17 og 19.",
+    "Ibzan fra Betlehem (Dom 12:8–10) bemærkes kun.",
+    "Versinddeling: Mikas Løfte om Herskeren fra Betlehem står i Mika 5:2 i den engelske og spanske inddeling, men i Mika 5:1 i dansk 1933."
+   ],
+   "quotes": [
+    {
+     "cite": "Dommerbogen 17:7",
+     "text": "Nu var der i Betlehem i Juda en ung Mand af Judas Slægt; han var Levit og boede der som fremmed."
+    },
+    {
+     "cite": "Dommerbogen 19:1",
+     "text": "I de Dage, da der ingen Konge var i Israel, var der en Mand, en Levit, der boede som fremmed i Udkanten af Efraims Bjerge. Han tog sig en Kvinde fra Betlehem i Juda til Medhustu."
+    },
+    {
+     "cite": "Ruths Bog 1:1",
+     "text": "I Dommernes Dage blev der engang Hungersnød i Landet. Da drog en Mand fra Betlehem i Juda til Moabiternes Land for at bo der som fremmed med sin Hustru og sine to Sønner."
+    },
+    {
+     "cite": "Mikas Bog 5:1",
+     "text": "Og du du Betlehems-Efrata, liden til at være blandt Judas Tusinder! Af dig skal udgå mig een til at være Hersker i Israel. Hans Udspring er fra fordum, fra Evigheds Dage."
+    },
+    {
+     "cite": "Matthæusevangeliet 2:1",
+     "text": "Men da Jesus var født i Bethlehem i Judæa, i Kong Herodes's Dage, se, da kom der vise fra Østerland til Jerusalem og sagde:"
+    },
+    {
+     "cite": "Matthæusevangeliet 2:6",
+     "text": "Og du, Bethlehem i Judas Land, er ingenlunde den mindste iblandt Judas Fyrster; thi af dig skal der udgå en Fyrste, som skal vogte mit Folk Israel.\""
+    }
+   ]
+  },
+  "generations-of-perez-boaz-obed-and-david": {
+   "title": "»Dette er Perezs Slægtebog«: Boaz, Obed og David, og Jesu Kristi slægtsbog",
+   "mapLabel": "Perezs slægt til David",
+   "otNote": "Dette er Perezs Slægtebog: Perez avlede Hezron,",
+   "ntNote": "og Salmon avlede Boas med Rakab; og Boas avlede Obed med Ruth; og Obed avlede Isaj;",
+   "summary": "Da Boaz havde ægtet Rut, »lod Herren hende blive frugtsommelig, og hun fødte en Søn« (Ruth 4:13). Kvinderne sagde til No’omi: »Lovet være Herren, som ikke lod dig uden Løser i Dag«, og naboerskerne gav barnet navn: »No’omi har fået en Søn!« »Og de kaldte ham Obed. Han blev Fader til Davids Fader Isaj« (4:14, 17). Bogen slutter med selve slægtslinjen: »Dette er Perezs Slægtebog: Perez avlede Hezron«, frem til »Salmon avlede Boaz, Boaz avlede Obed« og »Obed avlede Isaj, og Isaj avlede David« (4:18–22). Matthæus begynder »Jesu Kristi Davids Søns, Abrahams Søns, Slægtsbog« og skriver »og Juda avlede Fares og Zara med Thamar«, og siden »og Salmon avlede Boas med Rakab; og Boas avlede Obed med Ruth; og Obed avlede Isaj« og »og Isaj avlede Kong David« (Matt 1:1, 3, 5–6). Lukas fører Jesus gennem »Obeds Søn, Boos’s Søn« og »Fares’s Søn, Judas Søn« (Luk 3:32–33). Denne slægtsbog er ikke et forbillede; den fører til Kristus, Davids Søn, født af denne slægt.",
+   "leadsToChrist": "Slægtsbogen fra Perez gennem Boaz, Obed og David er ikke et forbillede; den fører til Kristus, Davids Søn og Abrahams Søn (Matt 1:1), som Lukas fører gennem »Obeds Søn, Boos’s Søn« (Luk 3:32).",
+   "confidenceNote": "Udtrykkeligt i Det Nye Testamente: både Matthæus og Lukas fører denne slægt ind i Jesu Kristi slægtsbog (Matt 1:3–6; Luk 3:31–33). Slægtsbogen er ikke i sig selv et forbillede, så kortet har en enkel bro.",
+   "notes": [
+    "Overlap: forbindelsen om Moab og Ammon (Ruth 1:4; 4:13–17; Matt 1:5–7) bærer Rut, moabiterinden, i Messias’ slægt. Dette kort bærer selve den afsluttende slægtsbog i Ruth 4:18–22.",
+    "Overlap: forbindelsen om Juda og Tamar bærer Perez i Matthæus 1:3. Her nævnes Perez kun som hovedet for slægtsbogen i Ruth 4:18–22.",
+    "Velsignelsen om Perezs hus, som Tamar fødte Juda (4:12), nævnes sammen med denne slægtsbog og kortlægges ikke særskilt."
+   ],
+   "quotes": [
+    {
+     "cite": "Ruths Bog 4:13",
+     "text": "Så ægtede Boaz Rut, og hun blev hans Hustru; og da han gik ind til hende, lod Herren hende blive frugtsommelig, og hun fødte en Søn."
+    },
+    {
+     "cite": "Ruths Bog 4:17",
+     "text": "Og Naboerskerne gav ham Navn, idet de sagde: \"No'omi har fået en Søn!\" Og de kaldte ham Obed. Han blev Fader til Davids Fader Isaj."
+    },
+    {
+     "cite": "Ruths Bog 4:18",
+     "text": "Dette er Perezs Slægtebog: Perez avlede Hezron,"
+    },
+    {
+     "cite": "Ruths Bog 4:21",
+     "text": "Salmon avlede Boaz, Boaz avlede Obed,"
+    },
+    {
+     "cite": "Ruths Bog 4:22",
+     "text": "Obed avlede Isaj, og Isaj avlede David."
+    },
+    {
+     "cite": "Matthæusevangeliet 1:1",
+     "text": "Jesu Kristi Davids Søns, Abrahams Søns, Slægtsbog."
+    },
+    {
+     "cite": "Matthæusevangeliet 1:5",
+     "text": "og Salmon avlede Boas med Rakab; og Boas avlede Obed med Ruth; og Obed avlede Isaj;"
+    },
+    {
+     "cite": "Lukasevangeliet 3:32",
+     "text": "Isajs Søn, Obeds Søn, Boos's Søn, Salmons Søn, Nassons Søn,"
+    }
+   ]
+  },
+  "boaz-kinsman-redeemer-who-redeemed-ruth": {
+   "title": "Boaz, »en af vore Løsere«, som lovede at løse Rut, og Kristus, udsendt for at »løskøbe dem, som vare under Loven«",
+   "mapLabel": "Boaz, løseren",
+   "otNote": "Da sagde No'omi til sin Sønnekone: \"Herren, som ikke har unddraget de levende og døde sin Miskundhed, velsigne ham!\" Og No'omi sagde fremdeles til hende: \"Den Mand er en nær Slægtning af os; han er en af vore Løsere.\"",
+   "ntNote": "for at han skulde løskøbe dem, som vare under Loven, for at vi skulde få Sønneudkårelsen.",
+   "summary": "No’omi sagde til Rut, at Boaz var »en nær Slægtning af os« og »en af vore Løsere« (Ruth 2:20). Loven havde bestemt, at den nærmeste slægtning skulle »melde sig som Løser for ham og indløse, hvad hans Broder har solgt« (3 Mos 25:25). På tærskepladsen sagde Rut: »Jeg er Rut, din Trælkvinde! Bred Fligen af din Kappe ud over din Trælkvinde; thi du er Løser!« (3:9). Boaz svarede, at han var hendes Løser, »men der er en anden, som er nærmere end jeg«, og lovede: »er han uvillig til at løse dig, gør jeg det, så sandt Herren lever« (3:12–13). I byporten købte han jorden og tog »Moabiterinden Rut, Malons Enke« til hustru »for at rejse den afdødes Navn over hans Arvelod« (4:9–10). En reformert læsning med lang tradition ser i Boaz, den nære slægtning som løser, et billede på Kristus, der tog vor natur på sig for at løskøbe os: Gud udsendte »sin Søn, født af en Kvinde, født under Loven«, »for at han skulde løskøbe dem, som vare under Loven, for at vi skulde få Sønneudkårelsen« (Gal 4:4–5). Han blev delagtig i blod og kød for ved døden at gøre Djævelen magtesløs (Hebr 2:14), og vi blev løskøbt »med Kristi dyrebare Blod« (1 Pet 1:19). Boaz løste en mark og en enke ved køb og ægteskab; Kristus løskøbte sit folk med sit eget blod.",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter kalder Boaz et forbillede på Kristus. Læsningen hviler på løser-sproget i selve Ruths Bog, sammen med loven om løseren, og på Det Nye Testamentes ord om, at Sønnen blev udsendt for at »løskøbe dem, som vare under Loven« (Gal 4:5). Forskellene nævnes: Boaz løste ved køb og ægteskab; Kristus med sit blod.",
+   "notes": [
+    "Overlap: forbindelsen om løseren i 3 Mosebog 25:25–28, 47–55 bærer loven om løsning og Kristus, vor Løser. Dette kort bærer Boaz’ egen løsning af Rut og jorden.",
+    "Overlap: forbindelsen om svogerpligten citerer Ruth 4:5, 7, 10 og Jesus om opstandelsen. Dette kort kortlægger ikke den pligt igen."
+   ],
+   "quotes": [
+    {
+     "cite": "Ruths Bog 2:20",
+     "text": "Da sagde No'omi til sin Sønnekone: \"Herren, som ikke har unddraget de levende og døde sin Miskundhed, velsigne ham!\" Og No'omi sagde fremdeles til hende: \"Den Mand er en nær Slægtning af os; han er en af vore Løsere.\""
+    },
+    {
+     "cite": "3 Mosebog 25:25",
+     "text": "Når din Broder kommer i Trang, så han må sælge noget af sin Ejendom, skal hans nærmeste Slægtning melde sig som Løser for ham og indløse, hvad hans Broder har solgt."
+    },
+    {
+     "cite": "Ruths Bog 3:9",
+     "text": "Da sagde han: \"Hvem er du?\" Og hun svarede: \"Jeg er Rut, din Trælkvinde! Bred Fligen af din Kappe ud over din Trælkvinde; thi du er Løser!\""
+    },
+    {
+     "cite": "Ruths Bog 3:13",
+     "text": "Bliv nu her i Nat; og hvis han i Morgen vil løse dig, godt, så lad ham gøre det; men er han uvillig til at løse dig, gør jeg det, så sandt Herren lever. Bliv kun liggende, til det bliver Morgen!\""
+    },
+    {
+     "cite": "Ruths Bog 4:10",
+     "text": "og tillige køber jeg mig Moabiterinden Rut, Malons Enke, til Hustru for at rejse den afdødes Navn over hans Arvelod, at den afdødes Navn ikke skal udslettes blandt hans Brødre og fra hans Hjemstavns Port; I er Vidner i Dag!\""
+    },
+    {
+     "cite": "Galaterbrevet 4:4",
+     "text": "Men da Tidens Fylde kom, udsendte Gud sin Søn, født af en Kvinde, født under Loven,"
+    },
+    {
+     "cite": "Galaterbrevet 4:5",
+     "text": "for at han skulde løskøbe dem, som vare under Loven, for at vi skulde få Sønneudkårelsen."
+    },
+    {
+     "cite": "1 Petersbrev 1:19",
+     "text": "men med Kristi dyrebare Blod som et lydeløst og uplettet Lams,"
+    }
+   ]
+  },
+  "under-whose-wings-you-have-come-to-take-refuge": {
+   "title": "»Under hvis Vinger du kom og søgte Ly«: Rut, som søgte ly hos Herren, og Jesus, som vilde samle sit folk under sine vinger",
+   "mapLabel": "Under Herrens vinger",
+   "otNote": "Herren gengælde dig, hvad du har gjort, og din Løn blive rigelig fra Herren, Israels Gud, under hvis Vinger du kom og søgte Ly!\"",
+   "ntNote": "Jerusalem! Jerusalem! som ihjelslår Profeterne og stener dem, som ere sendte til dig, hvor ofte vilde jeg samle dine Børn, ligesom en Høne samler sine Kyllinger under Vingerne! Og I vilde ikke.",
+   "summary": "Boaz velsignede Rut, moabiterinden: »Herren gengælde dig, hvad du har gjort, og din Løn blive rigelig fra Herren, Israels Gud, under hvis Vinger du kom og søgte Ly!« (Ruth 2:12). Salmerne bruger det samme billede på ly: »Menneskebørnene skjuler sig i dine Vingers Skygge« (Salme 36:8), og »under hans Vinger finder du Ly« (Salme 91:4). Senere, på tærskepladsen, bad Rut Boaz: »Bred Fligen af din Kappe ud over din Trælkvinde; thi du er Løser!« (3:9). Jesus klagede over Jerusalem: »hvor ofte vilde jeg samle dine Børn, ligesom en Høne samler sine Kyllinger under Vingerne! Og I vilde ikke« (Matt 23:37). Ingen nytestamentlig forfatter citerer Ruth 2:12. Det ly, Rut søgte under Herrens vinger, knytter sig til Kristus, som vilde samle sit folk under sine vinger.",
+   "leadsToChrist": "Ruts ly under Herrens vinger er en velsignelse over en fremmed enke, ikke et forbillede, som Det Nye Testamente nævner. Det fører til Kristus, som sagde: »hvor ofte vilde jeg samle dine Børn, ligesom en Høne samler sine Kyllinger under Vingerne« (Matt 23:37).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Ruth 2:12. Holdepunktet er det fælles billede af ly under vinger, fra Boaz’ velsignelse gennem Salmerne til Jesu klage over Jerusalem (Matt 23:37). Kortet har en enkel bro.",
+   "notes": [
+    "Ruts bøn i 3:9 bruger det samme hebraiske ord for vinge, som Boaz brugte i 2:12, og er en bøn om løserens beskyttelse i ægteskabet.",
+    "Versinddeling: vingeverset står i Salme 36:7 på engelsk og spansk, men i Salme 36:8 i dansk 1933.",
+    "Oversættelsesnote: Ruth 3:9 taler om fligen af kappen, mens 2:12 beholder vingerne."
+   ],
+   "quotes": [
+    {
+     "cite": "Ruths Bog 2:12",
+     "text": "Herren gengælde dig, hvad du har gjort, og din Løn blive rigelig fra Herren, Israels Gud, under hvis Vinger du kom og søgte Ly!\""
+    },
+    {
+     "cite": "Salmernes Bog 36:8",
+     "text": "hvor dyrebar er dog din Miskundhed, Gud! Og Menneskebørnene skjuler sig i dine Vingers Skygge;"
+    },
+    {
+     "cite": "Salmernes Bog 91:4",
+     "text": "han dækker dig med sine Fjedre, under hans Vinger finder du Ly, hans Trofasthed er Skjold og Værge."
+    },
+    {
+     "cite": "Ruths Bog 3:9",
+     "text": "Da sagde han: \"Hvem er du?\" Og hun svarede: \"Jeg er Rut, din Trælkvinde! Bred Fligen af din Kappe ud over din Trælkvinde; thi du er Løser!\""
+    },
+    {
+     "cite": "Matthæusevangeliet 23:37",
+     "text": "Jerusalem! Jerusalem! som ihjelslår Profeterne og stener dem, som ere sendte til dig, hvor ofte vilde jeg samle dine Børn, ligesom en Høne samler sine Kyllinger under Vingerne! Og I vilde ikke."
+    }
+   ]
+  },
+  "ruth-your-people-shall-be-my-people-and-your-god-my-god": {
+   "title": "»Dit Folk skal være mit Folk, og din Gud skal være min Gud«: Rut, moabiterinden, klynger sig til No’omi, og de, der var langt borte, kommer nær",
+   "mapLabel": "Din Gud skal være min Gud",
+   "otNote": "Men Rut svarede: \"Nød mig ikke til at forlade dig og vende tilbage! Nej, hvor du går hen, der vil jeg gå hen, og hvor du tager Bolig, der vil jeg tage Bolig; dit Folk skal være mit Folk, og din Gud skal være min Gud;",
+   "ntNote": "Nu derimod, i Kristus Jesus, ere I, som fordum vare langt borte, komne nær til ved Kristi Blod.",
+   "summary": "Orpa kyssede sin svigermoder, »men Rut klyngede sig til hende« (Ruth 1:14). No’omi sagde: »Se, din Svigerinde er vendt tilbage til sit Folk og sin Gud; vend du også tilbage og følg din Svigerinde!« (1:15). »Men Rut svarede: Nød mig ikke til at forlade dig og vende tilbage! Nej, hvor du går hen, der vil jeg gå hen, og hvor du tager Bolig, der vil jeg tage Bolig; dit Folk skal være mit Folk, og din Gud skal være min Gud; hvor du dør, der vil jeg dø, og der vil jeg jordes« (1:16–17). En moabitisk enke bandt sig til No’omi, til No’omis folk og til Israels Gud. Paulus skrev om hedninger, som »vare udelukkede fra Israels Borgerret og fremmede for Forjættelsens Pagter, uden Håb og uden Gud i Verden«, og derefter: »Nu derimod, i Kristus Jesus, ere I, som fordum vare langt borte, komne nær til ved Kristi Blod« (Ef 2:12–13). »Så ere I da ikke mere fremmede og Udlændinge, men I ere de helliges Medborgere og Guds Husfolk« (Ef 2:19). Ruts bekendelse er ikke et forbillede; den fører til Kristus, ved hvis blod de, der var langt borte, kommer nær.",
+   "leadsToChrist": "Ruts ord, »dit Folk skal være mit Folk, og din Gud skal være min Gud«, er en bekendelse, ikke et forbillede. De fører til Kristus: »I, som fordum vare langt borte, komne nær til ved Kristi Blod« (Ef 2:13).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Ruth 1:16. Holdepunktet er Ruts egen bekendelse, hvor hun binder sig til No’omis folk og No’omis Gud, ved siden af at de, som fordum var langt borte, kommer nær (Ef 2:12–13, 19). Kortet har en enkel bro.",
+   "notes": [
+    "Overlap: forbindelsen om Moab og Ammon bærer Rut, moabiterinden, i Messias’ slægt (Ruth 1:4; 4:13–17; Matt 1:5–7). Dette kort bærer hendes bekendelse i Ruth 1:16–17."
+   ],
+   "quotes": [
+    {
+     "cite": "Ruths Bog 1:14",
+     "text": "De gav sig da igen til at græde højt, og Orpa kyssede sin Svigermoder, men Rut klyngede sig til hende."
+    },
+    {
+     "cite": "Ruths Bog 1:15",
+     "text": "Da sagde hun: \"Se, din Svigerinde er vendt tilbage til sit Folk og sin Gud; vend du også tilbage og følg din Svigerinde!\""
+    },
+    {
+     "cite": "Ruths Bog 1:16",
+     "text": "Men Rut svarede: \"Nød mig ikke til at forlade dig og vende tilbage! Nej, hvor du går hen, der vil jeg gå hen, og hvor du tager Bolig, der vil jeg tage Bolig; dit Folk skal være mit Folk, og din Gud skal være min Gud;"
+    },
+    {
+     "cite": "Ruths Bog 1:17",
+     "text": "hvor du dør, der vil jeg dø, og der vil jeg jordes. Herren ramme mig både med det ene og det andet: Kun Døden skal skille os ad!\""
+    },
+    {
+     "cite": "Efeserbrevet 2:12",
+     "text": "at I på den Tid, uden for Kristus, vare udelukkede fra Israels Borgerret og fremmede for Forjættelsens Pagter, uden Håb og uden Gud i Verden."
+    },
+    {
+     "cite": "Efeserbrevet 2:13",
+     "text": "Nu derimod, i Kristus Jesus, ere I, som fordum vare langt borte, komne nær til ved Kristi Blod."
+    },
+    {
+     "cite": "Efeserbrevet 2:19",
+     "text": "Så ere I da ikke mere fremmede og Udlændinge, men I ere de helliges Medborgere og Guds Husfolk,"
+    }
+   ]
+  },
+  "naomi-went-away-full-and-returned-empty": {
+   "title": "»Rig drog jeg herfra, og fattig har Herren ført mig tilbage«: No’omis bitterhed, og Herren, som ikke lod hende uden løser",
+   "mapLabel": "No’omi, rig og fattig",
+   "otNote": "Rig drog jeg herfra, og fattig har Herren ført mig tilbage. Hvorfor kalder I mig No'omi, når Herren har vidnet imod mig og den Almægtige tilskikket mig Ulykke?\"",
+   "ntNote": "Hungrige har han mættet med gode Gaver, og rige har han sendt tomhændede bort.",
+   "summary": "Da No’omi kom tilbage til Betlehem, sagde hun: »Kald mig ikke No’omi; kald mig Mara«, thi den Almægtige har voldet mig megen bitter Smerte! »Rig drog jeg herfra, og fattig har Herren ført mig tilbage. Hvorfor kalder I mig No’omi, når Herren har vidnet imod mig og den Almægtige tilskikket mig Ulykke?« (Ruth 1:20–21). Hun havde mistet sin mand og sine to sønner (1:3–5). Til sidst sagde kvinderne til hende: »Lovet være Herren, som ikke lod dig uden Løser i Dag, og hans Navn skal prises i Israel. Han blive din Trøster og Forsørger i din Alderdom; thi din Sønnekone, som viste dig Kærlighed, har født ham, hun, som er dig mere værd end syv Sønner!« (4:14–15). »No’omi har fået en Søn!« (4:17). Maria sang: »Hungrige har han mættet med gode Gaver, og rige har han sendt tomhændede bort« (Luk 1:53), og Zakarias lovede Herren, »thi han har besøgt og forløst sit Folk og har oprejst os et Frelsens Horn i sin Tjener Davids Hus« (Luk 1:68–69). No’omis fattigdom og den søn, der blev givet hende, er ikke et forbillede; de fører til Kristus, i hvem Gud besøgte og forløste sit folk.",
+   "leadsToChrist": "No’omis tilbagekomst, fattig og siden ikke ladt uden løser, er hendes historie, ikke et forbillede. Den fører til Kristus: Herren »har besøgt og forløst sit Folk« og »har oprejst os et Frelsens Horn i sin Tjener Davids Hus« (Luk 1:68–69).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer Ruth 1:21. Holdepunktet er No’omis egne ord, »Rig drog jeg herfra, og fattig har Herren ført mig tilbage«, og det senere ord om, at Herren ikke lod hende uden løser (4:14), ved siden af Marias sang og Zakarias’ lovsang (Luk 1:53, 68–69). Kortet har en enkel bro.",
+   "notes": [
+    "Barnet, der kaldes hendes trøster, er Obed, som »blev Fader til Davids Fader Isaj« (4:17). Kortet om slægtsbogen bærer den linje.",
+    "No’omis bitterhed står, som hun sagde den, og gøres ikke til en påstand om, at hun manglede tro."
+   ],
+   "quotes": [
+    {
+     "cite": "Ruths Bog 1:20",
+     "text": "Men hun sagde til dem: \"Kald mig ikke No'omi; kald mig Mara\", thi den Almægtige har voldet mig megen bitter Smerte!"
+    },
+    {
+     "cite": "Ruths Bog 1:21",
+     "text": "Rig drog jeg herfra, og fattig har Herren ført mig tilbage. Hvorfor kalder I mig No'omi, når Herren har vidnet imod mig og den Almægtige tilskikket mig Ulykke?\""
+    },
+    {
+     "cite": "Ruths Bog 4:14",
+     "text": "Da sagde Kvinderne til No'omi: \"Lovet være Herren, som ikke lod dig uden Løser i Dag, og hans Navn skal prises i Israel."
+    },
+    {
+     "cite": "Ruths Bog 4:15",
+     "text": "Han blive din Trøster og Forsørger i din Alderdom; thi din Sønnekone, som viste dig Kærlighed, har født ham, hun, som er dig mere værd end syv Sønner!\""
+    },
+    {
+     "cite": "Ruths Bog 4:17",
+     "text": "Og Naboerskerne gav ham Navn, idet de sagde: \"No'omi har fået en Søn!\" Og de kaldte ham Obed. Han blev Fader til Davids Fader Isaj."
+    },
+    {
+     "cite": "Lukasevangeliet 1:53",
+     "text": "Hungrige har han mættet med gode Gaver, og rige har han sendt tomhændede bort."
+    },
+    {
+     "cite": "Lukasevangeliet 1:68",
+     "text": "\"Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk"
+    }
+   ]
   }
  },
  "_src": {
-  "about": "79933f2776",
+  "about": "035e63571b",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "071e4ea68d",
+  "structure": "aca70a05d3",
   "patterns": {
    "word-creation": "579f8f44b3",
    "light-darkness": "8a501f1e17",
@@ -7964,7 +9130,35 @@
    "choose-this-day-whom-you-will-serve": "4099d652f1",
    "you-are-not-able-to-serve-the-lord": "1ebf7b4fb3",
    "great-stone-of-witness-under-the-terebinth": "8891189f34",
-   "josephs-bones-buried-at-shechem": "65c07ddddf"
+   "josephs-bones-buried-at-shechem": "65c07ddddf",
+   "angel-of-the-lord-at-bochim": "27b1f31ec6",
+   "dying-judges-and-the-undying-savior": "22025479e0",
+   "othniel-spirit-anointed-deliverer": "57ccf8bcad",
+   "barak-named-among-the-witnesses-of-faith": "9472c0e772",
+   "jael-crushes-siseras-head": "246ed8c0f6",
+   "song-of-deborah-captives-and-rising-sun": "abcfe4682c",
+   "angel-of-the-lord-at-ophrah-the-lord-is-peace": "f1597855aa",
+   "three-hundred-lest-israel-boast": "cffc5b815a",
+   "day-of-midian-the-yoke-broken": "2f17e867fb",
+   "gideon-named-among-the-witnesses-of-faith": "cf17280f86",
+   "the-lord-will-rule-over-you": "bb3049edc9",
+   "gideons-ephod-became-a-snare": "ed811a2783",
+   "lord-impatient-over-the-misery-of-israel": "dcec2d521b",
+   "jephthah-driven-out-then-made-head": "b2e4da6b7f",
+   "jephthah-named-among-the-witnesses-of-faith": "6a32b1ea29",
+   "angel-of-the-lord-to-manoah-wonderful-name": "2a8a630c2f",
+   "samson-nazirite-from-the-womb-shall-begin-to-save": "5e0b79a639",
+   "samson-bound-and-handed-over-by-judah": "2deff165f8",
+   "samson-death-struck-down-more-than-in-life": "1fd23cdfe2",
+   "samson-named-among-the-witnesses-of-faith": "9556871f1b",
+   "no-king-in-israel-right-in-their-own-eyes": "71d4a46b00",
+   "micahs-shrine-self-made-worship-and-hired-priest": "f5c3506d49",
+   "bethlehem-in-judah-in-the-days-when-the-judges-ruled": "d22faf5589",
+   "generations-of-perez-boaz-obed-and-david": "45e972341b",
+   "boaz-kinsman-redeemer-who-redeemed-ruth": "f40804efee",
+   "under-whose-wings-you-have-come-to-take-refuge": "56c786c474",
+   "ruth-your-people-shall-be-my-people-and-your-god-my-god": "9050401379",
+   "naomi-went-away-full-and-returned-empty": "357cceca70"
   }
  }
 }

@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "December 18, 2026",
+  "asOf": "December 30, 2026",
   "asOfNote": "",
-  "coverage": "Genesis 1–50; Exodus 1–40; Leviticus 1–27; Numbers 1–36; Deuteronomy 1–34; Joshua 1–24",
+  "coverage": "Genesis 1–50; Exodus 1–40; Leviticus 1–27; Numbers 1–36; Deuteronomy 1–34; Joshua 1–24; Judges 1–21; Ruth 1–4",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -150,7 +150,13 @@
     "joshua-crossing": "Crossing the Jordan: Joshua, Rahab, Gilgal and the commander of the LORD’s army (Josh 1–5)",
     "joshua-conquest": "The conquest: Jericho, Ai, Gibeon and the rest from war (Josh 6–12)",
     "joshua-inheritance": "The allotment of the inheritance: Caleb, Shiloh and the promises fulfilled (Josh 13–21)",
-    "joshua-covenant-renewal": "The altar of witness, Joshua’s farewell and the covenant renewal at Shechem (Josh 22–24)"
+    "joshua-covenant-renewal": "The altar of witness, Joshua’s farewell and the covenant renewal at Shechem (Josh 22–24)",
+    "judges-prologue-deborah": "Bochim, the first judges, Barak and the Song of Deborah (Judg 1–5)",
+    "judges-gideon": "Gideon, the angel at Ophrah, the 300, and the LORD’s rule (Judg 6–8)",
+    "judges-abimelech-jephthah": "Abimelech, the LORD moved by Israel’s misery, and Jephthah (Judg 9–12)",
+    "judges-samson": "Samson, the angel to Manoah, and the deliverance begun (Judg 13–16)",
+    "judges-no-king": "No king in Israel: Micah, Dan, Gibeah, and Benjamin (Judg 17–21)",
+    "ruth": "Ruth: the kinsman-redeemer and the line to David (Ruth 1–4)"
   },
   "confidence": {
     "explicit": {
@@ -15001,6 +15007,1495 @@
       "canon": "Joshua 24",
       "otShort": "Josh 24:29–33",
       "ntShort": "Heb 11:22"
+    },
+    {
+      "id": "angel-of-the-lord-at-bochim",
+      "order": 676,
+      "title": "The angel of the LORD at Bochim: “I will never break my covenant with you,” and Christ who saved Israel out of Egypt",
+      "mapLabel": "Angel of the LORD at Bochim",
+      "era": "judges-prologue-deborah",
+      "threads": [
+        "christophany",
+        "covenant"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 2:1–5; Exod 23:20–23; Josh 5:13–15",
+      "ntRefs": "Jude 5; 1 Cor 10:4; 2 Tim 2:13; Heb 13:8",
+      "otNote": "Now the angel of the LORD went up from Gilgal to Bochim. And he said, “I brought you up from Egypt and brought you into the land that I swore to give to your fathers. I said, ‘I will never break my covenant with you,",
+      "ntNote": "Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the land of Egypt, afterward destroyed those who did not believe.",
+      "summary": "After Israel’s incomplete conquest in Judges 1, “the angel of the LORD went up from Gilgal to Bochim” — moving from the very camp where the commander of the LORD’s army had met Joshua (Josh 5:13–15). Speaking in the first person as Israel’s covenant God, he declares, “I brought you up from Egypt and brought you into the land that I swore to give to your fathers. I said, ‘I will never break my covenant with you…’ But you have not obeyed my voice.” The people wept and sacrificed there to the LORD. In Reformed reading, this Angel who speaks as Yahweh and receives Israel’s grief and worship is the pre-incarnate Son of God. The New Testament identifies Christ as the one present with Israel in the exodus and wilderness: Jude reminds believers “that Jesus, who saved a people out of the land of Egypt, afterward destroyed those who did not believe” (Jude 5), and Paul writes of the wilderness Rock, “and the Rock was Christ” (1 Cor 10:4). Even when Israel proves faithless, he remains faithful to his covenant oath (2 Tim 2:13).",
+      "quotes": [
+        {
+          "cite": "Judges 2:1",
+          "text": "Now the angel of the LORD went up from Gilgal to Bochim. And he said, “I brought you up from Egypt and brought you into the land that I swore to give to your fathers. I said, ‘I will never break my covenant with you,"
+        },
+        {
+          "cite": "Judges 2:2",
+          "text": "and you shall make no covenant with the inhabitants of this land; you shall break down their altars.’ But you have not obeyed my voice. What is this you have done?"
+        },
+        {
+          "cite": "Judges 2:5",
+          "text": "And they called the name of that place Bochim. And they sacrificed there to the LORD."
+        },
+        {
+          "cite": "Jude 5",
+          "text": "Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the land of Egypt, afterward destroyed those who did not believe."
+        },
+        {
+          "cite": "1 Corinthians 10:4",
+          "text": "and all drank the same spiritual drink. For they drank from the spiritual Rock that followed them, and the Rock was Christ."
+        },
+        {
+          "cite": "2 Timothy 2:13",
+          "text": "if we are faithless, he remains faithful— for he cannot deny himself."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites Judges 2:1–5 directly, but the Angel speaks in the first person as the LORD who brought Israel out of Egypt and swore the covenant to the fathers, matching Jude 5 (“Jesus, who saved a people out of the land of Egypt”) and 1 Corinthians 10:4. The 1689 Confession (7.2–3) teaches that the covenant of grace is revealed across the Old Testament and founded in the eternal covenant between the Father and the Son.",
+      "notes": [
+        "Gilgal to Bochim: in Joshua 5:13–15 the commander of the LORD’s army appeared near Jericho/Gilgal (live card commander-of-the-army-of-the-lord, order 616). Here the Angel leaves Gilgal to rebuke Israel’s compromise, echoing Exodus 23:20–23 (angel-my-name-is-in-him, order 314).",
+        "Textual note: in Jude 5, the ESV follows the early manuscript reading “Jesus,” while Reina-Valera 1909 (“el Señor”) and Danish 1933 (“Herren”) read “the Lord.” Both identify the covenant Savior of the exodus.",
+        "Covenant thread: tagged because the Angel explicitly declares, “I will never break my covenant with you, and you shall make no covenant with the inhabitants of this land” (Judg 2:1–2)."
+      ],
+      "canon": "Judges 2",
+      "otShort": "Judg 2:1–5",
+      "ntShort": "Jude 5"
+    },
+    {
+      "id": "dying-judges-and-the-undying-savior",
+      "order": 677,
+      "title": "The cycle of dying judges who saved Israel, and the Savior who lives forever to save to the uttermost",
+      "mapLabel": "Dying judges & undying Savior",
+      "era": "judges-prologue-deborah",
+      "threads": [
+        "judgment-rescue",
+        "sabbath"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 2:16–19; Judg 3:9–11, 15, 31",
+      "ntRefs": "Heb 7:23–25; Acts 13:20–23; Matt 1:21",
+      "otNote": "Whenever the LORD raised up judges for them, the LORD was with the judge, and he saved them from the hand of their enemies all the days of the judge. For the LORD was moved to pity by their groaning because of those who afflicted and oppressed them.",
+      "ntNote": "Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.",
+      "summary": "Judges 2:16–19 sets the pattern for the whole book: when Israel fell into idolatry and oppression, “the LORD raised up judges, who saved them out of the hand of those who plundered them,” and “he saved them from the hand of their enemies all the days of the judge.” Yet every rescue ended the same way: “whenever the judge died, they turned back and were more corrupt than their fathers.” Othniel gave the land rest for forty years and died (3:11); Ehud and Shamgar each delivered Israel for a season (3:15, 30–31). In his sermon at Pisidian Antioch, Paul traces God’s saving work directly from the period when “he gave them judges until Samuel the prophet” (Acts 13:20) to the promised Son of David: “God has brought to Israel a Savior, Jesus, as he promised” (Acts 13:23). Hebrews sharpens the contrast: mortal mediators “were prevented by death from continuing in office,” whereas Christ “continues forever” and therefore “is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them” (Heb 7:23–25).",
+      "quotes": [
+        {
+          "cite": "Judges 2:16",
+          "text": "Then the LORD raised up judges, who saved them out of the hand of those who plundered them."
+        },
+        {
+          "cite": "Judges 2:18",
+          "text": "Whenever the LORD raised up judges for them, the LORD was with the judge, and he saved them from the hand of their enemies all the days of the judge. For the LORD was moved to pity by their groaning because of those who afflicted and oppressed them."
+        },
+        {
+          "cite": "Judges 2:19",
+          "text": "But whenever the judge died, they turned back and were more corrupt than their fathers, going after other gods, serving them and bowing down to them. They did not drop any of their practices or their stubborn ways."
+        },
+        {
+          "cite": "Acts 13:20",
+          "text": "All this took about 450 years. And after that he gave them judges until Samuel the prophet."
+        },
+        {
+          "cite": "Acts 13:23",
+          "text": "Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised."
+        },
+        {
+          "cite": "Hebrews 7:23",
+          "text": "The former priests were many in number, because they were prevented by death from continuing in office,"
+        },
+        {
+          "cite": "Hebrews 7:25",
+          "text": "Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: Acts 13:20–23 traces redemptive history from the judges to “a Savior, Jesus,” and Hebrews 7:23–25 states the governing contrast between mortal mediators ended by death and the eternal Mediator who saves completely. Because no New Testament text cites Judges 2:16–19 directly as a formal type, this is held at Strong rather than Explicit. The 1689 Confession (8.9–10) confesses Christ alone as our Mediator and King who rescues and preserves us from our spiritual adversaries.",
+      "notes": [
+        "Hebrew terminology: Judges 3:9 and 3:15 call the judge a “deliverer” (moshia, literally “savior”), matching the LORD’s compassion in 2:18 (“he saved them”).",
+        "Ehud (Judg 3:12–30) and Shamgar (3:31) stand within this cycle of temporary deliverers; Ehud’s hidden two-edged sword (3:16) and Shamgar’s oxgoad (3:31) are not pressed as separate allegories.",
+        "Sabbath rest thread: tagged because each judge’s deliverance brings temporary “rest” to the land (3:11, 30; 5:31) that breaks down at the judge’s death, pointing ahead to the permanent rest in Christ."
+      ],
+      "canon": "Judges 2–3",
+      "otShort": "Judg 2:16–19",
+      "ntShort": "Heb 7:23–25"
+    },
+    {
+      "id": "othniel-spirit-anointed-deliverer",
+      "order": 678,
+      "title": "Othniel, the Spirit-anointed deliverer who gave the land rest, and Christ anointed with the Holy Spirit",
+      "mapLabel": "Othniel & the Spirit of the LORD",
+      "era": "judges-prologue-deborah",
+      "threads": [
+        "judgment-rescue",
+        "sabbath"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Judg 3:7–11; Num 27:18",
+      "ntRefs": "Luke 4:18–19; Acts 10:38; Heb 4:8–10",
+      "otNote": "The Spirit of the LORD was upon him, and he judged Israel. He went out to war, and the LORD gave Cushan-rishathaim king of Mesopotamia into his hand. And his hand prevailed over Cushan-rishathaim.",
+      "ntNote": "“The Spirit of the Lord is upon me, because he has anointed me to proclaim good news to the poor. He has sent me to proclaim liberty to the captives and recovering of sight to the blind, to set at liberty those who are oppressed,",
+      "summary": "Othniel, Caleb’s younger brother from Judah, is the first and model judge in Israel’s cycle. When the people cried out under Cushan-rishathaim, “the LORD raised up a deliverer for the people of Israel, who saved them,” and “The Spirit of the LORD was upon him, and he judged Israel” (Judg 3:9–10). Empowered by the Spirit, he went to war, prevailed, and “the land had rest for forty years. Then Othniel the son of Kenaz died” (3:11). That wording — “The Spirit of the LORD was upon him” — connects to the Messianic anointing fulfilled in Jesus, who read Isaiah 61 in Nazareth: “The Spirit of the Lord is upon me, because he has anointed me to proclaim good news to the poor” (Luke 4:18). Peter likewise preached “how God anointed Jesus of Nazareth with the Holy Spirit and with power” (Acts 10:38), and Hebrews promises that “there remains a Sabbath rest for the people of God” (Heb 4:9) that neither Joshua nor Othniel could make permanent.",
+      "leadsToChrist": "Othniel’s Spirit-empowered rescue connects to Christ, of whom Luke writes, “The Spirit of the Lord is upon me, because he has anointed me” (Luke 4:18), and Peter testifies that “God anointed Jesus of Nazareth with the Holy Spirit and with power” (Acts 10:38), bringing a rest that does not end in death (Heb 4:9).",
+      "quotes": [
+        {
+          "cite": "Judges 3:9",
+          "text": "But when the people of Israel cried out to the LORD, the LORD raised up a deliverer for the people of Israel, who saved them, Othniel the son of Kenaz, Caleb's younger brother."
+        },
+        {
+          "cite": "Judges 3:10",
+          "text": "The Spirit of the LORD was upon him, and he judged Israel. He went out to war, and the LORD gave Cushan-rishathaim king of Mesopotamia into his hand. And his hand prevailed over Cushan-rishathaim."
+        },
+        {
+          "cite": "Judges 3:11",
+          "text": "So the land had rest for forty years. Then Othniel the son of Kenaz died."
+        },
+        {
+          "cite": "Luke 4:18",
+          "text": "“The Spirit of the Lord is upon me, because he has anointed me to proclaim good news to the poor. He has sent me to proclaim liberty to the captives and recovering of sight to the blind, to set at liberty those who are oppressed,"
+        },
+        {
+          "cite": "Acts 10:38",
+          "text": "how God anointed Jesus of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, for God was with him."
+        },
+        {
+          "cite": "Hebrews 4:9",
+          "text": "So then, there remains a Sabbath rest for the people of God,"
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer names Othniel or cites Judges 3:9–11. The connection rests on the concrete phrase “The Spirit of the LORD was upon him” (Judg 3:10) alongside the Spirit-anointed Deliverer of Luke 4:18 and Acts 10:38, and on the temporary forty-year rest that ends with Othniel’s death. The card carries a plain bridge.",
+      "notes": [
+        "First judge from Judah: Othniel stands without recorded moral flaw as the baseline judge before the later judges grow more flawed; his death in 3:11 immediately reopens the cycle.",
+        "Overlap: spirit-on-the-seventy-elders-pentecost (order 451) carries the Spirit resting on Israel’s elders in Numbers 11. This card carries the Spirit coming upon a deliverer-judge to save and give rest."
+      ],
+      "canon": "Judges 3",
+      "otShort": "Judg 3:7–11",
+      "ntShort": "Luke 4:18–19"
+    },
+    {
+      "id": "barak-named-among-the-witnesses-of-faith",
+      "order": 679,
+      "title": "Barak named in Hebrews 11: faith that “put foreign armies to flight,” looking to Jesus, the founder of our faith",
+      "mapLabel": "Barak named in Hebrews 11",
+      "era": "judges-prologue-deborah",
+      "threads": [
+        "justification",
+        "judgment-rescue"
+      ],
+      "confidence": "explicit",
+      "otRefs": "Judg 4:4–16; Judg 5:1–3",
+      "ntRefs": "Heb 11:32–34; Heb 12:1–2",
+      "otNote": "And Deborah said to Barak, “Up! For this is the day in which the LORD has given Sisera into your hand. Does not the LORD go out before you?” So Barak went down from Mount Tabor with 10,000 men following him.",
+      "ntNote": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—",
+      "summary": "When Jabin king of Canaan oppressed Israel for twenty years with 900 chariots of iron, the prophetess Deborah summoned Barak with the LORD’s command to gather 10,000 men at Mount Tabor. Though Barak hesitated and insisted Deborah go with him — forfeiting personal glory (Judg 4:8–9) — he obeyed when Deborah said, “Up! For this is the day in which the LORD has given Sisera into your hand. Does not the LORD go out before you?” (4:14), and “the LORD routed Sisera and all his chariots and all his army before Barak” (4:15). Hebrews 11:32 explicitly names Barak among those “who through faith conquered kingdoms, enforced justice, obtained promises… were made strong out of weakness, became mighty in war, put foreign armies to flight” (Heb 11:32–34). Barak is not a type of Christ, but a named witness of faith whose imperfect trust rested on the LORD’s word and connects to the cloud of witnesses pointing believers to “Jesus, the founder and perfecter of our faith” (Heb 12:1–2).",
+      "leadsToChrist": "Barak is an example of faith, not a type of Christ; Hebrews sets him in the “great cloud of witnesses” so that we run our race “looking to Jesus, the founder and perfecter of our faith” (Heb 12:1–2).",
+      "quotes": [
+        {
+          "cite": "Judges 4:6",
+          "text": "She sent and summoned Barak the son of Abinoam from Kedesh-naphtali and said to him, “Has not the LORD, the God of Israel, commanded you, ‘Go, gather your men at Mount Tabor, taking 10,000 from the people of Naphtali and the people of Zebulun."
+        },
+        {
+          "cite": "Judges 4:14",
+          "text": "And Deborah said to Barak, “Up! For this is the day in which the LORD has given Sisera into your hand. Does not the LORD go out before you?” So Barak went down from Mount Tabor with 10,000 men following him."
+        },
+        {
+          "cite": "Judges 4:15",
+          "text": "And the LORD routed Sisera and all his chariots and all his army before Barak by the edge of the sword. And Sisera got down from his chariot and fled away on foot."
+        },
+        {
+          "cite": "Hebrews 11:32",
+          "text": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—"
+        },
+        {
+          "cite": "Hebrews 11:34",
+          "text": "quenched the power of fire, escaped the edge of the sword, were made strong out of weakness, became mighty in war, put foreign armies to flight."
+        },
+        {
+          "cite": "Hebrews 12:2",
+          "text": "looking to Jesus, the founder and perfecter of our faith, who for the joy that was set before him endured the cross, despising the shame, and is seated at the right hand of the throne of God."
+        }
+      ],
+      "confidenceNote": "Explicit in the New Testament: Hebrews 11:32 names Barak directly among the witnesses who acted by faith and “put foreign armies to flight” (11:34). Because Barak is a faith example rather than a type of Christ, the card uses “connects to” and carries a plain bridge to Jesus in Hebrews 12:1–2.",
+      "notes": [
+        "Hesitant yet commended faith: Barak’s reluctance in Judges 4:8–9 did not nullify his faith when he marched down Mount Tabor against iron chariots on the LORD’s promise. Hebrews 11:34 notes that such witnesses “were made strong out of weakness.”",
+        "Continuity in Hebrews 11: this card continues the Hebrews 11 line directly from josephs-bones-buried-at-shechem (order 675, Heb 11:22) into the judges named in Hebrews 11:32 (Gideon, Barak, Samson, Jephthah)."
+      ],
+      "canon": "Judges 4–5",
+      "otShort": "Judg 4:4–16",
+      "ntShort": "Heb 11:32–34"
+    },
+    {
+      "id": "jael-crushes-siseras-head",
+      "order": 680,
+      "title": "Jael crushes Sisera’s head: “the LORD will sell Sisera into the hand of a woman,” echoing the crushed serpent’s head",
+      "mapLabel": "Jael crushes Sisera’s head",
+      "era": "judges-prologue-deborah",
+      "threads": [
+        "seed",
+        "judgment-rescue"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Judg 4:9, 21–22; Judg 5:24–27; Gen 3:15",
+      "ntRefs": "Rom 16:20; Heb 2:14–15; Luke 1:42",
+      "otNote": "She sent her hand to the tent peg and her right hand to the workmen's mallet; she struck Sisera; she crushed his head; she shattered and pierced his temple.",
+      "ntNote": "The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ be with you.",
+      "summary": "Deborah foretold that “the LORD will sell Sisera into the hand of a woman” (Judg 4:9). When the Canaanite commander fled into the tent of Jael the Kenite, she took a tent peg and hammer and “drove the peg into his temple until it went down into the ground” (4:21). The Song of Deborah celebrates her in two striking phrases: “Most blessed of women be Jael” (5:24) and “she struck Sisera; she crushed his head; she shattered and pierced his temple” (5:26). That head-crushing language connects to the first gospel promise that the woman’s seed “shall bruise your head” (Gen 3:15) and to Paul’s assurance that “The God of peace will soon crush Satan under your feet” (Rom 16:20), fulfilled because Christ shared our flesh and blood “that through death he might destroy the one who has the power of death, that is, the devil” (Heb 2:14). Deborah’s blessing on Jael (“Most blessed of women”) also shares the rare biblical phrase echoed when Elizabeth greets Mary, the mother of the Messiah: “Blessed are you among women” (Luke 1:42).",
+      "leadsToChrist": "Jael herself is a human instrument of deliverance, not a type of Christ, yet the crushed enemy head connects to Christ who through death destroyed “the one who has the power of death, that is, the devil” (Heb 2:14), so that “The God of peace will soon crush Satan under your feet” (Rom 16:20).",
+      "quotes": [
+        {
+          "cite": "Judges 4:9",
+          "text": "And she said, “I will surely go with you. Nevertheless, the road on which you are going will not lead to your glory, for the LORD will sell Sisera into the hand of a woman.” Then Deborah arose and went with Barak to Kedesh."
+        },
+        {
+          "cite": "Judges 4:21",
+          "text": "But Jael the wife of Heber took a tent peg, and took a hammer in her hand. Then she went softly to him and drove the peg into his temple until it went down into the ground while he was lying fast asleep from weariness. So he died."
+        },
+        {
+          "cite": "Judges 5:24",
+          "text": "“Most blessed of women be Jael, the wife of Heber the Kenite, of tent-dwelling women most blessed."
+        },
+        {
+          "cite": "Judges 5:26",
+          "text": "She sent her hand to the tent peg and her right hand to the workmen's mallet; she struck Sisera; she crushed his head; she shattered and pierced his temple."
+        },
+        {
+          "cite": "Romans 16:20",
+          "text": "The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ be with you."
+        },
+        {
+          "cite": "Hebrews 2:14",
+          "text": "Since therefore the children share in flesh and blood, he himself likewise partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil,"
+        },
+        {
+          "cite": "Luke 1:42",
+          "text": "and she exclaimed with a loud cry, “Blessed are you among women, and blessed is the fruit of your womb!"
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Jael or Judges 4–5. The card rests on two concrete textual hooks — “she crushed his head” (Judg 5:26, echoing Gen 3:15 and Rom 16:20) and “Most blessed of women” (Judg 5:24, echoed in Luke 1:42) — and carries a plain bridge to Christ.",
+      "notes": [
+        "Overlap: heel-head (order 31) and satan-crushed (order 33) carry Genesis 3:15 and Romans 16:20 directly. This card carries Judges 4–5 as an echo of that seed-versus-serpent conflict through an unexpected Gentile woman.",
+        "The 1689 Confession (7.3) traces the covenant of grace from “the promise of salvation by the seed of the woman” forward by steps until its full revelation in the New Testament."
+      ],
+      "canon": "Judges 4–5",
+      "otShort": "Judg 4:21–22",
+      "ntShort": "Rom 16:20"
+    },
+    {
+      "id": "song-of-deborah-captives-and-rising-sun",
+      "order": 681,
+      "title": "The Song of Deborah: “lead away your captives” and “like the sun as he rises in his might,” echoed in Christ’s ascension and kingdom",
+      "mapLabel": "Song of Deborah: captives & sun",
+      "era": "judges-prologue-deborah",
+      "threads": [
+        "judgment-rescue",
+        "word-light"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Judg 5:4–5, 12, 31; Ps 68:7–8, 18",
+      "ntRefs": "Eph 4:8; Col 2:15; Matt 13:43",
+      "otNote": "“Awake, awake, Deborah! Awake, awake, break out in a song! Arise, Barak, lead away your captives, O son of Abinoam.",
+      "ntNote": "Therefore it says, “When he ascended on high he led a host of captives, and he gave gifts to men.”",
+      "summary": "The Song of Deborah praises the LORD as the divine Warrior marching from Sinai (“LORD, when you went out from Seir… the earth trembled,” Judg 5:4–5), summons Barak to “lead away your captives” (5:12), and closes with a prayer for the final end of God’s enemies and the shining glory of his friends: “So may all your enemies perish, O LORD! But your friends be like the sun as he rises in his might” (5:31). Psalm 68 takes up both Deborah’s Sinai march (Ps 68:7–8) and her victory cry, singing to God, “You ascended on high, leading a host of captives in your train” (Ps 68:18) — the exact verse Paul quotes of Christ’s ascension: “When he ascended on high he led a host of captives, and he gave gifts to men” (Eph 4:8; cf. Col 2:15). And Deborah’s closing prayer for those who love the LORD connects to Jesus’ promise at the close of the age: “Then the righteous will shine like the sun in the kingdom of their Father” (Matt 13:43).",
+      "leadsToChrist": "Deborah’s victory song connects to Christ through Psalm 68:18, which Paul applies directly to the risen Lord: “When he ascended on high he led a host of captives, and he gave gifts to men” (Eph 4:8), and through Jesus’ promise that “the righteous will shine like the sun in the kingdom of their Father” (Matt 13:43).",
+      "quotes": [
+        {
+          "cite": "Judges 5:4",
+          "text": "“LORD, when you went out from Seir, when you marched from the region of Edom, the earth trembled and the heavens dropped, yes, the clouds dropped water."
+        },
+        {
+          "cite": "Judges 5:12",
+          "text": "“Awake, awake, Deborah! Awake, awake, break out in a song! Arise, Barak, lead away your captives, O son of Abinoam."
+        },
+        {
+          "cite": "Judges 5:31",
+          "text": "“So may all your enemies perish, O LORD! But your friends be like the sun as he rises in his might.” And the land had rest for forty years."
+        },
+        {
+          "cite": "Psalm 68:18",
+          "text": "You ascended on high, leading a host of captives in your train and receiving gifts among men, even among the rebellious, that the LORD God may dwell there."
+        },
+        {
+          "cite": "Ephesians 4:8",
+          "text": "Therefore it says, “When he ascended on high he led a host of captives, and he gave gifts to men.”"
+        },
+        {
+          "cite": "Colossians 2:15",
+          "text": "He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him."
+        },
+        {
+          "cite": "Matthew 13:43",
+          "text": "Then the righteous will shine like the sun in the kingdom of their Father. He who has ears, let him hear."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: Paul quotes Psalm 68:18 in Ephesians 4:8 rather than Judges 5:12 directly, and Matthew 13:43 does not cite Judges 5:31. Because the link from Judges 5 to Ephesians 4:8 runs through Psalm 68’s literary reuse of the Song of Deborah, this card is kept at Suggestive with a plain bridge.",
+      "notes": [
+        "Literary bridge via Psalm 68: Psalm 68:7–8 closely echoes Judges 5:4–5 (God marching out, earth trembling, Sinai quaking), and Psalm 68:18 echoes Judges 5:12 (“lead away your captives”).",
+        "Versification note: English and Spanish (RV1909) number “You ascended on high” as Psalm 68:18; Danish 1933 follows Hebrew versification as Salme 68:19."
+      ],
+      "canon": "Judges 5",
+      "otShort": "Judg 5:12, 31",
+      "ntShort": "Eph 4:8"
+    },
+    {
+      "id": "angel-of-the-lord-at-ophrah-the-lord-is-peace",
+      "order": 682,
+      "title": "The angel of the LORD at Ophrah: “Peace be to you,” and the altar called “The LORD Is Peace”",
+      "mapLabel": "The LORD Is Peace at Ophrah",
+      "era": "judges-gideon",
+      "threads": [
+        "christophany",
+        "sacrifice"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 6:11–24; Exod 3:10–12; Lev 9:24",
+      "ntRefs": "Eph 2:14; Rom 5:1; Col 1:20; John 14:27",
+      "otNote": "Then Gideon built an altar there to the LORD and called it, The LORD Is Peace. To this day it still stands at Ophrah, which belongs to the Abiezrites.",
+      "ntNote": "For he himself is our peace, who has made us both one and has broken down in his flesh the dividing wall of hostility",
+      "summary": "While Gideon beat out wheat in the winepress to hide it from Midian, “the angel of the LORD came and sat under the terebinth at Ophrah” and said, “The LORD is with you, O mighty man of valor” (Judg 6:11–12). The narrative then speaks of the visitor as the LORD himself: “And the LORD turned to him and said, ‘Go in this might of yours and save Israel from the hand of Midian; do not I send you?’” and “But I will be with you” (6:14, 16), the same promise given to Moses, “But I will be with you” (Exod 3:12). Gideon brought a young goat and unleavened cakes, and “the angel of the LORD reached out the tip of the staff that was in his hand and touched the meat and the unleavened cakes. And fire sprang up from the rock and consumed the meat and the unleavened cakes” (6:21). When Gideon feared he would die, “the LORD said to him, ‘Peace be to you. Do not fear; you shall not die.’ Then Gideon built an altar there to the LORD and called it, The LORD Is Peace” (6:23–24). In Reformed reading this Angel who speaks as the LORD, sends Gideon, accepts the offering by fire, and grants peace is the pre-incarnate Son. Paul writes, “For he himself is our peace” (Eph 2:14), and “since we have been justified by faith, we have peace with God through our Lord Jesus Christ” (Rom 5:1).",
+      "quotes": [
+        {
+          "cite": "Judges 6:12",
+          "text": "And the angel of the LORD appeared to him and said to him, “The LORD is with you, O mighty man of valor.”"
+        },
+        {
+          "cite": "Judges 6:14",
+          "text": "And the LORD turned to him and said, “Go in this might of yours and save Israel from the hand of Midian; do not I send you?”"
+        },
+        {
+          "cite": "Judges 6:16",
+          "text": "And the LORD said to him, “But I will be with you, and you shall strike the Midianites as one man.”"
+        },
+        {
+          "cite": "Judges 6:21",
+          "text": "Then the angel of the LORD reached out the tip of the staff that was in his hand and touched the meat and the unleavened cakes. And fire sprang up from the rock and consumed the meat and the unleavened cakes. And the angel of the LORD vanished from his sight."
+        },
+        {
+          "cite": "Judges 6:23",
+          "text": "But the LORD said to him, “Peace be to you. Do not fear; you shall not die.”"
+        },
+        {
+          "cite": "Judges 6:24",
+          "text": "Then Gideon built an altar there to the LORD and called it, The LORD Is Peace. To this day it still stands at Ophrah, which belongs to the Abiezrites."
+        },
+        {
+          "cite": "Exodus 3:12",
+          "text": "He said, “But I will be with you, and this shall be the sign for you, that I have sent you: when you have brought the people out of Egypt, you shall serve God on this mountain.”"
+        },
+        {
+          "cite": "Ephesians 2:14",
+          "text": "For he himself is our peace, who has made us both one and has broken down in his flesh the dividing wall of hostility"
+        },
+        {
+          "cite": "Romans 5:1",
+          "text": "Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus Christ."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites Judges 6:11–24, but the visitor is called both “the angel of the LORD” and “the LORD,” speaks the sending word “do not I send you?”, promises “I will be with you,” and receives an offering consumed by fire from the rock. The peace announced at Ophrah agrees with “he himself is our peace” (Eph 2:14) and with peace with God through Christ (Rom 5:1). The 1689 Confession (8.1) confesses the Lord Jesus as “the mediator between God and man.”",
+      "notes": [
+        "Overlap: the staged card angel-of-the-lord-at-bochim (judg-1-5, order 676) carries the Angel’s covenant rebuke at Bochim, and the live commander-of-the-army-of-the-lord (order 616) carries Joshua 5. This card carries the Ophrah appearance, the fire from the rock, and the altar named The LORD Is Peace.",
+        "Overlap: the live peace-offering-he-is-our-peace (order 357) carries the peace offering of Leviticus 3. This card carries Gideon’s altar name.",
+        "The greeting “The LORD is with you” (6:12) resembles the angel’s word to Mary, “the Lord is with you” (Luke 1:28), but the resemblance is a greeting formula and is not pressed as a type.",
+        "Covenant thread: not tagged. The scene is a call and a grant of peace, not a covenant oath or ratification."
+      ],
+      "canon": "Judges 6",
+      "otShort": "Judg 6:11–24",
+      "ntShort": "Eph 2:14"
+    },
+    {
+      "id": "three-hundred-lest-israel-boast",
+      "order": 684,
+      "title": "The 300 men: “lest Israel boast over me, saying, ‘My own hand has saved me,’” so that no one may boast before God",
+      "mapLabel": "The 300, lest Israel boast",
+      "era": "judges-gideon",
+      "threads": [
+        "judgment-rescue",
+        "justification"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 7:2–7; Judg 6:15",
+      "ntRefs": "1 Cor 1:27–29, 31; 2 Cor 12:9",
+      "otNote": "The LORD said to Gideon, “The people with you are too many for me to give the Midianites into their hand, lest Israel boast over me, saying, ‘My own hand has saved me.’",
+      "ntNote": "so that no human being might boast in the presence of God.",
+      "summary": "Gideon had already confessed, “my clan is the weakest in Manasseh, and I am the least in my father’s house” (Judg 6:15). When 32,000 gathered, “The LORD said to Gideon, ‘The people with you are too many for me to give the Midianites into their hand, lest Israel boast over me, saying, “My own hand has saved me”’” (7:2). After the fearful returned, the LORD tested the rest at the water and said, “With the 300 men who lapped I will save you and give the Midianites into your hand” (7:7). The victory was arranged so that salvation would be seen as the LORD’s. Paul writes that “God chose what is weak in the world to shame the strong,” “so that no human being might boast in the presence of God,” and “Let the one who boasts, boast in the Lord” (1 Cor 1:27, 29, 31).",
+      "quotes": [
+        {
+          "cite": "Judges 6:15",
+          "text": "And he said to him, “Please, Lord, how can I save Israel? Behold, my clan is the weakest in Manasseh, and I am the least in my father's house.”"
+        },
+        {
+          "cite": "Judges 7:2",
+          "text": "The LORD said to Gideon, “The people with you are too many for me to give the Midianites into their hand, lest Israel boast over me, saying, ‘My own hand has saved me.’"
+        },
+        {
+          "cite": "Judges 7:7",
+          "text": "And the LORD said to Gideon, “With the 300 men who lapped I will save you and give the Midianites into your hand, and let all the others go every man to his home.”"
+        },
+        {
+          "cite": "1 Corinthians 1:27",
+          "text": "But God chose what is foolish in the world to shame the wise; God chose what is weak in the world to shame the strong;"
+        },
+        {
+          "cite": "1 Corinthians 1:29",
+          "text": "so that no human being might boast in the presence of God."
+        },
+        {
+          "cite": "1 Corinthians 1:31",
+          "text": "so that, as it is written, “Let the one who boasts, boast in the Lord.”"
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: Paul does not cite Judges 7, but the LORD’s stated purpose, “lest Israel boast over me,” is the same purpose Paul gives for God’s choice of the weak, “so that no human being might boast in the presence of God” (1 Cor 1:29). The salvation that leaves no room for boasting is the salvation accomplished in Christ, in whom the one who boasts is to boast (1 Cor 1:31).",
+      "notes": [
+        "The reduction from 32,000 to 300 is the LORD’s doing, not a lesson in human strategy. Gideon’s own weakness (6:15) belongs to the same pattern."
+      ],
+      "canon": "Judges 7",
+      "otShort": "Judg 7:2–7",
+      "ntShort": "1 Cor 1:27–29"
+    },
+    {
+      "id": "day-of-midian-the-yoke-broken",
+      "order": 686,
+      "title": "“You have broken as on the day of Midian”: Gideon’s victory remembered in the promise of the child who is called Prince of Peace",
+      "mapLabel": "The day of Midian",
+      "era": "judges-gideon",
+      "threads": [
+        "judgment-rescue",
+        "promised-son"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 7:19–25; Judg 8:28; Isa 9:4–7; Isa 10:26–27",
+      "ntRefs": "Matt 4:15–16; Luke 1:33",
+      "otNote": "For the yoke of his burden, and the staff for his shoulder, the rod of his oppressor, you have broken as on the day of Midian.",
+      "ntNote": "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+      "summary": "The LORD saved Israel by the 300, and “Midian was subdued before the people of Israel, and they raised their heads no more” (Judg 8:28). Isaiah later sets that deliverance inside the promise of the coming Son: “For the yoke of his burden, and the staff for his shoulder, the rod of his oppressor, you have broken as on the day of Midian” (Isa 9:4), and immediately, “For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace” (Isa 9:6). Isaiah returns to the same victory: “as when he struck Midian at the rock of Oreb” (Isa 10:26). Matthew applies the opening of this oracle to Jesus’ ministry in Galilee (Matt 4:15–16, quoting Isa 9:1–2). The day of Midian is therefore remembered by Scripture itself as a pattern of the yoke the promised Son would break.",
+      "quotes": [
+        {
+          "cite": "Judges 8:28",
+          "text": "So Midian was subdued before the people of Israel, and they raised their heads no more. And the land had rest for forty years in the days of Gideon."
+        },
+        {
+          "cite": "Isaiah 9:4",
+          "text": "For the yoke of his burden, and the staff for his shoulder, the rod of his oppressor, you have broken as on the day of Midian."
+        },
+        {
+          "cite": "Isaiah 9:6",
+          "text": "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."
+        },
+        {
+          "cite": "Isaiah 10:26",
+          "text": "And the LORD of hosts will wield against them a whip, as when he struck Midian at the rock of Oreb. And his staff will be over the sea, and he will lift it as he did in Egypt."
+        },
+        {
+          "cite": "Luke 1:33",
+          "text": "and he will reign over the house of Jacob forever, and of his kingdom there will be no end.”"
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: Isaiah 9:4 expressly compares the breaking of the oppressor’s yoke with “the day of Midian,” and the oracle continues to the child who is born and called Prince of Peace (Isa 9:6–7). No New Testament writer quotes Isaiah 9:4, so the card is Strong rather than Explicit. Matthew 4:15–16 quotes Isaiah 9:1–2, the opening of the same promise, and applies it to Christ.",
+      "notes": [
+        "Promised-son thread: tagged because Isaiah 9:6 names the Son who is given, whose government is upon his shoulder.",
+        "Isaiah 10:26 names “the rock of Oreb,” the place where Ephraim killed the prince of Midian (Judg 7:25)."
+      ],
+      "canon": "Judges 7–8",
+      "otShort": "Judg 7:19–25",
+      "ntShort": "Matt 4:15–16"
+    },
+    {
+      "id": "gideon-named-among-the-witnesses-of-faith",
+      "order": 687,
+      "title": "Gideon named in Hebrews 11: faith “made strong out of weakness,” looking to Jesus, the founder of our faith",
+      "mapLabel": "Gideon named in Hebrews 11",
+      "era": "judges-gideon",
+      "threads": [
+        "justification",
+        "judgment-rescue"
+      ],
+      "confidence": "explicit",
+      "otRefs": "Judg 6:11–16; Judg 7:1–22",
+      "ntRefs": "Heb 11:32–34; Heb 12:1–2",
+      "otNote": "And he said to him, “Please, Lord, how can I save Israel? Behold, my clan is the weakest in Manasseh, and I am the least in my father's house.”",
+      "ntNote": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—",
+      "summary": "Gideon met the angel of the LORD while hiding wheat from Midian, and he answered the call by saying, “my clan is the weakest in Manasseh, and I am the least in my father’s house” (Judg 6:15). He pulled down his father’s altar of Baal by night, because he was afraid (6:27), and he asked for the sign of the fleece (6:36–40). Yet he went down against the camp when the LORD said, “Arise, for the LORD has given the host of Midian into your hand” (7:15). Hebrews 11:32 names Gideon first among the judges: “For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets— who through faith conquered kingdoms… were made strong out of weakness, became mighty in war, put foreign armies to flight” (Heb 11:32–34). Gideon is not a type of Christ, but a named witness of faith whose weakness was met by the LORD’s strength, and who connects to the cloud of witnesses pointing believers to “Jesus, the founder and perfecter of our faith” (Heb 12:2).",
+      "leadsToChrist": "Gideon is an example of faith, not a type of Christ; Hebrews sets him in the “great cloud of witnesses” so that we run our race “looking to Jesus, the founder and perfecter of our faith” (Heb 12:1–2).",
+      "quotes": [
+        {
+          "cite": "Judges 6:15",
+          "text": "And he said to him, “Please, Lord, how can I save Israel? Behold, my clan is the weakest in Manasseh, and I am the least in my father's house.”"
+        },
+        {
+          "cite": "Judges 7:15",
+          "text": "As soon as Gideon heard the telling of the dream and its interpretation, he worshiped. And he returned to the camp of Israel and said, “Arise, for the LORD has given the host of Midian into your hand.”"
+        },
+        {
+          "cite": "Hebrews 11:32",
+          "text": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—"
+        },
+        {
+          "cite": "Hebrews 11:34",
+          "text": "quenched the power of fire, escaped the edge of the sword, were made strong out of weakness, became mighty in war, put foreign armies to flight."
+        },
+        {
+          "cite": "Hebrews 12:2",
+          "text": "looking to Jesus, the founder and perfecter of our faith, who for the joy that was set before him endured the cross, despising the shame, and is seated at the right hand of the throne of God."
+        }
+      ],
+      "confidenceNote": "Explicit in the New Testament: Hebrews 11:32 names Gideon directly among those who acted by faith and “were made strong out of weakness” (11:34). Because Gideon is a faith example rather than a type of Christ, the card uses “connects to” and carries a plain bridge to Jesus in Hebrews 12:1–2.",
+      "notes": [
+        "Continuity in Hebrews 11: this card follows the staged barak-named-among-the-witnesses-of-faith (judg-1-5, order 679). Hebrews lists Gideon before Barak; the map follows the order of Judges.",
+        "Gideon’s fears and the fleece are part of the faith Hebrews commends as made strong out of weakness, not marks that cancel it."
+      ],
+      "canon": "Judges 6–7",
+      "otShort": "Judg 6:11–16; 7:1–22",
+      "ntShort": "Heb 11:32–34"
+    },
+    {
+      "id": "the-lord-will-rule-over-you",
+      "order": 688,
+      "title": "“The LORD will rule over you”: Gideon refuses a dynasty, and the Son whose kingdom will have no end",
+      "mapLabel": "The LORD will rule over you",
+      "era": "judges-gideon",
+      "threads": [
+        "promised-son"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 8:22–23; 1 Sam 8:7; 1 Sam 12:12",
+      "ntRefs": "Luke 1:33; John 18:36; Isa 9:6–7",
+      "otNote": "Gideon said to them, “I will not rule over you, and my son will not rule over you; the LORD will rule over you.”",
+      "ntNote": "and he will reign over the house of Jacob forever, and of his kingdom there will be no end.”",
+      "summary": "After Midian was subdued, “the men of Israel said to Gideon, ‘Rule over us, you and your son and your grandson also, for you have saved us from the hand of Midian.’” Gideon answered, “I will not rule over you, and my son will not rule over you; the LORD will rule over you” (Judg 8:22–23). He refused to turn deliverance into a human dynasty, and confessed that kingship over Israel belonged to the LORD. Later, when Israel asked for a king, the LORD said to Samuel, “they have rejected me from being king over them” (1 Sam 8:7). The angel told Mary of Jesus, “he will reign over the house of Jacob forever, and of his kingdom there will be no end” (Luke 1:33). Isaiah had joined the broken yoke of Midian to the Son whose government and peace have no end (Isa 9:4, 6–7).",
+      "quotes": [
+        {
+          "cite": "Judges 8:22",
+          "text": "Then the men of Israel said to Gideon, “Rule over us, you and your son and your grandson also, for you have saved us from the hand of Midian.”"
+        },
+        {
+          "cite": "Judges 8:23",
+          "text": "Gideon said to them, “I will not rule over you, and my son will not rule over you; the LORD will rule over you.”"
+        },
+        {
+          "cite": "1 Samuel 8:7",
+          "text": "And the LORD said to Samuel, “Obey the voice of the people in all that they say to you, for they have not rejected you, but they have rejected me from being king over them."
+        },
+        {
+          "cite": "Luke 1:33",
+          "text": "and he will reign over the house of Jacob forever, and of his kingdom there will be no end.”"
+        },
+        {
+          "cite": "Isaiah 9:7",
+          "text": "Of the increase of his government and of peace there will be no end, on the throne of David and over his kingdom, to establish it and to uphold it with justice and with righteousness from this time forth and forevermore. The zeal of the LORD of hosts will do this."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites Judges 8:23, but Gideon’s confession that the LORD will rule over Israel agrees with the LORD’s word that Israel’s request for a king rejected him as king (1 Sam 8:7), and it looks forward to the Son who “will reign over the house of Jacob forever” (Luke 1:33). The 1689 Confession (8.1) confesses Christ as “the prophet, priest, and king.”",
+      "notes": [
+        "Gideon’s later conduct does not cancel the truth of his refusal: he declined the throne, then made an ephod that became a snare (8:27), carried on the next card.",
+        "Abimelech, Gideon’s son by the concubine in Shechem (8:31), later seized the rule his father refused (Judg 9). That sequel belongs to the next round."
+      ],
+      "canon": "Judges 8",
+      "otShort": "Judg 8:22–23",
+      "ntShort": "Luke 1:33"
+    },
+    {
+      "id": "gideons-ephod-became-a-snare",
+      "order": 689,
+      "title": "Gideon’s ephod “became a snare”: gold from the victory turned aside, and the one Mediator through whom God is worshiped",
+      "mapLabel": "Gideon’s ephod became a snare",
+      "era": "judges-gideon",
+      "threads": [
+        "garments",
+        "judgment-rescue"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 8:24–27, 33–35; Exod 28:6–12",
+      "ntRefs": "1 Tim 2:5; John 14:6",
+      "otNote": "And Gideon made an ephod of it and put it in his city, in Ophrah. And all Israel whored after it there, and it became a snare to Gideon and to his family.",
+      "ntNote": "For there is one God, and there is one mediator between God and men, the man Christ Jesus,",
+      "summary": "Gideon asked Israel for the golden earrings of the spoil, and “Gideon made an ephod of it and put it in his city, in Ophrah. And all Israel whored after it there, and it became a snare to Gideon and to his family” (Judg 8:27). The ephod was a priestly garment in the law (Exod 28:6–12), but this one, made from the gold of victory and set up in Gideon’s own city, drew Israel into spiritual whoredom. “As soon as Gideon died, the people of Israel turned again and whored after the Baals and made Baal-berith their god” (8:33). The warning connects to Christ by contrast and by need: worship after the fall is not offered through a man-made object in a deliverer’s city, but through the one Mediator. “For there is one God, and there is one mediator between God and men, the man Christ Jesus” (1 Tim 2:5).",
+      "leadsToChrist": "The ephod is a warning, not a type of Christ. It became a snare, and the line leads to Christ, “one mediator between God and men, the man Christ Jesus” (1 Tim 2:5), through whom alone God is worshiped.",
+      "quotes": [
+        {
+          "cite": "Judges 8:27",
+          "text": "And Gideon made an ephod of it and put it in his city, in Ophrah. And all Israel whored after it there, and it became a snare to Gideon and to his family."
+        },
+        {
+          "cite": "Judges 8:33",
+          "text": "As soon as Gideon died, the people of Israel turned again and whored after the Baals and made Baal-berith their god."
+        },
+        {
+          "cite": "1 Timothy 2:5",
+          "text": "For there is one God, and there is one mediator between God and men, the man Christ Jesus,"
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites Gideon’s ephod. The text itself calls it a snare and uses the language of whoredom, and the cycle of Judges 2:19 resumes as soon as Gideon dies (8:33). The 1689 Confession (22.2) says worship is given to God “since the fall, not without a mediator, nor in the mediation of any other but Christ alone.”",
+      "notes": [
+        "Garments thread: tagged because an ephod is a priestly garment, here turned from its appointed use into a snare.",
+        "The card does not treat the ephod as a picture of Christ. It is a warning example, with a bridge to the one Mediator."
+      ],
+      "canon": "Judges 8",
+      "otShort": "Judg 8:24–27",
+      "ntShort": "1 Tim 2:5"
+    },
+    {
+      "id": "lord-impatient-over-the-misery-of-israel",
+      "order": 691,
+      "title": "“He became impatient over the misery of Israel”: the LORD moved by his people’s distress, and Christ who had compassion on the crowds",
+      "mapLabel": "The LORD moved by Israel’s misery",
+      "era": "judges-abimelech-jephthah",
+      "threads": [
+        "judgment-rescue"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Judg 10:10–16; Judg 2:18",
+      "ntRefs": "Matt 9:36; Heb 4:15; Isa 63:9",
+      "otNote": "So they put away the foreign gods from among them and served the LORD, and he became impatient over the misery of Israel.",
+      "ntNote": "When he saw the crowds, he had compassion for them, because they were harassed and helpless, like sheep without a shepherd.",
+      "summary": "Israel again served the gods of the nations, and the LORD said, “Yet you have forsaken me and served other gods; therefore I will save you no more” (Judg 10:6, 13). The people confessed, “We have sinned; do to us whatever seems good to you. Only please deliver us this day,” and “they put away the foreign gods from among them and served the LORD, and he became impatient over the misery of Israel” (10:15–16). The Hebrew speaks of the LORD’s soul being shortened, as one grieved or impatient, over their suffering. Earlier the book says that when the LORD raised up judges, it was because “the LORD was moved to pity by their groaning because of those who afflicted and oppressed them” (2:18). After this word the narrative turns to the raising up of Jephthah (11:1–11). The LORD’s compassion on his afflicted people connects to Christ, who “had compassion for them, because they were harassed and helpless, like sheep without a shepherd” (Matt 9:36), and who is the high priest able “to sympathize with our weaknesses” (Heb 4:15). Isaiah says of the LORD, “In all their affliction he was afflicted” (Isa 63:9).",
+      "leadsToChrist": "The LORD’s compassion on Israel’s misery connects to Christ, who “had compassion” on the crowds, “like sheep without a shepherd” (Matt 9:36), and who is the high priest able “to sympathize with our weaknesses” (Heb 4:15).",
+      "quotes": [
+        {
+          "cite": "Judges 10:13",
+          "text": "Yet you have forsaken me and served other gods; therefore I will save you no more."
+        },
+        {
+          "cite": "Judges 10:15",
+          "text": "And the people of Israel said to the LORD, “We have sinned; do to us whatever seems good to you. Only please deliver us this day.”"
+        },
+        {
+          "cite": "Judges 10:16",
+          "text": "So they put away the foreign gods from among them and served the LORD, and he became impatient over the misery of Israel."
+        },
+        {
+          "cite": "Judges 2:18",
+          "text": "Whenever the LORD raised up judges for them, the LORD was with the judge, and he saved them from the hand of their enemies all the days of the judge. For the LORD was moved to pity by their groaning because of those who afflicted and oppressed them."
+        },
+        {
+          "cite": "Matthew 9:36",
+          "text": "When he saw the crowds, he had compassion for them, because they were harassed and helpless, like sheep without a shepherd."
+        },
+        {
+          "cite": "Hebrews 4:15",
+          "text": "For we do not have a high priest who is unable to sympathize with our weaknesses, but one who in every respect has been tempted as we are, yet without sin."
+        },
+        {
+          "cite": "Isaiah 63:9",
+          "text": "In all their affliction he was afflicted, and the angel of his presence saved them; in his love and in his pity he redeemed them; he lifted them up and carried them all the days of old."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Judges 10:16. The hook is the LORD’s own response to his people’s misery, in line with “the LORD was moved to pity by their groaning” (2:18), set beside Christ’s compassion (Matt 9:36) and sympathy (Heb 4:15). The card carries a plain bridge.",
+      "notes": [
+        "Translation note: the ESV reads “he became impatient over the misery of Israel”; Reina-Valera 1909 reads “su alma fué angustiada á causa del trabajo de Israel,” and Danish 1933 reads “da kunde han ikke længer holde ud at se Israels Nød.” The Hebrew idiom is the soul being shortened, and the versions render the LORD’s distress over his people’s suffering differently.",
+        "Overlap: the staged card dying-judges-and-the-undying-savior (judg-1-5, order 677) carries the cycle of Judges 2:16–19. This card carries the LORD’s response in Judges 10:16.",
+        "Israel’s confession, “We have sinned” (10:10, 15), and the putting away of the foreign gods (10:16) are recorded as the setting of the LORD’s response, not mapped separately."
+      ],
+      "canon": "Judges 10",
+      "otShort": "Judg 10:10–16",
+      "ntShort": "Matt 9:36"
+    },
+    {
+      "id": "jephthah-driven-out-then-made-head",
+      "order": 692,
+      "title": "Jephthah, driven out by his brothers and then made “head and leader”: the rejected one whom God raised up to deliver",
+      "mapLabel": "Jephthah driven out, then made head",
+      "era": "judges-abimelech-jephthah",
+      "threads": [
+        "rejected-servant"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Judg 11:1–11",
+      "ntRefs": "Acts 7:35; Acts 4:11",
+      "otNote": "But Jephthah said to the elders of Gilead, “Did you not hate me and drive me out of my father's house? Why have you come to me now when you are in distress?”",
+      "ntNote": "“This Moses, whom they rejected, saying, ‘Who made you a ruler and a judge?’—this man God sent as both ruler and redeemer by the hand of the angel who appeared to him in the bush.",
+      "summary": "Jephthah “was a mighty warrior, but he was the son of a prostitute” (Judg 11:1). His brothers “drove Jephthah out and said to him, ‘You shall not have an inheritance in our father’s house’” (11:2), and he fled to the land of Tob (11:3). When Ammon made war, the elders of Gilead came to bring him back, and Jephthah said, “Did you not hate me and drive me out of my father’s house? Why have you come to me now when you are in distress?” (11:7). “So Jephthah went with the elders of Gilead, and the people made him head and leader over them” (11:11). The pattern of the one rejected by his brothers and afterward raised up to lead and deliver connects to Stephen’s words about Moses: “This Moses, whom they rejected, saying, ‘Who made you a ruler and a judge?’—this man God sent as both ruler and redeemer” (Acts 7:35), and to the stone the builders rejected, which became the cornerstone (Acts 4:11).",
+      "leadsToChrist": "Jephthah is a rejected deliverer, not a type by any New Testament statement; the pattern connects to Christ through Stephen’s words about Moses, whom his brothers rejected and whom “God sent as both ruler and redeemer” (Acts 7:35), and through “the stone that was rejected by you, the builders, which has become the cornerstone” (Acts 4:11).",
+      "quotes": [
+        {
+          "cite": "Judges 11:2",
+          "text": "And Gilead's wife also bore him sons. And when his wife's sons grew up, they drove Jephthah out and said to him, “You shall not have an inheritance in our father's house, for you are the son of another woman.”"
+        },
+        {
+          "cite": "Judges 11:7",
+          "text": "But Jephthah said to the elders of Gilead, “Did you not hate me and drive me out of my father's house? Why have you come to me now when you are in distress?”"
+        },
+        {
+          "cite": "Judges 11:11",
+          "text": "So Jephthah went with the elders of Gilead, and the people made him head and leader over them. And Jephthah spoke all his words before the LORD at Mizpah."
+        },
+        {
+          "cite": "Acts 7:35",
+          "text": "“This Moses, whom they rejected, saying, ‘Who made you a ruler and a judge?’—this man God sent as both ruler and redeemer by the hand of the angel who appeared to him in the bush."
+        },
+        {
+          "cite": "Acts 4:11",
+          "text": "This Jesus is the stone that was rejected by you, the builders, which has become the cornerstone."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Jephthah’s rejection. The hook is the narrative parallel with Moses, whom Stephen says was rejected and then sent “as both ruler and redeemer” (Acts 7:35). Jephthah’s later vow keeps this from being pressed further. The card carries a plain bridge.",
+      "notes": [
+        "Overlap: the live moses-rejected-ruler-redeemer (order 268) carries Moses’ rejection and Acts 7:35 directly. This card carries Jephthah’s rejection by his brothers and his being made head.",
+        "Jephthah’s deliverance came when “the Spirit of the LORD was upon Jephthah” (11:29); that is noted, not mapped separately."
+      ],
+      "canon": "Judges 11",
+      "otShort": "Judg 11:1–11",
+      "ntShort": "Acts 7:35"
+    },
+    {
+      "id": "jephthah-named-among-the-witnesses-of-faith",
+      "order": 694,
+      "title": "Jephthah named in Hebrews 11: faith that delivered Israel from Ammon, looking to Jesus, the founder of our faith",
+      "mapLabel": "Jephthah named in Hebrews 11",
+      "era": "judges-abimelech-jephthah",
+      "threads": [
+        "justification",
+        "judgment-rescue"
+      ],
+      "confidence": "explicit",
+      "otRefs": "Judg 11:29–33; Judg 12:7",
+      "ntRefs": "Heb 11:32–34; Heb 12:1–2",
+      "otNote": "Then the Spirit of the LORD was upon Jephthah, and he passed through Gilead and Manasseh and passed on to Mizpah of Gilead, and from Mizpah of Gilead he passed on to the Ammonites.",
+      "ntNote": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—",
+      "summary": "“Then the Spirit of the LORD was upon Jephthah” (Judg 11:29), and when he crossed over against the Ammonites, “the LORD gave them into his hand” (11:32), so that “the Ammonites were subdued before the people of Israel” (11:33). Hebrews 11:32 names him among the witnesses of faith: “For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets— who through faith conquered kingdoms, enforced justice, obtained promises… became mighty in war, put foreign armies to flight” (Heb 11:32–34). Hebrews commends Jephthah’s faith in the LORD who gave the victory; it does not commend his vow, which the narrative records as grief (11:35). Jephthah is not a type of Christ, but a named witness whose faith connects to the cloud of witnesses pointing believers to “Jesus, the founder and perfecter of our faith” (Heb 12:2).",
+      "leadsToChrist": "Jephthah is an example of faith, not a type of Christ; Hebrews sets him in the “great cloud of witnesses” so that we run our race “looking to Jesus, the founder and perfecter of our faith” (Heb 12:1–2).",
+      "quotes": [
+        {
+          "cite": "Judges 11:29",
+          "text": "Then the Spirit of the LORD was upon Jephthah, and he passed through Gilead and Manasseh and passed on to Mizpah of Gilead, and from Mizpah of Gilead he passed on to the Ammonites."
+        },
+        {
+          "cite": "Judges 11:32",
+          "text": "So Jephthah crossed over to the Ammonites to fight against them, and the LORD gave them into his hand."
+        },
+        {
+          "cite": "Judges 11:33",
+          "text": "And he struck them from Aroer to the neighborhood of Minnith, twenty cities, and as far as Abel-keramim, with a great blow. So the Ammonites were subdued before the people of Israel."
+        },
+        {
+          "cite": "Hebrews 11:32",
+          "text": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—"
+        },
+        {
+          "cite": "Hebrews 11:34",
+          "text": "quenched the power of fire, escaped the edge of the sword, were made strong out of weakness, became mighty in war, put foreign armies to flight."
+        },
+        {
+          "cite": "Hebrews 12:2",
+          "text": "looking to Jesus, the founder and perfecter of our faith, who for the joy that was set before him endured the cross, despising the shame, and is seated at the right hand of the throne of God."
+        }
+      ],
+      "confidenceNote": "Explicit in the New Testament: Hebrews 11:32 names Jephthah directly among those who acted by faith. Because Jephthah is a faith example rather than a type of Christ, the card uses “connects to” and carries a plain bridge to Jesus in Hebrews 12:1–2. Hebrews’ commendation concerns his faith in the deliverance, not his vow.",
+      "notes": [
+        "Continuity in Hebrews 11: this card follows the staged gideon-named-among-the-witnesses-of-faith (judg-6-8, order 687). Samson, whom Hebrews names before Jephthah, is carried in the next round.",
+        "Jephthah’s vow (11:30–31, 34–40) is left unmapped and treated honestly in the study notes: it was a rash vow that brought grief, not a picture of Christ’s offering."
+      ],
+      "canon": "Judges 11–12",
+      "otShort": "Judg 11:29–33",
+      "ntShort": "Heb 11:32–34"
+    },
+    {
+      "id": "angel-of-the-lord-to-manoah-wonderful-name",
+      "order": 695,
+      "title": "The angel of the LORD to Manoah: “Why do you ask my name, seeing it is wonderful?” and the Son called Wonderful",
+      "mapLabel": "The angel’s wonderful name",
+      "era": "judges-samson",
+      "threads": [
+        "christophany"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 13:2–24; Gen 32:29; Isa 9:6",
+      "ntRefs": "Luke 1:13–17; Matt 1:21",
+      "otNote": "And the angel of the LORD said to him, “Why do you ask my name, seeing it is wonderful?”",
+      "ntNote": "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+      "summary": "To Manoah’s barren wife “the angel of the LORD appeared” and promised, “you shall conceive and bear a son… for the child shall be a Nazirite to God from the womb, and he shall begin to save Israel from the hand of the Philistines” (Judg 13:3–5). When Manoah asked, “What is your name?”, “the angel of the LORD said to him, ‘Why do you ask my name, seeing it is wonderful?’” (13:17–18). As the flame went up from the altar, “the angel of the LORD went up in the flame of the altar,” and Manoah said, “We shall surely die, for we have seen God” (13:20, 22). His wife answered that the LORD had accepted their offering (13:23). The question echoes Jacob at Peniel, “Why is it that you ask my name?” (Gen 32:29), and Isaiah names the promised Son: “his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace” (Isa 9:6). In Reformed reading this Angel, whose name is wonderful and who ascends in the flame of the accepted offering, is the pre-incarnate Son. The birth announcement to a barren woman also stands beside the angel’s word to Zechariah, “your wife Elizabeth will bear you a son” (Luke 1:13).",
+      "quotes": [
+        {
+          "cite": "Judges 13:5",
+          "text": "for behold, you shall conceive and bear a son. No razor shall come upon his head, for the child shall be a Nazirite to God from the womb, and he shall begin to save Israel from the hand of the Philistines.”"
+        },
+        {
+          "cite": "Judges 13:18",
+          "text": "And the angel of the LORD said to him, “Why do you ask my name, seeing it is wonderful?”"
+        },
+        {
+          "cite": "Judges 13:22",
+          "text": "And Manoah said to his wife, “We shall surely die, for we have seen God.”"
+        },
+        {
+          "cite": "Genesis 32:29",
+          "text": "Then Jacob asked him, “Please tell me your name.” But he said, “Why is it that you ask my name?” And there he blessed him."
+        },
+        {
+          "cite": "Isaiah 9:6",
+          "text": "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."
+        },
+        {
+          "cite": "Luke 1:13",
+          "text": "But the angel said to him, “Do not be afraid, Zechariah, for your prayer has been heard, and your wife Elizabeth will bear you a son, and you shall call his name John."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites Judges 13, but the angel speaks of his name as wonderful, ascends in the flame of the offering, and is recognized as God (“we have seen God,” 13:22). Isaiah 9:6 gives the promised Son the name “Wonderful.” The link from Judges 13:18 to Isaiah 9:6 is a shared word, not a New Testament citation, so the card rests on the Christophany itself.",
+      "notes": [
+        "Overlap: the staged cards angel-of-the-lord-at-bochim (judg-1-5, order 676) and angel-of-the-lord-at-ophrah-the-lord-is-peace (judg-6-8, order 682) carry the earlier appearances in Judges. This card carries the appearance to Manoah and his wife.",
+        "Text note: Reina-Valera 1909 renders Judges 13:18 “que es oculto” (“which is hidden”), while the ESV (“wonderful”) and Danish 1933 (“underfuldt”) follow the sense “wonderful.” The Spanish card quotes the Reina-Valera wording as it stands.",
+        "Samson “shall begin to save Israel” (13:5). The birth announcement is carried on the next card, samson-nazirite-from-the-womb-shall-begin-to-save (order 696)."
+      ],
+      "canon": "Judges 13",
+      "otShort": "Judg 13:2–24",
+      "ntShort": "Luke 1:13–17"
+    },
+    {
+      "id": "samson-nazirite-from-the-womb-shall-begin-to-save",
+      "order": 696,
+      "title": "A son announced to a barren woman, a Nazirite from the womb who “shall begin to save Israel,” and the Son who “will save his people from their sins”",
+      "mapLabel": "A Nazirite who shall begin to save",
+      "era": "judges-samson",
+      "threads": [
+        "promised-son",
+        "judgment-rescue"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Judg 13:2–7, 24; Num 6:2–5",
+      "ntRefs": "Matt 1:21; Luke 1:15, 31",
+      "otNote": "for behold, you shall conceive and bear a son. No razor shall come upon his head, for the child shall be a Nazirite to God from the womb, and he shall begin to save Israel from the hand of the Philistines.”",
+      "ntNote": "She will bear a son, and you shall call his name Jesus, for he will save his people from their sins.”",
+      "summary": "To Manoah’s barren wife “the angel of the LORD appeared” and said, “Behold, you are barren and have not borne children, but you shall conceive and bear a son” (Judg 13:3). The child was to be set apart: “drink no wine or strong drink, and eat nothing unclean… for the child shall be a Nazirite to God from the womb, and he shall begin to save Israel from the hand of the Philistines” (13:4–5; cf. Num 6:2–5). “And the woman bore a son and called his name Samson. And the young man grew, and the LORD blessed him” (13:24). The angel’s words to Mary echo the announcement: “And behold, you will conceive in your womb and bear a son, and you shall call his name Jesus” (Luke 1:31). Of Jesus the angel said, “you shall call his name Jesus, for he will save his people from their sins” (Matt 1:21). The Nazirite details stand closer to John, who “must not drink wine or strong drink” and would be filled with the Spirit “even from his mother’s womb” (Luke 1:15). Samson only began to save Israel; the deliverance from the Philistines was not finished in his days.",
+      "leadsToChrist": "Samson was announced as one who “shall begin to save Israel” (Judg 13:5); the line leads to Christ, of whom the angel said, “you shall call his name Jesus, for he will save his people from their sins” (Matt 1:21).",
+      "quotes": [
+        {
+          "cite": "Judges 13:3",
+          "text": "And the angel of the LORD appeared to the woman and said to her, “Behold, you are barren and have not borne children, but you shall conceive and bear a son."
+        },
+        {
+          "cite": "Judges 13:5",
+          "text": "for behold, you shall conceive and bear a son. No razor shall come upon his head, for the child shall be a Nazirite to God from the womb, and he shall begin to save Israel from the hand of the Philistines.”"
+        },
+        {
+          "cite": "Judges 13:24",
+          "text": "And the woman bore a son and called his name Samson. And the young man grew, and the LORD blessed him."
+        },
+        {
+          "cite": "Numbers 6:5",
+          "text": "“All the days of his vow of separation, no razor shall touch his head. Until the time is completed for which he separates himself to the LORD, he shall be holy. He shall let the locks of hair of his head grow long."
+        },
+        {
+          "cite": "Luke 1:31",
+          "text": "And behold, you will conceive in your womb and bear a son, and you shall call his name Jesus."
+        },
+        {
+          "cite": "Matthew 1:21",
+          "text": "She will bear a son, and you shall call his name Jesus, for he will save his people from their sins.”"
+        },
+        {
+          "cite": "Luke 1:15",
+          "text": "for he will be great before the Lord. And he must not drink wine or strong drink, and he will be filled with the Holy Spirit, even from his mother's womb."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Judges 13:5. The hook is the angelic announcement of a son to be born who will save, beside Luke 1:31 and Matthew 1:21. The Nazirite abstinence from wine and strong drink is closer to the announcement of John (Luke 1:15), and Samson only “began” to save, so the card is not rated higher. The card carries a plain bridge.",
+      "notes": [
+        "Overlap: the staged card nazirite-vow-separated-to-the-lord (num-1-10, order 432) carries the Nazirite law of Numbers 6. This card carries the birth announcement of Samson.",
+        "Overlap: the card angel-of-the-lord-to-manoah-wonderful-name (order 695) carries the appearance of the Angel and his wonderful name. This card carries the promised son and the word “shall begin to save.”",
+        "Samson later broke his Nazirite consecration when his head was shaved (16:17–20). That failure is part of why the deliverance he began was partial."
+      ],
+      "canon": "Judges 13",
+      "otShort": "Judg 13:2–7, 24",
+      "ntShort": "Matt 1:21"
+    },
+    {
+      "id": "samson-bound-and-handed-over-by-judah",
+      "order": 697,
+      "title": "Samson bound by the men of Judah and handed over to the Philistines, and Jesus bound and delivered over",
+      "mapLabel": "Samson bound and handed over",
+      "era": "judges-samson",
+      "threads": [
+        "rejected-servant",
+        "judgment-rescue"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Judg 15:9–15",
+      "ntRefs": "Mark 15:1; John 18:35; Acts 2:23",
+      "otNote": "And they said to him, “We have come down to bind you, that we may give you into the hands of the Philistines.” And Samson said to them, “Swear to me that you will not attack me yourselves.”",
+      "ntNote": "And as soon as it was morning, the chief priests held a consultation with the elders and scribes and the whole council. And they bound Jesus and led him away and delivered him over to Pilate.",
+      "summary": "When the Philistines came up to bind Samson, the men of Judah went down to him and said, “Do you not know that the Philistines are rulers over us? What then is this that you have done to us?” (Judg 15:10–11). “And they said to him, ‘We have come down to bind you, that we may give you into the hands of the Philistines’” (15:12). “So they bound him with two new ropes and brought him up from the rock” (15:13). At Lehi “the Spirit of the LORD rushed upon him, and the ropes that were on his arms became as flax that has caught fire, and his bonds melted off his hands,” and with a fresh jawbone he struck down a thousand men (15:14–15). His own people handed their deliverer to the enemy. The narrative connects to Christ, whom his own people delivered over: “they bound Jesus and led him away and delivered him over to Pilate” (Mark 15:1), and Pilate said, “Your own nation and the chief priests have delivered you over to me” (John 18:35). Yet Jesus was “delivered up according to the definite plan and foreknowledge of God” (Acts 2:23).",
+      "leadsToChrist": "Samson, bound and handed over by his own people, connects to Christ, whom “they bound” and “delivered… over to Pilate” (Mark 15:1), and who was “delivered up according to the definite plan and foreknowledge of God” (Acts 2:23).",
+      "quotes": [
+        {
+          "cite": "Judges 15:11",
+          "text": "Then 3,000 men of Judah went down to the cleft of the rock of Etam, and said to Samson, “Do you not know that the Philistines are rulers over us? What then is this that you have done to us?” And he said to them, “As they did to me, so have I done to them.”"
+        },
+        {
+          "cite": "Judges 15:12",
+          "text": "And they said to him, “We have come down to bind you, that we may give you into the hands of the Philistines.” And Samson said to them, “Swear to me that you will not attack me yourselves.”"
+        },
+        {
+          "cite": "Judges 15:13",
+          "text": "They said to him, “No; we will only bind you and give you into their hands. We will surely not kill you.” So they bound him with two new ropes and brought him up from the rock."
+        },
+        {
+          "cite": "Judges 15:14",
+          "text": "When he came to Lehi, the Philistines came shouting to meet him. Then the Spirit of the LORD rushed upon him, and the ropes that were on his arms became as flax that has caught fire, and his bonds melted off his hands."
+        },
+        {
+          "cite": "Mark 15:1",
+          "text": "And as soon as it was morning, the chief priests held a consultation with the elders and scribes and the whole council. And they bound Jesus and led him away and delivered him over to Pilate."
+        },
+        {
+          "cite": "John 18:35",
+          "text": "Pilate answered, “Am I a Jew? Your own nation and the chief priests have delivered you over to me. What have you done?”"
+        },
+        {
+          "cite": "Acts 2:23",
+          "text": "this Jesus, delivered up according to the definite plan and foreknowledge of God, you crucified and killed by the hands of lawless men."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Judges 15:11–13. The hook is the narrative of a deliverer bound by his own people and handed over to their enemies, beside Jesus bound and delivered over (Mark 15:1; John 18:35). Samson’s deliverance came by breaking the ropes, while Christ’s saving work was accomplished through being delivered up. The card carries a plain bridge.",
+      "notes": [
+        "Samson’s conflict with the Philistines began in his own quarrels (15:3–8). The card does not present him as innocent, but notes that the men of Judah bound the one raised up among them.",
+        "The Spirit rushing upon Samson (15:14) is noted here and not mapped as a separate card."
+      ],
+      "canon": "Judges 15",
+      "otShort": "Judg 15:9–15",
+      "ntShort": "Mark 15:1"
+    },
+    {
+      "id": "samson-death-struck-down-more-than-in-life",
+      "order": 699,
+      "title": "Samson’s death struck down more than his life: the deliverer who conquered his enemies in dying, and Christ who through death destroyed the devil",
+      "mapLabel": "Samson’s death defeated more",
+      "era": "judges-samson",
+      "threads": [
+        "death-undone",
+        "judgment-rescue"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 16:23–30",
+      "ntRefs": "Heb 2:14–15; Col 2:15; 1 Cor 15:57",
+      "otNote": "And Samson said, “Let me die with the Philistines.” Then he bowed with all his strength, and the house fell upon the lords and upon all the people who were in it. So the dead whom he killed at his death were more than those whom he had killed during his life.",
+      "ntNote": "Since therefore the children share in flesh and blood, he himself likewise partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil,",
+      "summary": "Blinded and bound in Gaza, Samson was brought out to entertain the Philistines, who said, “Our god has given Samson our enemy into our hand” (Judg 16:21–25). “Then Samson called to the LORD and said, ‘O Lord GOD, please remember me and please strengthen me only this once, O God’” (16:28). He grasped the two middle pillars, and “Samson said, ‘Let me die with the Philistines.’ Then he bowed with all his strength, and the house fell upon the lords and upon all the people who were in it. So the dead whom he killed at his death were more than those whom he had killed during his life” (16:30). A long-standing Reformed reading sees in this death a picture of Christ, who conquered his enemies by dying. “Since therefore the children share in flesh and blood, he himself likewise partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil” (Heb 2:14). On the cross he disarmed “the rulers and authorities… by triumphing over them” (Col 2:15). The picture is by resemblance and contrast: Samson died seeking vengeance for his eyes and died with his enemies, while Christ laid down his life of his own accord for his people (John 10:17–18; Mark 10:45).",
+      "quotes": [
+        {
+          "cite": "Judges 16:23",
+          "text": "Now the lords of the Philistines gathered to offer a great sacrifice to Dagon their god and to rejoice, and they said, “Our god has given Samson our enemy into our hand.”"
+        },
+        {
+          "cite": "Judges 16:28",
+          "text": "Then Samson called to the LORD and said, “O Lord GOD, please remember me and please strengthen me only this once, O God, that I may be avenged on the Philistines for my two eyes.”"
+        },
+        {
+          "cite": "Judges 16:30",
+          "text": "And Samson said, “Let me die with the Philistines.” Then he bowed with all his strength, and the house fell upon the lords and upon all the people who were in it. So the dead whom he killed at his death were more than those whom he had killed during his life."
+        },
+        {
+          "cite": "Hebrews 2:14",
+          "text": "Since therefore the children share in flesh and blood, he himself likewise partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil,"
+        },
+        {
+          "cite": "Colossians 2:15",
+          "text": "He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him."
+        },
+        {
+          "cite": "John 10:18",
+          "text": "No one takes it from me, but I lay it down of my own accord. I have authority to lay it down, and I have authority to take it up again. This charge I have received from my Father.”"
+        },
+        {
+          "cite": "Mark 10:45",
+          "text": "For even the Son of Man came not to be served but to serve, and to give his life as a ransom for many.”"
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites Judges 16:30, but the text itself says that Samson’s death struck down more of the enemy than his life, and Reformed interpreters have long read that death as a picture of Christ, who “through death” destroyed the devil (Heb 2:14) and triumphed over the rulers and authorities (Col 2:15). The differences are stated on the card: Samson sought vengeance, while Christ gave his life as a ransom.",
+      "notes": [
+        "The card does not excuse Samson’s sins, which the narrative records plainly (14:3; 16:1, 17–20). Hebrews 11 names Samson’s faith, carried on the next card.",
+        "Death-undone thread: tagged because the victory is won through the deliverer’s death, pointing to Christ who through death destroyed the one who has the power of death (Heb 2:14)."
+      ],
+      "canon": "Judges 16",
+      "otShort": "Judg 16:23–30",
+      "ntShort": "Heb 2:14–15"
+    },
+    {
+      "id": "samson-named-among-the-witnesses-of-faith",
+      "order": 700,
+      "title": "Samson named in Hebrews 11: strength given by the Spirit and sought again in prayer, looking to Jesus, the founder of our faith",
+      "mapLabel": "Samson named in Hebrews 11",
+      "era": "judges-samson",
+      "threads": [
+        "justification",
+        "judgment-rescue"
+      ],
+      "confidence": "explicit",
+      "otRefs": "Judg 14:6; Judg 15:14–15; Judg 16:28–30",
+      "ntRefs": "Heb 11:32–34; Heb 12:1–2",
+      "otNote": "Then Samson called to the LORD and said, “O Lord GOD, please remember me and please strengthen me only this once, O God, that I may be avenged on the Philistines for my two eyes.”",
+      "ntNote": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—",
+      "summary": "Samson’s strength came from the LORD: “the Spirit of the LORD rushed upon him, and although he had nothing in his hand, he tore the lion in pieces” (Judg 14:6), and at Lehi “the Spirit of the LORD rushed upon him, and the ropes that were on his arms became as flax that has caught fire” (15:14). His life was also marked by sin: he sought a Philistine wife “for she is right in my eyes” (14:3), went in to a prostitute at Gaza (16:1), and told Delilah the secret of his Nazirite consecration, and “he did not know that the LORD had left him” (16:20). Blinded and bound, “Samson called to the LORD and said, ‘O Lord GOD, please remember me and please strengthen me only this once, O God’” (16:28), and in his death he struck down more than in his life (16:30). Hebrews 11:32 names him among those who acted by faith: “For time would fail me to tell of Gideon, Barak, Samson, Jephthah…” and “were made strong out of weakness, became mighty in war” (Heb 11:32, 34). Hebrews commends the faith that looked to the LORD for strength, not Samson’s sins. Samson is not a type of Christ, but a named witness whose faith connects to the cloud of witnesses pointing believers to “Jesus, the founder and perfecter of our faith” (Heb 12:2).",
+      "leadsToChrist": "Samson is an example of faith, not a type of Christ, and Hebrews does not excuse his sins; he stands in the “great cloud of witnesses” so that we run our race “looking to Jesus, the founder and perfecter of our faith” (Heb 12:1–2).",
+      "quotes": [
+        {
+          "cite": "Judges 14:6",
+          "text": "Then the Spirit of the LORD rushed upon him, and although he had nothing in his hand, he tore the lion in pieces as one tears a young goat. But he did not tell his father or his mother what he had done."
+        },
+        {
+          "cite": "Judges 16:20",
+          "text": "And she said, “The Philistines are upon you, Samson!” And he awoke from his sleep and said, “I will go out as at other times and shake myself free.” But he did not know that the LORD had left him."
+        },
+        {
+          "cite": "Judges 16:28",
+          "text": "Then Samson called to the LORD and said, “O Lord GOD, please remember me and please strengthen me only this once, O God, that I may be avenged on the Philistines for my two eyes.”"
+        },
+        {
+          "cite": "Judges 16:30",
+          "text": "And Samson said, “Let me die with the Philistines.” Then he bowed with all his strength, and the house fell upon the lords and upon all the people who were in it. So the dead whom he killed at his death were more than those whom he had killed during his life."
+        },
+        {
+          "cite": "Hebrews 11:32",
+          "text": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—"
+        },
+        {
+          "cite": "Hebrews 11:34",
+          "text": "quenched the power of fire, escaped the edge of the sword, were made strong out of weakness, became mighty in war, put foreign armies to flight."
+        },
+        {
+          "cite": "Hebrews 12:2",
+          "text": "looking to Jesus, the founder and perfecter of our faith, who for the joy that was set before him endured the cross, despising the shame, and is seated at the right hand of the throne of God."
+        }
+      ],
+      "confidenceNote": "Explicit in the New Testament: Hebrews 11:32 names Samson directly among those who acted by faith and “were made strong out of weakness” (11:34). Because Samson is a faith example rather than a type of Christ, the card uses “connects to” and carries a plain bridge to Jesus in Hebrews 12:1–2. The card states his sins plainly so that the commendation is not read as approval of them.",
+      "notes": [
+        "Continuity in Hebrews 11: Hebrews names Samson before Jephthah; the map follows the order of Judges, so this card follows jephthah-named-among-the-witnesses-of-faith (judg-9-12, order 694).",
+        "Samson’s death (16:30) is carried on the previous card, samson-death-struck-down-more-than-in-life (order 699), as a strong Reformed reading."
+      ],
+      "canon": "Judges 14–16",
+      "otShort": "Judg 14:6; 16:28–30",
+      "ntShort": "Heb 11:32–34"
+    },
+    {
+      "id": "no-king-in-israel-right-in-their-own-eyes",
+      "order": 701,
+      "title": "“In those days there was no king in Israel. Everyone did what was right in his own eyes”: the need for the righteous King",
+      "mapLabel": "No king in Israel",
+      "era": "judges-no-king",
+      "threads": [
+        "promised-son"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 17:6; Judg 18:1; Judg 19:1; Judg 21:25; Deut 17:14–20",
+      "ntRefs": "Luke 1:32–33; John 1:49; Jer 23:5",
+      "otNote": "In those days there was no king in Israel. Everyone did what was right in his own eyes.",
+      "ntNote": "and he will reign over the house of Jacob forever, and of his kingdom there will be no end.”",
+      "summary": "The closing chapters of Judges repeat a refrain: “In those days there was no king in Israel. Everyone did what was right in his own eyes” (Judg 17:6; 21:25; see also 18:1; 19:1). Between those notices the book records Micah’s shrine and hired Levite (17:1–13), the Danites’ theft of his images and their idolatrous priesthood (18:14–31), the outrage at Gibeah (19:22–30), and a civil war that nearly blotted out Benjamin (20–21). The refrain explains the disorder by the absence of a king, and it looks ahead to the king God would give, “whom the LORD your God will choose” (Deut 17:15). The angel told Mary of Jesus, “he will reign over the house of Jacob forever, and of his kingdom there will be no end” (Luke 1:33), and Nathanael confessed, “You are the King of Israel” (John 1:49). Jeremiah promised, “I will raise up for David a righteous Branch, and he shall reign as king and deal wisely” (Jer 23:5). The refrain is a diagnosis of Israel’s need, not a type; it connects to Christ, the righteous King.",
+      "leadsToChrist": "The refrain is a diagnosis, not a type: without a righteous king, “everyone did what was right in his own eyes.” It leads to Christ, of whom the angel said, “he will reign over the house of Jacob forever, and of his kingdom there will be no end” (Luke 1:33), the King of Israel (John 1:49).",
+      "quotes": [
+        {
+          "cite": "Judges 17:6",
+          "text": "In those days there was no king in Israel. Everyone did what was right in his own eyes."
+        },
+        {
+          "cite": "Judges 21:25",
+          "text": "In those days there was no king in Israel. Everyone did what was right in his own eyes."
+        },
+        {
+          "cite": "Luke 1:33",
+          "text": "and he will reign over the house of Jacob forever, and of his kingdom there will be no end.”"
+        },
+        {
+          "cite": "John 1:49",
+          "text": "Nathanael answered him, “Rabbi, you are the Son of God! You are the King of Israel!”"
+        },
+        {
+          "cite": "Jeremiah 23:5",
+          "text": "“Behold, the days are coming, declares the LORD, when I will raise up for David a righteous Branch, and he shall reign as king and deal wisely, and shall execute justice and righteousness in the land."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer quotes Judges 17:6 or 21:25, but the book’s own refrain ties the moral collapse of these chapters to the lack of a king, and Scripture promises a righteous Davidic king (Jer 23:5) whom the New Testament identifies as Jesus, who “will reign over the house of Jacob forever” (Luke 1:33). The 1689 Confession (8.1) confesses Christ as “the prophet, priest, and king.”",
+      "notes": [
+        "Overlap: the staged king-from-among-your-brothers-under-the-law (deut-19-26, order 553) carries Deuteronomy’s law of the king. This card carries the refrain that closes Judges.",
+        "The episodes framed by the refrain — Micah’s idols, Dan’s priesthood, Gibeah, and the war with Benjamin — are recorded as the disorder the refrain explains. They are not mapped as separate connections.",
+        "“Right in his own eyes” also describes Samson’s choice of a wife (14:3), linking the Samson narrative to this closing refrain."
+      ],
+      "canon": "Judges 17–21",
+      "otShort": "Judg 17:6; 21:25",
+      "ntShort": "Luke 1:32–33"
+    },
+    {
+      "id": "micahs-shrine-self-made-worship-and-hired-priest",
+      "order": 702,
+      "title": "Micah’s shrine, his carved image, and his hired Levite: “Now I know that the LORD will prosper me,” and the one Mediator and true Priest",
+      "mapLabel": "Micah’s self-made worship",
+      "era": "judges-no-king",
+      "threads": [
+        "priest-king",
+        "judgment-rescue"
+      ],
+      "confidence": "strong",
+      "otRefs": "Judg 17:1–13; Judg 18:24, 30–31; Exod 20:4",
+      "ntRefs": "1 Tim 2:5; Heb 5:4; Heb 7:24–25",
+      "otNote": "Then Micah said, “Now I know that the LORD will prosper me, because I have a Levite as priest.”",
+      "ntNote": "For there is one God, and there is one mediator between God and men, the man Christ Jesus,",
+      "summary": "Micah’s mother dedicated silver “to the LORD… to make a carved image and a metal image” (Judg 17:3), though the LORD had said, “You shall not make for yourself a carved image” (Exod 20:4). “And the man Micah had a shrine, and he made an ephod and household gods, and ordained one of his sons, who became his priest” (17:5). Then a Levite from Bethlehem in Judah came, and “Micah ordained the Levite, and the young man became his priest” (17:12). “Then Micah said, ‘Now I know that the LORD will prosper me, because I have a Levite as priest’” (17:13). The Danites later took the images and the priest, and Micah cried, “You take my gods that I made and the priest, and go away, and what have I left?” (18:24). The Danites set up the carved image, and the Levite’s line served as priests to the tribe “until the day of the captivity of the land” (18:30–31). This is a warning, not a type: worship and priesthood made by human arrangement, offered to the LORD’s name but shaped by what seemed right, cannot secure his favor. It leads to Christ by contrast and by need. “For there is one God, and there is one mediator between God and men, the man Christ Jesus” (1 Tim 2:5), and of the priesthood, “no one takes this honor for himself, but only when called by God, just as Aaron was” (Heb 5:4). Christ “holds his priesthood permanently, because he continues forever” (Heb 7:24).",
+      "leadsToChrist": "Micah’s shrine is a warning, not a type of Christ: images and a hired priest could not secure the LORD’s favor. The line leads to Christ, “one mediator between God and men, the man Christ Jesus” (1 Tim 2:5), the Priest who “holds his priesthood permanently, because he continues forever” (Heb 7:24).",
+      "quotes": [
+        {
+          "cite": "Judges 17:3",
+          "text": "And he restored the 1,100 pieces of silver to his mother. And his mother said, “I dedicate the silver to the LORD from my hand for my son, to make a carved image and a metal image. Now therefore I will restore it to you.”"
+        },
+        {
+          "cite": "Exodus 20:4",
+          "text": "“You shall not make for yourself a carved image, or any likeness of anything that is in heaven above, or that is in the earth beneath, or that is in the water under the earth."
+        },
+        {
+          "cite": "Judges 17:5",
+          "text": "And the man Micah had a shrine, and he made an ephod and household gods, and ordained one of his sons, who became his priest."
+        },
+        {
+          "cite": "Judges 17:13",
+          "text": "Then Micah said, “Now I know that the LORD will prosper me, because I have a Levite as priest.”"
+        },
+        {
+          "cite": "Judges 18:24",
+          "text": "And he said, “You take my gods that I made and the priest, and go away, and what have I left? How then do you ask me, ‘What is the matter with you?’”"
+        },
+        {
+          "cite": "1 Timothy 2:5",
+          "text": "For there is one God, and there is one mediator between God and men, the man Christ Jesus,"
+        },
+        {
+          "cite": "Hebrews 5:4",
+          "text": "And no one takes this honor for himself, but only when called by God, just as Aaron was."
+        },
+        {
+          "cite": "Hebrews 7:24",
+          "text": "but he holds his priesthood permanently, because he continues forever."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites Micah’s shrine. The text itself shows worship dedicated to the LORD yet made with a carved image, a son ordained by his father, and a Levite hired as priest, set immediately beside the refrain that everyone did what was right in his own eyes (17:6). The warning connects to Christ as the one Mediator (1 Tim 2:5) and the Priest called by God who continues forever (Heb 5:4; 7:24). The 1689 Confession (22.2) says worship is given to God “since the fall, not without a mediator, nor in the mediation of any other but Christ alone.”",
+      "notes": [
+        "Overlap: the staged card gideons-ephod-became-a-snare (judg-6-8, order 689) carries Gideon’s ephod as a warning. This card carries Micah’s shrine, images, and hired Levite.",
+        "The card does not treat Micah’s shrine as a picture of Christ. It is a warning example, with a bridge to the one Mediator and the true Priest.",
+        "Jonathan, son of Gershom, son of Moses, and his sons served as priests to Dan (18:30). Noted, not mapped separately."
+      ],
+      "canon": "Judges 17–18",
+      "otShort": "Judg 17:1–13",
+      "ntShort": "1 Tim 2:5"
+    },
+    {
+      "id": "bethlehem-in-judah-in-the-days-when-the-judges-ruled",
+      "order": 703,
+      "title": "Bethlehem in Judah in the closing chapters of Judges, the town of Ruth’s story, and Jesus born “in Bethlehem of Judea”",
+      "mapLabel": "Bethlehem in Judah",
+      "era": "judges-no-king",
+      "threads": [
+        "promised-son"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Judg 17:7–9; Judg 19:1–2; Ruth 1:1",
+      "ntRefs": "Matt 2:1, 5–6; Mic 5:2",
+      "otNote": "Now there was a young man of Bethlehem in Judah, of the family of Judah, who was a Levite, and he sojourned there.",
+      "ntNote": "Now after Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, wise men from the east came to Jerusalem,",
+      "summary": "In the closing chapters of Judges, Bethlehem in Judah is named twice. “Now there was a young man of Bethlehem in Judah, of the family of Judah, who was a Levite, and he sojourned there” (Judg 17:7), and he left to find a place, becoming Micah’s hired priest (17:8–12). Later “a certain Levite was sojourning in the remote parts of the hill country of Ephraim, who took to himself a concubine from Bethlehem in Judah,” and she went away “to her father’s house at Bethlehem in Judah” (19:1–2). The book of Ruth begins in the same period and the same town: “In the days when the judges ruled there was a famine in the land, and a man of Bethlehem in Judah went to sojourn in the country of Moab” (Ruth 1:1). Ruth’s story leads to David, born in Bethlehem. Micah promised the ruler “from you… O Bethlehem Ephrathah” (Mic 5:2), and Matthew records, “Now after Jesus was born in Bethlehem of Judea in the days of Herod the king” (Matt 2:1), citing the prophet: “And you, O Bethlehem, in the land of Judah… from you shall come a ruler who will shepherd my people Israel” (Matt 2:6). The notices in Judges are settings, not types; they connect to Christ through Bethlehem, the town from which the ruler came.",
+      "leadsToChrist": "Bethlehem in Judah in Judges is a setting, not a type; it leads into Ruth and David’s line, and to Christ: “Now after Jesus was born in Bethlehem of Judea in the days of Herod the king” (Matt 2:1), “for from you shall come a ruler who will shepherd my people Israel” (Matt 2:6).",
+      "quotes": [
+        {
+          "cite": "Judges 17:7",
+          "text": "Now there was a young man of Bethlehem in Judah, of the family of Judah, who was a Levite, and he sojourned there."
+        },
+        {
+          "cite": "Judges 19:1",
+          "text": "In those days, when there was no king in Israel, a certain Levite was sojourning in the remote parts of the hill country of Ephraim, who took to himself a concubine from Bethlehem in Judah."
+        },
+        {
+          "cite": "Ruth 1:1",
+          "text": "In the days when the judges ruled there was a famine in the land, and a man of Bethlehem in Judah went to sojourn in the country of Moab, he and his wife and his two sons."
+        },
+        {
+          "cite": "Micah 5:2",
+          "text": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days."
+        },
+        {
+          "cite": "Matthew 2:1",
+          "text": "Now after Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, wise men from the east came to Jerusalem,"
+        },
+        {
+          "cite": "Matthew 2:6",
+          "text": "“‘And you, O Bethlehem, in the land of Judah, are by no means least among the rulers of Judah; for from you shall come a ruler who will shepherd my people Israel.’”"
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Judges 17:7 or 19:1. The hook is the repeated naming of Bethlehem in Judah at the close of Judges, in the same period in which Ruth is set (Ruth 1:1), leading to David and to Jesus, born in Bethlehem of Judea (Matt 2:1, 5–6). The card carries a plain bridge.",
+      "notes": [
+        "The Levite of Bethlehem became Micah’s hired priest (17:10–12), and the journey from Bethlehem in Judges 19 leads to the outrage at Gibeah. The card uses only the place name and does not draw a Christ connection from those events.",
+        "Overlap: the live rachel-bethlehem (order 244; Gen 35:16–20; Jer 31:15; Matt 2:16–18) carries Bethlehem in the Rachel narrative. This card carries the Bethlehem notices in Judges 17 and 19.",
+        "Ibzan of Bethlehem (Judg 12:8–10) is noted only."
+      ],
+      "canon": "Judges 17–19",
+      "otShort": "Judg 17:7–9; 19:1–2",
+      "ntShort": "Matt 2:1, 5–6"
+    },
+    {
+      "id": "generations-of-perez-boaz-obed-and-david",
+      "order": 704,
+      "era": "ruth",
+      "title": "“These are the generations of Perez”: Boaz, Obed, and David, and the genealogy of Jesus Christ",
+      "mapLabel": "Generations of Perez to David",
+      "threads": [
+        "seed",
+        "promised-son"
+      ],
+      "confidence": "explicit",
+      "otRefs": "Ruth 4:13–22",
+      "ntRefs": "Matt 1:1, 3–6; Luke 3:31–33",
+      "otNote": "Now these are the generations of Perez: Perez fathered Hezron,",
+      "ntNote": "and Salmon the father of Boaz by Rahab, and Boaz the father of Obed by Ruth, and Obed the father of Jesse,",
+      "summary": "After Boaz took Ruth as his wife, “the LORD gave her conception, and she bore a son” (Ruth 4:13). The women said to Naomi, “Blessed be the LORD, who has not left you this day without a redeemer,” and the neighborhood named the child: “A son has been born to Naomi.” “They named him Obed. He was the father of Jesse, the father of David” (4:14, 17). The book closes with the line itself: “Now these are the generations of Perez: Perez fathered Hezron,” down to “Salmon fathered Boaz, Boaz fathered Obed, Obed fathered Jesse, and Jesse fathered David” (4:18–22). Matthew begins “The book of the genealogy of Jesus Christ, the son of David, the son of Abraham,” and writes, “Judah the father of Perez and Zerah by Tamar,” then “Salmon the father of Boaz by Rahab, and Boaz the father of Obed by Ruth, and Obed the father of Jesse, and Jesse the father of David the king” (Matt 1:1, 3, 5–6). Luke traces Jesus through “the son of Obed, the son of Boaz” and “the son of Perez, the son of Judah” (Luke 3:32–33). This genealogy is not a type; it leads to Christ, the son of David, born of this line.",
+      "leadsToChrist": "The genealogy from Perez through Boaz, Obed, and David is not a type; it leads to Christ, “the son of David, the son of Abraham” (Matt 1:1), whom Luke traces through “the son of Obed, the son of Boaz” (Luke 3:32).",
+      "quotes": [
+        {
+          "cite": "Ruth 4:13",
+          "text": "So Boaz took Ruth, and she became his wife. And he went in to her, and the LORD gave her conception, and she bore a son."
+        },
+        {
+          "cite": "Ruth 4:17",
+          "text": "And the women of the neighborhood gave him a name, saying, “A son has been born to Naomi.” They named him Obed. He was the father of Jesse, the father of David."
+        },
+        {
+          "cite": "Ruth 4:18",
+          "text": "Now these are the generations of Perez: Perez fathered Hezron,"
+        },
+        {
+          "cite": "Ruth 4:21",
+          "text": "Salmon fathered Boaz, Boaz fathered Obed,"
+        },
+        {
+          "cite": "Ruth 4:22",
+          "text": "Obed fathered Jesse, and Jesse fathered David."
+        },
+        {
+          "cite": "Matthew 1:1",
+          "text": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham."
+        },
+        {
+          "cite": "Matthew 1:5",
+          "text": "and Salmon the father of Boaz by Rahab, and Boaz the father of Obed by Ruth, and Obed the father of Jesse,"
+        },
+        {
+          "cite": "Luke 3:32",
+          "text": "the son of Jesse, the son of Obed, the son of Boaz, the son of Sala, the son of Nahshon,"
+        }
+      ],
+      "confidenceNote": "Explicit in the New Testament: Matthew and Luke both carry this line into the genealogy of Jesus Christ (Matt 1:3–6; Luke 3:31–33). The genealogy is not itself a type, so the card carries a plain bridge.",
+      "notes": [
+        "Overlap: the connection on Moab and Ammon (Ruth 1:4; 4:13–17; Matt 1:5–7) carries Ruth the Moabite in the Messiah’s line. This card carries the closing genealogy of Ruth 4:18–22 itself.",
+        "Overlap: the connection on Judah and Tamar carries Perez in Matthew 1:3. Perez is named here only as the head of the genealogy that Ruth 4:18–22 records.",
+        "The blessing “may your house be like the house of Perez, whom Tamar bore to Judah” (4:12) is noted with this genealogy, not mapped separately."
+      ],
+      "canon": "Ruth 4",
+      "otShort": "Ruth 4:13–22",
+      "ntShort": "Matt 1:1, 3–6"
+    },
+    {
+      "id": "boaz-kinsman-redeemer-who-redeemed-ruth",
+      "order": 705,
+      "era": "ruth",
+      "title": "Boaz, “one of our redeemers,” who said “I will redeem you,” and Christ, born “to redeem those who were under the law”",
+      "mapLabel": "Boaz the kinsman-redeemer",
+      "threads": [
+        "covenant",
+        "seed"
+      ],
+      "confidence": "strong",
+      "otRefs": "Ruth 2:1, 20; 3:9, 12–13; 4:9–10; Lev 25:25",
+      "ntRefs": "Gal 4:4–5; Heb 2:14–15; 1 Pet 1:18–19",
+      "otNote": "And Naomi said to her daughter-in-law, “May he be blessed by the LORD, whose kindness has not forsaken the living or the dead!” Naomi also said to her, “The man is a close relative of ours, one of our redeemers.”",
+      "ntNote": "to redeem those who were under the law, so that we might receive adoption as sons.",
+      "summary": "Naomi told Ruth that Boaz was “a close relative of ours, one of our redeemers” (Ruth 2:20). The law had provided that “his nearest redeemer shall come and redeem what his brother has sold” (Lev 25:25). At the threshing floor Ruth said, “I am Ruth, your servant. Spread your wings over your servant, for you are a redeemer” (3:9). Boaz answered, “it is true that I am a redeemer. Yet there is a redeemer nearer than I,” and promised, “if he is not willing to redeem you, then, as the LORD lives, I will redeem you” (3:12–13). At the gate he bought the land and took “Ruth the Moabite, the widow of Mahlon” to be his wife, “to perpetuate the name of the dead in his inheritance” (4:9–10). A long-standing Reformed reading sees in Boaz, the near kinsman who redeems, a picture of Christ, who took our nature to redeem us: “God sent forth his Son, born of woman, born under the law, to redeem those who were under the law, so that we might receive adoption as sons” (Gal 4:4–5). He shared flesh and blood “that through death he might destroy the one who has the power of death” (Heb 2:14), and we were ransomed “with the precious blood of Christ” (1 Pet 1:19). Boaz redeemed a field and a widow by purchase and marriage; Christ redeemed his people by his own blood.",
+      "quotes": [
+        {
+          "cite": "Ruth 2:20",
+          "text": "And Naomi said to her daughter-in-law, “May he be blessed by the LORD, whose kindness has not forsaken the living or the dead!” Naomi also said to her, “The man is a close relative of ours, one of our redeemers.”"
+        },
+        {
+          "cite": "Leviticus 25:25",
+          "text": "“If your brother becomes poor and sells part of his property, then his nearest redeemer shall come and redeem what his brother has sold."
+        },
+        {
+          "cite": "Ruth 3:9",
+          "text": "He said, “Who are you?” And she answered, “I am Ruth, your servant. Spread your wings over your servant, for you are a redeemer.”"
+        },
+        {
+          "cite": "Ruth 3:13",
+          "text": "Remain tonight, and in the morning, if he will redeem you, good; let him do it. But if he is not willing to redeem you, then, as the LORD lives, I will redeem you. Lie down until the morning.”"
+        },
+        {
+          "cite": "Ruth 4:10",
+          "text": "Also Ruth the Moabite, the widow of Mahlon, I have bought to be my wife, to perpetuate the name of the dead in his inheritance, that the name of the dead may not be cut off from among his brothers and from the gate of his native place. You are witnesses this day.”"
+        },
+        {
+          "cite": "Galatians 4:4",
+          "text": "But when the fullness of time had come, God sent forth his Son, born of woman, born under the law,"
+        },
+        {
+          "cite": "Galatians 4:5",
+          "text": "to redeem those who were under the law, so that we might receive adoption as sons."
+        },
+        {
+          "cite": "1 Peter 1:19",
+          "text": "but with the precious blood of Christ, like that of a lamb without blemish or spot."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer calls Boaz a type of Christ. The reading rests on the redeemer language of Ruth itself, joined to the kinsman-redeemer law, and on the New Testament’s word that the Son was sent “to redeem those who were under the law” (Gal 4:5). The differences are stated: Boaz redeemed by purchase and marriage; Christ by his blood.",
+      "notes": [
+        "Overlap: the connection on the kinsman-redeemer in Leviticus 25:25–28, 47–55 carries the law of redemption and Christ our Redeemer. This card carries Boaz’s own redemption of Ruth and the land.",
+        "Overlap: the connection on the duty of a husband’s brother cites Ruth 4:5, 7, 10 and Jesus on the resurrection. This card does not remap that duty."
+      ],
+      "canon": "Ruth 2–4",
+      "otShort": "Ruth 2:20; 4:9–10",
+      "ntShort": "Gal 4:4–5"
+    },
+    {
+      "id": "under-whose-wings-you-have-come-to-take-refuge",
+      "order": 707,
+      "era": "ruth",
+      "title": "“Under whose wings you have come to take refuge”: Ruth sheltered by the LORD, and Jesus who would gather his people under his wings",
+      "mapLabel": "Under the LORD’s wings",
+      "threads": [
+        "covenant",
+        "judgment-rescue"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Ruth 2:12; 3:9; Ps 36:7; Ps 91:4",
+      "ntRefs": "Matt 23:37",
+      "otNote": "The LORD repay you for what you have done, and a full reward be given you by the LORD, the God of Israel, under whose wings you have come to take refuge!”",
+      "ntNote": "“O Jerusalem, Jerusalem, the city that kills the prophets and stones those who are sent to it! How often would I have gathered your children together as a hen gathers her brood under her wings, and you were not willing!",
+      "summary": "Boaz blessed Ruth the Moabite: “The LORD repay you for what you have done, and a full reward be given you by the LORD, the God of Israel, under whose wings you have come to take refuge!” (Ruth 2:12). The Psalms use the same picture of refuge: “The children of mankind take refuge in the shadow of your wings” (Ps 36:7), and “under his wings you will find refuge” (Ps 91:4). Later, at the threshing floor, Ruth asked Boaz, “Spread your wings over your servant, for you are a redeemer” (3:9). Jesus lamented over Jerusalem, “How often would I have gathered your children together as a hen gathers her brood under her wings, and you were not willing!” (Matt 23:37). No New Testament writer cites Ruth 2:12. The refuge Ruth sought under the LORD’s wings connects to Christ, who would gather his people under his wings.",
+      "leadsToChrist": "Ruth’s refuge under the LORD’s wings is a blessing spoken over a foreign widow, not a type named by the New Testament. It leads to Christ, who said, “How often would I have gathered your children together as a hen gathers her brood under her wings” (Matt 23:37).",
+      "quotes": [
+        {
+          "cite": "Ruth 2:12",
+          "text": "The LORD repay you for what you have done, and a full reward be given you by the LORD, the God of Israel, under whose wings you have come to take refuge!”"
+        },
+        {
+          "cite": "Psalm 36:7",
+          "text": "How precious is your steadfast love, O God! The children of mankind take refuge in the shadow of your wings."
+        },
+        {
+          "cite": "Psalm 91:4",
+          "text": "He will cover you with his pinions, and under his wings you will find refuge; his faithfulness is a shield and buckler."
+        },
+        {
+          "cite": "Ruth 3:9",
+          "text": "He said, “Who are you?” And she answered, “I am Ruth, your servant. Spread your wings over your servant, for you are a redeemer.”"
+        },
+        {
+          "cite": "Matthew 23:37",
+          "text": "“O Jerusalem, Jerusalem, the city that kills the prophets and stones those who are sent to it! How often would I have gathered your children together as a hen gathers her brood under her wings, and you were not willing!"
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Ruth 2:12. The hook is the shared picture of refuge under wings, from Boaz’s blessing through the Psalms to Jesus’ lament over Jerusalem (Matt 23:37). The card carries a plain bridge.",
+      "notes": [
+        "Ruth’s request in 3:9 uses the same Hebrew word for wing that Boaz used in 2:12, and it is a request for the redeemer’s protection in marriage.",
+        "Translation note: Reina-Valera 1909 and Danish 1933 render 3:9 as the edge or flap of the cloak, while both keep wings in 2:12. Each language’s public copy follows its own wording."
+      ],
+      "canon": "Ruth 2–3",
+      "otShort": "Ruth 2:12; 3:9",
+      "ntShort": "Matt 23:37"
+    },
+    {
+      "id": "ruth-your-people-shall-be-my-people-and-your-god-my-god",
+      "order": 708,
+      "era": "ruth",
+      "title": "“Your people shall be my people, and your God my God”: Ruth the Moabite clings to Naomi, and those once far off brought near",
+      "mapLabel": "Your God my God",
+      "threads": [
+        "covenant"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Ruth 1:14–17",
+      "ntRefs": "Eph 2:12–13, 19",
+      "otNote": "But Ruth said, “Do not urge me to leave you or to return from following you. For where you go I will go, and where you lodge I will lodge. Your people shall be my people, and your God my God.",
+      "ntNote": "But now in Christ Jesus you who once were far off have been brought near by the blood of Christ.",
+      "summary": "Orpah kissed her mother-in-law, “but Ruth clung to her” (Ruth 1:14). Naomi said, “See, your sister-in-law has gone back to her people and to her gods; return after your sister-in-law” (1:15). “But Ruth said, ‘Do not urge me to leave you or to return from following you. For where you go I will go, and where you lodge I will lodge. Your people shall be my people, and your God my God. Where you die I will die, and there will I be buried’” (1:16–17). A Moabite widow bound herself to Naomi, to Naomi’s people, and to the God of Israel. Paul wrote of Gentiles who were “separated from Christ, alienated from the commonwealth of Israel and strangers to the covenants of promise, having no hope and without God in the world,” and then, “But now in Christ Jesus you who once were far off have been brought near by the blood of Christ” (Eph 2:12–13). “So then you are no longer strangers and aliens, but you are fellow citizens with the saints and members of the household of God” (Eph 2:19). Ruth’s confession is not a type; it leads to Christ, by whose blood those once far off are brought near.",
+      "leadsToChrist": "Ruth’s words, “Your people shall be my people, and your God my God,” are a confession, not a type. They lead to Christ: “you who once were far off have been brought near by the blood of Christ” (Eph 2:13).",
+      "quotes": [
+        {
+          "cite": "Ruth 1:14",
+          "text": "Then they lifted up their voices and wept again. And Orpah kissed her mother-in-law, but Ruth clung to her."
+        },
+        {
+          "cite": "Ruth 1:15",
+          "text": "And she said, “See, your sister-in-law has gone back to her people and to her gods; return after your sister-in-law.”"
+        },
+        {
+          "cite": "Ruth 1:16",
+          "text": "But Ruth said, “Do not urge me to leave you or to return from following you. For where you go I will go, and where you lodge I will lodge. Your people shall be my people, and your God my God."
+        },
+        {
+          "cite": "Ruth 1:17",
+          "text": "Where you die I will die, and there will I be buried. May the LORD do so to me and more also if anything but death parts me from you.”"
+        },
+        {
+          "cite": "Ephesians 2:12",
+          "text": "remember that you were at that time separated from Christ, alienated from the commonwealth of Israel and strangers to the covenants of promise, having no hope and without God in the world."
+        },
+        {
+          "cite": "Ephesians 2:13",
+          "text": "But now in Christ Jesus you who once were far off have been brought near by the blood of Christ."
+        },
+        {
+          "cite": "Ephesians 2:19",
+          "text": "So then you are no longer strangers and aliens, but you are fellow citizens with the saints and members of the household of God,"
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Ruth 1:16. The hook is Ruth’s own confession, binding herself to Naomi’s people and to Naomi’s God, set beside the bringing near of those who were once far off (Eph 2:12–13, 19). The card carries a plain bridge.",
+      "notes": [
+        "Overlap: the connection on Moab and Ammon carries Ruth the Moabite in the Messiah’s line (Ruth 1:4; 4:13–17; Matt 1:5–7). This card carries her confession in Ruth 1:16–17."
+      ],
+      "canon": "Ruth 1",
+      "otShort": "Ruth 1:14–17",
+      "ntShort": "Eph 2:12–13, 19"
+    },
+    {
+      "id": "naomi-went-away-full-and-returned-empty",
+      "order": 709,
+      "era": "ruth",
+      "title": "“I went away full, and the LORD has brought me back empty”: Naomi’s bitterness, and the LORD who did not leave her without a redeemer",
+      "mapLabel": "Naomi, empty and filled",
+      "threads": [
+        "death-undone",
+        "seed"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "Ruth 1:20–21; 4:14–17",
+      "ntRefs": "Luke 1:53, 68–69",
+      "otNote": "I went away full, and the LORD has brought me back empty. Why call me Naomi, when the LORD has testified against me and the Almighty has brought calamity upon me?”",
+      "ntNote": "he has filled the hungry with good things, and the rich he has sent away empty.",
+      "summary": "When Naomi came back to Bethlehem, she said, “Do not call me Naomi; call me Mara, for the Almighty has dealt very bitterly with me. I went away full, and the LORD has brought me back empty. Why call me Naomi, when the LORD has testified against me and the Almighty has brought calamity upon me?” (Ruth 1:20–21). She had lost her husband and her two sons (1:3–5). At the end, the women said to her, “Blessed be the LORD, who has not left you this day without a redeemer, and may his name be renowned in Israel! He shall be to you a restorer of life and a nourisher of your old age, for your daughter-in-law who loves you, who is more to you than seven sons, has given birth to him” (4:14–15). “A son has been born to Naomi” (4:17). Mary sang, “he has filled the hungry with good things, and the rich he has sent away empty” (Luke 1:53), and Zechariah blessed the Lord, “for he has visited and redeemed his people and has raised up a horn of salvation for us in the house of his servant David” (Luke 1:68–69). Naomi’s emptiness and the son given to her are not a type; they lead to Christ, in whom God visited and redeemed his people.",
+      "leadsToChrist": "Naomi’s return, empty and then not left without a redeemer, is her story, not a type. It leads to Christ: the Lord “has visited and redeemed his people and has raised up a horn of salvation for us in the house of his servant David” (Luke 1:68–69).",
+      "quotes": [
+        {
+          "cite": "Ruth 1:20",
+          "text": "She said to them, “Do not call me Naomi; call me Mara, for the Almighty has dealt very bitterly with me."
+        },
+        {
+          "cite": "Ruth 1:21",
+          "text": "I went away full, and the LORD has brought me back empty. Why call me Naomi, when the LORD has testified against me and the Almighty has brought calamity upon me?”"
+        },
+        {
+          "cite": "Ruth 4:14",
+          "text": "Then the women said to Naomi, “Blessed be the LORD, who has not left you this day without a redeemer, and may his name be renowned in Israel!"
+        },
+        {
+          "cite": "Ruth 4:15",
+          "text": "He shall be to you a restorer of life and a nourisher of your old age, for your daughter-in-law who loves you, who is more to you than seven sons, has given birth to him.”"
+        },
+        {
+          "cite": "Ruth 4:17",
+          "text": "And the women of the neighborhood gave him a name, saying, “A son has been born to Naomi.” They named him Obed. He was the father of Jesse, the father of David."
+        },
+        {
+          "cite": "Luke 1:53",
+          "text": "he has filled the hungry with good things, and the rich he has sent away empty."
+        },
+        {
+          "cite": "Luke 1:68",
+          "text": "“Blessed be the Lord God of Israel, for he has visited and redeemed his people"
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites Ruth 1:21. The hook is Naomi’s own words, “I went away full, and the LORD has brought me back empty,” and the later word that the LORD had not left her without a redeemer (4:14), set beside Mary’s song and Zechariah’s blessing (Luke 1:53, 68–69). The card carries a plain bridge.",
+      "notes": [
+        "The child called a restorer of life is Obed, “the father of Jesse, the father of David” (4:17). The genealogy card carries that line.",
+        "Naomi’s bitterness is recorded as she spoke it, and is not softened into a claim that she lacked faith."
+      ],
+      "canon": "Ruth 1, 4",
+      "otShort": "Ruth 1:20–21; 4:14–17",
+      "ntShort": "Luke 1:53, 68–69"
     }
   ],
   "storyEdges": [
@@ -17171,6 +18666,220 @@
       "from": "land-had-rest-from-war",
       "to": "cling-to-the-lord-not-one-word-has-failed",
       "dashed": true
+    },
+    {
+      "from": "commander-of-the-army-of-the-lord",
+      "to": "angel-of-the-lord-at-bochim",
+      "dashed": true
+    },
+    {
+      "from": "angel-my-name-is-in-him",
+      "to": "angel-of-the-lord-at-bochim",
+      "dashed": true
+    },
+    {
+      "from": "angel-of-the-lord-at-bochim",
+      "to": "dying-judges-and-the-undying-savior"
+    },
+    {
+      "from": "joshua-appointed-shepherd-over-the-congregation",
+      "to": "dying-judges-and-the-undying-savior",
+      "dashed": true
+    },
+    {
+      "from": "dying-judges-and-the-undying-savior",
+      "to": "othniel-spirit-anointed-deliverer"
+    },
+    {
+      "from": "spirit-on-the-seventy-elders-pentecost",
+      "to": "othniel-spirit-anointed-deliverer",
+      "dashed": true
+    },
+    {
+      "from": "othniel-spirit-anointed-deliverer",
+      "to": "barak-named-among-the-witnesses-of-faith"
+    },
+    {
+      "from": "josephs-bones-buried-at-shechem",
+      "to": "barak-named-among-the-witnesses-of-faith",
+      "dashed": true
+    },
+    {
+      "from": "barak-named-among-the-witnesses-of-faith",
+      "to": "jael-crushes-siseras-head"
+    },
+    {
+      "from": "heel-head",
+      "to": "jael-crushes-siseras-head",
+      "dashed": true
+    },
+    {
+      "from": "satan-crushed",
+      "to": "jael-crushes-siseras-head",
+      "dashed": true
+    },
+    {
+      "from": "jael-crushes-siseras-head",
+      "to": "song-of-deborah-captives-and-rising-sun"
+    },
+    {
+      "from": "angel-of-the-lord-at-bochim",
+      "to": "angel-of-the-lord-at-ophrah-the-lord-is-peace",
+      "dashed": true
+    },
+    {
+      "from": "commander-of-the-army-of-the-lord",
+      "to": "angel-of-the-lord-at-ophrah-the-lord-is-peace",
+      "dashed": true
+    },
+    {
+      "from": "peace-offering-he-is-our-peace",
+      "to": "angel-of-the-lord-at-ophrah-the-lord-is-peace",
+      "dashed": true
+    },
+    {
+      "from": "day-of-midian-the-yoke-broken",
+      "to": "gideon-named-among-the-witnesses-of-faith"
+    },
+    {
+      "from": "barak-named-among-the-witnesses-of-faith",
+      "to": "gideon-named-among-the-witnesses-of-faith",
+      "dashed": true
+    },
+    {
+      "from": "gideon-named-among-the-witnesses-of-faith",
+      "to": "the-lord-will-rule-over-you"
+    },
+    {
+      "from": "the-lord-will-rule-over-you",
+      "to": "gideons-ephod-became-a-snare"
+    },
+    {
+      "from": "dying-judges-and-the-undying-savior",
+      "to": "gideons-ephod-became-a-snare",
+      "dashed": true
+    },
+    {
+      "from": "angel-of-the-lord-at-ophrah-the-lord-is-peace",
+      "to": "three-hundred-lest-israel-boast"
+    },
+    {
+      "from": "three-hundred-lest-israel-boast",
+      "to": "day-of-midian-the-yoke-broken"
+    },
+    {
+      "from": "dying-judges-and-the-undying-savior",
+      "to": "lord-impatient-over-the-misery-of-israel",
+      "dashed": true
+    },
+    {
+      "from": "lord-impatient-over-the-misery-of-israel",
+      "to": "jephthah-driven-out-then-made-head"
+    },
+    {
+      "from": "gideon-named-among-the-witnesses-of-faith",
+      "to": "jephthah-named-among-the-witnesses-of-faith",
+      "dashed": true
+    },
+    {
+      "from": "gideons-ephod-became-a-snare",
+      "to": "lord-impatient-over-the-misery-of-israel"
+    },
+    {
+      "from": "jephthah-driven-out-then-made-head",
+      "to": "jephthah-named-among-the-witnesses-of-faith"
+    },
+    {
+      "from": "jephthah-named-among-the-witnesses-of-faith",
+      "to": "angel-of-the-lord-to-manoah-wonderful-name"
+    },
+    {
+      "from": "angel-of-the-lord-at-ophrah-the-lord-is-peace",
+      "to": "angel-of-the-lord-to-manoah-wonderful-name",
+      "dashed": true
+    },
+    {
+      "from": "angel-of-the-lord-to-manoah-wonderful-name",
+      "to": "samson-nazirite-from-the-womb-shall-begin-to-save"
+    },
+    {
+      "from": "samson-nazirite-from-the-womb-shall-begin-to-save",
+      "to": "samson-bound-and-handed-over-by-judah"
+    },
+    {
+      "from": "samson-death-struck-down-more-than-in-life",
+      "to": "samson-named-among-the-witnesses-of-faith"
+    },
+    {
+      "from": "jephthah-named-among-the-witnesses-of-faith",
+      "to": "samson-named-among-the-witnesses-of-faith",
+      "dashed": true
+    },
+    {
+      "from": "samson-bound-and-handed-over-by-judah",
+      "to": "samson-death-struck-down-more-than-in-life"
+    },
+    {
+      "from": "samson-named-among-the-witnesses-of-faith",
+      "to": "no-king-in-israel-right-in-their-own-eyes"
+    },
+    {
+      "from": "the-lord-will-rule-over-you",
+      "to": "no-king-in-israel-right-in-their-own-eyes",
+      "dashed": true
+    },
+    {
+      "from": "no-king-in-israel-right-in-their-own-eyes",
+      "to": "micahs-shrine-self-made-worship-and-hired-priest"
+    },
+    {
+      "from": "gideons-ephod-became-a-snare",
+      "to": "micahs-shrine-self-made-worship-and-hired-priest",
+      "dashed": true
+    },
+    {
+      "from": "micahs-shrine-self-made-worship-and-hired-priest",
+      "to": "bethlehem-in-judah-in-the-days-when-the-judges-ruled"
+    },
+    {
+      "from": "rachel-bethlehem",
+      "to": "bethlehem-in-judah-in-the-days-when-the-judges-ruled",
+      "dashed": true
+    },
+    {
+      "from": "bethlehem-in-judah-in-the-days-when-the-judges-ruled",
+      "to": "ruth-your-people-shall-be-my-people-and-your-god-my-god"
+    },
+    {
+      "from": "ruth-your-people-shall-be-my-people-and-your-god-my-god",
+      "to": "naomi-went-away-full-and-returned-empty"
+    },
+    {
+      "from": "naomi-went-away-full-and-returned-empty",
+      "to": "under-whose-wings-you-have-come-to-take-refuge"
+    },
+    {
+      "from": "under-whose-wings-you-have-come-to-take-refuge",
+      "to": "boaz-kinsman-redeemer-who-redeemed-ruth"
+    },
+    {
+      "from": "kinsman-redeemer-property-and-brother",
+      "to": "boaz-kinsman-redeemer-who-redeemed-ruth",
+      "dashed": true
+    },
+    {
+      "from": "judah-tamar-perez",
+      "to": "generations-of-perez-boaz-obed-and-david",
+      "dashed": true
+    },
+    {
+      "from": "moab-ammon-line",
+      "to": "generations-of-perez-boaz-obed-and-david",
+      "dashed": true
+    },
+    {
+      "from": "boaz-kinsman-redeemer-who-redeemed-ruth",
+      "to": "generations-of-perez-boaz-obed-and-david"
     }
   ],
   "overviewNodes": [
@@ -17453,6 +19162,36 @@
       "id": "ov-joshua-covenant-renewal",
       "label": "The altar of witness, Joshua’s farewell and Shechem",
       "detail": "Josh 22–24; Heb 13:10; Eph 4:4–5; John 15:4–5; 2 Cor 1:20; John 6:68; 1 Pet 2:9–10; Rom 8:3–4; Heb 8:6–12; 1 Pet 2:4–5; Heb 11:22; Acts 7:16"
+    },
+    {
+      "id": "ov-judges-prologue-deborah",
+      "label": "Bochim, Othniel, Barak & Deborah",
+      "detail": "Judg 1–5; Jude 5; 1 Cor 10:4; Heb 7:23–25; Acts 13:20–23; Luke 4:18; Heb 11:32–34; Heb 12:1–2; Rom 16:20; Eph 4:8; Matt 13:43"
+    },
+    {
+      "id": "ov-judges-gideon",
+      "label": "Gideon, Ophrah, the 300 & the LORD’s rule",
+      "detail": "Judg 6–8; Heb 11:32–34; Heb 12:1–2; Eph 2:14; Rom 5:1; Isa 9:4, 6; 1 Cor 1:27–29; Luke 1:33; 1 Tim 2:5"
+    },
+    {
+      "id": "ov-judges-abimelech-jephthah",
+      "label": "Abimelech, Israel’s misery & Jephthah",
+      "detail": "Judg 9–12; Matt 9:36; Heb 4:15; Acts 7:35; Acts 4:11; Heb 11:32–34; Heb 12:1–2"
+    },
+    {
+      "id": "ov-judges-samson",
+      "label": "Samson, Manoah & the deliverance begun",
+      "detail": "Judg 13–16; Isa 9:6; Matt 1:21; Luke 1:15, 31; Mark 15:1; Heb 2:14; Col 2:15; Heb 11:32–34; Heb 12:1–2"
+    },
+    {
+      "id": "ov-judges-no-king",
+      "label": "No king in Israel",
+      "detail": "Judg 17–21; Luke 1:33; John 1:49; Jer 23:5; 1 Tim 2:5; Heb 5:4; Heb 7:24; Matt 2:1, 6"
+    },
+    {
+      "id": "ov-ruth",
+      "label": "Ruth",
+      "detail": "Ruth 1–4; Matt 1:5–6; Luke 3:32; Gal 4:4–5; Eph 2:13; Matt 23:37"
     }
   ],
   "overviewEdges": [
@@ -17740,9 +19479,39 @@
       "from": "ov-joshua-allotment",
       "to": "ov-joshua-covenant-renewal",
       "label": "joshua"
+    },
+    {
+      "from": "ov-joshua-covenant-renewal",
+      "to": "ov-judges-prologue-deborah",
+      "label": "judges"
+    },
+    {
+      "from": "ov-judges-prologue-deborah",
+      "to": "ov-judges-gideon",
+      "label": "judges"
+    },
+    {
+      "from": "ov-judges-gideon",
+      "to": "ov-judges-abimelech-jephthah",
+      "label": "judges"
+    },
+    {
+      "from": "ov-judges-abimelech-jephthah",
+      "to": "ov-judges-samson",
+      "label": "judges"
+    },
+    {
+      "from": "ov-judges-samson",
+      "to": "ov-judges-no-king",
+      "label": "judges"
+    },
+    {
+      "from": "ov-judges-no-king",
+      "to": "ov-ruth",
+      "label": "ruth"
     }
   ],
-  "patternCount": 373,
+  "patternCount": 401,
   "overviewClusters": {
     "ov-word": [
       "word-creation",
@@ -18228,6 +19997,46 @@
       "you-are-not-able-to-serve-the-lord",
       "great-stone-of-witness-under-the-terebinth",
       "josephs-bones-buried-at-shechem"
+    ],
+    "ov-judges-prologue-deborah": [
+      "angel-of-the-lord-at-bochim",
+      "dying-judges-and-the-undying-savior",
+      "othniel-spirit-anointed-deliverer",
+      "barak-named-among-the-witnesses-of-faith",
+      "jael-crushes-siseras-head",
+      "song-of-deborah-captives-and-rising-sun"
+    ],
+    "ov-judges-gideon": [
+      "angel-of-the-lord-at-ophrah-the-lord-is-peace",
+      "three-hundred-lest-israel-boast",
+      "day-of-midian-the-yoke-broken",
+      "gideon-named-among-the-witnesses-of-faith",
+      "the-lord-will-rule-over-you",
+      "gideons-ephod-became-a-snare"
+    ],
+    "ov-judges-abimelech-jephthah": [
+      "lord-impatient-over-the-misery-of-israel",
+      "jephthah-driven-out-then-made-head",
+      "jephthah-named-among-the-witnesses-of-faith"
+    ],
+    "ov-judges-samson": [
+      "angel-of-the-lord-to-manoah-wonderful-name",
+      "samson-nazirite-from-the-womb-shall-begin-to-save",
+      "samson-bound-and-handed-over-by-judah",
+      "samson-death-struck-down-more-than-in-life",
+      "samson-named-among-the-witnesses-of-faith"
+    ],
+    "ov-judges-no-king": [
+      "no-king-in-israel-right-in-their-own-eyes",
+      "micahs-shrine-self-made-worship-and-hired-priest",
+      "bethlehem-in-judah-in-the-days-when-the-judges-ruled"
+    ],
+    "ov-ruth": [
+      "generations-of-perez-boaz-obed-and-david",
+      "boaz-kinsman-redeemer-who-redeemed-ruth",
+      "under-whose-wings-you-have-come-to-take-refuge",
+      "ruth-your-people-shall-be-my-people-and-your-god-my-god",
+      "naomi-went-away-full-and-returned-empty"
     ]
   }
 }
