@@ -799,12 +799,14 @@ async function testI18nAndRationale(browser) {
         figHeading: figCol ? figCol.querySelector(".pair-label") : null,
         figAria: figCol?.getAttribute("aria-label") || "",
         tw: document.querySelector(".pair-typewheel .pair-label")?.textContent || "",
+        ringH: document.getElementById("ring-h")?.textContent || "",
         stats: (stats?.textContent || "").trim(),
         legendKeys: legend ? legend.querySelectorAll(".fig8-key").length : 0,
         html: document.documentElement.outerHTML,
       };
     });
     check(!info.figHeading, `${path}: FIGURE-8 heading is absent`);
+    check(info.ringH === "Typewheel", `${path}: visible section heading is exactly "Typewheel" (got ${JSON.stringify(info.ringH)})`);
     check(info.figAria.length > 0, `${path}: Figure-8 section keeps a localized aria-label (${info.figAria})`);
     check(info.stats.length > 0, `${path}: stats line remains present (${info.stats})`);
     check(info.legendKeys === 8, `${path}: Figure-8 legend remains present (${info.legendKeys} keys)`);
