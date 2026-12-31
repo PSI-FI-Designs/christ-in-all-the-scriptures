@@ -40,6 +40,16 @@ async function quiet(page) {
 async function ready(page) {
   await page.waitForSelector("#ring svg", { timeout: 20000 });
   await page.waitForSelector("#fig8-canvas", { timeout: 20000 });
+  await page.waitForFunction(() => window.DETAIL_READY === true, { timeout: 20000 });
+}
+
+async function waitCardsForSelectedBook(page) {
+  await page.waitForFunction(() => {
+    const sel = window.TYPEWHEEL?.getState?.().sel;
+    const name = window.MAP?.radial?.books?.[sel]?.name;
+    const summary = document.querySelector("#ring-list .ring-all summary")?.textContent || "";
+    return Number.isInteger(sel) && !!name && summary.includes(name) && !!document.querySelector("#ring-list .ring-item");
+  }, { timeout: 15000 });
 }
 
 async function metrics(page) {
@@ -110,6 +120,7 @@ async function main() {
     await testChristAll(browser);
     await testOrderAndPalette(browser);
     await testI18nAndRationale(browser);
+    await testAboutAndFooter(browser);
   } finally {
     await browser.close();
     server.kill();
@@ -163,6 +174,7 @@ async function testViewports(browser) {
     if (c.shot) {
       await page.selectOption("#ring-sel", "1");
       await page.waitForFunction(() => window.TYPEWHEEL.getState().sel === 1);
+      await waitCardsForSelectedBook(page);
       const pinId = await page.locator("#ring-list .ring-item").first().getAttribute("data-p");
       if (pinId) {
         await page.locator(`#ring-list .ring-item[data-p="${pinId}"] .ring-pick`).click();
@@ -725,6 +737,7 @@ async function testOrderAndPalette(browser) {
 
   await page.selectOption("#ring-sel", "1");
   await page.waitForFunction(() => window.TYPEWHEEL.getState().sel === 1);
+  await waitCardsForSelectedBook(page);
   const figBook = await page.evaluate(() => window.FIGURE8.getHighlight().selectedBook);
   check(figBook === 1, "book picker Exodus updates the Figure-8");
   const cards = await page.locator("#ring-list .ring-item").count();
@@ -734,6 +747,7 @@ async function testOrderAndPalette(browser) {
   const before = await page.evaluate(() => window.scrollY);
   await page.evaluate(() => document.getElementById("ring-next").click());
   await page.waitForFunction(() => window.TYPEWHEEL.getState().sel === 2);
+  await waitCardsForSelectedBook(page);
   const afterPicker = await page.evaluate(() => ({
     y: window.scrollY,
     sel: window.TYPEWHEEL.getState().sel,
@@ -775,14 +789,88 @@ async function testI18nAndRationale(browser) {
     await quiet(page);
     await page.goto(BASE + path, { waitUntil: "networkidle" });
     await ready(page);
-    const info = await page.evaluate(() => ({
-      fig: document.querySelector(".pair-figure8 .pair-label")?.textContent || "",
-      tw: document.querySelector(".pair-typewheel .pair-label")?.textContent || "",
-      html: document.documentElement.outerHTML,
-    }));
-    check(info.fig.length > 0 && info.tw.length > 0, `${path}: pair labels are present`);
+    await page.waitForFunction(() => (document.getElementById("ring-meta")?.textContent || "").trim().length > 0);
+    await page.waitForSelector("#fig8-legend .fig8-key", { timeout: 15000 });
+    const info = await page.evaluate(() => {
+      const figCol = document.querySelector(".pair-figure8");
+      const stats = document.getElementById("ring-meta");
+      const legend = document.getElementById("fig8-legend");
+      return {
+        figHeading: figCol ? figCol.querySelector(".pair-label") : null,
+        figAria: figCol?.getAttribute("aria-label") || "",
+        tw: document.querySelector(".pair-typewheel .pair-label")?.textContent || "",
+        stats: (stats?.textContent || "").trim(),
+        legendKeys: legend ? legend.querySelectorAll(".fig8-key").length : 0,
+        html: document.documentElement.outerHTML,
+      };
+    });
+    check(!info.figHeading, `${path}: FIGURE-8 heading is absent`);
+    check(info.figAria.length > 0, `${path}: Figure-8 section keeps a localized aria-label (${info.figAria})`);
+    check(info.stats.length > 0, `${path}: stats line remains present (${info.stats})`);
+    check(info.legendKeys === 8, `${path}: Figure-8 legend remains present (${info.legendKeys} keys)`);
+    check(info.tw.length > 0, `${path}: Typewheel pair label is present`);
     check(!/rationale/i.test(info.html), `${path}: no rationale leak in the document`);
     check(errors.length === 0, `${path}: i18n run has no console errors ${errors.join(" | ")}`);
+    await page.close();
+  }
+}
+
+async function testAboutAndFooter(browser) {
+  const cases = [
+    {
+      home: "/",
+      about: "/about/",
+      gone: ["one day at a time", "Each day's study", "I review every connection myself"],
+      footer: "Posts and updates are on X at",
+      kept: "I'm building it as I read through Scripture. Each study adds new connections",
+    },
+    {
+      home: "/es/",
+      about: "/es/about/",
+      gone: ["día a día", "El estudio de cada día", "reviso personalmente cada conexión"],
+      footer: "Las publicaciones y las novedades están en X, en",
+      kept: "Lo estoy construyendo mientras leo las Escrituras. Cada estudio añade nuevas conexiones",
+    },
+    {
+      home: "/da/",
+      about: "/da/about/",
+      gone: ["én dag ad gangen", "Hver dags studium", "jeg gennemgår selv hver forbindelse"],
+      footer: "Opslag og opdateringer findes på X hos",
+      kept: "Jeg bygger det, mens jeg læser gennem Skriften. Hvert studium tilføjer nye forbindelser",
+    },
+  ];
+  for (const c of cases) {
+    const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+    const errors = [];
+    track(page, errors);
+    await quiet(page);
+
+    await page.goto(BASE + c.home, { waitUntil: "networkidle" });
+    await ready(page);
+    const home = await page.evaluate(() => ({
+      about: document.getElementById("about")?.innerText || "",
+      footer: document.querySelector(".site-footer")?.innerText || "",
+      html: document.documentElement.outerHTML,
+    }));
+    for (const phrase of c.gone) {
+      check(!home.about.includes(phrase), `${c.home}: About section no longer contains ${JSON.stringify(phrase)}`);
+    }
+    check(home.about.includes(c.kept), `${c.home}: About section keeps the updated building sentence`);
+    check(home.footer.includes(c.footer), `${c.home}: footer shows ${JSON.stringify(c.footer)}`);
+    check(!/rationale/i.test(home.html), `${c.home}: no rationale leak in the document`);
+
+    await page.goto(BASE + c.about, { waitUntil: "networkidle" });
+    const aboutPage = await page.evaluate(() => ({
+      text: document.body?.innerText || "",
+      footer: document.querySelector(".site-footer")?.innerText || "",
+      html: document.documentElement.outerHTML,
+    }));
+    for (const phrase of c.gone) {
+      check(!aboutPage.text.includes(phrase), `${c.about}: About page no longer contains ${JSON.stringify(phrase)}`);
+    }
+    check(aboutPage.footer.includes(c.footer), `${c.about}: footer shows ${JSON.stringify(c.footer)}`);
+    check(!/rationale/i.test(aboutPage.html), `${c.about}: no rationale leak in the document`);
+    check(errors.length === 0, `${c.home} about/footer run has no console errors ${errors.join(" | ")}`);
     await page.close();
   }
 }

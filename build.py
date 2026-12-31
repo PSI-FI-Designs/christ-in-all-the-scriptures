@@ -667,8 +667,7 @@ data: dict, about: dict, ctx: dict) -> str:
       <div class="ring-layout" id="ring-layout">
         <div class="ring-main">
           <div class="pair-layout" id="pair-layout" data-orient="stack">
-            <div class="pair-col pair-figure8">
-              <p class="pair-label">{u["pair_figure8"]}</p>
+            <div class="pair-col pair-figure8" role="region" aria-label="{u["pair_figure8"]}">
               <div class="fig8-stage">
                 <div class="fig8-wrap" id="fig8-wrap"><div id="fig8"></div></div>
                 <div class="fig8-legend" id="fig8-legend" aria-label="{u["fig8_legend"]}"></div>
