@@ -77,7 +77,7 @@
    "p_era": "Mapa de época",
    "p_no_nt": "Aún no se ha registrado ninguna cita del NT en este patrón.",
    "p_leads": "Cómo lleva a Cristo",
-   "footer_daily": "Las publicaciones diarias y las novedades están en X, en",
+   "footer_daily": "Las publicaciones y las novedades están en X, en",
    "footer_sources": "Fuentes:",
    "footer_quotes": "Las citas bíblicas son de la Reina-Valera 1909.",
    "footer_public": "Una copia pública, de solo lectura, de un estudio tipológico vivo. Compruébalo todo con la Palabra (Hechos 17:11).",
@@ -8740,7 +8740,7 @@
   }
  },
  "_src": {
-  "about": "035e63571b",
+  "about": "651277d973",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
   "structure": "aca70a05d3",

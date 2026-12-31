@@ -77,7 +77,7 @@
    "p_era": "Tidskort",
    "p_no_nt": "Endnu ingen NT-henvisning registreret på dette mønster.",
    "p_leads": "Hvordan det leder til Kristus",
-   "footer_daily": "Daglige opslag og opdateringer findes på X hos",
+   "footer_daily": "Opslag og opdateringer findes på X hos",
    "footer_sources": "Kilder:",
    "footer_quotes": "Bibelcitaterne er fra Bibelen 1871/1907 (Det Gamle Testamente 1871, Det Nye Testamente 1907).",
    "footer_public": "En offentlig skrivebeskyttet kopi af et levende typologisk studium. Prøv alt med Ordet (Apostlenes Gerninger 17:11).",
@@ -8753,7 +8753,7 @@
   }
  },
  "_src": {
-  "about": "035e63571b",
+  "about": "651277d973",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
   "structure": "aca70a05d3",
