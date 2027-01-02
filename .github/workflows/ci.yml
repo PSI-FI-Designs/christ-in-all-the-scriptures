@@ -46,6 +46,12 @@ jobs:
       - name: Put local esbuild on PATH
         run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
 
+      - name: Check Chrome for preview capture
+        run: |
+          set -euo pipefail
+          command -v google-chrome || command -v google-chrome-stable
+          google-chrome --version || google-chrome-stable --version
+
       - name: Validate translations and map data
         run: |
           set -euo pipefail

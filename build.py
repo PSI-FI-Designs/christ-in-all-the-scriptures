@@ -1215,8 +1215,10 @@ def _free_port() -> int:
         return s.getsockname()[1]
 
 
-def _wait_http(url: str, tries: int = 50) -> None:
+def _wait_http(url: str, tries: int = 50, proc: subprocess.Popen | None = None) -> None:
     for _ in range(tries):
+        if proc is not None and proc.poll() is not None:
+            raise RuntimeError(f"Browser exited with {proc.returncode} before {url} became ready")
         try:
             urllib.request.urlopen(url, timeout=0.3)
             return
@@ -1231,7 +1233,12 @@ def capture_preview(site_port: int) -> None:
     if profile.exists():
         shutil.rmtree(profile, ignore_errors=True)
     profile.mkdir(parents=True, exist_ok=True)
-    chrome = shutil.which("google-chrome") or shutil.which("google-chrome-stable")
+    chrome = (
+        shutil.which("google-chrome")
+        or shutil.which("google-chrome-stable")
+        or shutil.which("chromium")
+        or shutil.which("chromium-browser")
+    )
     if not chrome:
         raise RuntimeError("google-chrome is not installed")
     cmd = [
@@ -1241,13 +1248,25 @@ def capture_preview(site_port: int) -> None:
         "--no-sandbox",
         "--disable-dev-shm-usage",
         "--hide-scrollbars",
+        "--remote-debugging-address=127.0.0.1",
+        "--remote-allow-origins=*",
         f"--remote-debugging-port={debug_port}",
         f"--user-data-dir={profile}",
         "about:blank",
     ]
-    proc = subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    chrome_log = Path("/tmp/public-map-chrome.log")
+    log_fh = chrome_log.open("wb")
+    proc = subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=log_fh)
     try:
-        _wait_http(f"http://127.0.0.1:{debug_port}/json/version")
+        # GitHub-hosted runners can take longer than a few seconds to open CDP.
+        try:
+            _wait_http(f"http://127.0.0.1:{debug_port}/json/version", tries=300, proc=proc)
+        except Exception:
+            log_fh.flush()
+            err = chrome_log.read_text(encoding="utf-8", errors="replace").strip()
+            if err:
+                print(err)
+            raise
         page_url = f"http://127.0.0.1:{site_port}/"
         # Attach to a page target, not the browser target, so Page/Emulation exist.
         try:
@@ -1330,6 +1349,7 @@ def capture_preview(site_port: int) -> None:
             proc.wait(timeout=5)
         except subprocess.TimeoutExpired:
             proc.kill()
+        log_fh.close()
 
 
 class RootHandler(http.server.SimpleHTTPRequestHandler):
