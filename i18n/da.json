@@ -287,7 +287,12 @@
   "judges-abimelech-jephthah": "Abimelek, Herren bevæget over Israels Nød, og Jefta (Dom 9–12)",
   "judges-samson": "Samson, Engelen til Manoa og den begyndte Udfrielse (Dom 13–16)",
   "judges-no-king": "Ingen Konge i Israel: Mika, Dan, Gibea og Benjamin (Dom 17–21)",
-  "ruth": "Ruth: løseren og slægten til David (Ruth 1–4)"
+  "ruth": "Ruth: løseren og slægten til David (Ruth 1–4)",
+  "samuel-hannah": "Hanna, Samuel og den trofaste præst (1 Sam 1–3)",
+  "samuel-ark": "Arken taget, Dagon faldet og Samuel i Mizpa (1 Sam 4–7)",
+  "samuel-king": "Israel beder om en konge, Saul salves og Samuels afsked (1 Sam 8–12)",
+  "samuel-rejected": "Saul forkastet og manden efter Herrens hjerte (1 Sam 13–15)",
+  "samuel-david": "David salvet i Betlehem, og David og Goliat (1 Sam 16–17)"
  },
  "threads": {
   "word-light": {
@@ -611,6 +616,26 @@
   "ov-ruth": {
    "label": "Ruth",
    "detail": "Ruth 1–4; Matt 1:5–6; Luk 3:32; Gal 4:4–5; Ef 2:13; Matt 23:37"
+  },
+  "ov-samuel-hannah": {
+   "label": "Hanna og Samuel",
+   "detail": "1 Sam 1–3; Luk 1:46–55; Luk 2:52; Hebr 2:17; ApG 3:24; Hebr 11:32"
+  },
+  "ov-samuel-ark": {
+   "label": "Arken og Mizpa",
+   "detail": "1 Sam 4–7; Joh 1:14; Kol 2:15; Hebr 7:25; Joh 1:29"
+  },
+  "ov-samuel-king": {
+   "label": "Saul salvet og Samuels afsked",
+   "detail": "1 Sam 8–12; ApG 13:21–23"
+  },
+  "ov-samuel-rejected": {
+   "label": "En mand efter hans hjerte",
+   "detail": "1 Sam 13–15; ApG 13:22–23; Hebr 10:5–10"
+  },
+  "ov-samuel-david": {
+   "label": "David salvet, og Goliat",
+   "detail": "1 Sam 16–17; Luk 2:11; Joh 10:11; Hebr 2:14–15; Kol 2:15"
   }
  },
  "edgeLabels": {
@@ -626,7 +651,9 @@
   "deuteronomy": "5. mosebog",
   "joshua": "josva",
   "judges": "dommerbogen",
-  "ruth": "ruts bog"
+  "ruth": "ruts bog",
+  "samuel": "samuel",
+  "david": "david"
  },
  "words": {
   "Adam": "Adam",
@@ -8750,13 +8777,595 @@
      "text": "\"Lovet være Herren, Israels Gud! thi han har besøgt og forløst sit Folk"
     }
    ]
+  },
+  "hannahs-song-horn-of-his-anointed": {
+   "title": "Hannas sang: »løfter sin Salvedes Horn«, og Marias sang",
+   "mapLabel": "Hannas sang og hans Salvede",
+   "otNote": "Herren - hans Fjender forfærdes, den Højeste tordner i Himmelen, Herren dømmer den vide Jord! Han skænker sin Konge Kraft, løfter sin Salvedes Horn!",
+   "ntNote": "Og Maria sagde: \"Min Sjæl ophøjer Herren;",
+   "summary": "Da Samuel var bragt til Herrens hus, bad Hanna og sagde: »Mit Hjerte jubler over Herren, mit Horn er løftet ved min Gud, min Mund vidt opladt mod mine Fjender, jeg glæder mig over din Frelse« (1 Sam 2:1). Hun sang om den omvæltning, Gud virker: »Herren døder, gør levende, fører ned i Dødsriget og fører op«, og »han rejser ringe af Støvet, af Skarnet løfter han fattige for at bænke og give dem Ærespladsen« (2:6, 8). Sangen ender: »Herren dømmer den vide Jord! Han skænker sin Konge Kraft, løfter sin Salvedes Horn!« (2:10). Der var endnu ingen konge i Israel. Marias sang tager den samme lovprisning op: »Min Sjæl ophøjer Herren; og min Ånd fryder sig over Gud, min Frelser«, og »Han har nedstødt mægtige fra Troner og ophøjet ringe« (Luk 1:46–47, 52). Zakarias lovede Herren, som »har oprejst os et Frelsens Horn i sin Tjener Davids Hus« (Luk 1:69). Hannas sang ser hen til Herrens konge og hans Salvede; den fører til Kristus, den Salvede.",
+   "confidenceNote": "Stærk reformert læsning: Lukas citerer ikke 1 Samuel 2 ved navn, men Hannas sang og Marias sang deler lovprisningen af Gud, som ophøjer de ringe, og Hannas sidste ord ser hen til Herrens konge og hans Salvede (2:10), før Israel havde en konge. Frelsens horn er oprejst »i sin Tjener Davids Hus« (Luk 1:69).",
+   "notes": [
+    "Ingen eksisterende forbindelse bærer Hannas sang. Kortet om No’omi bruger Luk 1:53; dette kort bærer Hannas sang og den Salvede.",
+    "Hannas ufrugtbarhed, og at Herren kom hende i Hu (1:19–20), er sangens ramme og kortlægges ikke særskilt."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 2:1",
+     "text": "Da bad Hanna og sagde: Mit Hjerte jubler over Herren, mit Horn er løftet ved min Gud, min Mund vidt opladt mod mine Fjender, jeg glæder mig over din Frelse."
+    },
+    {
+     "cite": "1 Samuelsbog 2:6",
+     "text": "Herren døder, gør levende, fører ned i Dødsriget og fører op;"
+    },
+    {
+     "cite": "1 Samuelsbog 2:8",
+     "text": "han rejser ringe af Støvet, af Skarnet løfter han fattige for at bænke og give dem Ærespladsen. Thi Herrens er Jordens Søjler, Jorderig bygged han på dem"
+    },
+    {
+     "cite": "1 Samuelsbog 2:10",
+     "text": "Herren - hans Fjender forfærdes, den Højeste tordner i Himmelen, Herren dømmer den vide Jord! Han skænker sin Konge Kraft, løfter sin Salvedes Horn!"
+    },
+    {
+     "cite": "Lukasevangeliet 1:46",
+     "text": "Og Maria sagde: \"Min Sjæl ophøjer Herren;"
+    },
+    {
+     "cite": "Lukasevangeliet 1:47",
+     "text": "og min Ånd fryder sig over Gud, min Frelser;"
+    },
+    {
+     "cite": "Lukasevangeliet 1:52",
+     "text": "Han har nedstødt mægtige fra Troner og ophøjet ringe."
+    },
+    {
+     "cite": "Lukasevangeliet 1:69",
+     "text": "og har oprejst os et Frelsens Horn\" i sin Tjener Davids Hus,"
+    }
+   ]
+  },
+  "faithful-priest-raised-up-before-my-anointed": {
+   "title": "»Jeg vil udvælge mig en trofast Præst«: Elis hus dømt, og Kristus, »en barmhjertig og trofast Ypperstepræst«",
+   "mapLabel": "En trofast præst udvalgt",
+   "otNote": "Men jeg vil udvælge mig en trofast Præst; han skal handle efter mit Hjerte og mit Sind, og ham vil jeg bygge et varigt Hus, så han altid skal færdes for min Salvedes Åsyn.",
+   "ntNote": "Derfor måtte han blive sine Brødre lig i alle. Ting, for at han kunde blive en barmhjertig og trofast Ypperstepræst over for Gud til at sone Folkets Synder.",
+   "summary": "Elis sønner var slette mennesker og kendte ikke Herren, og de unge mænds synd var såre stor for Herrens åsyn (1 Sam 2:12, 17). Eli revsede dem: »Når en Mand synder mod en anden, dømmer Gud dem imellem; men synder en Mand mod Herren, hvem kan da optræde som Dommer til Gunst for ham?« Men de brød sig ikke om deres faders advarsel (2:25). En Guds mand kom til Eli og forkyndte, at Herren ville afhugge hans hus (2:27–34). Så lød løftet: »Men jeg vil udvælge mig en trofast Præst; han skal handle efter mit Hjerte og mit Sind, og ham vil jeg bygge et varigt Hus, så han altid skal færdes for min Salvedes Åsyn« (2:35). Den nærmere opfyldelse kom, da Salomo afsatte Ebjatar og satte Zadok i hans sted. Løftet om en trofast præst, som bliver, fører videre til Kristus: han måtte blive sine brødre lig, »for at han kunde blive en barmhjertig og trofast Ypperstepræst over for Gud til at sone Folkets Synder« (Hebr 2:17). Han er den ypperstepræst, som er »from, uskyldig, ubesmittet« (Hebr 7:26), og som »lever altid til at gå i Forbøn for dem« (Hebr 7:25), »een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus« (1 Tim 2:5).",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer 1 Samuel 2:35. Løftet om en trofast præst, stillet over for Elis utro hus, har en nærmere opfyldelse i Zadok og ser ud over ham til Kristus, som Hebræerbrevet kalder »en barmhjertig og trofast Ypperstepræst« (Hebr 2:17).",
+   "notes": [
+    "Dommen over Elis hus bæres på dette kort som modsætningen til den trofaste præst, ikke som et særskilt kort.",
+    "Spørgsmålet om, hvem der kan gå i forbøn (2:25), hører til den dom.",
+    "Zadok er den nærmere historiske opfyldelse (1 Kong 2:27, 35). Kortet gør ikke Samuel til den trofaste præst."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 2:12",
+     "text": "Men Elis Sønner var Niddinger; de ænsede hverken Herren"
+    },
+    {
+     "cite": "1 Samuelsbog 2:17",
+     "text": "Og de unge Mænds Synd var såre stor for Herrens Åsyn, idet de viste Ringeagt for Herrens Offergaver."
+    },
+    {
+     "cite": "1 Samuelsbog 2:25",
+     "text": "Når en Mand synder mod en anden, dømmer Gud dem imellem; men synder en Mand mod Herren, hvem kan da optræde som Dommer til Gunst for ham?\" Men de brød sig ikke om deres Faders Advarsel, thi Herren vilde deres Død."
+    },
+    {
+     "cite": "1 Samuelsbog 2:35",
+     "text": "Men jeg vil udvælge mig en trofast Præst; han skal handle efter mit Hjerte og mit Sind, og ham vil jeg bygge et varigt Hus, så han altid skal færdes for min Salvedes Åsyn."
+    },
+    {
+     "cite": "Hebræerbrevet 2:17",
+     "text": "Derfor måtte han blive sine Brødre lig i alle. Ting, for at han kunde blive en barmhjertig og trofast Ypperstepræst over for Gud til at sone Folkets Synder."
+    },
+    {
+     "cite": "Hebræerbrevet 7:26",
+     "text": "Thi en sådan Ypperstepræst var det også, som sømmede sig for os, en from, uskyldig, ubesmittet, adskilt fra Syndere og ophøjet over Himlene;"
+    },
+    {
+     "cite": "1 Timotheusbrev 2:5",
+     "text": "Thi der er een Gud, og også een Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus,"
+    }
+   ]
+  },
+  "samuel-grew-in-favor-with-the-lord-and-with-man": {
+   "title": "»Drengen Samuel voksede til og gik stadig frem i Yndest både hos Herren og Mennesker«, og Jesus, som »forfremmedes i Visdom og Alder og Yndest«",
+   "mapLabel": "Samuel voksede i yndest",
+   "otNote": "Men Drengen Samuel voksede til og gik stadig frem i Yndest både hos Herren og Mennesker.",
+   "ntNote": "Og Jesus forfremmedes i Visdom og Alder og yndest hos Gud og Mennesker.",
+   "summary": "Samuel, som Hanna havde overladt til Herren, gjorde tjeneste i Silo, og drengen Samuel voksede op for Herrens åsyn (1 Sam 2:18, 21). Siden, mens Elis sønner blev ved i deres synd, hedder det: »Men Drengen Samuel voksede til og gik stadig frem i Yndest både hos Herren og Mennesker« (2:26). Lukas siger om Jesus: »Og Jesus forfremmedes i Visdom og Alder og yndest hos Gud og Mennesker« (Luk 2:52). Lukas citerer ikke 1 Samuel 2:26. Ligheden ligger i, at en dreng vokser i yndest hos Gud og mennesker. Samuels vækst fører til Kristus, Sønnen, som forfremmedes i visdom og yndest hos Gud og mennesker.",
+   "leadsToChrist": "Samuels vækst i yndest hos Herren og mennesker er en lighed i ordlyd, ikke et forbillede, som Det Nye Testamente nævner. Den fører til Kristus: »Og Jesus forfremmedes i Visdom og Alder og yndest hos Gud og Mennesker« (Luk 2:52).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer 1 Samuel 2:26. Holdepunktet er Samuels vækst og Jesu vækst (Luk 2:52). Kortet har en enkel bro.",
+   "notes": [
+    "Linned-efoden og den lille kappe, Hanna syede (2:18–19), er rammen om Samuels tjeneste og kortlægges ikke særskilt."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 2:18",
+     "text": "Imidlertid gjorde Samuel Tjeneste for Herrens Åsyn; og Drengen var iført en linned Efod."
+    },
+    {
+     "cite": "1 Samuelsbog 2:21",
+     "text": "Og Herren så til Hanna, og hun blev frugtsommelig og fødte tre Sønner og to Døtre. Men Drengen Samuel voksede op hos Herren."
+    },
+    {
+     "cite": "1 Samuelsbog 2:26",
+     "text": "Men Drengen Samuel voksede til og gik stadig frem i Yndest både hos Herren og Mennesker."
+    },
+    {
+     "cite": "Lukasevangeliet 2:40",
+     "text": "Men Barnet voksede og blev stærkt og blev fuldt af Visdom: og Guds Nåde var over det."
+    },
+    {
+     "cite": "Lukasevangeliet 2:52",
+     "text": "Og Jesus forfremmedes i Visdom og Alder og yndest hos Gud og Mennesker."
+    }
+   ]
+  },
+  "samuel-established-as-a-prophet-of-the-lord": {
+   "title": "Samuel, kaldet til Herrens profet, og profeterne »fra Samuel af og derefter«, som forkyndte disse dage",
+   "mapLabel": "Samuel, profeten",
+   "otNote": "Og hele Israel fra Dan til Be'ersjeba forstod, at Samuel virkelig var kaldet til Herrens Profet.",
+   "ntNote": "Men også alle Profeterne, fra Samuel af og derefter, så mange som talte, have også forkyndt disse Dage.",
+   "summary": "Samuel voksede til, og Herren var med ham og lod ikke et eneste af sine ord falde til jorden. »Og hele Israel fra Dan til Be'ersjeba forstod, at Samuel virkelig var kaldet til Herrens Profet.« Og Herren åbenbarede sig for Samuel (1 Sam 3:19–21). Peter sagde: »Men også alle Profeterne, fra Samuel af og derefter, så mange som talte, have også forkyndt disse Dage« (ApG 3:24). Paulus sagde, at Gud »gav han dem Dommere indtil Profeten Samuel«, og siden, af Davids sæd, bragte Gud »Israel en Frelser, Jesus« (ApG 13:20, 23). Samuel er profet, ikke et forbillede på Kristus; hans profetiske ord fører til Kristus, som profeterne forkyndte.",
+   "leadsToChrist": "Samuel er profet, ikke et forbillede på Kristus. Hans plads blandt profeterne fører til Kristus: »alle Profeterne, fra Samuel af og derefter, så mange som talte, have også forkyndt disse Dage« (ApG 3:24).",
+   "confidenceNote": "Udtrykkeligt i Det Nye Testamente: Peter nævner Samuel som den profet, fra hvem de profeter, der forkyndte disse dage, regnes (ApG 3:24), og Paulus kalder ham »Profeten Samuel« (ApG 13:20). Samuel er ikke et forbillede, så kortet har en enkel bro.",
+   "notes": [
+    "Overlap: forbindelsen om de døende dommere citerer ApG 13:20–23. Dette kort bærer Samuels kaldelse til profet i 1 Samuel 3:20 og Peters ord i Apostlenes Gerninger 3:24."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 3:19",
+     "text": "Samuel voksede nu til og Herren var med ham og lod ikke et eneste af sine Ord falde til Jorden."
+    },
+    {
+     "cite": "1 Samuelsbog 3:20",
+     "text": "Og hele Israel fra Dan til Be'ersjeba forstod, at Samuel virkelig var kaldet til Herrens Profet."
+    },
+    {
+     "cite": "1 Samuelsbog 3:21",
+     "text": "Og Herren vedblev at lade sig til Syne i Silo; thi Herren åbenbarede sig for Samuel."
+    },
+    {
+     "cite": "Apostlenes Gerninger 3:24",
+     "text": "Men også alle Profeterne, fra Samuel af og derefter, så mange som talte, have også forkyndt disse Dage."
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:20",
+     "text": "og derefter i omtrent fire Hundrede og halvtredsindstyve År gav han dem Dommere indtil Profeten Samuel."
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:23",
+     "text": "Af dennes Sæd bragte Gud efter Forjættelsen Israel en Frelser, Jesus,"
+    }
+   ]
+  },
+  "samuel-named-among-the-witnesses-of-faith": {
+   "title": "Samuel nævnt i Hebræerbrevet 11: profeten, som Herren stadfæstede, idet vi ser hen til Jesus, troens begynder",
+   "mapLabel": "Samuel nævnt i Hebræerbrevet 11",
+   "otNote": "Og hele Israel fra Dan til Be'ersjeba forstod, at Samuel virkelig var kaldet til Herrens Profet.",
+   "ntNote": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,",
+   "summary": "Samuel voksede op for Herrens åsyn (1 Sam 2:21, 26), og hele Israel forstod, at Samuel virkelig var kaldet til Herrens profet (3:20). Hebræerbrevet 11:32 nævner ham blandt dem, der handlede i tro: »Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne«. Samuel er ikke et forbillede på Kristus, men et navngivet vidne, hvis tro knytter sig til vidnernes sky, som viser de troende hen til Jesus, »Troens Begynder og Fuldender« (Hebr 12:2).",
+   "leadsToChrist": "Samuel er et eksempel på tro, ikke et forbillede på Kristus; han står blandt vidnerne, så vi løber vort løb, »idet vi se hen til Troens Begynder og Fuldender, Jesus« (Hebr 12:1–2).",
+   "confidenceNote": "Udtrykkeligt i Det Nye Testamente: Hebræerbrevet 11:32 nævner Samuel direkte blandt dem, der handlede i tro. Da Samuel er et eksempel på tro og ikke et forbillede på Kristus, har kortet en enkel bro til Jesus i Hebræerbrevet 12:1–2.",
+   "notes": [
+    "De tidligere kort, som nævner Gideon, Barak, Samson og Jefta i Hebræerbrevet 11:32, bærer hver en af de dommere. Dette kort bærer Samuel, som nævnes i samme vers."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 3:20",
+     "text": "Og hele Israel fra Dan til Be'ersjeba forstod, at Samuel virkelig var kaldet til Herrens Profet."
+    },
+    {
+     "cite": "Hebræerbrevet 11:32",
+     "text": "Dog, hvorfor skal jeg tale mere? Tiden vil jo fattes mig, hvis jeg skal fortælle om Gideon, Barak, Samson, Jefta, David og Samuel og Profeterne,"
+    },
+    {
+     "cite": "Hebræerbrevet 12:2",
+     "text": "idet vi se hen til Troens Begynder og Fuldender, Jesus, som for den foran ham liggende Glædes Skyld udholdt et Kors, idet han ringeagtede Skændselen, og som har taget Sæde på højre Side af Guds Trone."
+    }
+   ]
+  },
+  "ichabod-the-glory-has-departed-from-israel": {
+   "title": "Ikabod: »Borte er Israels Herlighed«, thi Guds Ark var taget, og Ordet, i hvem »vi så hans Herlighed«",
+   "mapLabel": "Ikabod: herligheden borte",
+   "otNote": "Og hun kaldte drengen Ikabod, idet hun sagde: \"Borte er Israels Herlighed!\" Dermed hentydede hun til, at Guds Ark var taget, og til sin Svigerfader og sin Mand.",
+   "ntNote": "Og Ordet blev Kød og tog Bolig iblandt os, og vi så hans Herlighed, en Herlighed, som en enbåren Søn har den fra sin Fader, fuld af Nåde og Sandhed.",
+   "summary": "Israels ældste lod Herrens pagts ark hente fra Silo, for at den skulle komme iblandt dem og frelse dem fra deres fjenders hånd (1 Sam 4:3–4). Israel blev slået, »Guds Ark blev gjort til Bytte, og Elis to Sønner Hofni og Pinehas faldt« (4:11). Pinehas’ hustru kaldte drengen Ikabod og sagde: »Borte er Israels Herlighed!« fordi Guds Ark var taget (4:21–22). Salme 78 mindes, at han »gav sin Stolthed i Fangenskab, sin Herlighed i Fjendehånd« (Salme 78:61). Arken var ikke et middel, der kunne frelse, mens folket brugte den sådan, og herligheden, som var knyttet til den, veg fra Israel. Dette er en dom, ikke et forbillede. Det fører til Kristus: »Og Ordet blev Kød og tog Bolig iblandt os, og vi så hans Herlighed, en Herlighed, som en enbåren Søn har den fra sin Fader, fuld af Nåde og Sandhed« (Joh 1:14).",
+   "leadsToChrist": "Ikabods ord, »Borte er Israels Herlighed«, fortæller om en dom, ikke om et forbillede. De fører til Kristus: »Og Ordet blev Kød og tog Bolig iblandt os, og vi så hans Herlighed« (Joh 1:14).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer 1 Samuel 4:21–22. Holdepunktet er det gentagne ord om, at Israels herlighed er borte, ved siden af herligheden, som blev set i Ordet, der blev kød (Joh 1:14). Kortet har en enkel bro.",
+   "notes": [
+    "De ældste brugte arken som et middel til redning (4:3). Nederlaget og arkens bortførelse står som dom.",
+    "Eli døde, da han hørte, at Guds ark var taget (4:18). Det nævnes sammen med denne dom og kortlægges ikke særskilt."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 4:3",
+     "text": "Da Folket kom tilbage til Lejren, sagde Israels Ældste: \"Hvorfor lod Herren os i Dag bukke under for Filisterne? Lad os hente vor Guds Ark i Silo, for at han kan være i vor Midte og fri os af vore Fjenders Hånd!\""
+    },
+    {
+     "cite": "1 Samuelsbog 4:11",
+     "text": "Guds Ark blev gjort til Bytte, og Elis to Sønner Hofni og Pinehas faldt."
+    },
+    {
+     "cite": "1 Samuelsbog 4:21",
+     "text": "Og hun kaldte drengen Ikabod, idet hun sagde: \"Borte er Israels Herlighed!\" Dermed hentydede hun til, at Guds Ark var taget, og til sin Svigerfader og sin Mand."
+    },
+    {
+     "cite": "1 Samuelsbog 4:22",
+     "text": "Hun sagde: \"Borte er Israels Herlighed, thi Guds Ark er taget!\""
+    },
+    {
+     "cite": "Salmernes Bog 78:61",
+     "text": "han gav sin Stolthed i Fangenskab, sin Herlighed i Fjendehånd,"
+    },
+    {
+     "cite": "Johannesevangeliet 1:14",
+     "text": "Og Ordet blev Kød og tog Bolig iblandt os, og vi så hans Herlighed, en Herlighed, som en enbåren Søn har den fra sin Fader, fuld af Nåde og Sandhed."
+    }
+   ]
+  },
+  "dagon-fallen-before-the-ark-of-the-lord": {
+   "title": "Dagon faldet næsegrus foran Herrens ark, og Kristus, som afvæbnede magterne og myndighederne og førte dem i sejrstog",
+   "mapLabel": "Dagon faldet foran arken",
+   "otNote": "Men tidligt næste Morgen, da Asdoditerne gik ind i Dagons Hus, se, da var Dagon faldet næsegrus til Jorden foran Herrens Ark. De tog da Dagon og stillede ham på Plads igen.",
+   "ntNote": "efter at have afvæbnet Magterne og Myndighederne, stillede han dem åbenlyst til Skue, da han i ham førte dem i Sejrstog.",
+   "summary": "Da Filisterne havde taget Guds ark, »Og Filisterne tog Guds Ark og bragte den ind i Dagons Hus og stillede den ved Siden af Dagon« (1 Sam 5:2). »Men tidligt næste Morgen, da Asdoditerne gik ind i Dagons Hus, se, da var Dagon faldet næsegrus til Jorden foran Herrens Ark« (5:3). De stillede ham på plads igen. Næste morgen »var Dagon faldet næsegrus til Jorden foran Herrens Ark; Hovedet og begge Hænder var slået af og lå på Tærskelen; kun Kroppen var tilbage af ham« (5:4). Arken var taget, men Herren var ikke overvundet, og Asdods gud lå sønderbrudt foran hans ark. Ingen nytestamentlig forfatter citerer dette fald. Det knytter sig til Kristus, som »efter at have afvæbnet Magterne og Myndighederne, stillede han dem åbenlyst til Skue, da han i ham førte dem i Sejrstog« (Kol 2:15).",
+   "leadsToChrist": "Dagons fald foran arken er Herrens dom over en afgud, ikke et forbillede, som Det Nye Testamente nævner. Det fører til Kristus, som afvæbnede magterne og myndighederne og førte dem i sejrstog (Kol 2:15).",
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer 1 Samuel 5. Holdepunktet er Dagon, faldet og sønderbrudt foran Herrens ark, ved siden af Kristi sejr over magterne og myndighederne (Kol 2:15). Kortet har en enkel bro.",
+   "notes": [
+    "Bylderne i Asdod, Gat og Ekron (5:6–12) er Herrens hånd mod Filisterne og kortlægges ikke særskilt.",
+    "Overlap: andre forbindelser bruger Kolossenserbrevet 2:15 om Kristi sejr. Dette kort bærer Dagons fald foran arken."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 5:2",
+     "text": "Og Filisterne tog Guds Ark og bragte den ind i Dagons Hus og stillede den ved Siden af Dagon."
+    },
+    {
+     "cite": "1 Samuelsbog 5:3",
+     "text": "Men tidligt næste Morgen, da Asdoditerne gik ind i Dagons Hus, se, da var Dagon faldet næsegrus til Jorden foran Herrens Ark. De tog da Dagon og stillede ham på Plads igen."
+    },
+    {
+     "cite": "1 Samuelsbog 5:4",
+     "text": "Men da de kom tidligt næste Morgen, se, da var Dagon faldet næsegrus til Jorden foran Herrens Ark; Hovedet og begge Hænder var slået af og lå på Tærskelen; kun Kroppen var tilbage af ham."
+    },
+    {
+     "cite": "Kolossenserbrevet 2:15",
+     "text": "efter at have afvæbnet Magterne og Myndighederne, stillede han dem åbenlyst til Skue, da han i ham førte dem i Sejrstog."
+    }
+   ]
+  },
+  "samuel-intercedes-and-offers-the-nursing-lamb": {
+   "title": "Samuel råbte til Herren og ofrede et diende lam, og Kristus, som »lever altid til at gå i Forbøn«",
+   "mapLabel": "Samuels lam og forbøn",
+   "otNote": "Da tog Samuel et diende Lam og bragte Herren det som Brændoffer, som Heloffer; og Samuel råbte til Herren for Israel, og Herren bønhørte ham.",
+   "ntNote": "hvorfor han også kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gå i Forbøn for dem.",
+   "summary": "Samuel sagde: »Kald hele Israel sammen i Mizpa, så vil jeg bede til Herren for eder!« (1 Sam 7:5). Folket bekendte, at de havde syndet mod Herren (7:6), og da Filisterne drog op, sagde de: »Hold ikke op med at råbe til Herren vor Gud, at han må frelse os af Filisternes Hånd!« (7:8). »Da tog Samuel et diende Lam og bragte Herren det som Brændoffer, som Heloffer; og Samuel råbte til Herren for Israel, og Herren bønhørte ham« (7:9). Medens Samuel bragte brændofferet, rykkede Filisterne frem, men Herren sendte den dag et vældigt tordenvejr over Filisterne og bragte dem i uorden, så de blev slået af Israel (7:10). En reformert læsning ser i Samuel, som går i forbøn og ofrer lammet, et billede på Kristus, den ene mellemmand, som »lever altid til at gå i Forbøn for dem«, der kommer til Gud ved ham (Hebr 7:25), og som er »det Guds Lam, som bærer Verdens Synd« (Joh 1:29). Samuel ofrede et lam og råbte for Israel; Kristus ofrede sig selv og lever for at gå i forbøn.",
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer 1 Samuel 7:9. Læsningen hviler på Samuels forbøn sammen med ofringen af lammet, og på Kristus, som lever altid til at gå i forbøn (Hebr 7:25) og er det Guds Lam (Joh 1:29). Forskellen nævnes: Samuel ofrede et lam; Kristus ofrede sig selv.",
+   "notes": [
+    "Overlap: eksisterende forbindelser bærer Abraham, Moses og Aron som forbedere, med Hebræerbrevet 7:25. Dette kort bærer Samuels forbøn i Mizpa sammen med det diende lam.",
+    "Samuels kald til at skille sig af med de fremmede guder (7:3–4) er rammen om denne samling og kortlægges ikke særskilt."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 7:5",
+     "text": "Da sagde Samuel: \"Kald hele Israel sammen i Mizpa, så vil jeg bede til Herren for eder!\""
+    },
+    {
+     "cite": "1 Samuelsbog 7:8",
+     "text": "Og Israeliterne sagde til Samuel: \"Hold ikke op med at råbe til Herren vor Gud, at han må frelse os af Filisternes Hånd!\""
+    },
+    {
+     "cite": "1 Samuelsbog 7:9",
+     "text": "Da tog Samuel et diende Lam og bragte Herren det som Brændoffer, som Heloffer; og Samuel råbte til Herren for Israel, og Herren bønhørte ham."
+    },
+    {
+     "cite": "1 Samuelsbog 7:10",
+     "text": "Medens Samuel var i Færd med at bringe Brændofferet, rykkede Filisterne frem til Kamp mod Israel,men Herren sendte den Dag et vældigt Tordenvejr over Filisterne og bragte dem i Uorden, så de blev slået af Israel;"
+    },
+    {
+     "cite": "Hebræerbrevet 7:25",
+     "text": "hvorfor han også kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gå i Forbøn for dem."
+    },
+    {
+     "cite": "Johannesevangeliet 1:29",
+     "text": "Den næste Dag ser han Jesus komme til sig, og han siger: \"Se det Guds Lam, som bærer Verdens Synd!"
+    }
+   ]
+  },
+  "saul-anointed-prince-to-save-israel": {
+   "title": "Saul salvet til fyrste over Herrens folk Israel, og Frelseren, som Gud bragte af Davids sæd",
+   "mapLabel": "Saul salvet til at frelse",
+   "otNote": "\"I Morgen ved denne Tid sender jeg en Mand til dig fra Benjamins Land; ham skal du salve til Fyrste over mit Folk Israel; han skal frelse mit Folk fra Filisternes Hånd; thi jeg har givet Agt på mit Folks Nød, dets Klageråb har nået mig!\"",
+   "ntNote": "Og derefter bade de om en Konge; og Gud gav dem Saul, Kis's Søn, en Mand af Benjamins Stamme, i fyrretyve År.",
+   "summary": "Herren sagde til Samuel: »I Morgen ved denne Tid sender jeg en Mand til dig fra Benjamins Land; ham skal du salve til Fyrste over mit Folk Israel; han skal frelse mit Folk fra Filisternes Hånd; thi jeg har givet Agt på mit Folks Nød, dets Klageråb har nået mig!« (1 Sam 9:16). Samuel udgød olien over hans hoved og sagde: »Har Herren ikke salvet dig til Fyrste over sit Folk Israel? Du skal herske over Herrens Folk og frelse det fra dets Fjender« (10:1). Guds Ånd overvældede Saul, og han friede Jabesj i Gilead og sagde: »i Dag har Herren givet Israel Sejr!« (11:6, 13). I Gilgal gjorde de Saul til konge for Herrens åsyn (11:15). Sauls senere fald holdes for øje: Paulus siger, at de bad om en konge, »og Gud gav dem Saul, Kis's Søn, en Mand af Benjamins Stamme, i fyrretyve År«, og da han havde taget ham bort, oprejste han David, og »Af dennes Sæd bragte Gud efter Forjættelsen Israel en Frelser, Jesus« (ApG 13:21–23). Hoseas siger: »Jeg giver dig Konge i Vrede og fjerner ham atter i Harme« (Hos 13:11). Saul var en salvet fyrste, som frelste for en tid, ikke den konge, som bliver. Salvelsen fører til Kristus, Frelseren af Davids sæd.",
+   "leadsToChrist": "Saul blev salvet til at frelse Israel, og siden blev han taget bort. Det fører til Kristus: »Af dennes Sæd bragte Gud efter Forjættelsen Israel en Frelser, Jesus« (ApG 13:23).",
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 9:16",
+     "text": "\"I Morgen ved denne Tid sender jeg en Mand til dig fra Benjamins Land; ham skal du salve til Fyrste over mit Folk Israel; han skal frelse mit Folk fra Filisternes Hånd; thi jeg har givet Agt på mit Folks Nød, dets Klageråb har nået mig!\""
+    },
+    {
+     "cite": "1 Samuelsbog 10:1",
+     "text": "Da tog Samuel Olieflasken og udgød Olien over hans Hoved, kyssede ham og sagde: \"Har Herren ikke salvet dig til Fyrste over sit Folk Israel? Du skal herske over Herrens Folk og frelse det fra dets Fjender. Og dette skal være dig Tegnet på, at Herren har salvet dig til Fyrste over sin Arv:"
+    },
+    {
+     "cite": "1 Samuelsbog 11:13",
+     "text": "Men Saul sagde: \"I Dag skal ingen slås ihjel; thi i Dag har Herren givet Israel Sejr!\""
+    },
+    {
+     "cite": "1 Samuelsbog 11:15",
+     "text": "Så gik hele Folket til Gilgal og gjorde Saul til Konge for Herrens Åsyn der i Gilgal, og de bragte Takofre der for Herrens Åsyn. Og Saul og alle Israels Mænd var højlig glade."
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:21",
+     "text": "Og derefter bade de om en Konge; og Gud gav dem Saul, Kis's Søn, en Mand af Benjamins Stamme, i fyrretyve År."
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:22",
+     "text": "Og da han havde taget ham bort, oprejste han dem David til Konge, om hvem han også vidnede, og sagde: \"Jeg har fundet David, Isajs Søn, en Mand efter mit Hjerte, som skal gøre al min Villie.\""
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:23",
+     "text": "Af dennes Sæd bragte Gud efter Forjættelsen Israel en Frelser, Jesus,"
+    },
+    {
+     "cite": "Hoseas' Bog 13:11",
+     "text": "Jeg giver dig Konge i Vrede og fjerner ham atter i Harme."
+    }
+   ],
+   "confidenceNote": "Antydende eller spekulativ: Apostlenes Gerninger 13:21 nævner Saul som den konge, Gud gav, og siger siden, at han blev taget bort, og at Frelseren Jesus kom af Davids sæd (ApG 13:22–23). Saul er ikke et forbillede på Kristus. Kortet har en enkel bro og holder hans senere fald for øje.",
+   "notes": [
+    "Overlap: Hannas sang ser hen til Herrens konge og hans Salvede (2:10). Dette kort bærer Sauls salvelse til fyrste, med hans senere fjernelse.",
+    "Ånden, som overvældede Saul (10:6, 10; 11:6), nævnes sammen med denne salvelse og kortlægges ikke særskilt. Siden veg Herrens Ånd fra Saul.",
+    "De onde mænd, som sagde: »Hvad kan han hjælpe os?« (10:27), nævnes kun."
+   ]
+  },
+  "man-after-his-own-heart": {
+   "title": "»Herren har udsøgt sig en Mand efter sit Hjerte«, og David, om hvem Paulus sagde, »en Mand efter mit Hjerte«, frem til Frelseren Jesus",
+   "mapLabel": "En mand efter hans hjerte",
+   "otNote": "men nu skal dit Kongedømme ikke bestå. Herren har udsøgt sig en Mand efter sit Hjerte, og ham har Herren kaldet til Fyrste over sit Folk, fordi du ikke holdt, hvad Herren bød dig!\"",
+   "ntNote": "Og da han havde taget ham bort, oprejste han dem David til Konge, om hvem han også vidnede, og sagde: \"Jeg har fundet David, Isajs Søn, en Mand efter mit Hjerte, som skal gøre al min Villie.\"",
+   "summary": "Saul ventede syv dage til den tid, Samuel havde fastsat; men Samuel kom ikke til Gilgal, og folket spredte sig (1 Sam 13:8). Saul sagde: »Bring Brændofferet og Takofrene hen til mig!« Så ofrede han brændofferet (13:9). Samuel sagde: »Tåbeligt har du handlet« (13:13). »men nu skal dit Kongedømme ikke bestå. Herren har udsøgt sig en Mand efter sit Hjerte, og ham har Herren kaldet til Fyrste over sit Folk, fordi du ikke holdt, hvad Herren bød dig!« (13:14). Senere sagde Samuel: »Herren har i Dag revet Kongedømmet over Israel fra dig og givet det til en anden, som er bedre end du!« (15:28). Paulus nævner den mand: »Og da han havde taget ham bort, oprejste han dem David til Konge, om hvem han også vidnede, og sagde: Jeg har fundet David, Isajs Søn, en Mand efter mit Hjerte, som skal gøre al min Villie.« (ApG 13:22). Derefter: »Af dennes Sæd bragte Gud efter Forjættelsen Israel en Frelser, Jesus« (ApG 13:23). David er manden efter Guds hjerte, og løftet går videre til Jesus, hans sæd.",
+   "leadsToChrist": "Herren udsøgte sig en mand efter sit hjerte, og Paulus nævner David og derefter hans sæd. Det fører til Kristus: »Af dennes Sæd bragte Gud efter Forjættelsen Israel en Frelser, Jesus« (ApG 13:23).",
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 13:9",
+     "text": "sagde han: \"Bring Brændofferet og Takofrene hen til mig!\" Så ofrede han Brændofferet."
+    },
+    {
+     "cite": "1 Samuelsbog 13:13",
+     "text": "Samuel sagde til Saul: \"Tåbeligt har du handlet. Hvis du havde holdt den Befaling, Herren din Gud gav dig, vilde Herren nu have grundfæstet dit Kongedømme over Israel til evig Tid;"
+    },
+    {
+     "cite": "1 Samuelsbog 13:14",
+     "text": "men nu skal dit Kongedømme ikke bestå. Herren har udsøgt sig en Mand efter sit Hjerte, og ham har Herren kaldet til Fyrste over sit Folk, fordi du ikke holdt, hvad Herren bød dig!\""
+    },
+    {
+     "cite": "1 Samuelsbog 15:28",
+     "text": "Da sagde Samuel til ham: \"Herren har i Dag revet Kongedømmet over Israel fra dig og givet det til en anden, som er bedre end du!"
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:22",
+     "text": "Og da han havde taget ham bort, oprejste han dem David til Konge, om hvem han også vidnede, og sagde: \"Jeg har fundet David, Isajs Søn, en Mand efter mit Hjerte, som skal gøre al min Villie.\""
+    },
+    {
+     "cite": "Apostlenes Gerninger 13:23",
+     "text": "Af dennes Sæd bragte Gud efter Forjættelsen Israel en Frelser, Jesus,"
+    }
+   ],
+   "confidenceNote": "Udtrykkeligt i Det Nye Testamente: Paulus siger, at Gud oprejste David og vidnede, »Jeg har fundet David, Isajs Søn, en Mand efter mit Hjerte, som skal gøre al min Villie« (ApG 13:22), og taler derefter om Frelseren Jesus af Davids sæd (ApG 13:23). David er den nærmere opfyldelse. Kortet har en enkel bro til Kristus.",
+   "notes": [
+    "Overlap: kortet om Saul salvet til at frelse citerer allerede Apostlenes Gerninger 13:21–23. Dette kort bærer 1 Samuel 13:14.",
+    "Sauls ulovlige offer (13:8–12) er rammen om 13:14 og kortlægges ikke for sig.",
+    "Kongedømmet, som blev revet fra Saul og givet til en anden (15:28), er med her.",
+    "Apostlenes Gerninger 13:22 ligger tæt på 1 Samuel 13:14 uden at være ordret; den genlyder også Salme 89:21."
+   ]
+  },
+  "to-obey-is-better-than-sacrifice": {
+   "title": "»at adlyde er mere værd end Slagtoffer«, og Kristus, som sagde: »Se, jeg er kommen for at gøre din Villie«",
+   "mapLabel": "At adlyde er mere værd end slagtoffer",
+   "otNote": "Men Samuel sagde: \"Mon Herren har lige så meget Behag i Brændofre og Slagtofre som i Lydighed mod Herrens Høst? Nej, at adlyde er mere værd end Slagtoffer, og at være lydhør er mere værd end Væderfedt;",
+   "ntNote": "Da sagde jeg: Se, jeg er kommen (i Bogrullen er der skrevet om mig) for at gøre, Gud! din Villie.\"",
+   "summary": "Saul sparede Agag og det bedste af fårene og okserne og sagde, at folket havde sparet det for at ofre til Herren (1 Sam 15:9, 15, 21). Samuel sagde: »Mon Herren har lige så meget Behag i Brændofre og Slagtofre som i Lydighed mod Herrens Høst? Nej, at adlyde er mere værd end Slagtoffer, og at være lydhør er mere værd end Væderfedt; thi Genstridighed er Trolddomssynd, og Egenrådighed er Afgudsbrøde. Fordi du har forkastet Herrens Ord, har han forkastet dig, så du ikke mere skal være Konge!« (15:22–23). Saul satte offeret i lydighedens sted. Salmen siger: »Til Slagt- og Afgrødeoffer har du ej Lyst«, og »at gøre din Vilje, min Gud, er min Lyst« (Sl 40:7, 9). Hebræerbrevet giver de ord til Kristus, idet han indtræder i verden: »Se, jeg er kommen (i Bogrullen er der skrevet om mig) for at gøre, Gud! din Villie«, og »ved denne Villie ere vi helligede ved Ofringen af Jesu Kristi Legeme een Gang for alle« (Hebr 10:7, 10). Samuels ord er en irettesættelse, ikke et forbillede. Det fører til Kristus, som adlød og ofrede sig selv.",
+   "leadsToChrist": "»at adlyde er mere værd end Slagtoffer« irettesætter Sauls ulydighed; det er ikke et forbillede. Det fører til Kristus, som sagde: »Se, jeg er kommen for at gøre din Villie«, og ved hvis offer vi helliges (Hebr 10:7, 10).",
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 15:22",
+     "text": "Men Samuel sagde: \"Mon Herren har lige så meget Behag i Brændofre og Slagtofre som i Lydighed mod Herrens Høst? Nej, at adlyde er mere værd end Slagtoffer, og at være lydhør er mere værd end Væderfedt;"
+    },
+    {
+     "cite": "1 Samuelsbog 15:23",
+     "text": "thi Genstridighed er Trolddomssynd, og Egenrådighed er Afgudsbrøde. Fordi du har forkastet Herrens Ord, har han forkastet dig, så du ikke mere skal være Konge!\""
+    },
+    {
+     "cite": "Salmernes Bog 40:7",
+     "text": "Til Slagt- og Afgrødeoffer har du ej Lyst, du gav mig åbne Ører, Brænd- og Syndoffer kræver du ikke."
+    },
+    {
+     "cite": "Salmernes Bog 40:9",
+     "text": "at gøre din Vilje, min Gud, er min Lyst, og din Lov er i mit Indre.\""
+    },
+    {
+     "cite": "Hebræerbrevet 10:7",
+     "text": "Da sagde jeg: Se, jeg er kommen (i Bogrullen er der skrevet om mig) for at gøre, Gud! din Villie.\""
+    },
+    {
+     "cite": "Hebræerbrevet 10:10",
+     "text": "Og ved denne Villie ere vi helligede ved Ofringen af Jesu Kristi Legeme een Gang for alle."
+    }
+   ],
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer 1 Samuel 15:22. Holdepunktet er Samuels ord om, at det at adlyde er mere værd end slagtoffer, ved siden af Salme 40 og Kristus, som kom for at gøre Guds vilje og ofrede sit legeme een gang for alle (Hebr 10:5–10). Kortet har en enkel bro.",
+   "notes": [
+    "Overlap: andre forbindelser bruger allerede Hebræerbrevet 10:5–10 og Salme 40. Dette kort bærer Samuels ord i 1 Samuel 15:22.",
+    "Dansk 1933 tæller Salme 40 anderledes: engelsk 40:6–8 svarer til dansk 40:7–9."
+   ]
+  },
+  "david-anointed-in-bethlehem-the-lord-looks-on-the-heart": {
+   "title": "David, den yngste, salvet i Betlehem, fordi »Herren ser på Hjertet«, og Herrens Ånd kom over David",
+   "mapLabel": "David salvet i Betlehem",
+   "otNote": "Samuel tog da Oliehornet og salvede ham, medens hans Brødre stod rundt om: Og Herrens Ånd kom over David fra den Dag af. Derefter brød Samuel op og gik til Rama.",
+   "ntNote": "Thi eder er i dag en Frelser født, som er den Herre Kristus i Davids By.",
+   "summary": "Herren sendte Samuel til Betlehemiten Isaj og sagde: »jeg har udset mig en Konge blandt hans Sønner« (1 Sam 16:1). Da Samuel så på Eliab, sagde Herren: »Se ikke på hans Ydre eller høje Vækst; thi jeg har vraget ham; Gud ser jo ikke, som Mennesker ser, thi Mennesker ser på det, som er for Øjnene, men Herren ser på Hjertet« (16:7). Den yngste vogtede småkvæget. Herren sagde: »Stå op, salv ham, thi ham er det!« (16:12). »Samuel tog da Oliehornet og salvede ham, medens hans Brødre stod rundt om: Og Herrens Ånd kom over David fra den Dag af« (16:13). »Efter at Herrens Ånd var veget fra Saul, plagedes han af en ond Ånd fra Herren« (16:14). David var søn af Isaj i Betlehem i Juda (17:12), og han svarede Saul: »Jeg er Søn af din Træl, Betlehemiten Isaj!« (17:58). Esajas siger: »Men der skyder en Kvist af Isajs Stub, et Skud gror frem af hans Rod« (Es 11:1), og Paulus citerer: »Komme skal Isajs Rodskud og han, der rejser sig for at herske over Hedninger; på ham skulle Hedninger håbe« (Rom 15:12). Præsterne sagde til Herodes, at Kristus skulle fødes »I Bethlehem i Judæa« (Matt 2:5–6). Lukas siger, at Josef gik »til Davids By, som kaldes Bethlehem, fordi han var af Davids Hus og Slægt«, og englen sagde: »Thi eder er i dag en Frelser født, som er den Herre Kristus i Davids By« (Luk 2:4, 11). Paulus taler om Guds Søn, »født af Davids Sæd efter Kødet« (Rom 1:3), og om David, Isajs søn, af hvis sæd Gud bragte Israel en Frelser, Jesus (ApG 13:22–23).",
+   "leadsToChrist": "David, Isajs søn, blev salvet i Betlehem, og Herrens Ånd kom over David. Det fører til Kristus: »Thi eder er i dag en Frelser født, som er den Herre Kristus i Davids By« (Luk 2:11).",
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 16:1",
+     "text": "og Herren sagde til Samuel: \"Hvor længe vil du gå og sørge over Saul? Jeg har jo dog forkastet ham, så han ikke mere skal være Konge over Israel. Fyld dit Horn med Olie og drag af Sted! Jeg sender dig til Betlehemiten Isaj, thi jeg har udset mig en Konge blandt hans Sønner.\""
+    },
+    {
+     "cite": "1 Samuelsbog 16:7",
+     "text": "Men Herren sagde til Samuel: \"Se ikke på hans Ydre eller høje Vækst; thi jeg har vraget ham; Gud ser jo ikke, som Mennesker ser, thi Mennesker ser på det, som er for Øjnene, men Herren ser på Hjertet.\""
+    },
+    {
+     "cite": "1 Samuelsbog 16:12",
+     "text": "Så sendte han Bud efter ham. Han var rødmosset, en Yngling med smukke Øjne og skøn at se til. Da sagde Herren: \"Stå op, salv ham, thi ham er det!\""
+    },
+    {
+     "cite": "1 Samuelsbog 16:13",
+     "text": "Samuel tog da Oliehornet og salvede ham, medens hans Brødre stod rundt om: Og Herrens Ånd kom over David fra den Dag af. Derefter brød Samuel op og gik til Rama."
+    },
+    {
+     "cite": "1 Samuelsbog 16:14",
+     "text": "Efter at Herrens Ånd var veget fra Saul, plagedes han af en ond Ånd fra Herren."
+    },
+    {
+     "cite": "1 Samuelsbog 17:58",
+     "text": "Saul sagde til ham: \"Hvis Søn er du, unge Mand?\" David svarede: \"Jeg er Søn af din Træl, Betlehemiten Isaj!\""
+    },
+    {
+     "cite": "Esajas' Bog 11:1",
+     "text": "Men der skyder en Kvist af Isajs Stub, et Skud gror frem af hans Rod;"
+    },
+    {
+     "cite": "Romerbrevet 15:12",
+     "text": "Og atter siger Esajas: \"Komme skal Isajs Rodskud og han, der rejser sig for at herske over Hedninger; på ham skulle Hedninger håbe.\""
+    },
+    {
+     "cite": "Lukasevangeliet 2:4",
+     "text": "Og også Josef gik op fra Galilæa, fra Byen Nazareth til Judæa til Davids By, som kaldes Bethlehem, fordi han var af Davids Hus og Slægt,"
+    },
+    {
+     "cite": "Lukasevangeliet 2:11",
+     "text": "Thi eder er i dag en Frelser født, som er den Herre Kristus i Davids By."
+    },
+    {
+     "cite": "Romerbrevet 1:3",
+     "text": "om hans Søn, født af Davids Sæd efter Kødet,"
+    }
+   ],
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer salvelsen i 1 Samuel 16. Betlehem, David, Isajs søn, og Kristi nedstamning fra David bindes sammen af Matthæus, Lukas, Paulus og Esajas (Matt 2:5–6; Luk 2:4, 11; ApG 13:22–23; Rom 1:3; Rom 15:12; Es 11:1, 10).",
+   "notes": [
+    "Overlap: kortet om manden efter Herrens hjerte nævner allerede David ved Apostlenes Gerninger 13:22–23. Dette kort bærer salvelsen i Betlehem.",
+    "Overlap: Betlehem i Juda er allerede båret frem fra Dommerbogen og Ruts Bog mod Kristi fødsel. Dette kort bærer Davids salvelse dér.",
+    "Ånden, som veg fra Saul (16:14), er modsætningen og kortlægges ikke særskilt.",
+    "David, Isajs søn (17:58; Es 11:1, 10; Rom 15:12), er med her."
+   ]
+  },
+  "david-kept-his-fathers-sheep-and-delivered-the-lamb": {
+   "title": "David vogtede sin faders småkvæg og friede lammet fra løven og bjørnen, og den gode hyrde, som sætter sit liv til for fårene",
+   "mapLabel": "David vogtede sin faders småkvæg",
+   "otNote": "Men David sagde til Saul: \"Din Træl har vogtet sin Faders Små kvæg; og kom der en Løve eller en Bjørn og slæbte et Dyr bort fra Hjorden,",
+   "ntNote": "Jeg er den gode Hyrde; den gode Hyrde sætter sit Liv til for Fårene.",
+   "summary": "Da Samuel spurgte efter Isajs sønner, svarede han: »Endnu er den yngste tilbage; men han vogter Småkvæget!« (1 Sam 16:11). David gik af og til hjem fra Saul for at vogte sin faders småkvæg i Betlehem (17:15). Han sagde til Saul: »Din Træl har vogtet sin Faders Små kvæg; og kom der en Løve eller en Bjørn og slæbte et Dyr bort fra Hjorden, løb jeg efter den og slog den og rev det ud af Gabet på den; kastede den sig så over mig, greb jeg den i Skægget og slog den ihjel« (17:34–35). »Både Løve og Bjørn har din Træl dræbt, og det skal gå denne uomskårne Filister som en at dem; thi han har hånet den levende Guds Slagrækker!« (17:36). »Herren, som har reddet mig fra Løvers og Bjørnes Vold, vil også redde mig fra denne Filisters Hånd!« (17:37). Jesus siger: »Jeg er den gode Hyrde; den gode Hyrde sætter sit Liv til for Fårene« (Joh 10:11). David friede et lam fra løven og bjørnen. Kristus, den gode hyrde, sætter sit liv til for fårene.",
+   "leadsToChrist": "David vogtede sin faders småkvæg og friede lammet fra løven og bjørnen. Det fører til Kristus: »Jeg er den gode Hyrde; den gode Hyrde sætter sit Liv til for Fårene« (Joh 10:11).",
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 16:11",
+     "text": "Samuel spurgte da Isaj: \"Er det alle de unge Mænd?\" Han svarede: \"Endnu er den yngste tilbage; men han vogter Småkvæget!\" Da sagde Samuel til Isaj: \"Send Bud efter ham! thi vi sætter os ikke til Bords, før han kommer!\""
+    },
+    {
+     "cite": "1 Samuelsbog 17:15",
+     "text": "og David gik af og til hjem fra Saul for at vogte sin Faders Småkvæg i Betlehem."
+    },
+    {
+     "cite": "1 Samuelsbog 17:34",
+     "text": "Men David sagde til Saul: \"Din Træl har vogtet sin Faders Små kvæg; og kom der en Løve eller en Bjørn og slæbte et Dyr bort fra Hjorden,"
+    },
+    {
+     "cite": "1 Samuelsbog 17:35",
+     "text": "løb jeg efter den og slog den og rev det ud af Gabet på den; kastede den sig så over mig, greb jeg den i Skægget og slog den ihjel."
+    },
+    {
+     "cite": "1 Samuelsbog 17:36",
+     "text": "Både Løve og Bjørn har din Træl dræbt, og det skal gå denne uomskårne Filister som en at dem; thi han har hånet den levende Guds Slagrækker!\""
+    },
+    {
+     "cite": "1 Samuelsbog 17:37",
+     "text": "Fremdeles sagde David: \"Herren, som har reddet mig fra Løvers og Bjørnes Vold, vil også redde mig fra denne Filisters Hånd!\"Da sagde Saul til David: \"Gå! Herren være med dig!\""
+    },
+    {
+     "cite": "Johannesevangeliet 10:11",
+     "text": "Jeg er den gode Hyrde; den gode Hyrde sætter sit Liv til for Fårene."
+    }
+   ],
+   "confidenceNote": "Antydende eller spekulativ: ingen nytestamentlig forfatter citerer 1 Samuel 17:34–37. Holdepunktet er David, som vogtede sin faders småkvæg og friede lammet, ved siden af den gode hyrde, som sætter sit liv til for fårene (Joh 10:11). Kortet har en enkel bro.",
+   "notes": [
+    "Overlap: andre hyrdeforbindelser bærer allerede Jakobs velsignelse og Josva. Dette kort bærer David, som vogtede sin faders småkvæg."
+   ]
+  },
+  "david-the-champion-whose-victory-became-his-peoples": {
+   "title": "David, helten, hvis sejr blev hans folks sejr, og Kristus, som gjorde den magtesløs, som har dødens vælde",
+   "mapLabel": "David, helten",
+   "otNote": "Således fik David Bugt med Filisteren med Slynge og Sten, og han slog Filisteren ihjel, skønt han ikke havde Sværd i Hånden.",
+   "ntNote": "Efterdi da Børnene ere delagtige i Blod og Kød, blev også han i lige Måde delagtig deri, for at han ved Døden skulde gøre den magtesløs, som har Dødens Vælde, det er Djævelen,",
+   "summary": "En helt ved navn Goliat fra Gat trådte frem og udfordrede Israel til at vælge en mand, som skulle kæmpe med ham, så at den overvundnes folk skulle tjene den andens (1 Sam 17:4–9). Saul og hele Israel blev forfærdede (17:11). David sagde: »Du kommer imod mig med Sværd og Spyd og kastevåben, men jeg kommer imod dig i Hærskarers Herres, Israels Slagrækkers Guds, Navn, ham, du har hånet« (17:45). »I Dag giver Herren dig i min Hånd; jeg skal slå dig ned og hugge Hovedet af dig og i Dag give Himmelens Fugle og Jordens vilde Dyr din og Filisterhærens døde Kroppe, for at hele Jorden kan kende, at der er en Gud i Israel, og for at hele denne Forsamling kan kende, at Herren ikke giver Sejr ved Sværd eller Spyd; thi Herren råder for Kampen, og han vil give eder i vor Hånd!« (17:46–47). »Således fik David Bugt med Filisteren med Slynge og Sten, og han slog Filisteren ihjel, skønt han ikke havde Sværd i Hånden« (17:50). Han huggede hovedet af ham, og da filisterne så, at deres helt var død, flygtede de (17:51). Israel og Juda forfulgte dem (17:52). David stod for sit folk, og hans sejr blev deres sejr. Kristus blev delagtig i blod og kød, »for at han ved Døden skulde gøre den magtesløs, som har Dødens Vælde, det er Djævelen, og befri alle dem, som på Grund af Dødsfrygt vare under Trældom al deres Livs Tid« (Hebr 2:14–15). Han afvæbnede magterne og myndighederne og førte dem i sejrstog (Kol 2:15).",
+   "leadsToChrist": "David stod for Israel, og hans sejr over Goliat blev hans folks sejr. Det fører til Kristus, som ved døden gjorde »den magtesløs, som har Dødens Vælde, det er Djævelen«, og befriede dem, som var under trældom (Hebr 2:14–15).",
+   "quotes": [
+    {
+     "cite": "1 Samuelsbog 17:8",
+     "text": "Han stod frem og råbte over til Israels Slagrækker: \"Hvorfor drager I ud til Angreb? Er jeg ikke en Filister og I Sauls Trælle? Vælg jer en Mand og lad ham komme herned til mig!"
+    },
+    {
+     "cite": "1 Samuelsbog 17:9",
+     "text": "Hvis han kan tage Kampen op med mig og dræber mig, vil vi være eders Trælle, men får jeg Bugt med ham og dræber ham, skal I være vore Trælle og trælle for os!\""
+    },
+    {
+     "cite": "1 Samuelsbog 17:45",
+     "text": "David svarede Filisteren: \"Du kommer imod mig med Sværd og Spyd og kastevåben, men jeg kommer imod dig i Hærskarers Herres, Israels Slagrækkers Guds, Navn, ham, du har hånet."
+    },
+    {
+     "cite": "1 Samuelsbog 17:46",
+     "text": "I Dag giver Herren dig i min Hånd; jeg skal slå dig ned og hugge Hovedet af dig og i Dag give Himmelens Fugle og Jordens vilde Dyr din og Filisterhærens døde Kroppe, for at hele Jorden kan kende, at der er en Gud i Israel,"
+    },
+    {
+     "cite": "1 Samuelsbog 17:47",
+     "text": "og for at hele denne Forsamling kan kende, at Herren ikke giver Sejr ved Sværd eller Spyd; thi Herren råder for Kampen, og han vil give eder i vor Hånd!\""
+    },
+    {
+     "cite": "1 Samuelsbog 17:50",
+     "text": "Således fik David Bugt med Filisteren med Slynge og Sten, og han slog Filisteren ihjel, skønt han ikke havde Sværd i Hånden."
+    },
+    {
+     "cite": "1 Samuelsbog 17:51",
+     "text": "Så løb David hen ved Siden af Filisteren, greb hans Sværd, drog det af Skeden og gav ham Dødsstødet og huggede Hovedet af ham dermed. Da Filisterne så, at deres Helt var død, flygtede de;"
+    },
+    {
+     "cite": "Hebræerbrevet 2:14",
+     "text": "Efterdi da Børnene ere delagtige i Blod og Kød, blev også han i lige Måde delagtig deri, for at han ved Døden skulde gøre den magtesløs, som har Dødens Vælde, det er Djævelen,"
+    },
+    {
+     "cite": "Hebræerbrevet 2:15",
+     "text": "og befri alle dem, som på Grund af Dødsfrygt vare under Trældom al deres Livs Tid."
+    },
+    {
+     "cite": "Kolossenserbrevet 2:15",
+     "text": "efter at have afvæbnet Magterne og Myndighederne, stillede han dem åbenlyst til Skue, da han i ham førte dem i Sejrstog."
+    }
+   ],
+   "confidenceNote": "Stærk reformert læsning: ingen nytestamentlig forfatter citerer David og Goliat. Den gamle reformerte læsning er, at David stod som den repræsentative helt, og at hans sejr blev hans folks sejr, og peger på Kristus, som gjorde den magtesløs, som har dødens vælde, og førte magterne og myndighederne i sejrstog (Hebr 2:14–15; Kol 2:15).",
+   "notes": [
+    "Overlap: forbindelserne om det knuste hoved bærer 1 Mosebog 3:15 og Jael. Dette kort bærer David som den repræsentative helt.",
+    "»for at hele Jorden kan kende, at der er en Gud i Israel« og »Herren råder for Kampen« (17:46–47) er med her.",
+    "Overlap: kortet om Dagon citerer også Kolossenserbrevet 2:15. Dette kort bærer David og Goliat."
+   ]
   }
  },
  "_src": {
-  "about": "651277d973",
+  "about": "53ff94bd5f",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "aca70a05d3",
+  "structure": "8a15163359",
   "patterns": {
    "word-creation": "579f8f44b3",
    "light-darkness": "8a501f1e17",
@@ -9158,7 +9767,21 @@
    "boaz-kinsman-redeemer-who-redeemed-ruth": "f40804efee",
    "under-whose-wings-you-have-come-to-take-refuge": "56c786c474",
    "ruth-your-people-shall-be-my-people-and-your-god-my-god": "9050401379",
-   "naomi-went-away-full-and-returned-empty": "357cceca70"
+   "naomi-went-away-full-and-returned-empty": "357cceca70",
+   "hannahs-song-horn-of-his-anointed": "9e33339496",
+   "faithful-priest-raised-up-before-my-anointed": "1b73775b67",
+   "samuel-grew-in-favor-with-the-lord-and-with-man": "510831ff94",
+   "samuel-established-as-a-prophet-of-the-lord": "f23fd5bc98",
+   "samuel-named-among-the-witnesses-of-faith": "b4fa856164",
+   "ichabod-the-glory-has-departed-from-israel": "3b0b9b20f9",
+   "dagon-fallen-before-the-ark-of-the-lord": "3c05902486",
+   "samuel-intercedes-and-offers-the-nursing-lamb": "28f804e5c4",
+   "saul-anointed-prince-to-save-israel": "44481c084c",
+   "man-after-his-own-heart": "1a3f6c6a74",
+   "to-obey-is-better-than-sacrifice": "62a800d6ae",
+   "david-anointed-in-bethlehem-the-lord-looks-on-the-heart": "dbbe7e50e9",
+   "david-kept-his-fathers-sheep-and-delivered-the-lamb": "adcba1a138",
+   "david-the-champion-whose-victory-became-his-peoples": "56dd1e9575"
   }
  }
 }

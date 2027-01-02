@@ -8,9 +8,9 @@
     "cite": "Luke 24:27"
   },
   "summary": "A living map of types, motifs, and foreshadowings of Christ, from Genesis onward, with Old Testament anchors, New Testament fulfillments, and an honest confidence label on every link. A 1689 Reformed Baptist study, updated as we go.",
-  "asOf": "December 30, 2026",
+  "asOf": "January 1, 2027",
   "asOfNote": "",
-  "coverage": "Genesis 1–50; Exodus 1–40; Leviticus 1–27; Numbers 1–36; Deuteronomy 1–34; Joshua 1–24; Judges 1–21; Ruth 1–4",
+  "coverage": "Genesis 1–50; Exodus 1–40; Leviticus 1–27; Numbers 1–36; Deuteronomy 1–34; Joshua 1–24; Judges 1–21; Ruth 1–4; 1 Samuel 1–17",
   "sources": [
     "English Standard Version (ESV)",
     "Second London Baptist Confession of Faith (1689), 7.3"
@@ -156,7 +156,12 @@
     "judges-abimelech-jephthah": "Abimelech, the LORD moved by Israel’s misery, and Jephthah (Judg 9–12)",
     "judges-samson": "Samson, the angel to Manoah, and the deliverance begun (Judg 13–16)",
     "judges-no-king": "No king in Israel: Micah, Dan, Gibeah, and Benjamin (Judg 17–21)",
-    "ruth": "Ruth: the kinsman-redeemer and the line to David (Ruth 1–4)"
+    "ruth": "Ruth: the kinsman-redeemer and the line to David (Ruth 1–4)",
+    "samuel-hannah": "Hannah, Samuel, and the faithful priest (1 Sam 1–3)",
+    "samuel-ark": "The ark captured, Dagon fallen, and Samuel at Mizpah (1 Sam 4–7)",
+    "samuel-king": "Israel asks for a king, Saul anointed, and Samuel’s farewell (1 Sam 8–12)",
+    "samuel-rejected": "Saul rejected, and the man after the LORD’s own heart (1 Sam 13–15)",
+    "samuel-david": "David anointed in Bethlehem, and David and Goliath (1 Sam 16–17)"
   },
   "confidence": {
     "explicit": {
@@ -16496,6 +16501,763 @@
       "canon": "Ruth 1, 4",
       "otShort": "Ruth 1:20–21; 4:14–17",
       "ntShort": "Luke 1:53, 68–69"
+    },
+    {
+      "id": "hannahs-song-horn-of-his-anointed",
+      "order": 710,
+      "title": "Hannah’s song: “he will give strength to his king and exalt the horn of his anointed,” and Mary’s song",
+      "mapLabel": "Hannah’s song and his anointed",
+      "era": "samuel-hannah",
+      "threads": [
+        "promised-son",
+        "priest-king"
+      ],
+      "confidence": "strong",
+      "otRefs": "1 Sam 2:1–10",
+      "ntRefs": "Luke 1:46–55, 69",
+      "otNote": "The adversaries of the LORD shall be broken to pieces; against them he will thunder in heaven. The LORD will judge the ends of the earth; he will give strength to his king and exalt the horn of his anointed.”",
+      "ntNote": "And Mary said, “My soul magnifies the Lord,",
+      "summary": "After Samuel was brought to the house of the LORD, “Hannah prayed and said, ‘My heart exults in the LORD; my horn is exalted in the LORD. My mouth derides my enemies, because I rejoice in your salvation’” (1 Sam 2:1). She confessed, “There is none holy like the LORD,” and sang of the reversal God works: “The LORD kills and brings to life; he brings down to Sheol and raises up,” and “he raises up the poor from the dust; he lifts the needy from the ash heap to make them sit with princes” (2:2, 6, 8). The song ends, “The LORD will judge the ends of the earth; he will give strength to his king and exalt the horn of his anointed” (2:10). There was yet no king in Israel. Mary’s song takes up the same praise: “My soul magnifies the Lord, and my spirit rejoices in God my Savior,” and “he has brought down the mighty from their thrones and exalted those of humble estate” (Luke 1:46–47, 52). Zechariah blessed the Lord, who “has raised up a horn of salvation for us in the house of his servant David” (Luke 1:69). Hannah’s song looks to the LORD’s king and anointed; it leads to Christ, the Anointed One.",
+      "quotes": [
+        {
+          "cite": "1 Samuel 2:1",
+          "text": "And Hannah prayed and said, “My heart exults in the LORD; my horn is exalted in the LORD. My mouth derides my enemies, because I rejoice in your salvation."
+        },
+        {
+          "cite": "1 Samuel 2:6",
+          "text": "The LORD kills and brings to life; he brings down to Sheol and raises up."
+        },
+        {
+          "cite": "1 Samuel 2:8",
+          "text": "He raises up the poor from the dust; he lifts the needy from the ash heap to make them sit with princes and inherit a seat of honor. For the pillars of the earth are the LORD's, and on them he has set the world."
+        },
+        {
+          "cite": "1 Samuel 2:10",
+          "text": "The adversaries of the LORD shall be broken to pieces; against them he will thunder in heaven. The LORD will judge the ends of the earth; he will give strength to his king and exalt the horn of his anointed.”"
+        },
+        {
+          "cite": "Luke 1:46",
+          "text": "And Mary said, “My soul magnifies the Lord,"
+        },
+        {
+          "cite": "Luke 1:47",
+          "text": "and my spirit rejoices in God my Savior,"
+        },
+        {
+          "cite": "Luke 1:52",
+          "text": "he has brought down the mighty from their thrones and exalted those of humble estate;"
+        },
+        {
+          "cite": "Luke 1:69",
+          "text": "and has raised up a horn of salvation for us in the house of his servant David,"
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: Luke does not quote 1 Samuel 2 by name, but Hannah’s song and Mary’s song share the praise of God who exalts the lowly, and Hannah’s closing word looks to the LORD’s king and “his anointed” (2:10), before Israel had a king. The horn of salvation is raised “in the house of his servant David” (Luke 1:69).",
+      "notes": [
+        "No existing connection carries Hannah’s song. The Naomi card uses Luke 1:53 for the hungry filled and the rich sent empty; this card carries Hannah’s song and the anointed.",
+        "Hannah’s barrenness and the LORD remembering her (1:19–20) are the setting of the song, not mapped separately."
+      ],
+      "canon": "1 Samuel 2",
+      "otShort": "1 Sam 2:1–10",
+      "ntShort": "Luke 1:46–55"
+    },
+    {
+      "id": "faithful-priest-raised-up-before-my-anointed",
+      "order": 711,
+      "title": "“I will raise up for myself a faithful priest”: the house of Eli judged, and Christ, “a merciful and faithful high priest”",
+      "mapLabel": "A faithful priest raised up",
+      "era": "samuel-hannah",
+      "threads": [
+        "priest-king"
+      ],
+      "confidence": "strong",
+      "otRefs": "1 Sam 2:27–36; 2:12, 17, 22–25",
+      "ntRefs": "Heb 2:17; Heb 7:25–26; 1 Tim 2:5",
+      "otNote": "And I will raise up for myself a faithful priest, who shall do according to what is in my heart and in my mind. And I will build him a sure house, and he shall go in and out before my anointed forever.",
+      "ntNote": "Therefore he had to be made like his brothers in every respect, so that he might become a merciful and faithful high priest in the service of God, to make propitiation for the sins of the people.",
+      "summary": "The sons of Eli “were worthless men. They did not know the LORD,” and “the sin of the young men was very great in the sight of the LORD, for the men treated the offering of the LORD with contempt” (1 Sam 2:12, 17). Eli rebuked them, saying, “If someone sins against a man, God will mediate for him, but if someone sins against the LORD, who can intercede for him?” But they would not listen (2:25). A man of God came to Eli and declared that the LORD would cut off the strength of his house (2:27–34). Then the promise: “And I will raise up for myself a faithful priest, who shall do according to what is in my heart and in my mind. And I will build him a sure house, and he shall go in and out before my anointed forever” (2:35). The nearer fulfillment came when Solomon removed Abiathar and put Zadok in his place. The promise of a faithful priest who continues forever leads further, to Christ: “he had to be made like his brothers in every respect, so that he might become a merciful and faithful high priest in the service of God, to make propitiation for the sins of the people” (Heb 2:17). He is the high priest “holy, innocent, unstained” (Heb 7:26), who “always lives to make intercession” (Heb 7:25), “one mediator between God and men, the man Christ Jesus” (1 Tim 2:5).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 2:12",
+          "text": "Now the sons of Eli were worthless men. They did not know the LORD."
+        },
+        {
+          "cite": "1 Samuel 2:17",
+          "text": "Thus the sin of the young men was very great in the sight of the LORD, for the men treated the offering of the LORD with contempt."
+        },
+        {
+          "cite": "1 Samuel 2:25",
+          "text": "If someone sins against a man, God will mediate for him, but if someone sins against the LORD, who can intercede for him?” But they would not listen to the voice of their father, for it was the will of the LORD to put them to death."
+        },
+        {
+          "cite": "1 Samuel 2:35",
+          "text": "And I will raise up for myself a faithful priest, who shall do according to what is in my heart and in my mind. And I will build him a sure house, and he shall go in and out before my anointed forever."
+        },
+        {
+          "cite": "Hebrews 2:17",
+          "text": "Therefore he had to be made like his brothers in every respect, so that he might become a merciful and faithful high priest in the service of God, to make propitiation for the sins of the people."
+        },
+        {
+          "cite": "Hebrews 7:26",
+          "text": "For it was indeed fitting that we should have such a high priest, holy, innocent, unstained, separated from sinners, and exalted above the heavens."
+        },
+        {
+          "cite": "1 Timothy 2:5",
+          "text": "For there is one God, and there is one mediator between God and men, the man Christ Jesus,"
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites 1 Samuel 2:35. The promise of a faithful priest, set against Eli’s unfaithful house, has a nearer fulfillment in Zadok, and it looks beyond him to Christ, whom Hebrews calls “a merciful and faithful high priest” (Heb 2:17).",
+      "notes": [
+        "Eli’s house judged is carried on this card as the contrast to the faithful priest, not as a separate card.",
+        "The question “who can intercede for him?” (2:25) is part of that judgment, and the answer in the card is the one mediator and the priest who always lives to make intercession.",
+        "Zadok is the nearer historical fulfillment (1 Kgs 2:27, 35). The card does not treat Samuel as the faithful priest."
+      ],
+      "canon": "1 Samuel 2",
+      "otShort": "1 Sam 2:27–36",
+      "ntShort": "Heb 2:17"
+    },
+    {
+      "id": "samuel-grew-in-favor-with-the-lord-and-with-man",
+      "order": 712,
+      "title": "“The boy Samuel continued to grow both in stature and in favor with the LORD and also with man,” and Jesus, who “increased in wisdom and in stature”",
+      "mapLabel": "Samuel grew in favor",
+      "era": "samuel-hannah",
+      "threads": [
+        "promised-son"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "1 Sam 2:18, 21, 26",
+      "ntRefs": "Luke 2:40, 52",
+      "otNote": "Now the boy Samuel continued to grow both in stature and in favor with the LORD and also with man.",
+      "ntNote": "And Jesus increased in wisdom and in stature and in favor with God and man.",
+      "summary": "Samuel, given by Hannah and lent to the LORD, served at Shiloh: “Samuel was ministering before the LORD, a boy clothed with a linen ephod” (1 Sam 2:18). “The boy Samuel grew in the presence of the LORD” (2:21). Then, while Eli’s sons went on in their sin, “the boy Samuel continued to grow both in stature and in favor with the LORD and also with man” (2:26). Luke uses nearly the same words of Jesus: “And the child grew and became strong, filled with wisdom. And the favor of God was upon him” (Luke 2:40), and “Jesus increased in wisdom and in stature and in favor with God and man” (Luke 2:52). Luke does not cite 1 Samuel 2:26. The likeness is in the wording of a boy growing in favor with God and with man. Samuel’s growth leads to Christ, the Son who grew in wisdom and in favor with God and man.",
+      "leadsToChrist": "Samuel’s growth in favor with the LORD and with man is a likeness in wording, not a type named by the New Testament. It leads to Christ: “Jesus increased in wisdom and in stature and in favor with God and man” (Luke 2:52).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 2:18",
+          "text": "Samuel was ministering before the LORD, a boy clothed with a linen ephod."
+        },
+        {
+          "cite": "1 Samuel 2:21",
+          "text": "Indeed the LORD visited Hannah, and she conceived and bore three sons and two daughters. And the boy Samuel grew in the presence of the LORD."
+        },
+        {
+          "cite": "1 Samuel 2:26",
+          "text": "Now the boy Samuel continued to grow both in stature and in favor with the LORD and also with man."
+        },
+        {
+          "cite": "Luke 2:40",
+          "text": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him."
+        },
+        {
+          "cite": "Luke 2:52",
+          "text": "And Jesus increased in wisdom and in stature and in favor with God and man."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites 1 Samuel 2:26. The hook is the close wording of Samuel’s growth and of Jesus’ growth (Luke 2:40, 52). The card carries a plain bridge.",
+      "notes": [
+        "The linen ephod and the little robe Hannah made (2:18–19) are the setting of Samuel’s service, not mapped separately."
+      ],
+      "canon": "1 Samuel 2",
+      "otShort": "1 Sam 2:18, 21, 26",
+      "ntShort": "Luke 2:40, 52"
+    },
+    {
+      "id": "samuel-established-as-a-prophet-of-the-lord",
+      "order": 714,
+      "title": "Samuel “established as a prophet of the LORD,” and the prophets “from Samuel and those who came after him” who proclaimed these days",
+      "mapLabel": "Samuel the prophet",
+      "era": "samuel-hannah",
+      "threads": [
+        "word-light",
+        "promised-son"
+      ],
+      "confidence": "explicit",
+      "otRefs": "1 Sam 3:19–21",
+      "ntRefs": "Acts 3:24; Acts 13:20, 23",
+      "otNote": "And all Israel from Dan to Beersheba knew that Samuel was established as a prophet of the LORD.",
+      "ntNote": "And all the prophets who have spoken, from Samuel and those who came after him, also proclaimed these days.",
+      "summary": "“Samuel grew, and the LORD was with him and let none of his words fall to the ground. And all Israel from Dan to Beersheba knew that Samuel was established as a prophet of the LORD. And the LORD appeared again at Shiloh, for the LORD revealed himself to Samuel at Shiloh by the word of the LORD” (1 Sam 3:19–21). Peter said, “And all the prophets who have spoken, from Samuel and those who came after him, also proclaimed these days” (Acts 3:24), the days of God’s servant, whom he sent “to bless you by turning every one of you from your wickedness” (Acts 3:26). Paul said God “gave them judges until Samuel the prophet,” and then, of David’s offspring, “God has brought to Israel a Savior, Jesus, as he promised” (Acts 13:20, 23). Samuel is a prophet, not a type of Christ; his prophetic word leads to Christ, whom the prophets proclaimed.",
+      "leadsToChrist": "Samuel is a prophet, not a type of Christ. His place among the prophets leads to Christ: “all the prophets who have spoken, from Samuel and those who came after him, also proclaimed these days” (Acts 3:24).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 3:19",
+          "text": "And Samuel grew, and the LORD was with him and let none of his words fall to the ground."
+        },
+        {
+          "cite": "1 Samuel 3:20",
+          "text": "And all Israel from Dan to Beersheba knew that Samuel was established as a prophet of the LORD."
+        },
+        {
+          "cite": "1 Samuel 3:21",
+          "text": "And the LORD appeared again at Shiloh, for the LORD revealed himself to Samuel at Shiloh by the word of the LORD."
+        },
+        {
+          "cite": "Acts 3:24",
+          "text": "And all the prophets who have spoken, from Samuel and those who came after him, also proclaimed these days."
+        },
+        {
+          "cite": "Acts 13:20",
+          "text": "All this took about 450 years. And after that he gave them judges until Samuel the prophet."
+        },
+        {
+          "cite": "Acts 13:23",
+          "text": "Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised."
+        }
+      ],
+      "confidenceNote": "Explicit in the New Testament: Peter names Samuel as the prophet from whom the prophets who proclaimed these days are counted (Acts 3:24), and Paul calls him “Samuel the prophet” (Acts 13:20). Samuel is not a type, so the card carries a plain bridge.",
+      "notes": [
+        "Overlap: the connection on the dying judges cites Acts 13:20–23 for the line from the judges to Samuel and then to Jesus. This card carries Samuel’s establishment as a prophet in 1 Samuel 3:20 and Peter’s word in Acts 3:24."
+      ],
+      "canon": "1 Samuel 3",
+      "otShort": "1 Sam 3:19–21",
+      "ntShort": "Acts 3:24"
+    },
+    {
+      "id": "samuel-named-among-the-witnesses-of-faith",
+      "order": 715,
+      "title": "Samuel named in Hebrews 11: the prophet established by the LORD, looking to Jesus, the founder of our faith",
+      "mapLabel": "Samuel named in Hebrews 11",
+      "era": "samuel-hannah",
+      "threads": [
+        "justification"
+      ],
+      "confidence": "explicit",
+      "otRefs": "1 Sam 3:19–21; 1 Sam 2:26",
+      "ntRefs": "Heb 11:32–34; Heb 12:1–2",
+      "otNote": "And all Israel from Dan to Beersheba knew that Samuel was established as a prophet of the LORD.",
+      "ntNote": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—",
+      "summary": "Samuel grew in the presence of the LORD (1 Sam 2:21, 26), and “all Israel from Dan to Beersheba knew that Samuel was established as a prophet of the LORD” (3:20). Hebrews 11:32 names him among those who acted by faith: “For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets.” Samuel is not a type of Christ, but a named witness whose faith connects to the cloud of witnesses pointing believers to “Jesus, the founder and perfecter of our faith” (Heb 12:2).",
+      "leadsToChrist": "Samuel is an example of faith, not a type of Christ; he stands among the witnesses so that we run our race “looking to Jesus, the founder and perfecter of our faith” (Heb 12:1–2).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 3:20",
+          "text": "And all Israel from Dan to Beersheba knew that Samuel was established as a prophet of the LORD."
+        },
+        {
+          "cite": "Hebrews 11:32",
+          "text": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets—"
+        },
+        {
+          "cite": "Hebrews 12:2",
+          "text": "looking to Jesus, the founder and perfecter of our faith, who for the joy that was set before him endured the cross, despising the shame, and is seated at the right hand of the throne of God."
+        }
+      ],
+      "confidenceNote": "Explicit in the New Testament: Hebrews 11:32 names Samuel directly among those who acted by faith. Because Samuel is a faith example rather than a type of Christ, the card carries a plain bridge to Jesus in Hebrews 12:1–2.",
+      "notes": [
+        "The earlier cards that name Gideon, Barak, Samson, and Jephthah in Hebrews 11:32 each carry one of those judges. This card carries Samuel, who is named in the same verse."
+      ],
+      "canon": "1 Samuel 3",
+      "otShort": "1 Sam 3:19–21",
+      "ntShort": "Heb 11:32–34"
+    },
+    {
+      "id": "ichabod-the-glory-has-departed-from-israel",
+      "order": 716,
+      "title": "Ichabod: “The glory has departed from Israel,” for the ark of God had been captured, and the Word in whom “we have seen his glory”",
+      "mapLabel": "Ichabod: the glory departed",
+      "era": "samuel-ark",
+      "threads": [
+        "word-light"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "1 Sam 4:3–5, 10–11, 19–22; Ps 78:60–61",
+      "ntRefs": "John 1:14",
+      "otNote": "And she named the child Ichabod, saying, “The glory has departed from Israel!” because the ark of God had been captured and because of her father-in-law and her husband.",
+      "ntNote": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
+      "summary": "The elders of Israel said, “Let us bring the ark of the covenant of the LORD here from Shiloh, that it may come among us and save us from the power of our enemies” (1 Sam 4:3). Israel was defeated, “and the ark of God was captured, and the two sons of Eli, Hophni and Phinehas, died” (4:11). The wife of Phinehas named her child Ichabod, saying, “The glory has departed from Israel!” because the ark of God had been captured (4:21–22). Psalm 78 remembers that the LORD “delivered his power to captivity, his glory to the hand of the foe” (Ps 78:61). The ark was not a charm that could save while the people treated it so, and the glory bound up with it departed from Israel. This is a judgment, not a type. It leads to Christ: “And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth” (John 1:14).",
+      "leadsToChrist": "Ichabod’s words, “The glory has departed from Israel,” record a judgment, not a type. They lead to Christ: “the Word became flesh and dwelt among us, and we have seen his glory” (John 1:14).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 4:3",
+          "text": "And when the people came to the camp, the elders of Israel said, “Why has the LORD defeated us today before the Philistines? Let us bring the ark of the covenant of the LORD here from Shiloh, that it may come among us and save us from the power of our enemies.”"
+        },
+        {
+          "cite": "1 Samuel 4:11",
+          "text": "And the ark of God was captured, and the two sons of Eli, Hophni and Phinehas, died."
+        },
+        {
+          "cite": "1 Samuel 4:21",
+          "text": "And she named the child Ichabod, saying, “The glory has departed from Israel!” because the ark of God had been captured and because of her father-in-law and her husband."
+        },
+        {
+          "cite": "1 Samuel 4:22",
+          "text": "And she said, “The glory has departed from Israel, for the ark of God has been captured.”"
+        },
+        {
+          "cite": "Psalm 78:61",
+          "text": "and delivered his power to captivity, his glory to the hand of the foe."
+        },
+        {
+          "cite": "John 1:14",
+          "text": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites 1 Samuel 4:21–22. The hook is the repeated word that “the glory has departed from Israel,” set beside the glory seen in the Word made flesh (John 1:14). The card carries a plain bridge.",
+      "notes": [
+        "The elders treated the ark as a means of rescue apart from returning to the LORD (4:3). The defeat and the capture are recorded as judgment.",
+        "Eli died when he heard that the ark of God had been captured (4:18). Noted with this judgment, not mapped separately."
+      ],
+      "canon": "1 Samuel 4",
+      "otShort": "1 Sam 4:19–22",
+      "ntShort": "John 1:14"
+    },
+    {
+      "id": "dagon-fallen-before-the-ark-of-the-lord",
+      "order": 717,
+      "title": "Dagon fallen face downward before the ark of the LORD, and Christ, who “disarmed the rulers and authorities” and triumphed over them",
+      "mapLabel": "Dagon fallen before the ark",
+      "era": "samuel-ark",
+      "threads": [
+        "judgment-rescue"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "1 Sam 5:1–5",
+      "ntRefs": "Col 2:15",
+      "otNote": "And when the people of Ashdod rose early the next day, behold, Dagon had fallen face downward on the ground before the ark of the LORD. So they took Dagon and put him back in his place.",
+      "ntNote": "He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him.",
+      "summary": "When the Philistines captured the ark of God, “brought it into the house of Dagon and set it up beside Dagon” (1 Sam 5:2). “And when the people of Ashdod rose early the next day, behold, Dagon had fallen face downward on the ground before the ark of the LORD” (5:3). They put him back in his place. The next morning “Dagon had fallen face downward on the ground before the ark of the LORD, and the head of Dagon and both his hands were lying cut off on the threshold. Only the trunk of Dagon was left to him” (5:4). The ark had been captured, but the LORD was not defeated, and the god of Ashdod lay broken before his ark. No New Testament writer cites this fall. It connects to Christ: “He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him” (Col 2:15).",
+      "leadsToChrist": "Dagon’s fall before the ark is the LORD’s judgment on an idol, not a type named by the New Testament. It leads to Christ, who “disarmed the rulers and authorities and put them to open shame, by triumphing over them in him” (Col 2:15).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 5:2",
+          "text": "Then the Philistines took the ark of God and brought it into the house of Dagon and set it up beside Dagon."
+        },
+        {
+          "cite": "1 Samuel 5:3",
+          "text": "And when the people of Ashdod rose early the next day, behold, Dagon had fallen face downward on the ground before the ark of the LORD. So they took Dagon and put him back in his place."
+        },
+        {
+          "cite": "1 Samuel 5:4",
+          "text": "But when they rose early on the next morning, behold, Dagon had fallen face downward on the ground before the ark of the LORD, and the head of Dagon and both his hands were lying cut off on the threshold. Only the trunk of Dagon was left to him."
+        },
+        {
+          "cite": "Colossians 2:15",
+          "text": "He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites 1 Samuel 5. The hook is Dagon fallen and broken before the ark of the LORD, set beside Christ’s triumph over the rulers and authorities (Col 2:15). The card carries a plain bridge.",
+      "notes": [
+        "The tumors on Ashdod, Gath, and Ekron (5:6–12) are the LORD’s hand against the Philistines, noted with this judgment and not mapped separately.",
+        "Overlap: other connections use Colossians 2:15 for Christ’s triumph. This card carries Dagon’s fall before the ark."
+      ],
+      "canon": "1 Samuel 5",
+      "otShort": "1 Sam 5:1–5",
+      "ntShort": "Col 2:15"
+    },
+    {
+      "id": "samuel-intercedes-and-offers-the-nursing-lamb",
+      "order": 718,
+      "title": "Samuel cried out to the LORD and offered a nursing lamb, and Christ, who “always lives to make intercession”",
+      "mapLabel": "Samuel’s lamb and intercession",
+      "era": "samuel-ark",
+      "threads": [
+        "sacrifice",
+        "priest-king"
+      ],
+      "confidence": "strong",
+      "otRefs": "1 Sam 7:5–11",
+      "ntRefs": "Heb 7:25; John 1:29; 1 Tim 2:5",
+      "otNote": "So Samuel took a nursing lamb and offered it as a whole burnt offering to the LORD. And Samuel cried out to the LORD for Israel, and the LORD answered him.",
+      "ntNote": "Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.",
+      "summary": "Samuel said, “Gather all Israel at Mizpah, and I will pray to the LORD for you” (1 Sam 7:5). The people confessed, “We have sinned against the LORD” (7:6), and when the Philistines came up they said, “Do not cease to cry out to the LORD our God for us, that he may save us from the hand of the Philistines” (7:8). “So Samuel took a nursing lamb and offered it as a whole burnt offering to the LORD. And Samuel cried out to the LORD for Israel, and the LORD answered him” (7:9). As he was offering the burnt offering, the Philistines drew near, “But the LORD thundered with a mighty sound that day against the Philistines and threw them into confusion, and they were defeated before Israel” (7:10). A Reformed reading sees in Samuel, who intercedes and offers the lamb, a picture of Christ, the one mediator, who “always lives to make intercession” for those who draw near to God through him (Heb 7:25), and who is “the Lamb of God, who takes away the sin of the world” (John 1:29). Samuel offered a lamb and cried out for Israel; Christ offered himself and lives to intercede.",
+      "quotes": [
+        {
+          "cite": "1 Samuel 7:5",
+          "text": "Then Samuel said, “Gather all Israel at Mizpah, and I will pray to the LORD for you.”"
+        },
+        {
+          "cite": "1 Samuel 7:8",
+          "text": "And the people of Israel said to Samuel, “Do not cease to cry out to the LORD our God for us, that he may save us from the hand of the Philistines.”"
+        },
+        {
+          "cite": "1 Samuel 7:9",
+          "text": "So Samuel took a nursing lamb and offered it as a whole burnt offering to the LORD. And Samuel cried out to the LORD for Israel, and the LORD answered him."
+        },
+        {
+          "cite": "1 Samuel 7:10",
+          "text": "As Samuel was offering up the burnt offering, the Philistines drew near to attack Israel. But the LORD thundered with a mighty sound that day against the Philistines and threw them into confusion, and they were defeated before Israel."
+        },
+        {
+          "cite": "Hebrews 7:25",
+          "text": "Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them."
+        },
+        {
+          "cite": "John 1:29",
+          "text": "The next day he saw Jesus coming toward him, and said, “Behold, the Lamb of God, who takes away the sin of the world!"
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites 1 Samuel 7:9. The reading rests on Samuel’s intercession joined to the offering of the lamb, and on Christ, who always lives to make intercession (Heb 7:25) and is the Lamb of God (John 1:29). The difference is stated: Samuel offered a lamb; Christ offered himself.",
+      "notes": [
+        "Overlap: existing connections carry Abraham, Moses, and Aaron as intercessors, with Hebrews 7:25. This card carries Samuel’s intercession at Mizpah joined to the nursing lamb.",
+        "Samuel’s call to put away the foreign gods (7:3–4) is the setting of this gathering, not mapped separately."
+      ],
+      "canon": "1 Samuel 7",
+      "otShort": "1 Sam 7:5–11",
+      "ntShort": "Heb 7:25"
+    },
+    {
+      "id": "saul-anointed-prince-to-save-israel",
+      "order": 719,
+      "title": "Saul anointed “to be prince over my people Israel,” who “shall save my people,” and the Savior God brought from David’s offspring",
+      "mapLabel": "Saul anointed to save",
+      "era": "samuel-king",
+      "threads": [
+        "priest-king",
+        "promised-son"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "1 Sam 9:15–17; 10:1; 11:6–15",
+      "ntRefs": "Acts 13:21–23; Hos 13:11",
+      "otNote": "“Tomorrow about this time I will send to you a man from the land of Benjamin, and you shall anoint him to be prince over my people Israel. He shall save my people from the hand of the Philistines. For I have seen my people, because their cry has come to me.”",
+      "ntNote": "Then they asked for a king, and God gave them Saul the son of Kish, a man of the tribe of Benjamin, for forty years.",
+      "summary": "The LORD told Samuel, “Tomorrow about this time I will send to you a man from the land of Benjamin, and you shall anoint him to be prince over my people Israel. He shall save my people from the hand of the Philistines. For I have seen my people, because their cry has come to me” (1 Sam 9:16). Samuel poured oil on Saul’s head and said, “Has not the LORD anointed you to be prince over his people Israel? And you shall reign over the people of the LORD and you will save them from the hand of their surrounding enemies” (10:1). The Spirit of God rushed upon Saul, and he delivered Jabesh-gilead, saying, “today the LORD has worked salvation in Israel” (11:6, 13). At Gilgal “they made Saul king before the LORD” (11:15). Saul’s later failure is kept in view: Paul says, “they asked for a king, and God gave them Saul the son of Kish, a man of the tribe of Benjamin, for forty years. And when he had removed him, he raised up David to be their king,” and “Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised” (Acts 13:21–23). Hosea says, “I gave you a king in my anger, and I took him away in my wrath” (Hos 13:11). Saul was an anointed prince who saved for a time, not the king who remains. The anointing leads to Christ, the Savior from David’s offspring.",
+      "leadsToChrist": "Saul was anointed to save Israel, and he was later removed. This leads to Christ: “Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised” (Acts 13:23).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 9:16",
+          "text": "“Tomorrow about this time I will send to you a man from the land of Benjamin, and you shall anoint him to be prince over my people Israel. He shall save my people from the hand of the Philistines. For I have seen my people, because their cry has come to me.”"
+        },
+        {
+          "cite": "1 Samuel 10:1",
+          "text": "Then Samuel took a flask of oil and poured it on his head and kissed him and said, “Has not the LORD anointed you to be prince over his people Israel? And you shall reign over the people of the LORD and you will save them from the hand of their surrounding enemies. And this shall be the sign to you that the LORD has anointed you to be prince over his heritage."
+        },
+        {
+          "cite": "1 Samuel 11:13",
+          "text": "But Saul said, “Not a man shall be put to death this day, for today the LORD has worked salvation in Israel.”"
+        },
+        {
+          "cite": "1 Samuel 11:15",
+          "text": "So all the people went to Gilgal, and there they made Saul king before the LORD in Gilgal. There they sacrificed peace offerings before the LORD, and there Saul and all the men of Israel rejoiced greatly."
+        },
+        {
+          "cite": "Acts 13:21",
+          "text": "Then they asked for a king, and God gave them Saul the son of Kish, a man of the tribe of Benjamin, for forty years."
+        },
+        {
+          "cite": "Acts 13:22",
+          "text": "And when he had removed him, he raised up David to be their king, of whom he testified and said, ‘I have found in David the son of Jesse a man after my heart, who will do all my will.’"
+        },
+        {
+          "cite": "Acts 13:23",
+          "text": "Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised."
+        },
+        {
+          "cite": "Hosea 13:11",
+          "text": "I gave you a king in my anger, and I took him away in my wrath."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: Acts 13:21 names Saul as the king God gave, and then says he was removed and that the Savior Jesus came from David’s offspring (Acts 13:22–23). Saul is not a type of Christ. The card carries a plain bridge and keeps his later failure in view.",
+      "notes": [
+        "Overlap: Hannah’s song looks to the LORD’s king and his anointed (2:10). This card carries Saul’s anointing as prince, with his later removal.",
+        "The Spirit rushing on Saul (10:6, 10; 11:6) is noted with this anointing and not mapped separately. The Spirit later departed from Saul.",
+        "The worthless fellows who said, “How can this man save us?” (10:27) are noted only."
+      ],
+      "canon": "1 Samuel 9–11",
+      "otShort": "1 Sam 9:15–17; 10:1",
+      "ntShort": "Acts 13:21–23"
+    },
+    {
+      "id": "man-after-his-own-heart",
+      "order": 721,
+      "title": "“The LORD has sought out a man after his own heart,” and David, of whom Paul said, “a man after my heart,” leading to the Savior Jesus",
+      "mapLabel": "A man after his own heart",
+      "era": "samuel-rejected",
+      "threads": [
+        "priest-king",
+        "promised-son"
+      ],
+      "confidence": "explicit",
+      "otRefs": "1 Sam 13:8–14; 15:26–28",
+      "ntRefs": "Acts 13:22–23",
+      "otNote": "But now your kingdom shall not continue. The LORD has sought out a man after his own heart, and the LORD has commanded him to be prince over his people, because you have not kept what the LORD commanded you.”",
+      "ntNote": "And when he had removed him, he raised up David to be their king, of whom he testified and said, ‘I have found in David the son of Jesse a man after my heart, who will do all my will.’",
+      "summary": "Saul waited seven days, the time appointed by Samuel, but Samuel did not come to Gilgal, and the people were scattering from him (1 Sam 13:8). “So Saul said, ‘Bring the burnt offering here to me, and the peace offerings.’ And he offered the burnt offering” (13:9). Samuel said, “You have done foolishly. You have not kept the command of the LORD your God” (13:13). “But now your kingdom shall not continue. The LORD has sought out a man after his own heart, and the LORD has commanded him to be prince over his people, because you have not kept what the LORD commanded you” (13:14). Later Samuel said, “The LORD has torn the kingdom of Israel from you this day and has given it to a neighbor of yours, who is better than you” (15:28). Paul names that man: “when he had removed him, he raised up David to be their king, of whom he testified and said, ‘I have found in David the son of Jesse a man after my heart, who will do all my will’” (Acts 13:22). Then, “Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised” (Acts 13:23). David is the man after God’s heart, and the promise runs on to Jesus, his offspring.",
+      "leadsToChrist": "The LORD sought out a man after his own heart, and Paul names David and then his offspring. This leads to Christ: “Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised” (Acts 13:23).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 13:9",
+          "text": "So Saul said, “Bring the burnt offering here to me, and the peace offerings.” And he offered the burnt offering."
+        },
+        {
+          "cite": "1 Samuel 13:13",
+          "text": "And Samuel said to Saul, “You have done foolishly. You have not kept the command of the LORD your God, with which he commanded you. For then the LORD would have established your kingdom over Israel forever."
+        },
+        {
+          "cite": "1 Samuel 13:14",
+          "text": "But now your kingdom shall not continue. The LORD has sought out a man after his own heart, and the LORD has commanded him to be prince over his people, because you have not kept what the LORD commanded you.”"
+        },
+        {
+          "cite": "1 Samuel 15:28",
+          "text": "And Samuel said to him, “The LORD has torn the kingdom of Israel from you this day and has given it to a neighbor of yours, who is better than you."
+        },
+        {
+          "cite": "Acts 13:22",
+          "text": "And when he had removed him, he raised up David to be their king, of whom he testified and said, ‘I have found in David the son of Jesse a man after my heart, who will do all my will.’"
+        },
+        {
+          "cite": "Acts 13:23",
+          "text": "Of this man's offspring God has brought to Israel a Savior, Jesus, as he promised."
+        }
+      ],
+      "confidenceNote": "Explicit in the New Testament: Paul says God raised up David and testified, “I have found in David the son of Jesse a man after my heart, who will do all my will” (Acts 13:22), and then speaks of the Savior Jesus from David’s offspring (Acts 13:23). David is the nearer fulfillment. The card carries a plain bridge to Christ.",
+      "notes": [
+        "Overlap: the staged card on Saul anointed to save already cites Acts 13:21–23 for Saul’s removal and the Savior from David’s offspring. This card carries 1 Samuel 13:14, the man after the LORD’s own heart, which Acts 13:22 takes up.",
+        "Saul’s unlawful offering (13:8–12) is the setting of 13:14 and is not mapped as its own card.",
+        "The kingdom torn away and given to a neighbor better than Saul (15:28) is included here, not as a separate card.",
+        "Acts 13:22 is close to 1 Samuel 13:14 but not word for word; it also echoes Psalm 89:20."
+      ],
+      "canon": "1 Samuel 13, 15",
+      "otShort": "1 Sam 13:13–14; 15:28",
+      "ntShort": "Acts 13:22–23"
+    },
+    {
+      "id": "to-obey-is-better-than-sacrifice",
+      "order": 722,
+      "title": "“Behold, to obey is better than sacrifice,” and Christ, who said, “Behold, I have come to do your will”",
+      "mapLabel": "To obey is better than sacrifice",
+      "era": "samuel-rejected",
+      "threads": [
+        "sacrifice"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "1 Sam 15:22–23; Ps 40:6–8",
+      "ntRefs": "Heb 10:5–10",
+      "otNote": "And Samuel said, “Has the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to listen than the fat of rams.",
+      "ntNote": "Then I said, ‘Behold, I have come to do your will, O God, as it is written of me in the scroll of the book.’”",
+      "summary": "Saul spared Agag and the best of the sheep and oxen, and said the people spared them to sacrifice to the LORD (1 Sam 15:9, 15, 21). Samuel said, “Has the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to listen than the fat of rams. For rebellion is as the sin of divination, and presumption is as iniquity and idolatry. Because you have rejected the word of the LORD, he has also rejected you from being king” (15:22–23). Saul offered sacrifice in place of obedience. Psalm 40 says, “In sacrifice and offering you have not delighted,” and, “I delight to do your will, O my God” (Ps 40:6, 8). Hebrews gives those words to Christ when he came into the world: “Behold, I have come to do your will, O God,” and “by that will we have been sanctified through the offering of the body of Jesus Christ once for all” (Heb 10:7, 10). Samuel’s word is a rebuke, not a type. It leads to Christ, who obeyed and offered himself.",
+      "leadsToChrist": "“Behold, to obey is better than sacrifice” rebukes Saul’s disobedience; it is not a type. It leads to Christ, who said, “Behold, I have come to do your will, O God,” and by whose offering we are sanctified (Heb 10:7, 10).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 15:22",
+          "text": "And Samuel said, “Has the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to listen than the fat of rams."
+        },
+        {
+          "cite": "1 Samuel 15:23",
+          "text": "For rebellion is as the sin of divination, and presumption is as iniquity and idolatry. Because you have rejected the word of the LORD, he has also rejected you from being king.”"
+        },
+        {
+          "cite": "Psalm 40:6",
+          "text": "In sacrifice and offering you have not delighted, but you have given me an open ear. Burnt offering and sin offering you have not required."
+        },
+        {
+          "cite": "Psalm 40:8",
+          "text": "I delight to do your will, O my God; your law is within my heart.”"
+        },
+        {
+          "cite": "Hebrews 10:7",
+          "text": "Then I said, ‘Behold, I have come to do your will, O God, as it is written of me in the scroll of the book.’”"
+        },
+        {
+          "cite": "Hebrews 10:10",
+          "text": "And by that will we have been sanctified through the offering of the body of Jesus Christ once for all."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites 1 Samuel 15:22. The hook is Samuel’s word that to obey is better than sacrifice, set beside Psalm 40:6–8 and Christ, who came to do God’s will and offered his body once for all (Heb 10:5–10). The card carries a plain bridge.",
+      "notes": [
+        "Overlap: the burnt-offering connection and the willing-servant connection already use Hebrews 10:5–10 and Psalm 40:6–8. This card carries Samuel’s word in 1 Samuel 15:22, not those earlier texts.",
+        "Saul’s confession, “I feared the people and obeyed their voice” (15:24), is noted only."
+      ],
+      "canon": "1 Samuel 15",
+      "otShort": "1 Sam 15:22–23",
+      "ntShort": "Heb 10:5–10"
+    },
+    {
+      "id": "david-anointed-in-bethlehem-the-lord-looks-on-the-heart",
+      "order": 723,
+      "title": "David, the youngest, anointed in Bethlehem, for “the LORD looks on the heart,” and the Spirit of the LORD rushed upon him",
+      "mapLabel": "David anointed in Bethlehem",
+      "era": "samuel-david",
+      "threads": [
+        "priest-king",
+        "promised-son"
+      ],
+      "confidence": "strong",
+      "otRefs": "1 Sam 16:1–14; 17:12, 58; Isa 11:1, 10",
+      "ntRefs": "Matt 2:5–6; Luke 2:4, 11; Acts 13:22–23; Rom 1:3; Rom 15:12",
+      "otNote": "Then Samuel took the horn of oil and anointed him in the midst of his brothers. And the Spirit of the LORD rushed upon David from that day forward. And Samuel rose up and went to Ramah.",
+      "ntNote": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
+      "summary": "The LORD sent Samuel to Jesse the Bethlehemite, saying, “I have provided for myself a king among his sons” (1 Sam 16:1). When Samuel looked on Eliab, the LORD said, “Do not look on his appearance or on the height of his stature, because I have rejected him. For the LORD sees not as man sees: man looks on the outward appearance, but the LORD looks on the heart” (16:7). The youngest was keeping the sheep. The LORD said, “Arise, anoint him, for this is he” (16:12). “Then Samuel took the horn of oil and anointed him in the midst of his brothers. And the Spirit of the LORD rushed upon David from that day forward” (16:13). “Now the Spirit of the LORD departed from Saul” (16:14). David was “the son of an Ephrathite of Bethlehem in Judah, named Jesse” (17:12), and he answered Saul, “I am the son of your servant Jesse the Bethlehemite” (17:58). Isaiah says, “There shall come forth a shoot from the stump of Jesse” (Isa 11:1), and Paul quotes, “The root of Jesse will come, even he who arises to rule the Gentiles; in him will the Gentiles hope” (Rom 15:12). The chief priests told Herod that the Christ was to be born “In Bethlehem of Judea” (Matt 2:5–6). Luke says Joseph went “to the city of David, which is called Bethlehem, because he was of the house and lineage of David,” and the angel said, “For unto you is born this day in the city of David a Savior, who is Christ the Lord” (Luke 2:4, 11). Paul speaks of God’s Son, “who was descended from David according to the flesh” (Rom 1:3), and of David the son of Jesse, from whose offspring God brought the Savior Jesus (Acts 13:22–23).",
+      "leadsToChrist": "David, the son of Jesse, was anointed in Bethlehem, and the Spirit of the LORD rushed upon him. This leads to Christ: “For unto you is born this day in the city of David a Savior, who is Christ the Lord” (Luke 2:11).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 16:1",
+          "text": "The LORD said to Samuel, “How long will you grieve over Saul, since I have rejected him from being king over Israel? Fill your horn with oil, and go. I will send you to Jesse the Bethlehemite, for I have provided for myself a king among his sons.”"
+        },
+        {
+          "cite": "1 Samuel 16:7",
+          "text": "But the LORD said to Samuel, “Do not look on his appearance or on the height of his stature, because I have rejected him. For the LORD sees not as man sees: man looks on the outward appearance, but the LORD looks on the heart.”"
+        },
+        {
+          "cite": "1 Samuel 16:12",
+          "text": "And he sent and brought him in. Now he was ruddy and had beautiful eyes and was handsome. And the LORD said, “Arise, anoint him, for this is he.”"
+        },
+        {
+          "cite": "1 Samuel 16:13",
+          "text": "Then Samuel took the horn of oil and anointed him in the midst of his brothers. And the Spirit of the LORD rushed upon David from that day forward. And Samuel rose up and went to Ramah."
+        },
+        {
+          "cite": "1 Samuel 16:14",
+          "text": "Now the Spirit of the LORD departed from Saul, and a harmful spirit from the LORD tormented him."
+        },
+        {
+          "cite": "1 Samuel 17:58",
+          "text": "And Saul said to him, “Whose son are you, young man?” And David answered, “I am the son of your servant Jesse the Bethlehemite.”"
+        },
+        {
+          "cite": "Isaiah 11:1",
+          "text": "There shall come forth a shoot from the stump of Jesse, and a branch from his roots shall bear fruit."
+        },
+        {
+          "cite": "Romans 15:12",
+          "text": "And again Isaiah says, “The root of Jesse will come, even he who arises to rule the Gentiles; in him will the Gentiles hope.”"
+        },
+        {
+          "cite": "Luke 2:4",
+          "text": "And Joseph also went up from Galilee, from the town of Nazareth, to Judea, to the city of David, which is called Bethlehem, because he was of the house and lineage of David,"
+        },
+        {
+          "cite": "Luke 2:11",
+          "text": "For unto you is born this day in the city of David a Savior, who is Christ the Lord."
+        },
+        {
+          "cite": "Romans 1:3",
+          "text": "concerning his Son, who was descended from David according to the flesh"
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites the anointing in 1 Samuel 16. Bethlehem, David the son of Jesse, and the descent of Christ from David are joined by Matthew, Luke, Paul, and Isaiah (Matt 2:5–6; Luke 2:4, 11; Acts 13:22–23; Rom 1:3; Rom 15:12; Isa 11:1, 10).",
+      "notes": [
+        "Overlap: the staged card on the man after the LORD’s own heart already names David through Acts 13:22–23. This card carries the anointing in Bethlehem, the LORD looking on the heart, and the Spirit upon David.",
+        "Overlap: Bethlehem in Judah is already carried from Judges and Ruth toward Christ’s birth. This card carries David’s anointing there.",
+        "Overlap: the Ruth genealogy already runs through Jesse to David and to Christ. David the son of Jesse (17:58; Isa 11:1, 10; Rom 15:12) is included here, not as a separate card.",
+        "The Spirit departing from Saul (16:14) is the contrast with the Spirit upon David and is not mapped separately."
+      ],
+      "canon": "1 Samuel 16",
+      "otShort": "1 Sam 16:1–13",
+      "ntShort": "Acts 13:22–23"
+    },
+    {
+      "id": "david-kept-his-fathers-sheep-and-delivered-the-lamb",
+      "order": 724,
+      "title": "David kept his father's sheep and delivered the lamb from the lion and the bear, and the good shepherd who lays down his life for the sheep",
+      "mapLabel": "David kept his father's sheep",
+      "era": "samuel-david",
+      "threads": [
+        "promised-son"
+      ],
+      "confidence": "suggestive",
+      "otRefs": "1 Sam 16:11; 17:15, 34–37",
+      "ntRefs": "John 10:11",
+      "otNote": "But David said to Saul, “Your servant used to keep sheep for his father. And when there came a lion, or a bear, and took a lamb from the flock,",
+      "ntNote": "I am the good shepherd. The good shepherd lays down his life for the sheep.",
+      "summary": "When Samuel asked for Jesse’s sons, Jesse said, “There remains yet the youngest, but behold, he is keeping the sheep” (1 Sam 16:11). David “went back and forth from Saul to feed his father's sheep at Bethlehem” (17:15). He told Saul, “Your servant used to keep sheep for his father. And when there came a lion, or a bear, and took a lamb from the flock, I went after him and struck him and delivered it out of his mouth. And if he arose against me, I caught him by his beard and struck him and killed him” (17:34–35). “Your servant has struck down both lions and bears, and this uncircumcised Philistine shall be like one of them, for he has defied the armies of the living God” (17:36). “The LORD who delivered me from the paw of the lion and from the paw of the bear will deliver me from the hand of this Philistine” (17:37). Jesus says, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11). David rescued a lamb from the lion and the bear. Christ, the good shepherd, lays down his life for the sheep.",
+      "leadsToChrist": "David kept his father's sheep and delivered the lamb from the lion and the bear. This leads to Christ: “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 16:11",
+          "text": "Then Samuel said to Jesse, “Are all your sons here?” And he said, “There remains yet the youngest, but behold, he is keeping the sheep.” And Samuel said to Jesse, “Send and get him, for we will not sit down till he comes here.”"
+        },
+        {
+          "cite": "1 Samuel 17:15",
+          "text": "but David went back and forth from Saul to feed his father's sheep at Bethlehem."
+        },
+        {
+          "cite": "1 Samuel 17:34",
+          "text": "But David said to Saul, “Your servant used to keep sheep for his father. And when there came a lion, or a bear, and took a lamb from the flock,"
+        },
+        {
+          "cite": "1 Samuel 17:35",
+          "text": "I went after him and struck him and delivered it out of his mouth. And if he arose against me, I caught him by his beard and struck him and killed him."
+        },
+        {
+          "cite": "1 Samuel 17:36",
+          "text": "Your servant has struck down both lions and bears, and this uncircumcised Philistine shall be like one of them, for he has defied the armies of the living God.”"
+        },
+        {
+          "cite": "1 Samuel 17:37",
+          "text": "And David said, “The LORD who delivered me from the paw of the lion and from the paw of the bear will deliver me from the hand of this Philistine.” And Saul said to David, “Go, and the LORD be with you!”"
+        },
+        {
+          "cite": "John 10:11",
+          "text": "I am the good shepherd. The good shepherd lays down his life for the sheep."
+        }
+      ],
+      "confidenceNote": "Suggestive or speculative: no New Testament writer cites 1 Samuel 17:34–37. The hook is David keeping his father's sheep and delivering the lamb, set beside the good shepherd who lays down his life for the sheep (John 10:11). The card carries a plain bridge.",
+      "notes": [
+        "Overlap: earlier shepherd connections carry Jacob’s blessing and Joshua appointed over the congregation, both toward the good shepherd. This card carries David keeping his father's sheep and delivering the lamb."
+      ],
+      "canon": "1 Samuel 16–17",
+      "otShort": "1 Sam 17:34–37",
+      "ntShort": "John 10:11"
+    },
+    {
+      "id": "david-the-champion-whose-victory-became-his-peoples",
+      "order": 725,
+      "title": "David, the champion whose victory became his people’s victory, and Christ, who destroyed the one who has the power of death",
+      "mapLabel": "David the champion",
+      "era": "samuel-david",
+      "threads": [
+        "death-undone",
+        "judgment-rescue"
+      ],
+      "confidence": "strong",
+      "otRefs": "1 Sam 17:4–11, 45–52",
+      "ntRefs": "Heb 2:14–15; Col 2:15",
+      "otNote": "So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine and killed him. There was no sword in the hand of David.",
+      "ntNote": "Since therefore the children share in flesh and blood, he himself likewise partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil,",
+      "summary": "A champion named Goliath of Gath came out and said, “Choose a man for yourselves, and let him come down to me. If he is able to fight with me and kill me, then we will be your servants. But if I prevail against him and kill him, then you shall be our servants and serve us” (1 Sam 17:4, 8–9). Saul and all Israel were dismayed and greatly afraid (17:11). David said, “You come to me with a sword and with a spear and with a javelin, but I come to you in the name of the LORD of hosts, the God of the armies of Israel, whom you have defied” (17:45). “This day the LORD will deliver you into my hand, and I will strike you down and cut off your head,” “that all the earth may know that there is a God in Israel,” “For the battle is the LORD's, and he will give you into our hand” (17:46–47). “So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine and killed him. There was no sword in the hand of David” (17:50). He cut off Goliath’s head, and when the Philistines saw that their champion was dead, they fled (17:51). Israel and Judah pursued them (17:52). David stood for his people, and his victory became their victory. Christ “partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil, and deliver all those who through fear of death were subject to lifelong slavery” (Heb 2:14–15). He “disarmed the rulers and authorities and put them to open shame, by triumphing over them in him” (Col 2:15).",
+      "leadsToChrist": "David stood for Israel, and his victory over Goliath became his people’s victory. This leads to Christ, who through death destroyed “the one who has the power of death, that is, the devil,” and delivered those who were subject to lifelong slavery (Heb 2:14–15).",
+      "quotes": [
+        {
+          "cite": "1 Samuel 17:8",
+          "text": "He stood and shouted to the ranks of Israel, “Why have you come out to draw up for battle? Am I not a Philistine, and are you not servants of Saul? Choose a man for yourselves, and let him come down to me."
+        },
+        {
+          "cite": "1 Samuel 17:9",
+          "text": "If he is able to fight with me and kill me, then we will be your servants. But if I prevail against him and kill him, then you shall be our servants and serve us.”"
+        },
+        {
+          "cite": "1 Samuel 17:45",
+          "text": "Then David said to the Philistine, “You come to me with a sword and with a spear and with a javelin, but I come to you in the name of the LORD of hosts, the God of the armies of Israel, whom you have defied."
+        },
+        {
+          "cite": "1 Samuel 17:46",
+          "text": "This day the LORD will deliver you into my hand, and I will strike you down and cut off your head. And I will give the dead bodies of the host of the Philistines this day to the birds of the air and to the wild beasts of the earth, that all the earth may know that there is a God in Israel,"
+        },
+        {
+          "cite": "1 Samuel 17:47",
+          "text": "and that all this assembly may know that the LORD saves not with sword and spear. For the battle is the LORD's, and he will give you into our hand.”"
+        },
+        {
+          "cite": "1 Samuel 17:50",
+          "text": "So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine and killed him. There was no sword in the hand of David."
+        },
+        {
+          "cite": "1 Samuel 17:51",
+          "text": "Then David ran and stood over the Philistine and took his sword and drew it out of its sheath and killed him and cut off his head with it. When the Philistines saw that their champion was dead, they fled."
+        },
+        {
+          "cite": "Hebrews 2:14",
+          "text": "Since therefore the children share in flesh and blood, he himself likewise partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil,"
+        },
+        {
+          "cite": "Hebrews 2:15",
+          "text": "and deliver all those who through fear of death were subject to lifelong slavery."
+        },
+        {
+          "cite": "Colossians 2:15",
+          "text": "He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him."
+        }
+      ],
+      "confidenceNote": "Strong Reformed reading: no New Testament writer cites David and Goliath. The long-standing Reformed reading is that David stood as the representative champion, and his victory became his people’s victory, pointing to Christ, who destroyed the one who has the power of death and triumphed over the rulers and authorities (Heb 2:14–15; Col 2:15).",
+      "notes": [
+        "Overlap: the crushed-head connections carry Genesis 3:15 and Jael. This card carries David as the representative champion. Goliath’s head is cut off (17:51), but the card does not rest on the crushed-head line.",
+        "“That all the earth may know that there is a God in Israel” and “the battle is the LORD’s” (17:46–47) are included here, not as a separate card.",
+        "Overlap: the staged Dagon card also cites Colossians 2:15. This card carries David and Goliath."
+      ],
+      "canon": "1 Samuel 17",
+      "otShort": "1 Sam 17:45–52",
+      "ntShort": "Heb 2:14–15"
     }
   ],
   "storyEdges": [
@@ -18880,6 +19642,92 @@
     {
       "from": "boaz-kinsman-redeemer-who-redeemed-ruth",
       "to": "generations-of-perez-boaz-obed-and-david"
+    },
+    {
+      "from": "generations-of-perez-boaz-obed-and-david",
+      "to": "hannahs-song-horn-of-his-anointed"
+    },
+    {
+      "from": "hannahs-song-horn-of-his-anointed",
+      "to": "samuel-grew-in-favor-with-the-lord-and-with-man"
+    },
+    {
+      "from": "samuel-grew-in-favor-with-the-lord-and-with-man",
+      "to": "faithful-priest-raised-up-before-my-anointed"
+    },
+    {
+      "from": "samuel-established-as-a-prophet-of-the-lord",
+      "to": "samuel-named-among-the-witnesses-of-faith"
+    },
+    {
+      "from": "dying-judges-and-the-undying-savior",
+      "to": "samuel-established-as-a-prophet-of-the-lord",
+      "dashed": true
+    },
+    {
+      "from": "faithful-priest-raised-up-before-my-anointed",
+      "to": "samuel-established-as-a-prophet-of-the-lord"
+    },
+    {
+      "from": "samuel-named-among-the-witnesses-of-faith",
+      "to": "ichabod-the-glory-has-departed-from-israel"
+    },
+    {
+      "from": "ichabod-the-glory-has-departed-from-israel",
+      "to": "dagon-fallen-before-the-ark-of-the-lord"
+    },
+    {
+      "from": "dagon-fallen-before-the-ark-of-the-lord",
+      "to": "samuel-intercedes-and-offers-the-nursing-lamb"
+    },
+    {
+      "from": "ark-goes-before-arise-o-lord",
+      "to": "dagon-fallen-before-the-ark-of-the-lord",
+      "dashed": true
+    },
+    {
+      "from": "moses-intercedes-pardon-by-steadfast-love",
+      "to": "samuel-intercedes-and-offers-the-nursing-lamb",
+      "dashed": true
+    },
+    {
+      "from": "samuel-intercedes-and-offers-the-nursing-lamb",
+      "to": "saul-anointed-prince-to-save-israel"
+    },
+    {
+      "from": "the-lord-will-rule-over-you",
+      "to": "saul-anointed-prince-to-save-israel",
+      "dashed": true
+    },
+    {
+      "from": "saul-anointed-prince-to-save-israel",
+      "to": "man-after-his-own-heart"
+    },
+    {
+      "from": "man-after-his-own-heart",
+      "to": "to-obey-is-better-than-sacrifice"
+    },
+    {
+      "from": "burnt-offering-pleasing-aroma",
+      "to": "to-obey-is-better-than-sacrifice",
+      "dashed": true
+    },
+    {
+      "from": "man-after-his-own-heart",
+      "to": "david-anointed-in-bethlehem-the-lord-looks-on-the-heart"
+    },
+    {
+      "from": "david-anointed-in-bethlehem-the-lord-looks-on-the-heart",
+      "to": "david-kept-his-fathers-sheep-and-delivered-the-lamb"
+    },
+    {
+      "from": "david-kept-his-fathers-sheep-and-delivered-the-lamb",
+      "to": "david-the-champion-whose-victory-became-his-peoples"
+    },
+    {
+      "from": "bethlehem-in-judah-in-the-days-when-the-judges-ruled",
+      "to": "david-anointed-in-bethlehem-the-lord-looks-on-the-heart",
+      "dashed": true
     }
   ],
   "overviewNodes": [
@@ -19192,6 +20040,31 @@
       "id": "ov-ruth",
       "label": "Ruth",
       "detail": "Ruth 1–4; Matt 1:5–6; Luke 3:32; Gal 4:4–5; Eph 2:13; Matt 23:37"
+    },
+    {
+      "id": "ov-samuel-hannah",
+      "label": "Hannah and Samuel",
+      "detail": "1 Sam 1–3; Luke 1:46–55; Luke 2:52; Heb 2:17; Acts 3:24; Heb 11:32"
+    },
+    {
+      "id": "ov-samuel-ark",
+      "label": "The ark and Mizpah",
+      "detail": "1 Sam 4–7; John 1:14; Col 2:15; Heb 7:25; John 1:29"
+    },
+    {
+      "id": "ov-samuel-king",
+      "label": "Saul anointed and Samuel’s farewell",
+      "detail": "1 Sam 8–12; Acts 13:21–23"
+    },
+    {
+      "id": "ov-samuel-rejected",
+      "label": "A man after his own heart",
+      "detail": "1 Sam 13–15; Acts 13:22–23; Heb 10:5–10"
+    },
+    {
+      "id": "ov-samuel-david",
+      "label": "David anointed, and Goliath",
+      "detail": "1 Sam 16–17; Luke 2:11; John 10:11; Heb 2:14–15; Col 2:15"
     }
   ],
   "overviewEdges": [
@@ -19509,9 +20382,34 @@
       "from": "ov-judges-no-king",
       "to": "ov-ruth",
       "label": "ruth"
+    },
+    {
+      "from": "ov-ruth",
+      "to": "ov-samuel-hannah",
+      "label": "samuel"
+    },
+    {
+      "from": "ov-samuel-hannah",
+      "to": "ov-samuel-ark",
+      "label": "samuel"
+    },
+    {
+      "from": "ov-samuel-ark",
+      "to": "ov-samuel-king",
+      "label": "samuel"
+    },
+    {
+      "from": "ov-samuel-king",
+      "to": "ov-samuel-rejected",
+      "label": "samuel"
+    },
+    {
+      "from": "ov-samuel-rejected",
+      "to": "ov-samuel-david",
+      "label": "david"
     }
   ],
-  "patternCount": 401,
+  "patternCount": 415,
   "overviewClusters": {
     "ov-word": [
       "word-creation",
@@ -20037,6 +20935,30 @@
       "under-whose-wings-you-have-come-to-take-refuge",
       "ruth-your-people-shall-be-my-people-and-your-god-my-god",
       "naomi-went-away-full-and-returned-empty"
+    ],
+    "ov-samuel-hannah": [
+      "hannahs-song-horn-of-his-anointed",
+      "faithful-priest-raised-up-before-my-anointed",
+      "samuel-grew-in-favor-with-the-lord-and-with-man",
+      "samuel-established-as-a-prophet-of-the-lord",
+      "samuel-named-among-the-witnesses-of-faith"
+    ],
+    "ov-samuel-ark": [
+      "ichabod-the-glory-has-departed-from-israel",
+      "dagon-fallen-before-the-ark-of-the-lord",
+      "samuel-intercedes-and-offers-the-nursing-lamb"
+    ],
+    "ov-samuel-king": [
+      "saul-anointed-prince-to-save-israel"
+    ],
+    "ov-samuel-rejected": [
+      "man-after-his-own-heart",
+      "to-obey-is-better-than-sacrifice"
+    ],
+    "ov-samuel-david": [
+      "david-anointed-in-bethlehem-the-lord-looks-on-the-heart",
+      "david-kept-his-fathers-sheep-and-delivered-the-lamb",
+      "david-the-champion-whose-victory-became-his-peoples"
     ]
   }
 }

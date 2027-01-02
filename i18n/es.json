@@ -287,7 +287,12 @@
   "judges-abimelech-jephthah": "Abimelech, Jehová angustiado por el trabajo de Israel, y Jephté (Jue 9–12)",
   "judges-samson": "Samsón, el ángel a Manoa y la liberación comenzada (Jue 13–16)",
   "judges-no-king": "No había rey en Israel: Michâs, Dan, Gabaa y Benjamín (Jue 17–21)",
-  "ruth": "Rut: el redentor cercano y la línea hasta David (Rut 1–4)"
+  "ruth": "Rut: el redentor cercano y la línea hasta David (Rut 1–4)",
+  "samuel-hannah": "Anna, Samuel y el sacerdote fiel (1 Sam 1–3)",
+  "samuel-ark": "El arca tomada, Dagón caído y Samuel en Mizpa (1 Sam 4–7)",
+  "samuel-king": "Israel pide rey, Saúl ungido y la despedida de Samuel (1 Sam 8–12)",
+  "samuel-rejected": "Saúl desechado y el varón según el corazón de Jehová (1 Sam 13–15)",
+  "samuel-david": "David ungido en Beth-lehem, y David y Goliath (1 Sam 16–17)"
  },
  "threads": {
   "word-light": {
@@ -611,6 +616,26 @@
   "ov-ruth": {
    "label": "Rut",
    "detail": "Rut 1–4; Mt 1:5–6; Lc 3:32; Gá 4:4–5; Ef 2:13; Mt 23:37"
+  },
+  "ov-samuel-hannah": {
+   "label": "Anna y Samuel",
+   "detail": "1 Sam 1–3; Lc 1:46–55; Lc 2:52; He 2:17; Hch 3:24; He 11:32"
+  },
+  "ov-samuel-ark": {
+   "label": "El arca y Mizpa",
+   "detail": "1 Sam 4–7; Jn 1:14; Col 2:15; He 7:25; Jn 1:29"
+  },
+  "ov-samuel-king": {
+   "label": "Saúl ungido y la despedida de Samuel",
+   "detail": "1 Sam 8–12; Hch 13:21–23"
+  },
+  "ov-samuel-rejected": {
+   "label": "Varón según su corazón",
+   "detail": "1 Sam 13–15; Hch 13:22–23; He 10:5–10"
+  },
+  "ov-samuel-david": {
+   "label": "David ungido, y Goliath",
+   "detail": "1 Sam 16–17; Lc 2:11; Jn 10:11; He 2:14–15; Col 2:15"
   }
  },
  "edgeLabels": {
@@ -626,7 +651,9 @@
   "deuteronomy": "deuteronomio",
   "joshua": "josué",
   "judges": "jueces",
-  "ruth": "rut"
+  "ruth": "rut",
+  "samuel": "samuel",
+  "david": "david"
  },
  "words": {
   "Adam": "Adán",
@@ -8737,13 +8764,595 @@
      "text": "Bendito el Señor Dios de Israel, Que ha visitado y hecho redención á su pueblo,"
     }
    ]
+  },
+  "hannahs-song-horn-of-his-anointed": {
+   "title": "El cántico de Anna: «Y ensalzará el cuerno de su Mesías», y el cántico de María",
+   "mapLabel": "El cántico de Anna y su Mesías",
+   "otNote": "Delante de Jehová serán quebrantados sus adversarios, Y sobre ellos tronará desde los cielos: Jehová juzgará los términos de la tierra, Y dará fortaleza á su Rey, Y ensalzará el cuerno de su Mesías.",
+   "ntNote": "Entonces María dijo: engrandece mi alma al Señor;",
+   "summary": "Después que Samuel fue llevado a la casa de Jehová, «Anna oró y dijo: Mi corazón se regocija en Jehová, Mi cuerno es ensalzado en Jehová; Mi boca se ensanchó sobre mis enemigos, Por cuanto me alegré en tu salud» (1 Sam 2:1). Ella cantó el cambio que Dios obra: «Jehová mata, y él da vida: El hace descender al sepulcro, y hace subir», y «El levanta del polvo al pobre, Y al menesteroso ensalza del estiércol, Para asentarlo con los príncipes» (2:6, 8). El cántico termina: «Jehová juzgará los términos de la tierra, Y dará fortaleza á su Rey, Y ensalzará el cuerno de su Mesías» (2:10). Aún no había rey en Israel. El cántico de María toma la misma alabanza: «engrandece mi alma al Señor; Y mi espíritu se alegró en Dios mi Salvador», y «Quitó los poderosos de los tronos, Y levantó á los humildes» (Lc 1:46–47, 52). Zacarías bendijo al Señor, que «nos alzó un cuerno de salvación En la casa de David su siervo» (Lc 1:69). El cántico de Anna mira al Rey de Jehová y a su Mesías; lleva a Cristo, el Ungido.",
+   "confidenceNote": "Lectura reformada sólida: Lucas no cita 1 Samuel 2 por nombre, pero el cántico de Anna y el cántico de María comparten la alabanza a Dios que ensalza a los humildes, y la palabra final de Anna mira al Rey de Jehová y a «su Mesías» (2:10), antes de que Israel tuviera rey. El cuerno de salvación es alzado «En la casa de David su siervo» (Lc 1:69).",
+   "notes": [
+    "Ninguna conexión existente lleva el cántico de Anna. La tarjeta de Noemi usa Lc 1:53; esta tarjeta lleva el cántico de Anna y el Mesías.",
+    "La esterilidad de Anna y que Jehová se acordó de ella (1:19–20) son el marco del cántico, no se trazan aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuel 2:1",
+     "text": "Y ANNA oró y dijo: Mi corazón se regocija en Jehová, Mi cuerno es ensalzado en Jehová; Mi boca se ensanchó sobre mis enemigos, Por cuanto me alegré en tu salud."
+    },
+    {
+     "cite": "1 Samuel 2:6",
+     "text": "Jehová mata, y él da vida: El hace descender al sepulcro, y hace subir."
+    },
+    {
+     "cite": "1 Samuel 2:8",
+     "text": "El levanta del polvo al pobre, Y al menesteroso ensalza del estiércol, Para asentarlo con los príncipes; Y hace que tengan por heredad asiento de honra: Porque de Jehová son las columnas de la tierra, Y él asentó sobre ellas el mundo."
+    },
+    {
+     "cite": "1 Samuel 2:10",
+     "text": "Delante de Jehová serán quebrantados sus adversarios, Y sobre ellos tronará desde los cielos: Jehová juzgará los términos de la tierra, Y dará fortaleza á su Rey, Y ensalzará el cuerno de su Mesías."
+    },
+    {
+     "cite": "Lucas 1:46",
+     "text": "Entonces María dijo: engrandece mi alma al Señor;"
+    },
+    {
+     "cite": "Lucas 1:47",
+     "text": "Y mi espíritu se alegró en Dios mi Salvador,"
+    },
+    {
+     "cite": "Lucas 1:52",
+     "text": "Quitó los poderosos de los tronos, Y levantó á los humildes."
+    },
+    {
+     "cite": "Lucas 1:69",
+     "text": "Y nos alzó un cuerno de salvación En la casa de David su siervo,"
+    }
+   ]
+  },
+  "faithful-priest-raised-up-before-my-anointed": {
+   "title": "«Y yo me suscitaré un sacerdote fiel»: la casa de Eli juzgada, y Cristo, «misericordioso y fiel Pontífice»",
+   "mapLabel": "Un sacerdote fiel suscitado",
+   "otNote": "Y yo me suscitaré un sacerdote fiel, que haga conforme á mi corazón y á mi alma; y yo le edificaré casa firme, y andará delante de mi ungido todo los días.",
+   "ntNote": "Por lo cual, debía ser en todo semejante á los hermanos, para venir á ser misericordioso y fiel Pontífice en lo que es para con Dios, para expiar los pecados del pueblo.",
+   "summary": "Los hijos de Eli eran hombres impíos y no conocían a Jehová, y su pecado «Era pues el pecado de los mozos muy grande delante de Jehová» (1 Sam 2:12, 17). Eli los reprendió: «Si pecare el hombre contra el hombre, los jueces le juzgarán; mas si alguno pecare contra Jehová, ¿quién rogará por él?» Mas ellos no oyeron la voz de su padre (2:25). Un varón de Dios vino a Eli y declaró que Jehová cortaría el brazo de su casa (2:27–34). Luego la promesa: «Y yo me suscitaré un sacerdote fiel, que haga conforme á mi corazón y á mi alma; y yo le edificaré casa firme, y andará delante de mi ungido todo los días» (2:35). El cumplimiento más cercano vino cuando Salomón echó a Abiathar y puso a Sadoc en su lugar. La promesa de un sacerdote fiel que permanece lleva más allá, a Cristo: «debía ser en todo semejante á los hermanos, para venir á ser misericordioso y fiel Pontífice en lo que es para con Dios, para expiar los pecados del pueblo» (He 2:17). Él es el pontífice «santo, inocente, limpio» (He 7:26), que vive «siempre para interceder» por los que por él se allegan a Dios (He 7:25), «un mediador entre Dios y los hombres, Jesucristo hombre» (1 Ti 2:5).",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita 1 Samuel 2:35. La promesa de un sacerdote fiel, puesta frente a la casa infiel de Eli, tiene un cumplimiento más cercano en Sadoc, y mira más allá de él a Cristo, a quien Hebreos llama «misericordioso y fiel Pontífice» (He 2:17).",
+   "notes": [
+    "El juicio de la casa de Eli se lleva en esta tarjeta como contraste con el sacerdote fiel, no como tarjeta aparte.",
+    "La pregunta «¿quién rogará por él?» (2:25) forma parte de ese juicio.",
+    "Sadoc es el cumplimiento histórico más cercano (1 R 2:27, 35). La tarjeta no trata a Samuel como el sacerdote fiel."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuel 2:12",
+     "text": "Mas los hijos de Eli eran hombres impíos, y no tenían conocimiento de Jehová."
+    },
+    {
+     "cite": "1 Samuel 2:17",
+     "text": "Era pues el pecado de los mozos muy grande delante de Jehová; porque los hombres menospreciaban los sacrificios de Jehová."
+    },
+    {
+     "cite": "1 Samuel 2:25",
+     "text": "Si pecare el hombre contra el hombre, los jueces le juzgarán; mas si alguno pecare contra Jehová, ¿quién rogará por él? Mas ellos no oyeron la voz de su padre, porque Jehová los quería matar."
+    },
+    {
+     "cite": "1 Samuel 2:35",
+     "text": "Y yo me suscitaré un sacerdote fiel, que haga conforme á mi corazón y á mi alma; y yo le edificaré casa firme, y andará delante de mi ungido todo los días."
+    },
+    {
+     "cite": "Hebreos 2:17",
+     "text": "Por lo cual, debía ser en todo semejante á los hermanos, para venir á ser misericordioso y fiel Pontífice en lo que es para con Dios, para expiar los pecados del pueblo."
+    },
+    {
+     "cite": "Hebreos 7:26",
+     "text": "Porque tal pontífice nos convenía: santo, inocente, limpio, apartado de los pecadores, y hecho más sublime de los cielos;"
+    },
+    {
+     "cite": "1 Timoteo 2:5",
+     "text": "Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;"
+    }
+   ]
+  },
+  "samuel-grew-in-favor-with-the-lord-and-with-man": {
+   "title": "«Y el joven Samuel iba creciendo, y adelantando delante de Dios y delante de los hombres», y Jesús, que «crecía en sabiduría, y en edad, y en gracia»",
+   "mapLabel": "Samuel iba creciendo",
+   "otNote": "Y el joven Samuel iba creciendo, y adelantando delante de Dios y delante de los hombres.",
+   "ntNote": "Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.",
+   "summary": "Samuel, dado por Anna y vuelto a Jehová, servía en Silo, y el joven Samuel iba creciendo en la presencia de Jehová (1 Sam 2:18, 21). Luego, mientras los hijos de Eli seguían en su pecado, «Y el joven Samuel iba creciendo, y adelantando delante de Dios y delante de los hombres» (2:26). Lucas dice de Jesús: «Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres» (Lc 2:52). Lucas no cita 1 Samuel 2:26. La semejanza está en el crecimiento de un niño delante de Dios y delante de los hombres. El crecimiento de Samuel lleva a Cristo, el Hijo que crecía en sabiduría y en gracia para con Dios y los hombres.",
+   "leadsToChrist": "El crecimiento de Samuel delante de Dios y delante de los hombres es una semejanza de palabras, no un tipo nombrado por el Nuevo Testamento. Lleva a Cristo: «Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres» (Lc 2:52).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita 1 Samuel 2:26. El gancho es el crecimiento de Samuel y el crecimiento de Jesús (Lc 2:52). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "El efod de lino y el manto pequeño que Anna le hacía (2:18–19) son el marco del servicio de Samuel, no se trazan aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuel 2:18",
+     "text": "Y el joven Samuel ministraba delante de Jehová, vestido de un ephod de lino."
+    },
+    {
+     "cite": "1 Samuel 2:21",
+     "text": "Y visitó Jehová á Anna, y concibió, y parió tres hijos, y dos hijas. Y el joven Samuel crecía delante de Jehová."
+    },
+    {
+     "cite": "1 Samuel 2:26",
+     "text": "Y el joven Samuel iba creciendo, y adelantando delante de Dios y delante de los hombres."
+    },
+    {
+     "cite": "Lucas 2:40",
+     "text": "Y el niño crecía, y fortalecíase, y se henchía de sabiduría; y la gracia de Dios era sobre él."
+    },
+    {
+     "cite": "Lucas 2:52",
+     "text": "Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres."
+    }
+   ]
+  },
+  "samuel-established-as-a-prophet-of-the-lord": {
+   "title": "Samuel, «fiel profeta de Jehová», y los profetas «desde Samuel y en adelante», que anunciaron estos días",
+   "mapLabel": "Samuel el profeta",
+   "otNote": "Y conoció todo Israel desde Dan hasta Beer-sebah, que Samuel era fiel profeta de Jehová.",
+   "ntNote": "Y todos los profetas desde Samuel y en adelante, todos los que han hablado, han anunciado estos días.",
+   "summary": "«Y Samuel creció, y Jehová fué con él, y no dejó caer á tierra ninguna de sus palabras. Y conoció todo Israel desde Dan hasta Beer-sebah, que Samuel era fiel profeta de Jehová. Así tornó Jehová á aparecer en Silo: porque Jehová se manifestó á Samuel en Silo con palabra de Jehová» (1 Sam 3:19–21). Pedro dijo: «Y todos los profetas desde Samuel y en adelante, todos los que han hablado, han anunciado estos días» (Hch 3:24). Pablo dijo que Dios «dió les jueces hasta el profeta Samuel», y después, de la simiente de David, «levantó á Jesús por Salvador á Israel» (Hch 13:20, 23). Samuel es profeta, no un tipo de Cristo; su palabra profética lleva a Cristo, a quien los profetas anunciaron.",
+   "leadsToChrist": "Samuel es profeta, no un tipo de Cristo. Su lugar entre los profetas lleva a Cristo: «Y todos los profetas desde Samuel y en adelante, todos los que han hablado, han anunciado estos días» (Hch 3:24).",
+   "confidenceNote": "Explícito en el Nuevo Testamento: Pedro nombra a Samuel como el profeta desde el cual se cuentan los profetas que anunciaron estos días (Hch 3:24), y Pablo lo llama «el profeta Samuel» (Hch 13:20). Samuel no es un tipo, por lo que la tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Solapamiento: la conexión sobre los jueces que morían cita Hch 13:20–23. Esta tarjeta lleva el establecimiento de Samuel como profeta en 1 Samuel 3:20 y la palabra de Pedro en Hechos 3:24."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuel 3:19",
+     "text": "Y Samuel creció, y Jehová fué con él, y no dejó caer á tierra ninguna de sus palabras."
+    },
+    {
+     "cite": "1 Samuel 3:20",
+     "text": "Y conoció todo Israel desde Dan hasta Beer-sebah, que Samuel era fiel profeta de Jehová."
+    },
+    {
+     "cite": "1 Samuel 3:21",
+     "text": "Así tornó Jehová á aparecer en Silo: porque Jehová se manifestó á Samuel en Silo con palabra de Jehová."
+    },
+    {
+     "cite": "Hechos 3:24",
+     "text": "Y todos los profetas desde Samuel y en adelante, todos los que han hablado, han anunciado estos días."
+    },
+    {
+     "cite": "Hechos 13:20",
+     "text": "Y después, como por cuatrocientos y cincuenta años, dió les jueces hasta el profeta Samuel."
+    },
+    {
+     "cite": "Hechos 13:23",
+     "text": "De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel;"
+    }
+   ]
+  },
+  "samuel-named-among-the-witnesses-of-faith": {
+   "title": "Samuel nombrado en Hebreos 11: el profeta establecido por Jehová, puestos los ojos en Jesús, el autor de la fe",
+   "mapLabel": "Samuel nombrado en Hebreos 11",
+   "otNote": "Y conoció todo Israel desde Dan hasta Beer-sebah, que Samuel era fiel profeta de Jehová.",
+   "ntNote": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:",
+   "summary": "Samuel creció en la presencia de Jehová (1 Sam 2:21, 26), y «conoció todo Israel desde Dan hasta Beer-sebah, que Samuel era fiel profeta de Jehová» (3:20). Hebreos 11:32 lo nombra entre los que obraron por fe: «¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas». Samuel no es un tipo de Cristo, sino un testigo nombrado cuya fe se conecta con la nube de testigos que señala a los creyentes hacia Jesús, «al autor y consumador de la fe» (He 12:2).",
+   "leadsToChrist": "Samuel es un ejemplo de fe, no un tipo de Cristo; está entre los testigos para que corramos la carrera, «Puestos los ojos en al autor y consumador de la fe, en Jesús» (He 12:1–2).",
+   "confidenceNote": "Explícito en el Nuevo Testamento: Hebreos 11:32 nombra a Samuel directamente entre los que obraron por fe. Como Samuel es un ejemplo de fe y no un tipo de Cristo, la tarjeta lleva un puente sencillo a Jesús en Hebreos 12:1–2.",
+   "notes": [
+    "Las tarjetas anteriores que nombran a Gedeón, Barac, Samsón y Jephté en Hebreos 11:32 llevan cada una a uno de esos jueces. Esta tarjeta lleva a Samuel, nombrado en el mismo versículo."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuel 3:20",
+     "text": "Y conoció todo Israel desde Dan hasta Beer-sebah, que Samuel era fiel profeta de Jehová."
+    },
+    {
+     "cite": "Hebreos 11:32",
+     "text": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:"
+    },
+    {
+     "cite": "Hebreos 12:2",
+     "text": "Puestos los ojos en al autor y consumador de la fe, en Jesús; el cual, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza, y sentóse á la diestra del trono de Dios."
+    }
+   ]
+  },
+  "ichabod-the-glory-has-departed-from-israel": {
+   "title": "Ichâbod: «Traspasada es la gloria de Israel», porque el arca de Dios fue tomada, y el Verbo en quien vimos su gloria",
+   "mapLabel": "Ichâbod: la gloria traspasada",
+   "otNote": "Y llamó al niño Ichâbod, diciendo: ­Traspasada es la gloria de Israel! por el arca de Dios que fué tomada, y porque era muerto su suegro, y su marido.",
+   "ntNote": "Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.",
+   "summary": "Los ancianos de Israel dijeron: «Traigamos á nosotros de Silo el arca del pacto de Jehová, para que viniendo entre nosotros nos salve de la mano de nuestros enemigos» (1 Sam 4:3). Israel fue vencido, «Y el arca de Dios fué tomada, y muertos los dos hijos de Eli, Ophni y Phinees» (4:11). La mujer de Phinees llamó al niño Ichâbod, diciendo: «Traspasada es la gloria de Israel!» porque el arca de Dios fue tomada (4:21–22). El Salmo 78 recuerda que Jehová «dió en cautividad su fortaleza, Y su gloria en mano del enemigo» (Sal 78:61). El arca no era un medio que salvara mientras el pueblo la trataba así, y la gloria ligada a ella se apartó de Israel. Esto es un juicio, no un tipo. Lleva a Cristo: «Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad» (Jn 1:14).",
+   "leadsToChrist": "Las palabras de Ichâbod, «Traspasada es la gloria de Israel», registran un juicio, no un tipo. Llevan a Cristo: «Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre)» (Jn 1:14).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita 1 Samuel 4:21–22. El gancho es la palabra repetida de que la gloria de Israel fue traspasada, junto a la gloria vista en el Verbo hecho carne (Jn 1:14). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Los ancianos trataron el arca como medio de rescate (4:3). La derrota y la toma se registran como juicio.",
+    "Eli murió al oír que el arca de Dios había sido tomada (4:18). Se nota con este juicio, no se traza aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuel 4:3",
+     "text": "Y vuelto que hubo el pueblo al campamento, los ancianos de Israel dijeron: ¿Por qué nos ha herido hoy Jehová delante de los Filisteos? Traigamos á nosotros de Silo el arca del pacto de Jehová, para que viniendo entre nosotros nos salve de la mano de nuestros enemigos."
+    },
+    {
+     "cite": "1 Samuel 4:11",
+     "text": "Y el arca de Dios fué tomada, y muertos los dos hijos de Eli, Ophni y Phinees."
+    },
+    {
+     "cite": "1 Samuel 4:21",
+     "text": "Y llamó al niño Ichâbod, diciendo: ­Traspasada es la gloria de Israel! por el arca de Dios que fué tomada, y porque era muerto su suegro, y su marido."
+    },
+    {
+     "cite": "1 Samuel 4:22",
+     "text": "Dijo pues: Traspasada es la gloria de Israel: porque el arca de Dios fué tomada."
+    },
+    {
+     "cite": "Salmos 78:61",
+     "text": "Y dió en cautividad su fortaleza, Y su gloria en mano del enemigo."
+    },
+    {
+     "cite": "Juan 1:14",
+     "text": "Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad."
+    }
+   ]
+  },
+  "dagon-fallen-before-the-ark-of-the-lord": {
+   "title": "Dagón postrado en tierra delante del arca de Jehová, y Cristo, que despojó a los principados y a las potestades y triunfó de ellos",
+   "mapLabel": "Dagón caído delante del arca",
+   "otNote": "Y el siguiente día los de Asdod se levantaron de mañana, y he aquí Dagón postrado en tierra delante del arca de Jehová: y tomaron á Dagón, y volviéronlo á su lugar.",
+   "ntNote": "Y despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo.",
+   "summary": "Cuando los Filisteos tomaron el arca de Dios, «Y tomaron los Filisteos el arca de Dios, y metiéronla en la casa de Dagón, y pusiéronla junto á Dagón» (1 Sam 5:2). «Y el siguiente día los de Asdod se levantaron de mañana, y he aquí Dagón postrado en tierra delante del arca de Jehová» (5:3). Lo volvieron a su lugar. A la mañana siguiente, «Dagón había caído postrado en tierra delante del arca de Jehová; y la cabeza de Dagón, y las dos palmas de sus manos estaban cortadas sobre el umbral, habiéndole quedado á Dagón el tronco solamente» (5:4). El arca había sido tomada, pero Jehová no fue vencido, y el dios de Asdod yacía quebrantado delante de su arca. Ningún autor del Nuevo Testamento cita esta caída. Se conecta con Cristo: «Y despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo» (Col 2:15).",
+   "leadsToChrist": "La caída de Dagón delante del arca es el juicio de Jehová sobre un ídolo, no un tipo nombrado por el Nuevo Testamento. Lleva a Cristo, que «despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo» (Col 2:15).",
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita 1 Samuel 5. El gancho es Dagón caído y quebrantado delante del arca de Jehová, junto al triunfo de Cristo sobre los principados y las potestades (Col 2:15). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Los tumores de Asdod, Gath y Ecrón (5:6–12) son la mano de Jehová contra los Filisteos, y no se trazan aparte.",
+    "Solapamiento: otras conexiones usan Colosenses 2:15 para el triunfo de Cristo. Esta tarjeta lleva la caída de Dagón delante del arca."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuel 5:2",
+     "text": "Y tomaron los Filisteos el arca de Dios, y metiéronla en la casa de Dagón, y pusiéronla junto á Dagón."
+    },
+    {
+     "cite": "1 Samuel 5:3",
+     "text": "Y el siguiente día los de Asdod se levantaron de mañana, y he aquí Dagón postrado en tierra delante del arca de Jehová: y tomaron á Dagón, y volviéronlo á su lugar."
+    },
+    {
+     "cite": "1 Samuel 5:4",
+     "text": "Y tornándose á levantar de mañana el siguiente día, he aquí que Dagón había caído postrado en tierra delante del arca de Jehová; y la cabeza de Dagón, y las dos palmas de sus manos estaban cortadas sobre el umbral, habiéndole quedado á Dagón el tronco solamente."
+    },
+    {
+     "cite": "Colosenses 2:15",
+     "text": "Y despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo."
+    }
+   ]
+  },
+  "samuel-intercedes-and-offers-the-nursing-lamb": {
+   "title": "Samuel clamó á Jehová y ofreció un cordero de leche, y Cristo, que vive «siempre para interceder»",
+   "mapLabel": "El cordero y la intercesión de Samuel",
+   "otNote": "Y Samuel tomó un cordero de leche, y sacrificólo entero á Jehová en holocausto: y clamó Samuel á Jehová por Israel, y Jehová le oyó.",
+   "ntNote": "Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos.",
+   "summary": "Samuel dijo: «Juntad á todo Israel en Mizpa, y yo oraré por vosotros á Jehová» (1 Sam 7:5). El pueblo confesó: «Contra Jehová hemos pecado» (7:6), y cuando subieron los Filisteos dijeron: «No ceses de clamar por nosotros á Jehová nuestro Dios, que nos guarde de mano de los filisteos» (7:8). «Y Samuel tomó un cordero de leche, y sacrificólo entero á Jehová en holocausto: y clamó Samuel á Jehová por Israel, y Jehová le oyó» (7:9). Mientras sacrificaba el holocausto, los Filisteos llegaron, «Mas Jehová tronó aquel día con grande estruendo sobre los Filisteos, y desbaratólos, y fueron vencidos delante de Israel» (7:10). Una lectura reformada ve en Samuel, que intercede y ofrece el cordero, una figura de Cristo, el único mediador, que puede salvar a los que por él se allegan a Dios, «viviendo siempre para interceder por ellos» (He 7:25), y que es «el Cordero de Dios, que quita el pecado del mundo» (Jn 1:29). Samuel ofreció un cordero y clamó por Israel; Cristo se ofreció a sí mismo y vive para interceder.",
+   "confidenceNote": "Lectura reformada sólida: ningún autor del Nuevo Testamento cita 1 Samuel 7:9. La lectura descansa en la intercesión de Samuel unida a la ofrenda del cordero, y en Cristo, que vive siempre para interceder (He 7:25) y es el Cordero de Dios (Jn 1:29). Se declara la diferencia: Samuel ofreció un cordero; Cristo se ofreció a sí mismo.",
+   "notes": [
+    "Solapamiento: conexiones existentes llevan a Abraham, Moisés y Aarón como intercesores, con Hebreos 7:25. Esta tarjeta lleva la intercesión de Samuel en Mizpa unida al cordero de leche.",
+    "El llamado de Samuel a quitar los dioses ajenos (7:3–4) es el marco de esta reunión, no se traza aparte."
+   ],
+   "quotes": [
+    {
+     "cite": "1 Samuel 7:5",
+     "text": "Y Samuel dijo: Juntad á todo Israel en Mizpa, y yo oraré por vosotros á Jehová."
+    },
+    {
+     "cite": "1 Samuel 7:8",
+     "text": "Y dijeron los hijos de Israel á Samuel: No ceses de clamar por nosotros á Jehová nuestro Dios, que nos guarde de mano de los filisteos."
+    },
+    {
+     "cite": "1 Samuel 7:9",
+     "text": "Y Samuel tomó un cordero de leche, y sacrificólo entero á Jehová en holocausto: y clamó Samuel á Jehová por Israel, y Jehová le oyó."
+    },
+    {
+     "cite": "1 Samuel 7:10",
+     "text": "Y aconteció que estando Samuel sacrificando el holocausto, los Filisteos llegaron para pelear con los hijos de Israel. Mas Jehová tronó aquel día con grande estruendo sobre los Filisteos, y desbaratólos, y fueron vencidos delante de Israel."
+    },
+    {
+     "cite": "Hebreos 7:25",
+     "text": "Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos."
+    },
+    {
+     "cite": "Juan 1:29",
+     "text": "El siguiente día ve Juan á Jesús que venía á él, y dice: He aquí el Cordero de Dios, que quita el pecado del mundo."
+    }
+   ]
+  },
+  "saul-anointed-prince-to-save-israel": {
+   "title": "Saúl ungido por príncipe sobre el pueblo de Israel, y el Salvador que Dios levantó de la simiente de David",
+   "mapLabel": "Saúl ungido para salvar",
+   "otNote": "Mañana á esta misma hora yo enviaré á ti un varón de la tierra de Benjamín, al cual ungirás por príncipe sobre mi pueblo Israel, y salvará mi pueblo de mano de los Filisteos: pues yo he mirado á mi pueblo, porque su clamor ha llegado hasta mí.",
+   "ntNote": "Y entonces demandaron rey; y les dió Dios á Saúl, hijo de Cis, varón de la tribu de Benjamín, por cuarenta años.",
+   "summary": "Jehová dijo a Samuel: «Mañana á esta misma hora yo enviaré á ti un varón de la tierra de Benjamín, al cual ungirás por príncipe sobre mi pueblo Israel, y salvará mi pueblo de mano de los Filisteos: pues yo he mirado á mi pueblo, porque su clamor ha llegado hasta mí» (1 Sam 9:16). Samuel derramó aceite sobre su cabeza y dijo: «¿No te ha ungido Jehová por capitán sobre su heredad?» (10:1). El espíritu de Dios arrebató a Saúl, y él libró a Jabes-galaad, diciendo: «hoy ha obrado Jehová salud en Israel» (11:6, 13). En Gilgal «invistieron allí á Saúl por rey delante de Jehová» (11:15). El fracaso posterior de Saúl se tiene presente: Pablo dice, «Y entonces demandaron rey; y les dió Dios á Saúl, hijo de Cis, varón de la tribu de Benjamín, por cuarenta años. Y quitado aquél, levantóles por rey á David», y «De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel» (Hch 13:21–23). Oseas dice: «Díte rey en mi furor, y quitélo en mi ira» (Os 13:11). Saúl fue un príncipe ungido que salvó por un tiempo, no el rey que permanece. La unción lleva a Cristo, el Salvador de la simiente de David.",
+   "leadsToChrist": "Saúl fue ungido para salvar a Israel, y después fue quitado. Esto lleva a Cristo: «De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel» (Hch 13:23).",
+   "quotes": [
+    {
+     "cite": "1 Samuel 9:16",
+     "text": "Mañana á esta misma hora yo enviaré á ti un varón de la tierra de Benjamín, al cual ungirás por príncipe sobre mi pueblo Israel, y salvará mi pueblo de mano de los Filisteos: pues yo he mirado á mi pueblo, porque su clamor ha llegado hasta mí."
+    },
+    {
+     "cite": "1 Samuel 10:1",
+     "text": "TOMANDO entonces Samuel una ampolla de aceite, derramóla sobre su cabeza, y besólo, y díjole: ¿No te ha ungido Jehová por capitán sobre su heredad?"
+    },
+    {
+     "cite": "1 Samuel 11:13",
+     "text": "Y Saúl dijo: No morirá hoy ninguno, porque hoy ha obrado Jehová salud en Israel."
+    },
+    {
+     "cite": "1 Samuel 11:15",
+     "text": "Y fué todo el pueblo á Gilgal, é invistieron allí á Saúl por rey delante de Jehová en Gilgal. Y sacrificaron allí víctimas pacíficas delante de Jehová; y alegráronse mucho allí Saúl y todos los de Israel."
+    },
+    {
+     "cite": "Hechos 13:21",
+     "text": "Y entonces demandaron rey; y les dió Dios á Saúl, hijo de Cis, varón de la tribu de Benjamín, por cuarenta años."
+    },
+    {
+     "cite": "Hechos 13:22",
+     "text": "Y quitado aquél, levantóles por rey á David, el que dió también testimonio, diciendo: He hallado á David, hijo de Jessé, varón conforme á mi corazón, el cual hará todo lo que yo quiero."
+    },
+    {
+     "cite": "Hechos 13:23",
+     "text": "De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel;"
+    },
+    {
+     "cite": "Oseas 13:11",
+     "text": "Díte rey en mi furor, y quitélo en mi ira."
+    }
+   ],
+   "confidenceNote": "Sugestiva o especulativa: Hechos 13:21 nombra a Saúl como el rey que Dios dio, y luego dice que fue quitado y que el Salvador Jesús vino de la simiente de David (Hch 13:22–23). Saúl no es un tipo de Cristo. La tarjeta lleva un puente sencillo y tiene presente su fracaso posterior.",
+   "notes": [
+    "Solapamiento: el cántico de Anna mira al rey de Jehová y a su ungido (2:10). Esta tarjeta lleva la unción de Saúl como príncipe, con su remoción posterior.",
+    "El espíritu que arrebató a Saúl (10:6, 10; 11:6) se nota con esta unción y no se traza aparte. Después el Espíritu se apartó de Saúl.",
+    "Los hombres perversos que dijeron: «¿Cómo nos ha de salvar éste?» (10:27) solo se mencionan."
+   ]
+  },
+  "man-after-his-own-heart": {
+   "title": "«Jehová se ha buscado varón según su corazón», y David, de quien Pablo dijo, «varón conforme á mi corazón», hasta el Salvador Jesús",
+   "mapLabel": "Varón según su corazón",
+   "otNote": "Mas ahora tu reino no será durable: Jehová se ha buscado varón según su corazón, al cual Jehová ha mandado que sea capitán sobre su pueblo, por cuanto tú no has guardado lo que Jehová te mandó.",
+   "ntNote": "Y quitado aquél, levantóles por rey á David, el que dió también testimonio, diciendo: He hallado á David, hijo de Jessé, varón conforme á mi corazón, el cual hará todo lo que yo quiero.",
+   "summary": "Saúl esperó siete días, conforme al plazo que Samuel había dicho; pero Samuel no venía á Gilgal, y el pueblo se le desertaba (1 Sam 13:8). «Entonces dijo Saúl: Traedme holocausto y sacrificios pacíficos. Y ofreció el holocausto» (13:9). Samuel dijo: «Locamente has hecho; no guardaste el mandamiento de Jehová tu Dios» (13:13). «Mas ahora tu reino no será durable: Jehová se ha buscado varón según su corazón, al cual Jehová ha mandado que sea capitán sobre su pueblo, por cuanto tú no has guardado lo que Jehová te mandó» (13:14). Después Samuel dijo: «Jehová ha desgarrado hoy de ti el reino de Israel, y lo ha dado á tu prójimo mejor que tú» (15:28). Pablo nombra a ese varón: «Y quitado aquél, levantóles por rey á David, el que dió también testimonio, diciendo: He hallado á David, hijo de Jessé, varón conforme á mi corazón, el cual hará todo lo que yo quiero» (Hch 13:22). Luego, «De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel» (Hch 13:23). David es el varón según el corazón de Dios, y la promesa sigue hasta Jesús, su simiente.",
+   "leadsToChrist": "Jehová se buscó varón según su corazón, y Pablo nombra a David y luego a su simiente. Esto lleva a Cristo: «De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel» (Hch 13:23).",
+   "quotes": [
+    {
+     "cite": "1 Samuel 13:9",
+     "text": "Entonces dijo Saúl: Traedme holocausto y sacrificios pacíficos. Y ofreció el holocausto."
+    },
+    {
+     "cite": "1 Samuel 13:13",
+     "text": "Entonces Samuel dijo á Saúl: Locamente has hecho; no guardaste el mandamiento de Jehová tu Dios, que él te había intimado; porque ahora Jehová hubiera confirmado tu reino sobre Israel para siempre."
+    },
+    {
+     "cite": "1 Samuel 13:14",
+     "text": "Mas ahora tu reino no será durable: Jehová se ha buscado varón según su corazón, al cual Jehová ha mandado que sea capitán sobre su pueblo, por cuanto tú no has guardado lo que Jehová te mandó."
+    },
+    {
+     "cite": "1 Samuel 15:28",
+     "text": "Entonces Samuel le dijo: Jehová ha desgarrado hoy de ti el reino de Israel, y lo ha dado á tu prójimo mejor que tú."
+    },
+    {
+     "cite": "Hechos 13:22",
+     "text": "Y quitado aquél, levantóles por rey á David, el que dió también testimonio, diciendo: He hallado á David, hijo de Jessé, varón conforme á mi corazón, el cual hará todo lo que yo quiero."
+    },
+    {
+     "cite": "Hechos 13:23",
+     "text": "De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel;"
+    }
+   ],
+   "confidenceNote": "Explícita en el Nuevo Testamento: Pablo dice que Dios levantó a David y dio testimonio, «He hallado á David, hijo de Jessé, varón conforme á mi corazón, el cual hará todo lo que yo quiero» (Hch 13:22), y luego habla del Salvador Jesús, de la simiente de David (Hch 13:23). David es el cumplimiento más cercano. La tarjeta lleva un puente sencillo a Cristo.",
+   "notes": [
+    "Solapamiento: la tarjeta sobre Saúl ungido para salvar ya cita Hechos 13:21–23. Esta tarjeta lleva 1 Samuel 13:14, el varón según el corazón de Jehová.",
+    "La ofrenda ilícita de Saúl (13:8–12) es el marco de 13:14 y no se traza como tarjeta propia.",
+    "El reino desgarrado y dado a un prójimo mejor que Saúl (15:28) se incluye aquí.",
+    "Hechos 13:22 se acerca a 1 Samuel 13:14 sin ser palabra por palabra; también hace eco del Salmo 89:20."
+   ]
+  },
+  "to-obey-is-better-than-sacrifice": {
+   "title": "«el obedecer es mejor que los sacrificios», y Cristo, que dijo: «Heme aquí para que haga, oh Dios, tu voluntad»",
+   "mapLabel": "Obedecer es mejor que los sacrificios",
+   "otNote": "Y Samuel dijo: ¿Tiene Jehová tanto contentamiento con los holocaustos y víctimas, como en obedecer á las palabras de Jehová? Ciertamente el obedecer es mejor que los sacrificios; y el prestar atención que el sebo de los carneros:",
+   "ntNote": "Entonces dije: Heme aquí (En la cabecera del libro está escrito de mí) Para que haga, oh Dios, tu voluntad.",
+   "summary": "Saúl perdonó a Agag y a lo mejor de las ovejas y de las vacas, y dijo que el pueblo lo había guardado para sacrificar a Jehová (1 Sam 15:9, 15, 21). Samuel dijo: «¿Tiene Jehová tanto contentamiento con los holocaustos y víctimas, como en obedecer á las palabras de Jehová? Ciertamente el obedecer es mejor que los sacrificios; y el prestar atención que el sebo de los carneros: Porque como pecado de adivinación es la rebelión, y como ídolos é idolatría el infringir. Por cuanto tú desechaste la palabra de Jehová, él también te ha desechado para que no seas rey» (15:22–23). Saúl puso el sacrificio en lugar de la obediencia. El Salmo 40 dice: «Sacrificio y presente no te agrada», y «El hacer tu voluntad, Dios mío, hame agradado» (Sal 40:6, 8). Hebreos pone esas palabras en boca de Cristo al entrar en el mundo: «Heme aquí (En la cabecera del libro está escrito de mí) Para que haga, oh Dios, tu voluntad», y «En la cual voluntad somos santificados por la ofrenda del cuerpo de Jesucristo hecha una sola vez» (He 10:7, 10). La palabra de Samuel es una reprensión, no un tipo. Lleva a Cristo, que obedeció y se ofreció a sí mismo.",
+   "leadsToChrist": "«el obedecer es mejor que los sacrificios» reprende la desobediencia de Saúl; no es un tipo. Lleva a Cristo, que dijo: «Heme aquí para que haga, oh Dios, tu voluntad», y por cuya ofrenda somos santificados (He 10:7, 10).",
+   "quotes": [
+    {
+     "cite": "1 Samuel 15:22",
+     "text": "Y Samuel dijo: ¿Tiene Jehová tanto contentamiento con los holocaustos y víctimas, como en obedecer á las palabras de Jehová? Ciertamente el obedecer es mejor que los sacrificios; y el prestar atención que el sebo de los carneros:"
+    },
+    {
+     "cite": "1 Samuel 15:23",
+     "text": "Porque como pecado de adivinación es la rebelión, y como ídolos é idolatría el infringir. Por cuanto tú desechaste la palabra de Jehová, él también te ha desechado para que no seas rey."
+    },
+    {
+     "cite": "Salmo 40:6",
+     "text": "Sacrificio y presente no te agrada; Has abierto mis oídos; Holocausto y expiación no has demandado."
+    },
+    {
+     "cite": "Salmo 40:8",
+     "text": "El hacer tu voluntad, Dios mío, hame agradado; Y tu ley está en medio de mis entrañas."
+    },
+    {
+     "cite": "Hebreos 10:7",
+     "text": "Entonces dije: Heme aquí (En la cabecera del libro está escrito de mí) Para que haga, oh Dios, tu voluntad."
+    },
+    {
+     "cite": "Hebreos 10:10",
+     "text": "En la cual voluntad somos santificados por la ofrenda del cuerpo de Jesucristo hecha una sola vez."
+    }
+   ],
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita 1 Samuel 15:22. El gancho es la palabra de Samuel de que el obedecer es mejor que los sacrificios, junto al Salmo 40:6–8 y a Cristo, que vino a hacer la voluntad de Dios y ofreció su cuerpo una sola vez (He 10:5–10). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Solapamiento: otras conexiones ya usan Hebreos 10:5–10 y el Salmo 40:6–8. Esta tarjeta lleva la palabra de Samuel en 1 Samuel 15:22.",
+    "La confesión de Saúl: «temí al pueblo, consentí á la voz de ellos» (15:24), solo se menciona."
+   ]
+  },
+  "david-anointed-in-bethlehem-the-lord-looks-on-the-heart": {
+   "title": "David, el menor, ungido en Beth-lehem, porque «Jehová mira el corazón», y el espíritu de Jehová tomó á David",
+   "mapLabel": "David ungido en Beth-lehem",
+   "otNote": "Y Samuel tomó el cuerno del aceite, y ungiólo de entre sus hermanos: y desde aquel día en adelante el espíritu de Jehová tomó á David. Levantóse luego Samuel, y volvióse á Rama.",
+   "ntNote": "Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor.",
+   "summary": "Jehová envió a Samuel a Isaí de Beth-lehem, diciendo: «porque de sus hijos me he provisto de rey» (1 Sam 16:1). Cuando Samuel miró a Eliab, Jehová dijo: «No mires á su parecer, ni á lo grande de su estatura, porque yo lo desecho; porque Jehová mira no lo que el hombre mira; pues que el hombre mira lo que está delante de sus ojos, mas Jehová mira el corazón» (16:7). El menor apacentaba las ovejas. Jehová dijo: «Levántate y úngelo, que éste es» (16:12). «Y Samuel tomó el cuerno del aceite, y ungiólo de entre sus hermanos: y desde aquel día en adelante el espíritu de Jehová tomó á David» (16:13). «Y el espíritu de Jehová se apartó de Saúl» (16:14). David era hijo de Isaí, de Beth-lehem de Judá (17:12), y respondió a Saúl: «Yo soy hijo de tu siervo Isaí de Beth-lehem» (17:58). Isaías dice: «Y SALDRA una vara del tronco de Isaí, y un vástago retoñará de sus raíces» (Isa 11:1), y Pablo cita: «Estará la raíz de Jessé, Y el que se levantará á regir los Gentiles: Los Gentiles esperarán en él» (Rom 15:12). Los sacerdotes dijeron a Herodes que el Cristo había de nacer «En Bethlehem de Judea» (Mt 2:5–6). Lucas dice que José subió «á la ciudad de David, que se llama Bethlehem, por cuanto era de la casa y familia de David», y el ángel dijo: «Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor» (Lc 2:4, 11). Pablo habla del Hijo de Dios, «que fué hecho de la simiente de David según la carne» (Rom 1:3), y de David, hijo de Jessé, de cuya simiente Dios levantó a Jesús por Salvador (Hch 13:22–23).",
+   "leadsToChrist": "David, hijo de Isaí, fue ungido en Beth-lehem, y el espíritu de Jehová tomó á David. Esto lleva a Cristo: «Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor» (Lc 2:11).",
+   "quotes": [
+    {
+     "cite": "1 Samuel 16:1",
+     "text": "Y DIJO Jehová á Samuel: ¿Hasta cuándo has tú de llorar á Saúl, habiéndolo yo desechado para que no reine sobre Israel? Hinche tu cuerno de aceite, y ven, te enviaré á Isaí de Beth-lehem: porque de sus hijos me he provisto de rey."
+    },
+    {
+     "cite": "1 Samuel 16:7",
+     "text": "Y Jehová respondió á Samuel: No mires á su parecer, ni á lo grande de su estatura, porque yo lo desecho; porque Jehová mira no lo que el hombre mira; pues que el hombre mira lo que está delante de sus ojos, mas Jehová mira el corazón."
+    },
+    {
+     "cite": "1 Samuel 16:12",
+     "text": "Envió pues por él, é introdújolo; el cual era rubio, de hermoso parecer y de bello aspecto. Entonces Jehová dijo: Levántate y úngelo, que éste es."
+    },
+    {
+     "cite": "1 Samuel 16:13",
+     "text": "Y Samuel tomó el cuerno del aceite, y ungiólo de entre sus hermanos: y desde aquel día en adelante el espíritu de Jehová tomó á David. Levantóse luego Samuel, y volvióse á Rama."
+    },
+    {
+     "cite": "1 Samuel 16:14",
+     "text": "Y el espíritu de Jehová se apartó de Saúl, y atormentábale el espíritu malo de parte de Jehová."
+    },
+    {
+     "cite": "1 Samuel 17:58",
+     "text": "Y díjole Saúl: Mancebo, ¿de quién eres hijo? Y David respondió: Yo soy hijo de tu siervo Isaí de Beth-lehem."
+    },
+    {
+     "cite": "Isaías 11:1",
+     "text": "Y SALDRA una vara del tronco de Isaí, y un vástago retoñará de sus raíces."
+    },
+    {
+     "cite": "Romanos 15:12",
+     "text": "Y otra vez, dice Isaías: Estará la raíz de Jessé, Y el que se levantará á regir los Gentiles: Los Gentiles esperarán en él."
+    },
+    {
+     "cite": "Lucas 2:4",
+     "text": "Y subió José de Galilea, de la ciudad de Nazaret, á Judea, á la ciudad de David, que se llama Bethlehem, por cuanto era de la casa y familia de David;"
+    },
+    {
+     "cite": "Lucas 2:11",
+     "text": "Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor."
+    },
+    {
+     "cite": "Romanos 1:3",
+     "text": "Acerca de su Hijo, (que fué hecho de la simiente de David según la carne;"
+    }
+   ],
+   "confidenceNote": "Lectura reformada fuerte: ningún autor del Nuevo Testamento cita la unción de 1 Samuel 16. Beth-lehem, David hijo de Isaí y el descenso de Cristo de David quedan unidos por Mateo, Lucas, Pablo e Isaías (Mt 2:5–6; Lc 2:4, 11; Hch 13:22–23; Rom 1:3; Rom 15:12; Isa 11:1, 10).",
+   "notes": [
+    "Solapamiento: la tarjeta del varón según el corazón de Jehová ya nombra a David por Hechos 13:22–23. Esta tarjeta lleva la unción en Beth-lehem.",
+    "Solapamiento: Beth-lehem de Judá ya se recoge desde Jueces y Rut hacia el nacimiento de Cristo. Esta tarjeta lleva la unción de David allí.",
+    "El espíritu que se apartó de Saúl (16:14) es el contraste y no se traza aparte.",
+    "David hijo de Isaí (17:58; Isa 11:1, 10; Rom 15:12) se incluye aquí."
+   ]
+  },
+  "david-kept-his-fathers-sheep-and-delivered-the-lamb": {
+   "title": "David apacentaba las ovejas de su padre y libró al cordero del león y del oso, y el buen pastor que su vida da por las ovejas",
+   "mapLabel": "David apacentaba las ovejas de su padre",
+   "otNote": "Y David respondió á Saúl: Tu siervo era pastor en las ovejas de su padre, y venía un león, ó un oso, y tomaba algún cordero de la manada,",
+   "ntNote": "Yo soy el buen pastor: el buen pastor su vida da por las ovejas.",
+   "summary": "Cuando Samuel preguntó por los hijos de Isaí, él respondió: «Aun queda el menor, que apacienta las ovejas» (1 Sam 16:11). David «había ido y vuelto de con Saúl, para apacentar las ovejas de su padre en Beth-lehem» (17:15). Dijo a Saúl: «Tu siervo era pastor en las ovejas de su padre, y venía un león, ó un oso, y tomaba algún cordero de la manada, Y salía yo tras él, y heríalo, y librábale de su boca: y si se levantaba contra mí, yo le echaba mano de la quijada, y lo hería y mataba» (17:34–35). «Fuese león, fuese oso, tu siervo lo mataba; pues este Filisteo incircunciso será como uno de ellos, porque ha provocado al ejército del Dios viviente» (17:36). «Jehová que me ha librado de las garras del león y de las garras del oso, él también me librará de la mano de este Filisteo» (17:37). Jesús dice: «Yo soy el buen pastor: el buen pastor su vida da por las ovejas» (Jn 10:11). David libró un cordero del león y del oso. Cristo, el buen pastor, su vida da por las ovejas.",
+   "leadsToChrist": "David apacentaba las ovejas de su padre y libró al cordero del león y del oso. Esto lleva a Cristo: «Yo soy el buen pastor: el buen pastor su vida da por las ovejas» (Jn 10:11).",
+   "quotes": [
+    {
+     "cite": "1 Samuel 16:11",
+     "text": "Entonces dijo Samuel á Isaí: ¿Hanse acabado los mozos? Y él respondió: Aun queda el menor, que apacienta las ovejas. Y dijo Samuel á Isaí: Envía por él, porque no nos asentaremos á la mesa hasta que él venga aquí."
+    },
+    {
+     "cite": "1 Samuel 17:15",
+     "text": "Empero David había ido y vuelto de con Saúl, para apacentar las ovejas de su padre en Beth-lehem."
+    },
+    {
+     "cite": "1 Samuel 17:34",
+     "text": "Y David respondió á Saúl: Tu siervo era pastor en las ovejas de su padre, y venía un león, ó un oso, y tomaba algún cordero de la manada,"
+    },
+    {
+     "cite": "1 Samuel 17:35",
+     "text": "Y salía yo tras él, y heríalo, y librábale de su boca: y si se levantaba contra mí, yo le echaba mano de la quijada, y lo hería y mataba."
+    },
+    {
+     "cite": "1 Samuel 17:36",
+     "text": "Fuese león, fuese oso, tu siervo lo mataba; pues este Filisteo incircunciso será como uno de ellos, porque ha provocado al ejército del Dios viviente."
+    },
+    {
+     "cite": "1 Samuel 17:37",
+     "text": "Y añadió David: Jehová que me ha librado de las garras del león y de las garras del oso, él también me librará de la mano de este Filisteo. Y dijo Saúl á David: Ve, y Jehová sea contigo."
+    },
+    {
+     "cite": "Juan 10:11",
+     "text": "Yo soy el buen pastor: el buen pastor su vida da por las ovejas."
+    }
+   ],
+   "confidenceNote": "Sugestiva o especulativa: ningún autor del Nuevo Testamento cita 1 Samuel 17:34–37. El gancho es David apacentando las ovejas de su padre y librando al cordero, junto al buen pastor que su vida da por las ovejas (Jn 10:11). La tarjeta lleva un puente sencillo.",
+   "notes": [
+    "Solapamiento: otras conexiones de pastor ya llevan la bendición de Jacob y a Josué. Esta tarjeta lleva a David apacentando las ovejas de su padre."
+   ]
+  },
+  "david-the-champion-whose-victory-became-his-peoples": {
+   "title": "David, el campeón cuya victoria fue la victoria de su pueblo, y Cristo, que destruyó al que tenía el imperio de la muerte",
+   "mapLabel": "David el campeón",
+   "otNote": "Así venció David al Filisteo con honda y piedra; é hirió al Filisteo y matólo, sin tener David espada en su mano.",
+   "ntNote": "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por la muerte al que tenía el imperio de la muerte, es á saber, al diablo,",
+   "summary": "Salió un campeón llamado Goliath de Gath y dijo: «Escoged de entre vosotros un hombre que venga contra mí: Si él pudiere pelear conmigo, y me venciere, nosotros seremos vuestros siervos: y si yo pudiere más que él, y lo venciere, vosotros seréis nuestros siervos y nos serviréis» (1 Sam 17:4, 8–9). Saúl y todo Israel se espantaron y tuvieron gran miedo (17:11). David dijo: «Tú vienes á mí con espada y lanza y escudo; mas yo vengo á ti en el nombre de Jehová de los ejércitos, el Dios de los escuadrones de Israel, que tú has provocado» (17:45). «Jehová te entregará hoy en mi mano, y yo te venceré, y quitaré tu cabeza de ti», «y sabrá la tierra toda que hay Dios en Israel», «porque de Jehová es la guerra, y él os entregará en nuestras manos» (17:46–47). «Así venció David al Filisteo con honda y piedra; é hirió al Filisteo y matólo, sin tener David espada en su mano» (17:50). Le cortó la cabeza, y cuando los Filisteos vieron su gigante muerto, huyeron (17:51). Israel y Judá los persiguieron (17:52). David estuvo por su pueblo, y su victoria fue la victoria de ellos. Cristo participó de carne y sangre, «para destruir por la muerte al que tenía el imperio de la muerte, es á saber, al diablo, Y librar á los que por el temor de la muerte estaban por toda la vida sujetos á servidumbre» (He 2:14–15). «Y despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo» (Col 2:15).",
+   "leadsToChrist": "David estuvo por Israel, y su victoria sobre Goliath fue la victoria de su pueblo. Esto lleva a Cristo, que por la muerte destruyó «al que tenía el imperio de la muerte, es á saber, al diablo», y libró a los que estaban sujetos á servidumbre (He 2:14–15).",
+   "quotes": [
+    {
+     "cite": "1 Samuel 17:8",
+     "text": "Y paróse, y dió voces á los escuadrones de Israel, diciéndoles: ¿Para qué salís á dar batalla? ¿no soy yo el Filisteo, y vosotros los siervos de Saúl? Escoged de entre vosotros un hombre que venga contra mí:"
+    },
+    {
+     "cite": "1 Samuel 17:9",
+     "text": "Si él pudiere pelear conmigo, y me venciere, nosotros seremos vuestros siervos: y si yo pudiere más que él, y lo venciere, vosotros seréis nuestros siervos y nos serviréis."
+    },
+    {
+     "cite": "1 Samuel 17:45",
+     "text": "Entonces dijo David al Filisteo: Tú vienes á mí con espada y lanza y escudo; mas yo vengo á ti en el nombre de Jehová de los ejércitos, el Dios de los escuadrones de Israel, que tú has provocado."
+    },
+    {
+     "cite": "1 Samuel 17:46",
+     "text": "Jehová te entregará hoy en mi mano, y yo te venceré, y quitaré tu cabeza de ti: y daré hoy los cuerpos de los Filisteos á las aves del cielo y á las bestias de la tierra: y sabrá la tierra toda que hay Dios en Israel."
+    },
+    {
+     "cite": "1 Samuel 17:47",
+     "text": "Y sabrá toda esta congregación que Jehová no salva con espada y lanza; porque de Jehová es la guerra, y él os entregará en nuestras manos."
+    },
+    {
+     "cite": "1 Samuel 17:50",
+     "text": "Así venció David al Filisteo con honda y piedra; é hirió al Filisteo y matólo, sin tener David espada en su mano."
+    },
+    {
+     "cite": "1 Samuel 17:51",
+     "text": "Mas corrió David y púsose sobre el Filisteo, y tomando la espada de él, sacándola de su vaina, matólo, y cortóle con ella la cabeza. Y como los Filisteos vieron su gigante muerto, huyeron."
+    },
+    {
+     "cite": "Hebreos 2:14",
+     "text": "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por la muerte al que tenía el imperio de la muerte, es á saber, al diablo,"
+    },
+    {
+     "cite": "Hebreos 2:15",
+     "text": "Y librar á los que por el temor de la muerte estaban por toda la vida sujetos á servidumbre."
+    },
+    {
+     "cite": "Colosenses 2:15",
+     "text": "Y despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo."
+    }
+   ],
+   "confidenceNote": "Lectura reformada fuerte: ningún autor del Nuevo Testamento cita a David y Goliath. La lectura reformada de larga data es que David estuvo como campeón representativo, y su victoria fue la victoria de su pueblo, señalando a Cristo, que destruyó al que tenía el imperio de la muerte y triunfó de los principados y las potestades (He 2:14–15; Col 2:15).",
+   "notes": [
+    "Solapamiento: las conexiones de la cabeza aplastada llevan Génesis 3:15 y a Jael. Esta tarjeta lleva a David como campeón representativo.",
+    "«y sabrá la tierra toda que hay Dios en Israel» y «de Jehová es la guerra» (17:46–47) se incluyen aquí.",
+    "Solapamiento: la tarjeta de Dagón también cita Colosenses 2:15. Esta tarjeta lleva a David y Goliath."
+   ]
   }
  },
  "_src": {
-  "about": "651277d973",
+  "about": "53ff94bd5f",
   "asOfNote": "da39a3ee5e",
   "summary": "1842baf56d",
-  "structure": "aca70a05d3",
+  "structure": "8a15163359",
   "patterns": {
    "word-creation": "579f8f44b3",
    "light-darkness": "8a501f1e17",
@@ -9145,7 +9754,21 @@
    "boaz-kinsman-redeemer-who-redeemed-ruth": "f40804efee",
    "under-whose-wings-you-have-come-to-take-refuge": "56c786c474",
    "ruth-your-people-shall-be-my-people-and-your-god-my-god": "9050401379",
-   "naomi-went-away-full-and-returned-empty": "357cceca70"
+   "naomi-went-away-full-and-returned-empty": "357cceca70",
+   "hannahs-song-horn-of-his-anointed": "9e33339496",
+   "faithful-priest-raised-up-before-my-anointed": "1b73775b67",
+   "samuel-grew-in-favor-with-the-lord-and-with-man": "510831ff94",
+   "samuel-established-as-a-prophet-of-the-lord": "f23fd5bc98",
+   "samuel-named-among-the-witnesses-of-faith": "b4fa856164",
+   "ichabod-the-glory-has-departed-from-israel": "3b0b9b20f9",
+   "dagon-fallen-before-the-ark-of-the-lord": "3c05902486",
+   "samuel-intercedes-and-offers-the-nursing-lamb": "28f804e5c4",
+   "saul-anointed-prince-to-save-israel": "44481c084c",
+   "man-after-his-own-heart": "1a3f6c6a74",
+   "to-obey-is-better-than-sacrifice": "62a800d6ae",
+   "david-anointed-in-bethlehem-the-lord-looks-on-the-heart": "dbbe7e50e9",
+   "david-kept-his-fathers-sheep-and-delivered-the-lamb": "adcba1a138",
+   "david-the-champion-whose-victory-became-his-peoples": "56dd1e9575"
   }
  }
 }
