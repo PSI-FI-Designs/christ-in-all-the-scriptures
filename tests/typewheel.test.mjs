@@ -4,12 +4,11 @@
  */
 import { spawn } from "node:child_process";
 import { mkdirSync } from "node:fs";
-import { chromium } from "playwright-core";
+import { launchBrowser, SHOTS } from "./browser.mjs";
 
 const PORT = process.env.PORT || "8765";
 const PREFIX = "/christ-in-all-the-scriptures";
 const BASE = `http://127.0.0.1:${PORT}${PREFIX}`;
-const SHOTS = "/opt/cursor/artifacts";
 const PATTERN = "josephs-bones-buried-at-shechem";
 
 const failures = [];
@@ -54,10 +53,7 @@ async function main() {
     stdio: "ignore",
   });
   await new Promise((r) => setTimeout(r, 400));
-  const browser = await chromium.launch({
-    executablePath: "/usr/bin/google-chrome",
-    args: ["--no-sandbox", "--disable-dev-shm-usage"],
-  });
+  const browser = await launchBrowser();
   try {
     await testDesktop(browser);
     await testHistory(browser);

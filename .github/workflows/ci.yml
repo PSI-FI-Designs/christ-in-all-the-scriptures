@@ -1,0 +1,212 @@
+# Read-only CI for the static GitHub Pages site.
+# Does not deploy. Pages continues to publish from main via the existing
+# pages-build-deployment workflow.
+name: CI
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    name: Build and data checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install Python build dependencies
+        run: python3 -m pip install -r requirements.txt
+
+      - name: Install Node build dependencies
+        run: npm ci
+
+      - name: Put local esbuild on PATH
+        run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
+
+      - name: Validate translations and map data
+        run: |
+          set -euo pipefail
+          python3 i18n.py --check --strict | tee /tmp/i18n-check.log
+          grep -q "0 issue(s)." /tmp/i18n-check.log
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from radial import build_radial
+
+          data = json.loads(Path("data/map.json").read_text(encoding="utf-8"))
+          required = ("title", "patterns", "threads", "eras", "confidence")
+          missing = [k for k in required if k not in data]
+          if missing:
+              raise SystemExit(f"data/map.json missing keys: {missing}")
+          ids = [p.get("id") for p in data["patterns"]]
+          if not ids or any(not i for i in ids):
+              raise SystemExit("data/map.json has a pattern without an id")
+          if len(ids) != len(set(ids)):
+              raise SystemExit("data/map.json has duplicate pattern ids")
+          _radial, warnings = build_radial(data)
+          print(f"map.json OK: {len(ids)} patterns, {len(warnings)} ring warning(s)")
+          PY
+
+      - name: Strict i18n build
+        run: |
+          set -euo pipefail
+          python3 build.py --strict-i18n | tee /tmp/strict-i18n-build.log
+          if ! grep -q "0 issue(s)." /tmp/strict-i18n-build.log; then
+            echo "build.py --strict-i18n did not report 0 issues"
+            exit 1
+          fi
+          if grep -Eiq "[1-9][0-9]* issue" /tmp/strict-i18n-build.log; then
+            echo "build.py --strict-i18n reported translation issues"
+            exit 1
+          fi
+
+      - name: Guard against rationale leaks in public output
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          # data/map.json is published on GitHub Pages (repo root), so it is scanned too.
+          # Suggestive-pattern rationales must never reach the public build.
+          root = Path(".")
+          skip_dirs = {".git", "node_modules", "tests", ".github", "docs"}
+          suffixes = {".html", ".js", ".mjs", ".json", ".webmanifest", ".css", ".svg", ".xml", ".txt", ".md"}
+          extra_names = {"sw.js"}
+          leaks = []
+          for path in root.rglob("*"):
+              if not path.is_file():
+                  continue
+              rel = path.relative_to(root)
+              if any(part in skip_dirs for part in rel.parts):
+                  continue
+              if path.suffix.lower() not in suffixes and path.name not in extra_names:
+                  continue
+              text = path.read_text(encoding="utf-8", errors="ignore")
+              if "rationale" in text.lower():
+                  leaks.append(str(rel))
+          if leaks:
+              print("rationale leaked into public/built files:")
+              for item in leaks:
+                  print(f"  {item}")
+              raise SystemExit(1)
+          print("No rationale leaks in public/built output (including data/map.json).")
+          PY
+
+      - name: Check generated output matches the committed site
+        run: |
+          set -euo pipefail
+          # preview.png is a Chrome screenshot and is not byte-stable across environments.
+          # Fonts and og images are kept when the private sand-box font sources are absent.
+          git diff --exit-code -- . ':!preview.png'
+
+  typewheel:
+    name: Typewheel tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Typewheel tests
+        env:
+          ARTIFACTS_DIR: ${{ github.workspace }}/artifacts/typewheel
+        run: |
+          set -euo pipefail
+          mkdir -p "$ARTIFACTS_DIR"
+          CHROME_PATH="$(node --input-type=module -e "import { chromium } from 'playwright-core'; process.stdout.write(chromium.executablePath())")"
+          export CHROME_PATH
+          node tests/typewheel.test.mjs
+
+      - name: Upload Typewheel screenshots
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: typewheel-screenshots
+          path: artifacts/typewheel
+          retention-days: 7
+          if-no-files-found: ignore
+
+  figure8:
+    name: Figure-8 layout stress
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Figure-8 layout stress tests
+        env:
+          ARTIFACTS_DIR: ${{ github.workspace }}/artifacts/figure8
+        run: |
+          set -euo pipefail
+          mkdir -p "$ARTIFACTS_DIR"
+          CHROME_PATH="$(node --input-type=module -e "import { chromium } from 'playwright-core'; process.stdout.write(chromium.executablePath())")"
+          export CHROME_PATH
+          node tests/figure8.test.mjs
+
+      - name: Upload Figure-8 screenshots
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: figure8-screenshots
+          path: artifacts/figure8
+          retention-days: 7
+          if-no-files-found: ignore

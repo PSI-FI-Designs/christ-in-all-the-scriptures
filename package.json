@@ -1,0 +1,15 @@
+{
+  "name": "christ-in-all-the-scriptures",
+  "private": true,
+  "description": "Playwright test dependencies for the static typology map.",
+  "type": "module",
+  "scripts": {
+    "test:typewheel": "node tests/typewheel.test.mjs",
+    "test:figure8": "node tests/figure8.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "playwright-core": "1.66.1"
+  }
+}
